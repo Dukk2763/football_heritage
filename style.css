@@ -10778,6 +10778,28 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     max-width: 100% !important;
     font-size: 0.62rem !important;
   }
+
+  /* 0M. Mọi thanh filter chip / thập niên / nhóm giải trên tất cả trang: cuộn ngang 1 dòng gọn gàng */
+  .filter-group:not(#chTourFilters),
+  .era-pills,
+  .ch-scope-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px !important;
+    padding-bottom: 4px !important;
+  }
+  .filter-group:not(#chTourFilters)::-webkit-scrollbar,
+  .era-pills::-webkit-scrollbar,
+  .ch-scope-row::-webkit-scrollbar { display: none; }
+  .filter-group:not(#chTourFilters) > *,
+  .era-pills > *,
+  .ch-scope-row > * {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+  }
 }
 
 /* Mobile topbar dropdown portal (compact, anchored under tapped tab) */

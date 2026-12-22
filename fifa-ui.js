@@ -401,7 +401,7 @@
               return `
                 <button class="fm-hist-pill" data-kit-id="${esc(k.id)}" title="${esc(k.title)}">
                   ${photo
-                    ? `<img class="fm-hist-photo" src="${esc(photo)}" alt="${esc(k.year)}" loading="lazy" />`
+                    ? `<img class="fm-hist-photo" src="${esc(photo)}" alt="${esc(k.year)}" loading="lazy" onerror="if(!this.dataset.rt){this.dataset.rt='1';const s=this.src;setTimeout(()=>{this.src=s+(s.includes('?')?'&':'?')+'rt='+Date.now()},600)}" />`
                     : `<div class="fm-hist-photo empty">👕</div>`}
                   <strong>${esc(k.year)}</strong>
                   <small>${esc(k.brandName)}</small>

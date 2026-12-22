@@ -757,7 +757,22 @@
     window.addEventListener('hashchange', () => { if (!IS_HTTP_ORIGIN) applyRouteFromUrl(true); });
   }
 
+  function closeAllModals() {
+    document.querySelectorAll('.modal-backdrop:not(.hidden)').forEach((el) => {
+      el.classList.add('hidden');
+    });
+    document.querySelectorAll('dialog[open]').forEach((d) => {
+      try { d.close(); } catch {}
+    });
+    document.querySelectorAll('.fh-drop[open]').forEach((d) => {
+      d.open = false;
+    });
+    document.body.style.overflow = '';
+  }
+  window.__closeAllModals = closeAllModals;
+
   function switchView(viewName, skipScroll, fromUrl) {
+    closeAllModals();
     closeQuizResultPopup();
     if (viewName === 'gallery' && !fromUrl) {
       heritageTab = 'kits';
@@ -2962,10 +2977,15 @@
       positionMenus();
       for (const menu of menus) if (menu.open) syncMobilePortal(menu);
     });
-    document.addEventListener('click',e=>document.querySelectorAll('.fh-drop[open]').forEach(d=>{
-      const inMenu = d.contains(e.target) || d._panel?.contains(e.target);
-      if(!inMenu||e.target.closest('button'))d.open=false;
-    }));
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('.nav-btn[data-view], .hero-jump[data-jump], [data-award-tab], .mob-tab-btn')) {
+        closeAllModals();
+      }
+      document.querySelectorAll('.fh-drop[open]').forEach(d=>{
+        const inMenu = d.contains(e.target) || d._panel?.contains(e.target);
+        if(!inMenu||e.target.closest('button'))d.open=false;
+      });
+    });
     // Đảm bảo mọi khung cửa sổ (.modal-backdrop) đều có nút "✕ Đóng" nổi rõ trên mobile
     const attachClosePill = (backdrop) => {
       if (!backdrop || backdrop.querySelector(':scope > .mob-modal-close-pill')) return;
