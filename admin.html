@@ -6,7 +6,7 @@
   <title>Quản trị · FootballHeritage</title>
   <link rel="stylesheet" href="/admin.css?v=20261216m12">
   <script defer src="/feedback-types.js?v=20261216m12"></script>
-  <script defer src="/admin.js?v=20261216m13"></script>
+  <script defer src="/admin.js?v=20261222logs1"></script>
 </head>
 <body>
 <div class="adminLayout">
@@ -71,6 +71,11 @@
         <span class="navIcon" aria-hidden="true">💬</span>
         <span class="navText">Báo lỗi &amp; Góp ý</span>
         <span class="navBadge gold" id="newCount">0</span>
+      </a>
+      <a href="/logs" data-page="logs" class="navItem">
+        <span class="navIcon" aria-hidden="true">📋</span>
+        <span class="navText">Nhật ký hệ thống (Logs)</span>
+        <span class="navBadge" id="navLogsBadge">—</span>
       </a>
     </nav>
 
@@ -518,11 +523,92 @@
           <div id="reports" class="reportsList"></div>
         </section>
       </div>
+
+      <div class="adminPage" id="page-logs" hidden>
+        <section class="panel">
+          <div class="panelHead">
+            <div>
+              <h2>Nhật ký hệ thống <span id="logsTotalPill" class="pillBadge">0</span></h2>
+              <small>Ghi tự động vào bảng app_logs (PostgreSQL) · Đăng nhập, API, lỗi HTTP 4xx/5xx &amp; hệ thống</small>
+            </div>
+            <div class="controls">
+              <button type="button" id="logsReloadBtn" class="primaryBtn">↻ Tải lại</button>
+              <button type="button" id="logsPruneBtn" class="ghostBtn">🧹 Dọn log cũ (giữ 500)</button>
+            </div>
+          </div>
+
+          <div class="kpiGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px;">
+            <div class="kpiCard"><small>Tổng log</small><strong id="logKpiTotal">—</strong></div>
+            <div class="kpiCard"><small>Error</small><strong id="logKpiErr" style="color:#f87171">—</strong></div>
+            <div class="kpiCard"><small>Warn</small><strong id="logKpiWrn" style="color:#fbbf24">—</strong></div>
+            <div class="kpiCard"><small>Info</small><strong id="logKpiInf" style="color:#38bdf8">—</strong></div>
+            <div class="kpiCard"><small>Auth</small><strong id="logKpiAuth">—</strong></div>
+            <div class="kpiCard"><small>API / HTTP</small><strong id="logKpiHttp">—</strong></div>
+          </div>
+
+          <div class="controls" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <select id="logLevelFilter" aria-label="Mức độ log">
+              <option value="all">Mọi mức độ</option>
+              <option value="info">INFO</option>
+              <option value="warn">WARN</option>
+              <option value="error">ERROR</option>
+            </select>
+            <select id="logCatFilter" aria-label="Nhóm log">
+              <option value="all">Mọi nhóm</option>
+              <option value="auth">auth</option>
+              <option value="api">api</option>
+              <option value="http">http</option>
+              <option value="guest">guest</option>
+              <option value="db">db</option>
+              <option value="system">system</option>
+            </select>
+            <input type="search" id="logSearchInput" placeholder="Tìm action, email, message, path, IP..." style="flex:1;min-width:200px;">
+          </div>
+
+          <div style="overflow-x:auto;">
+            <table class="dataTable" style="width:100%;border-collapse:collapse;font-size:13px;">
+              <thead>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Mức</th>
+                  <th>Nhóm</th>
+                  <th>Action / Endpoint</th>
+                  <th>Nội dung</th>
+                  <th>Actor / IP</th>
+                  <th>HTTP</th>
+                </tr>
+              </thead>
+              <tbody id="logsTableBody">
+                <tr><td colspan="7" style="text-align:center;padding:24px;opacity:.7">Đang tải nhật ký…</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="controls" style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;">
+            <span id="logsPagerInfo" style="font-size:13px;opacity:.8">—</span>
+            <div class="controls">
+              <button type="button" id="logsPrevBtn" class="ghostBtn">← Trước</button>
+              <button type="button" id="logsNextBtn" class="ghostBtn">Sau →</button>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
   </div>
 </div>
 
 <!-- ==================== DIALOGS ==================== -->
+<dialog id="logoutDialog" aria-labelledby="logoutTitle" aria-describedby="logoutDescription">
+  <svg class="logoutIcon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M9 12h12m-5-5 5 5-5 5"/>
+  </svg>
+  <h2 id="logoutTitle">Xác nhận đăng xuất</h2>
+  <p id="logoutDescription">Bạn có chắc muốn đăng xuất khỏi trang quản trị?</p>
+  <div class="dialogFoot">
+    <button type="button" class="ghostBtn" id="cancelLogout" autofocus>Hủy</button>
+    <button type="button" class="primaryBtn" id="confirmLogout">Đăng xuất</button>
+  </div>
+</dialog>
 <dialog id="recordEditor" class="wideDialog" aria-labelledby="recordEditorTitle">
   <form id="recordForm">
     <div class="dialogHead">

@@ -185,7 +185,7 @@ module.exports = function admin(port, opts = {}) {
   const auth=require('./admin-auth.cjs').create(opts.authDir);
   const loginPage=fs.readFileSync(path.join(__dirname,'admin-login.html'),'utf8');
   const loginJS=fs.readFileSync(path.join(__dirname,'admin-login.js'),'utf8');
-  const pageRoutes = new Set(['/', '/overview', '/database', '/redis', '/visitors', '/sources', '/photo-requests', '/feedback']);
+  const pageRoutes = new Set(['/', '/overview', '/database', '/redis', '/visitors', '/sources', '/photo-requests', '/feedback', '/logs']);
   const assets = new Map([
     ['/feedback-types.js', ['feedback-types.js', 'text/javascript']],
     ['/admin.css', ['admin.css', 'text/css']],
@@ -489,6 +489,21 @@ module.exports = function admin(port, opts = {}) {
       }
     }
 
+    if (req.method === 'GET' && pathname === '/logs/data') {
+      try {
+        const result = await heritageDb.getLogs({
+          page: params.get('page') || 1,
+          limit: params.get('limit') || 50,
+          level: params.get('level') || '',
+          category: params.get('category') || '',
+          q: params.get('q') || ''
+        });
+        return send(200, { ok: true, ...result });
+      } catch (e) {
+        return send(500, { ok: false, error: e.message });
+      }
+    }
+
     // PostgreSQL Table CRUD (POST)
     if (pathname === '/db/save') {
       try {
@@ -517,6 +532,16 @@ module.exports = function admin(port, opts = {}) {
         const result = await require('./seed-heritage-db.cjs').seedAll({ overwrite: Boolean(overwrite) });
         publicCache.invalidate();
         return send(200, result);
+      } catch (e) {
+        return send(500, { ok: false, error: e.message });
+      }
+    }
+
+    if (pathname === '/logs/prune') {
+      try {
+        const { keep } = await readJsonBody(req, 4096);
+        const deleted = await heritageDb.pruneLogs(Number(keep) || 500);
+        return send(200, { ok: true, deleted });
       } catch (e) {
         return send(500, { ok: false, error: e.message });
       }

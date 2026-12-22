@@ -55,7 +55,19 @@ async function install(){
   cache.on('error',()=>{});
   await cache.connect();console.log('Redis',await cache.ping());await cache.quit();
 }
+function loadDotEnv(){
+  try{
+    const envFile=path.join(__dirname,'.env');
+    if(!fs.existsSync(envFile))return;
+    for(const line of fs.readFileSync(envFile,'utf8').split(/\r?\n/)){
+      const m=/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\s*$/.exec(line);
+      if(!m||process.env[m[1]])continue;
+      process.env[m[1]]=m[2].replace(/^(['"])(.*)\1$/,'$2');
+    }
+  }catch{}
+}
 exports.auto=()=>{
+  loadDotEnv();
   if(process.platform!=='win32'||process.env.FH_DATABASE_URL||!fs.existsSync(enabled))return;
   configure();start();
 };

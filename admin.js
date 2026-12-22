@@ -46,9 +46,16 @@ async function api(url, method = 'GET', payload) {
 }
 
 // ============================================================================
-$('adminLogout').onclick=async()=>{
+$('adminLogout').onclick=()=>$('logoutDialog').showModal();
+$('cancelLogout').onclick=()=>$('logoutDialog').close();
+$('confirmLogout').onclick=async()=>{
+  $('logoutDialog').close();
+  $('adminLogout').disabled=true;
   try{await api('/auth/logout','POST',{});location.replace('/login')}
-  catch{toast('Chưa đăng xuất được. Vui lòng thử lại.','warn')}
+  catch{
+    $('adminLogout').disabled=false;
+    toast('Chưa đăng xuất được. Vui lòng thử lại.','warn');
+  }
 };
 let lastActivity=0;
 function keepSession(event){
@@ -67,7 +74,8 @@ const PAGE_META = {
   visitors: { title: 'Khách trực tuyến & Danh bạ người chơi', path: '/visitors' },
   sources: { title: 'Nguồn dữ liệu trực tuyến & Lịch sử đồng bộ', path: '/sources' },
   'photo-requests': { title: 'Duyệt Ảnh Áo Đấu Toàn Hệ Thống', path: '/photo-requests' },
-  feedback: { title: 'Hộp thư Báo lỗi & Góp ý người dùng', path: '/feedback' }
+  feedback: { title: 'Hộp thư Báo lỗi & Góp ý người dùng', path: '/feedback' },
+  logs: { title: 'Nhật ký hệ thống (App Logs)', path: '/logs' }
 };
 
 const HASH_MAP = {
@@ -78,7 +86,8 @@ const HASH_MAP = {
   '#data': 'sources',
   '#updates': 'sources',
   '#photoApprovalPanel': 'photo-requests',
-  '#inbox': 'feedback'
+  '#inbox': 'feedback',
+  '#logs': 'logs'
 };
 
 let refreshDbPage = () => {};
@@ -86,6 +95,7 @@ let refreshRedisPanel = () => {};
 let refreshOnlineNow = () => {};
 let refreshGuestsNow = () => {};
 let refreshPhotoRequests = async () => {};
+let refreshLogsPage = async () => {};
 
 function resolvePageFromLocation() {
   if (HASH_MAP[location.hash]) return HASH_MAP[location.hash];
@@ -120,6 +130,7 @@ function switchPage(pageId, pushHistory = true) {
   else if (target === 'redis') refreshRedisPanel();
   else if (target === 'visitors') { refreshOnlineNow(); refreshGuestsNow(); }
   else if (target === 'photo-requests') refreshPhotoRequests(false);
+  else if (target === 'logs') refreshLogsPage();
   else if (target === 'overview') charts();
 }
 
@@ -1585,5 +1596,124 @@ if ($('photoReqRefreshBtn')) $('photoReqRefreshBtn').onclick = () => refreshPhot
   loadRedis();
 }
 
-// Khởi động đúng trang theo URL hiện tại (/overview, /database, /redis, /visitors, /sources, /feedback)
+// ============================================================================
+// TRANG 7: QUẢN LÝ NHẬT KÝ HỆ THỐNG (APP LOGS)
+// ============================================================================
+{
+  let logPage = 1;
+  const logLimit = 50;
+  let logTotal = 0;
+  let logSearchT = null;
+
+  const lvlStyle = (lvl) =>
+    lvl === 'error' ? 'background:rgba(248,113,113,.2);color:#f87171' :
+    lvl === 'warn' ? 'background:rgba(251,191,36,.2);color:#fbbf24' :
+    'background:rgba(56,189,248,.16);color:#38bdf8';
+
+  async function loadAdminLogs() {
+    const body = $('logsTableBody');
+    if (!body) return;
+    const params = new URLSearchParams({
+      page: String(logPage),
+      limit: String(logLimit),
+      level: $('logLevelFilter')?.value || 'all',
+      category: $('logCatFilter')?.value || 'all',
+      q: ($('logSearchInput')?.value || '').trim()
+    });
+    try {
+      const res = await api('/logs/data?' + params.toString());
+      logTotal = res.total || 0;
+      const s = res.summary || {};
+      if ($('logsTotalPill')) $('logsTotalPill').textContent = num(s.total);
+      if ($('navLogsBadge')) $('navLogsBadge').textContent = num(s.total);
+      if ($('logKpiTotal')) $('logKpiTotal').textContent = num(s.total);
+      if ($('logKpiErr')) $('logKpiErr').textContent = num(s.errors);
+      if ($('logKpiWrn')) $('logKpiWrn').textContent = num(s.warns);
+      if ($('logKpiInf')) $('logKpiInf').textContent = num(s.infos);
+      if ($('logKpiAuth')) $('logKpiAuth').textContent = num(s.auth_events);
+      if ($('logKpiHttp')) $('logKpiHttp').textContent = num(s.http_events);
+
+      body.replaceChildren();
+      const items = res.items || [];
+      if (!items.length) {
+        const tr = el('tr');
+        const td = el('td', 'Chưa có bản ghi log nào khớp bộ lọc.');
+        td.colSpan = 7;
+        td.style.cssText = 'text-align:center;padding:24px;opacity:.7';
+        tr.append(td);
+        body.append(tr);
+      } else {
+        for (const r of items) {
+          const tr = el('tr');
+          const tdTime = el('td');
+          tdTime.style.whiteSpace = 'nowrap';
+          tdTime.append(el('div', r.created_at ? fmt(r.created_at) : '—'), el('small', '#' + r.id));
+
+          const tdLvl = el('td');
+          const badge = el('span', String(r.level || 'info').toUpperCase());
+          badge.style.cssText = `display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;${lvlStyle(r.level)}`;
+          tdLvl.append(badge);
+
+          const tdCat = el('td', r.category || 'system');
+          const tdAct = el('td');
+          tdAct.append(el('div', r.action || '—'));
+          if (r.path) tdAct.append(el('small', (r.method ? r.method + ' ' : '') + r.path));
+
+          const tdMsg = el('td');
+          tdMsg.append(el('div', r.message || '—'));
+          if (r.meta && Object.keys(r.meta).length) {
+            const det = el('details');
+            det.append(el('summary', 'Chi tiết meta'));
+            const pre = el('pre', JSON.stringify(r.meta, null, 2));
+            pre.style.cssText = 'margin:4px 0 0;padding:6px;background:rgba(0,0,0,.3);border-radius:6px;font-size:11px;max-width:360px;overflow-x:auto';
+            det.append(pre);
+            tdMsg.append(det);
+          }
+
+          const tdActor = el('td');
+          tdActor.append(el('div', r.actor || '—'));
+          if (r.ip) tdActor.append(el('small', r.ip));
+
+          const tdHttp = el('td', r.status ? `${r.status}${r.duration_ms != null ? ' · ' + r.duration_ms + 'ms' : ''}` : '—');
+          tdHttp.style.whiteSpace = 'nowrap';
+
+          tr.append(tdTime, tdLvl, tdCat, tdAct, tdMsg, tdActor, tdHttp);
+          body.append(tr);
+        }
+      }
+      const pages = Math.max(1, Math.ceil(logTotal / logLimit));
+      if ($('logsPagerInfo')) $('logsPagerInfo').textContent = `Trang ${logPage} / ${pages} · Tổng ${num(logTotal)} log`;
+      if ($('logsPrevBtn')) $('logsPrevBtn').disabled = logPage <= 1;
+      if ($('logsNextBtn')) $('logsNextBtn').disabled = logPage >= pages;
+    } catch {
+      toast('Không tải được nhật ký hệ thống', 'warn');
+    }
+  }
+
+  refreshLogsPage = loadAdminLogs;
+  $('logsReloadBtn')?.addEventListener('click', loadAdminLogs);
+  $('logLevelFilter')?.addEventListener('change', () => { logPage = 1; loadAdminLogs(); });
+  $('logCatFilter')?.addEventListener('change', () => { logPage = 1; loadAdminLogs(); });
+  $('logSearchInput')?.addEventListener('input', () => {
+    clearTimeout(logSearchT);
+    logSearchT = setTimeout(() => { logPage = 1; loadAdminLogs(); }, 250);
+  });
+  $('logsPrevBtn')?.addEventListener('click', () => { if (logPage > 1) { logPage--; loadAdminLogs(); } });
+  $('logsNextBtn')?.addEventListener('click', () => { logPage++; loadAdminLogs(); });
+  $('logsPruneBtn')?.addEventListener('click', async () => {
+    if (!confirm('Xóa các log cũ, chỉ giữ lại 500 bản ghi mới nhất?')) return;
+    try {
+      const res = await api('/logs/prune', 'POST', { keep: 500 });
+      toast(`Đã dọn ${num(res.deleted)} bản ghi log cũ`);
+      logPage = 1;
+      loadAdminLogs();
+    } catch {
+      toast('Không dọn được log cũ', 'warn');
+    }
+  });
+  setInterval(() => { if (!document.hidden && activePage === 'logs') loadAdminLogs(); }, 10000);
+  loadAdminLogs();
+}
+
+// Khởi động đúng trang theo URL hiện tại (/overview, /database, /redis, /visitors, /sources, /feedback, /logs)
 switchPage(resolvePageFromLocation(), false);
