@@ -2900,9 +2900,33 @@
     tabs?.addEventListener('click', positionMenus, true);
     const menus = [...document.querySelectorAll('.nav-tabs .fh-drop')];
     let closeTimer;
+    function syncMobilePortal(menu) {
+      const panel = menu._panel;
+      if (!panel) return;
+      const isMobile = matchMedia('(max-width: 860px)').matches;
+      if (menu.open && isMobile) {
+        const top = tabs ? Math.ceil(tabs.getBoundingClientRect().bottom + 6) : 96;
+        panel.classList.add('mobile-nav-portal');
+        panel.style.top = top + 'px';
+        panel.style.display = 'flex';
+        if (panel.parentNode !== document.body) document.body.appendChild(panel);
+      } else {
+        panel.classList.remove('mobile-nav-portal');
+        panel.style.top = '';
+        panel.style.display = '';
+        if (panel.parentNode !== menu) menu.appendChild(panel);
+      }
+    }
     for (const menu of menus) {
+      menu._panel = menu.querySelector('.nav-drop-menu');
       const trigger=menu.querySelector('summary');
       let preview=false;
+      menu.addEventListener('toggle', () => {
+        if (menu.open) {
+          for (const other of menus) if (other !== menu && other.open) other.open = false;
+        }
+        syncMobilePortal(menu);
+      });
       menu.addEventListener('pointerenter', e=>{
         if(e.pointerType!=='mouse') return;
         clearTimeout(closeTimer);
@@ -2919,7 +2943,7 @@
         closeTimer=setTimeout(()=>{menu.open=false;preview=false},180);
       });
       menu.addEventListener('focusout',e=>{
-        if(e.relatedTarget && !menu.contains(e.relatedTarget))menu.open=false;
+        if(e.relatedTarget && !menu.contains(e.relatedTarget) && !menu._panel?.contains(e.relatedTarget))menu.open=false;
       });
     }
     document.addEventListener('keydown', e=>{
@@ -2928,9 +2952,13 @@
         menu.open=false;
       }
     });
-    window.addEventListener('resize', positionMenus);
+    window.addEventListener('resize', () => {
+      positionMenus();
+      for (const menu of menus) if (menu.open) syncMobilePortal(menu);
+    });
     document.addEventListener('click',e=>document.querySelectorAll('.fh-drop[open]').forEach(d=>{
-      if(!d.contains(e.target)||e.target.closest('button'))d.open=false;
+      const inMenu = d.contains(e.target) || d._panel?.contains(e.target);
+      if(!inMenu||e.target.closest('button'))d.open=false;
     }));
     els.navBtns.forEach((btn) => {
       if (btn.dataset.view) btn.addEventListener('click', () => {

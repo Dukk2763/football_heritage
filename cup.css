@@ -350,9 +350,36 @@
   }
   .cp-team img {
     width: 18px;
+    height: 13px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .cup .cp-match {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 6px;
+    padding: 9px 10px;
+  }
+  .cp-match > span {
+    min-width: 0;
   }
   .cp-match .cp-team {
-    display: grid;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .cp-match > span:nth-child(3) .cp-team {
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    text-align: right;
+  }
+  .cp-match b {
+    white-space: nowrap;
+    min-width: 42px;
+    text-align: center;
   }
   .cp-stat {
     font-size: 0.82rem;

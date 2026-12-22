@@ -10542,3 +10542,30 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     text-overflow: ellipsis;
   }
 }
+
+/* Mobile topbar dropdown portal (attached to body to bypass backdrop-filter/overflow clipping on iOS/mobile) */
+.nav-drop-menu.mobile-nav-portal {
+  position: fixed !important;
+  left: 12px !important;
+  right: 12px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-height: calc(100dvh - 180px) !important;
+  overflow-y: auto !important;
+  z-index: 2500 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  padding: 8px !important;
+  background: rgba(11, 18, 32, 0.98) !important;
+  border: 1px solid rgba(245, 196, 81, 0.4) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72) !important;
+}
+.nav-drop-menu.mobile-nav-portal .nav-drop-item {
+  width: 100% !important;
+  text-align: left !important;
+  padding: 10px 12px !important;
+  font-size: 0.88rem !important;
+  border-radius: 9px !important;
+}
