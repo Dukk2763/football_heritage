@@ -845,10 +845,18 @@
 .fh-clubs input {
   position: sticky;
   top: 0;
+  z-index: 6;
   min-width: 0;
+  background: var(--bg-panel, #0d1626);
+  box-shadow: 0 -10px 0 10px var(--bg-panel, #0d1626), 0 6px 14px rgba(0, 0, 0, 0.38);
+}
+:root[data-theme="light"] .fh-clubs input {
+  background: #ffffff;
+  box-shadow: 0 -10px 0 10px #ffffff, 0 6px 14px rgba(15, 23, 42, 0.12);
 }
 .fh-clubs {
   align-content: start;
+  padding-top: 0;
 }
 .map-tools {
   position: absolute;

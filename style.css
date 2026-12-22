@@ -4095,7 +4095,21 @@ textarea {
   .ch-photo-wrap { height: 210px; }
   .ch-item { grid-template-columns: 64px minmax(0, 1fr); gap: 10px; }
   .ch-year-dot { width: 58px; font-size: 0.92rem; }
-  .ch-lb-kit-card { flex-wrap: wrap; }
+  .ch-lb-kit-card {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px 12px;
+  }
+  .ch-lb-kit-card .ch-lb-kit-meta {
+    min-width: 0;
+    word-break: break-word;
+  }
+  .ch-lb-kit-card .ch-kit-open-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 @media (max-width: 760px) {
@@ -6637,7 +6651,20 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  min-width: 0;
+}
+.gm-cell-main {
+  display: inline-flex;
+  align-items: center;
   gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+.gm-cell-main > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .gm-cell.hit { background: rgba(16, 185, 129, 0.22); border-color: #10b981; color: #d1fae5; font-weight: 700; }
 .gm-cell.near { background: rgba(245, 196, 81, 0.2); border-color: var(--gold); color: #fef3c7; }

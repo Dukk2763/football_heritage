@@ -461,7 +461,7 @@
                 return `
                   <div class="gm-att-row">
                     <span class="gm-att-idx">#${i + 1}</span>
-                    <span class="gm-cell ${cCls}">🏟️ ${esc(g.clubName)} <small>(${esc(g.leagueBadge || g.confed)})</small></span>
+                    <span class="gm-cell ${cCls}"><span class="gm-cell-main">🏟️ <span>${esc(g.clubName)}</span></span> <small>(${esc(g.leagueBadge || g.confed)})</small></span>
                     <span class="gm-cell ${yCls}"><strong>${esc(g.season)}</strong> <small>${yArrow}</small></span>
                   </div>`;
               }).join('')}
@@ -568,7 +568,7 @@
                 return `
                   <div class="gm-att-row">
                     <span class="gm-att-idx">#${i + 1}</span>
-                    <span class="gm-cell ${cCls}">${esc(g.countryFlag)} ${esc(g.countryName)} <small>(${esc(g.confed)})</small></span>
+                    <span class="gm-cell ${cCls}"><span class="gm-cell-main">${esc(g.countryFlag)} <span>${esc(g.countryName)}</span></span> <small>(${esc(g.confed)})</small></span>
                     <span class="gm-cell ${yCls}"><strong>${g.year}</strong> <small>${yArrow}</small></span>
                   </div>`;
               }).join('')}

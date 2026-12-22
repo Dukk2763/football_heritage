@@ -2,11 +2,11 @@
 // SERVICE WORKER — FOOTBALL HERITAGE PWA
 // Chiến lược: Network-First cho HTML & API; Stale-While-Revalidate cho JS/CSS/Ảnh
 // ============================================================================
-const CACHE_NAME = 'fh-pwa-v20261222mobile12';
+const CACHE_NAME = 'fh-pwa-v20261222mobile13';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './style.css?v=mobile12',
+  './style.css?v=mobile13',
   './manifest.json',
   './assets/pwa-192.png'
 ];

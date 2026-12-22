@@ -560,6 +560,11 @@
 
   function jumpToGallerySubSection(subTab, opts) {
     const o = opts || {};
+    if (subTab === 'kits' || subTab === 'gallery') {
+      window.__kitRouter?.go('gallery', { collection: o.collection || 'nations' });
+      scrollToTargetEl('#galleryGrid', 96);
+      return;
+    }
     if (subTab === 'stadiums') {
       const targetStd = typeof o.openStdIdx === 'number' ? ICONIC_STADIUMS[o.openStdIdx] : null;
       window.__kitRouter.go('stadiums', targetStd ? { id: targetStd.id } : {});
@@ -571,6 +576,26 @@
     if (o.ballQuery !== undefined) renderBallsPanel();
     window.__kitRouter.go('match-balls', {});
     if (typeof o.openBallIdx === 'number') setTimeout(() => openBallDetail(o.openBallIdx), 100);
+  }
+
+  function highlightMatchingText(containerSel, needle) {
+    if (!needle) return;
+    const q = norm(needle);
+    setTimeout(() => {
+      const root = document.querySelector(containerSel);
+      if (!root) return;
+      const targets = root.querySelectorAll('tr, .ea-card, .aw-card, .card, article, li');
+      for (const el of targets) {
+        if (norm(el.textContent || '').includes(q)) {
+          scrollToTargetEl(el, 110);
+          el.style.outline = '2px solid var(--gold, #f5c451)';
+          el.style.outlineOffset = '2px';
+          setTimeout(() => { el.style.outline = ''; el.style.outlineOffset = ''; }, 2200);
+          return;
+        }
+      }
+      scrollToTargetEl(root, 88);
+    }, 140);
   }
 
   if (galSubTabs) {
@@ -598,7 +623,7 @@
       <div class="gs-input-bar">
         <span class="gs-icon">🔍</span>
         <input type="text" id="gsInput" placeholder="Tìm nhanh toàn web: Zidane, Brazil 2002, World Cup 2018, Premier League, Jabulani, Wembley..." autocomplete="off" />
-        <kbd class="gs-kbd">ESC</kbd>
+        <button type="button" class="gs-kbd" id="gsCloseBtn" aria-label="Đóng tìm kiếm">✕</button>
       </div>
       <div class="gs-results" id="gsResults"></div>
       <div class="gs-foot">
@@ -634,7 +659,7 @@
       out.push(
         { cat: 'Gợi ý nhanh', icon: '⭐', title: 'Zinédine Zidane', sub: 'Huyền thoại Pháp · Quả Bóng Vàng 1998 · #10', run: () => window.__kitRouter?.go('legends', { id: 'zidane' }) },
         { cat: 'Gợi ý nhanh', icon: '👔', title: 'Sir Alex Ferguson & Pep Guardiola — Ngôi Đền HLV Vĩ Đại', sub: '38 HLV giàu thành tích nhất lịch sử & Bàn cân So sánh HLV vs HLV', run: () => window.__kitRouter?.go('managers', {}) },
-        { cat: 'Gợi ý nhanh', icon: '👕', title: 'Brazil 2002 — World Cup Hàn-Nhật', sub: 'Áo đấu vô địch thế giới lần thứ 5 · Nike', run: () => { const k = getAllKitsSafe().find((x) => /brazil|bra/i.test(x.countryId) && x.year === 2002); if (k && window.__openKitModalById) window.__openKitModalById(k.id); } },
+        { cat: 'Gợi ý nhanh', icon: '👕', title: 'Brazil 2002 — World Cup Hàn-Nhật', sub: 'Áo đấu vô địch thế giới lần thứ 5 · Nike', run: () => { const k = getAllKitsSafe().find((x) => /brazil|bra/i.test(x.countryId) && x.year === 2002); window.__kitRouter?.go('gallery', {}, true); if (k && window.__openKitModalById) setTimeout(() => window.__openKitModalById(k.id), 60); } },
         { cat: 'Gợi ý nhanh', icon: '🗺', title: 'FIFA World Cup 2018 (Nga)', sub: 'Xem trọn bộ Vòng bảng, Bracket & Đội hình tiêu biểu', run: () => { window.__kitRouter?.go('wc-archive', {}); setTimeout(() => { document.querySelector('[data-wc-key="2018"]')?.click(); scrollToTargetEl('#wcArchiveApp', 88); }, 80); } },
         { cat: 'Gợi ý nhanh', icon: '⚽', title: 'Lịch sử Trái Bóng Thi Đấu (1930–2026)', sub: 'Telstar 1970, Jabulani 2010, Al Rihla 2022, Trionda 2026...', run: () => jumpToGallerySubSection('balls', { ballQuery: '' }) },
         { cat: 'Gợi ý nhanh', icon: '🏟', title: '18 Sân Vận Động Biểu Tượng Thế Giới', sub: 'Maracanã, Wembley, Azteca, Bernabéu, Mỹ Đình...', run: () => jumpToGallerySubSection('stadiums', { stdQuery: '' }) },
@@ -647,7 +672,8 @@
       const SECTION_SHORTCUTS = [
         { kw: 'lich su trai bong thi dau ball 1930 2026 trionda', cat: 'Chuyên mục Trang Chủ', icon: '⚽', title: 'Lịch sử 16 Trái Bóng Thi Đấu (1930–2026)', sub: 'Cuộn thẳng tới mục Trái Bóng trên Trang Chủ', run: () => jumpToGallerySubSection('balls', { ballQuery: '' }) },
         { kw: 'san van dong svd bieu tuong stadium thanh dia', cat: 'Chuyên mục Trang Chủ', icon: '🏟', title: '18 Sân Vận Động Biểu Tượng Thế Giới', sub: 'Cuộn thẳng tới mục Sân Vận Động trên Trang Chủ', run: () => jumpToGallerySubSection('stadiums', { stdQuery: '' }) },
-        { kw: 'ngay nay nam xua on this day hom nay su kien', cat: 'Chuyên mục Trang Chủ', icon: '📆', title: 'Ngày Này Năm Xưa — Sự kiện lịch sử hôm nay', sub: 'Cuộn thẳng tới khung Ngày Này Năm Xưa trên Trang Chủ', run: () => { window.__kitRouter?.go('gallery', {}, true); scrollToTargetEl('#onThisDayBox', 88); } },
+        { kw: 'ngay nay nam xua on this day hom nay su kien', cat: 'Chuyên mục', icon: '📆', title: 'Ngày Này Năm Xưa — Sự kiện lịch sử hôm nay', sub: 'Mở trang Ngày Này Năm Xưa với lịch sử bóng đá theo ngày', run: () => window.__kitRouter?.go('on-this-day', {}) },
+        { kw: 'ban do bong da club map atlas the gioi viet nam tinh thanh', cat: 'Chuyên mục', icon: '🗺️', title: 'Bản Đồ Bóng Đá Thế Giới & CLB Việt Nam', sub: 'Khám phá bản đồ 211 ĐTQG và 52+ CLB Việt Nam theo tỉnh thành', run: () => window.__kitRouter?.go('club-map', {}) },
         { kw: 'bo suu tap ao dau 211 quoc gia kit', cat: 'Chuyên mục Trang Chủ', icon: '👕', title: 'Bộ Sưu Tập Áo Đấu 211 ĐTQG', sub: 'Cuộn thẳng tới danh sách Áo đấu trên Trang Chủ', run: () => jumpToGallerySubSection('kits') },
         { kw: 'vua pha luoi kien tao top ghi ban ky luc lich su stats', cat: 'Chuyên mục', icon: '🎯', title: 'Vua Phá Lưới, Kiến Tạo & Top Ghi Bàn Lịch Sử', sub: '15 giải đấu (Live 26/27) & 13 Bảng Kỷ Lục mọi thời đại', run: () => window.__kitRouter?.go('stats', {}) },
         { kw: 'bxh fifa bang xep hang fifa', cat: 'Chuyên mục', icon: '🏆', title: 'Bảng Xếp Hạng FIFA (211 Quốc Gia · 12/2026)', sub: 'Xem bảng Nam / Nữ & biểu đồ tiến hóa điểm FIFA', run: () => window.__kitRouter?.go('fifa', {}) },
@@ -736,6 +762,22 @@
         }
       }
 
+      // 1d) 211 Đội Tuyển Quốc Gia — trỏ thẳng tới Dòng thời gian áo đấu & hồ sơ ĐTQG
+      let natHits = 0;
+      for (const c of (window.COUNTRIES_DATA || [])) {
+        const nHay = norm(`${c.name} ${c.id} ${c.fifaCode || ''} ${c.nickname || ''} ${c.confed || ''}`);
+        if (qTokens.every((tk) => nHay.includes(tk))) {
+          out.push({
+            cat: 'Đội tuyển Quốc gia',
+            icon: c.flag || '🏳️',
+            title: `${c.flag || ''} ${c.name}${c.fifaCode ? ` (${c.fifaCode})` : ''}`.trim(),
+            sub: `${c.confed || 'FIFA'}${c.nickname ? ` · ${c.nickname}` : ''} · Xem dòng thời gian áo đấu`,
+            run: () => window.__kitRouter?.go('timeline', { country: c.id })
+          });
+          if (++natHits >= 5) break;
+        }
+      }
+
       // 2) Mẫu áo đấu (2.121 mẫu)
       let kitHits = 0;
       for (const k of getAllKitsSafe()) {
@@ -748,7 +790,10 @@
             icon: '👕',
             title: `${k.countryFlag || ''} ${k.countryName} ${k.year} — ${k.type}`,
             sub: `${k.title} · Hãng ${k.brandName}`,
-            run: () => { if (window.__openKitModalById) window.__openKitModalById(k.id); }
+            run: () => {
+              window.__kitRouter?.go('gallery', { collection: k.isClub ? 'clubs' : 'nations' }, true);
+              if (window.__openKitModalById) setTimeout(() => window.__openKitModalById(k.id), 60);
+            }
           });
           if (++kitHits >= 6) break;
         }
@@ -764,11 +809,14 @@
             title: `FIFA World Cup ${ed.year} (${ed.host})`,
             sub: `Vô địch: ${ed.winner || '—'} · Xem vòng bảng & nhánh đấu`,
             run: () => {
-              document.querySelector('.nav-btn[data-view="wc-archive"]')?.click();
+              window.__kitRouter?.go('wc-archive', {});
               setTimeout(() => {
                 document.querySelector('[data-wca-tour="world-cup"]')?.click();
-                setTimeout(() => document.querySelector(`[data-wc-key="${ed.year}"]`)?.click(), 60);
-              }, 50);
+                setTimeout(() => {
+                  document.querySelector(`[data-wc-key="${ed.year}"]`)?.click();
+                  scrollToTargetEl('#wcArchiveApp', 88);
+                }, 70);
+              }, 70);
             }
           });
           if (++edHits >= 4) break;
@@ -787,11 +835,14 @@
               title: `${t.short || t.name} ${ed.year} (${ed.host || ''})`,
               sub: `Vô địch: ${ed.winner || '—'}`,
               run: () => {
-                document.querySelector('.nav-btn[data-view="wc-archive"]')?.click();
+                window.__kitRouter?.go('wc-archive', {});
                 setTimeout(() => {
                   document.querySelector(`[data-wca-tour="${t.id}"]`)?.click();
-                  setTimeout(() => document.querySelector(`[data-wc-key="${ed.year}"]`)?.click(), 60);
-                }, 50);
+                  setTimeout(() => {
+                    document.querySelector(`[data-wc-key="${ed.year}"]`)?.click();
+                    scrollToTargetEl('#wcArchiveApp', 88);
+                  }, 70);
+                }, 70);
               }
             });
             edHits++;
@@ -878,19 +929,19 @@
       if (ea) {
         for (const r of (ea.GOLDEN_SHOE_DATA || [])) {
           if (qTokens.every((tk) => norm(`chiec giay vang golden shoe ${r.name} ${r.club} ${r.season}`).includes(tk))) {
-            out.push({ cat: 'Chiếc Giày Vàng', icon: '👟', title: `${r.name} (${r.season})`, sub: `${r.club} · ${r.goals} bàn (${r.pts} đ)`, run: () => window.__kitRouter?.go('golden-shoe', {}) });
+            out.push({ cat: 'Chiếc Giày Vàng', icon: '👟', title: `${r.name} (${r.season})`, sub: `${r.club} · ${r.goals} bàn (${r.pts} đ)`, run: () => { window.__kitRouter?.go('golden-shoe', {}); highlightMatchingText('#view-golden-shoe, #goldenShoeApp', r.name); } });
             if (out.filter((x) => x.cat === 'Chiếc Giày Vàng').length >= 3) break;
           }
         }
         for (const r of [...(ea.YASHIN_DATA || []), ...(ea.WC_GLOVE_DATA || [])]) {
           if (qTokens.every((tk) => norm(`gang tay vang yashin glove ${r.name} ${r.club} ${r.year}`).includes(tk))) {
-            out.push({ cat: 'Găng Tay Vàng', icon: '🧤', title: `${r.name} (${r.year})`, sub: `${r.club} · ${r.nation}`, run: () => window.__kitRouter?.go('yashin', {}) });
+            out.push({ cat: 'Găng Tay Vàng', icon: '🧤', title: `${r.name} (${r.year})`, sub: `${r.club} · ${r.nation}`, run: () => { window.__kitRouter?.go('yashin', {}); highlightMatchingText('#view-yashin, #yashinApp', r.name); } });
             if (out.filter((x) => x.cat === 'Găng Tay Vàng').length >= 3) break;
           }
         }
         for (const r of (ea.GOLDEN_BOY_DATA || [])) {
           if (qTokens.every((tk) => norm(`cau be vang golden boy ${r.name} ${r.club} ${r.year}`).includes(tk))) {
-            out.push({ cat: 'Cậu Bé Vàng', icon: '🌟', title: `${r.name} (${r.year})`, sub: `${r.club} · ${r.age} tuổi`, run: () => window.__kitRouter?.go('golden-boy', {}) });
+            out.push({ cat: 'Cậu Bé Vàng', icon: '🌟', title: `${r.name} (${r.year})`, sub: `${r.club} · ${r.age} tuổi`, run: () => { window.__kitRouter?.go('golden-boy', {}); highlightMatchingText('#view-golden-boy, #goldenBoyApp', r.name); } });
             if (out.filter((x) => x.cat === 'Cậu Bé Vàng').length >= 3) break;
           }
         }
@@ -949,11 +1000,14 @@
   function pickGs(idx) {
     const it = gsItems[idx];
     if (!it) return;
+    gsInput.blur();
     closeGlobalSearch();
+    if (typeof window.__closeAllModals === 'function') window.__closeAllModals();
     if (it.run) it.run();
   }
 
   document.getElementById('globalSearchTrigger')?.addEventListener('click', openGlobalSearch);
+  gsModal.querySelector('#gsCloseBtn')?.addEventListener('click', closeGlobalSearch);
   gsModal.addEventListener('click', (e) => {
     if (e.target === gsModal) closeGlobalSearch();
     const row = e.target.closest('[data-gs-idx]');
