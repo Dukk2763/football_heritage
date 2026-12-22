@@ -1025,6 +1025,13 @@ const server = http.createServer(async (req, res) => {
 
   // Phục vụ tệp tĩnh (hỗ trợ Dynamic Open Graph SEO cho index.html + tự động phục vụ .webp cho ảnh)
   const relPath = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+  if (relPath === 'logs.html') {
+    if (!local || req.headers['x-forwarded-for'] || req.headers.forwarded) {
+      res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+      return res.end('Forbidden');
+    }
+    return runtime.serveFile(req, res, path.join(ROOT, 'logs.html'), 'text/html; charset=utf-8');
+  }
   const filePath = path.resolve(ROOT, relPath);
 
   if (!['GET','HEAD'].includes(req.method) || !filePath.startsWith(ROOT+path.sep) || !runtime.publicPath(relPath)) {

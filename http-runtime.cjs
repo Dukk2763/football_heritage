@@ -4,7 +4,7 @@ const gzip=require('node:util').promisify(require('node:zlib').gzip);
 const {createHash,randomBytes}=require('node:crypto');
 const root=__dirname;
 const local=ip=>['127.0.0.1','::1','::ffff:127.0.0.1'].includes(ip);
-const publicFiles=new Set(['index.html','ao-can-3d.html','logs.html','sw.js','manifest.json','favicon.ico']);
+const publicFiles=new Set(['index.html','ao-can-3d.html','sw.js','manifest.json','favicon.ico']);
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const match of index.matchAll(/(?:src|href)="([\w.-]+\.(?:css|js))(?:\?[^"]*)?"/g))publicFiles.add(match[1]);
 function publicPath(name){

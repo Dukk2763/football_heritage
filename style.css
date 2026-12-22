@@ -10541,6 +10541,43 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     overflow: hidden;
     text-overflow: ellipsis;
   }
+
+  /* 0I. Fix Đội hình mạnh nhất HLV (.mgr-bestxi / .mgr-pitch) đẩy phồng form & tràn chữ ra ngoài viền */
+  .lg-md-layout,
+  .lg-md-layout > *,
+  .lg-md-right,
+  .mgr-bestxi-wrap,
+  .mgr-bestxi-stage,
+  .mgr-bestxi-title-row,
+  .mgr-bestxi-head,
+  .mgr-bestxi-toggle-bar,
+  .mgr-bestxi-toggle-left,
+  .mgr-pitch,
+  .mgr-pitch-rows {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .mgr-bestxi-wrap { overflow: hidden !important; }
+  .mgr-bestxi-toggle-bar { padding: 10px 10px !important; gap: 8px !important; }
+  .mgr-bestxi-stage { padding: 12px 10px !important; }
+  .mgr-bestxi-kicker,
+  .mgr-bestxi-head h4,
+  .mgr-bestxi-honors,
+  .mgr-bestxi-note {
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+  .mgr-bestxi-head h4 { font-size: 0.96rem !important; line-height: 1.3 !important; }
+  .mgr-pitch { padding: 12px 6px !important; }
+  .mgr-pitch-rows { gap: 12px !important; }
+  .mgr-pitch-row { gap: 3px !important; }
+  .mgr-pitch-token { width: 34px !important; height: 34px !important; }
+  .mgr-pitch-num { font-size: 0.78rem !important; }
+  .mgr-pitch-pos { font-size: 0.52rem !important; }
+  .mgr-pitch-label { padding: 2px 4px !important; gap: 3px !important; }
+  .mgr-pitch-flag { width: 12px !important; height: 9px !important; }
+  .mgr-pitch-label strong { font-size: 0.62rem !important; }
 }
 
 /* Mobile topbar dropdown portal (attached to body to bypass backdrop-filter/overflow clipping on iOS/mobile) */
