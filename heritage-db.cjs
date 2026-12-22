@@ -82,6 +82,24 @@ CREATE TABLE IF NOT EXISTS traffic_daily (
 );
 CREATE INDEX IF NOT EXISTS idx_traffic_date ON traffic_daily(visit_date DESC);
 
+CREATE TABLE IF NOT EXISTS app_logs (
+  id BIGSERIAL PRIMARY KEY,
+  level TEXT NOT NULL DEFAULT 'info',
+  category TEXT NOT NULL DEFAULT 'system',
+  action TEXT NOT NULL DEFAULT '',
+  message TEXT NOT NULL DEFAULT '',
+  actor TEXT NOT NULL DEFAULT '',
+  method TEXT NOT NULL DEFAULT '',
+  path TEXT NOT NULL DEFAULT '',
+  status INTEGER,
+  duration_ms INTEGER,
+  ip TEXT NOT NULL DEFAULT '',
+  meta JSONB NOT NULL DEFAULT '{}'::jsonb,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_app_logs_created ON app_logs(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_app_logs_level_cat ON app_logs(level, category, created_at DESC);
+
 CREATE TABLE IF NOT EXISTS nations (
   id TEXT PRIMARY KEY,
   fifa_code TEXT UNIQUE NOT NULL,
@@ -944,6 +962,30 @@ const TABLE_SPECS = {
       { key: 'visit_date', label: 'Ngày (YYYY-MM-DD)', type: 'text', required: true },
       { key: 'view_name', label: 'Trang (gallery, timeline...)', type: 'text', required: true },
       { key: 'views', label: 'Lượt xem', type: 'number', required: true }
+    ]
+  },
+  app_logs: {
+    id: 'app_logs',
+    label: 'Nhật ký hệ thống (App Logs)',
+    group: '1. Báo lỗi, Cộng đồng & Lượt xem',
+    cachePrefixes: [],
+    listColumns: ['id', 'created_at', 'level', 'category', 'action', 'message', 'actor', 'status', 'duration_ms'],
+    searchColumns: ['action', 'message', 'actor', 'path', 'ip'],
+    filterColumn: 'level',
+    filterOptions: ['info', 'warn', 'error'],
+    orderBy: 'id DESC',
+    fields: [
+      { key: 'level', label: 'Mức độ (info/warn/error)', type: 'text', required: true },
+      { key: 'category', label: 'Nhóm (auth/api/http/db/system)', type: 'text', required: true },
+      { key: 'action', label: 'Hành động', type: 'text' },
+      { key: 'message', label: 'Nội dung log', type: 'textarea' },
+      { key: 'actor', label: 'Người thực hiện', type: 'text' },
+      { key: 'method', label: 'HTTP Method', type: 'text' },
+      { key: 'path', label: 'Đường dẫn', type: 'text' },
+      { key: 'status', label: 'HTTP Status', type: 'number' },
+      { key: 'duration_ms', label: 'Thời gian (ms)', type: 'number' },
+      { key: 'ip', label: 'Địa chỉ IP', type: 'text' },
+      { key: 'meta', label: 'Chi tiết (JSON)', type: 'json' }
     ]
   },
   managers: {
@@ -2748,6 +2790,119 @@ async function getOnThisDay({ day = '', category = '', q = '' } = {}) {
   return { total: rows.length, items: rows };
 }
 
+const SENSITIVE_LOG_KEYS = /pass|secret|token|otp|cookie|credential|authorization|key/i;
+function sanitizeLogMeta(value, depth = 0) {
+  if (value == null || depth > 3) return value ?? null;
+  if (typeof value === 'string') return value.slice(0, 500);
+  if (typeof value !== 'object') return value;
+  if (Array.isArray(value)) return value.slice(0, 20).map((v) => sanitizeLogMeta(v, depth + 1));
+  const out = {};
+  for (const [k, v] of Object.entries(value)) {
+    if (SENSITIVE_LOG_KEYS.test(k)) {
+      out[k] = '[redacted]';
+    } else {
+      out[k] = sanitizeLogMeta(v, depth + 1);
+    }
+  }
+  return out;
+}
+
+let logWriteCount = 0;
+async function addLog(entry = {}) {
+  if (!isConfigured()) return false;
+  try {
+    await ensureReady();
+    const level = ['info', 'warn', 'error'].includes(String(entry.level || '').toLowerCase())
+      ? String(entry.level).toLowerCase()
+      : 'info';
+    const category = String(entry.category || 'system').slice(0, 40);
+    const action = String(entry.action || '').slice(0, 80);
+    const message = String(entry.message || '').slice(0, 1000);
+    const actor = String(entry.actor || '').slice(0, 160);
+    const method = String(entry.method || '').toUpperCase().slice(0, 12);
+    const reqPath = String(entry.path || '').slice(0, 300);
+    const status = Number.isFinite(Number(entry.status)) ? Number(entry.status) : null;
+    const durationMs = Number.isFinite(Number(entry.durationMs ?? entry.duration_ms))
+      ? Math.max(0, Math.round(Number(entry.durationMs ?? entry.duration_ms)))
+      : null;
+    const ip = String(entry.ip || '').slice(0, 80);
+    const meta = sanitizeLogMeta(entry.meta && typeof entry.meta === 'object' ? entry.meta : {});
+    await query(
+      `INSERT INTO app_logs (level, category, action, message, actor, method, path, status, duration_ms, ip, meta)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11::jsonb)`,
+      [level, category, action, message, actor, method, reqPath, status, durationMs, ip, JSON.stringify(meta)]
+    );
+    logWriteCount++;
+    if (logWriteCount % 250 === 0) {
+      pruneLogs(5000).catch(() => {});
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function pruneLogs(maxRows = 5000) {
+  if (!isConfigured()) return 0;
+  await ensureReady();
+  const keep = Math.max(100, Math.min(50000, Number(maxRows) || 5000));
+  const r = await query(
+    `DELETE FROM app_logs WHERE id NOT IN (SELECT id FROM app_logs ORDER BY id DESC LIMIT $1)`,
+    [keep]
+  );
+  return r.rowCount || 0;
+}
+
+async function getLogs({ page = 1, limit = 50, level = '', category = '', q = '' } = {}) {
+  await ensureReady();
+  const safePage = Math.max(1, Number(page) || 1);
+  const safeLimit = Math.max(1, Math.min(200, Number(limit) || 50));
+  const offset = (safePage - 1) * safeLimit;
+  const conds = [];
+  const args = [];
+  if (level && level !== 'all') {
+    args.push(String(level).toLowerCase());
+    conds.push(`level = $${args.length}`);
+  }
+  if (category && category !== 'all') {
+    args.push(String(category).toLowerCase());
+    conds.push(`category = $${args.length}`);
+  }
+  if (q && String(q).trim()) {
+    args.push(`%${String(q).trim()}%`);
+    const p = `$${args.length}`;
+    conds.push(`(action ILIKE ${p} OR message ILIKE ${p} OR actor ILIKE ${p} OR path ILIKE ${p} OR ip ILIKE ${p})`);
+  }
+  const where = conds.length ? `WHERE ${conds.join(' AND ')}` : '';
+  const [countRes, itemsRes, summaryRes] = await Promise.all([
+    query(`SELECT COUNT(*)::int AS total FROM app_logs ${where}`, args),
+    query(
+      `SELECT id, level, category, action, message, actor, method, path, status, duration_ms, ip, meta, created_at
+       FROM app_logs ${where}
+       ORDER BY id DESC
+       LIMIT $${args.length + 1} OFFSET $${args.length + 2}`,
+      [...args, safeLimit, offset]
+    ),
+    query(
+      `SELECT
+         COUNT(*)::int AS total,
+         COUNT(*) FILTER (WHERE level = 'error')::int AS errors,
+         COUNT(*) FILTER (WHERE level = 'warn')::int AS warns,
+         COUNT(*) FILTER (WHERE level = 'info')::int AS infos,
+         COUNT(*) FILTER (WHERE category = 'auth')::int AS auth_events,
+         COUNT(*) FILTER (WHERE category = 'api' OR category = 'http')::int AS http_events
+       FROM app_logs`
+    )
+  ]);
+  return {
+    page: safePage,
+    limit: safeLimit,
+    total: countRes.rows[0]?.total || 0,
+    summary: summaryRes.rows[0] || { total: 0, errors: 0, warns: 0, infos: 0, auth_events: 0, http_events: 0 },
+    items: itemsRes.rows
+  };
+}
+
 async function close() {
   if (pool) {
     const p = pool;
@@ -2778,6 +2933,9 @@ module.exports = {
   saveCommunityCloset,
   recordTrafficVisit,
   getTrafficMap,
+  addLog,
+  getLogs,
+  pruneLogs,
   // Step 2, 3, 4
   getPaginatedKits,
   getKitById,

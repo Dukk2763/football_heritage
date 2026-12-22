@@ -1,7 +1,10 @@
 'use strict';
 const players=require('./player-accounts.cjs');
 const db=require('./guest-db.cjs');
+const heritageDb=require('./heritage-db.cjs');
 const {check,login,apply,empty,ensureKitDay}=require('./guest-wallet.cjs');
+const reqIp=req=>String(req.headers['x-forwarded-for']||req.socket?.remoteAddress||'').split(',')[0].trim();
+const logEvent=(entry)=>{heritageDb.addLog(entry).catch(()=>{})};
 const {randomBytes,createHash,createCipheriv,createDecipheriv}=require('node:crypto');
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const slots=new Set(['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
@@ -58,9 +61,11 @@ function localImport(a){
   return a;
 }
 async function handle(req,res,local,send){
+  const t0=Date.now();
+  let p,guestCode='';
   try{
     check(req.method==='POST'&&req.headers['x-fh-guest']==='1');
-    const p=await body(req);
+    p=await body(req);
     check(p&&typeof p.type==='string');
     const init=p.type==='init';
     let guest=await resolve(req);
@@ -68,11 +73,32 @@ async function handle(req,res,local,send){
     if(!guest)return send(res,401,{error:'Phiên đã hết hạn. Hãy tải lại trang.'});
     if(!init&&p.code!==guest.code&&req.headers.cookie?.includes('fhPlayer='))return send(res,401,{error:'Phiên đã thay đổi. Hãy tải lại trang.'});
     const {owner,code}=guest;
+    guestCode=code;
     if(!init)check(p.code===code,'Phiên đã thay đổi. Hãy tải lại trang.');
-    if(p.type==='account')return send(res,200,await players.action(req,res,guest,p));
+    if(p.type==='account'){
+      const out=await players.action(req,res,guest,p);
+      if(p.op&&p.op!=='me'&&p.op!=='board'){
+        logEvent({
+          level:'info',category:'auth',action:'account_'+p.op,
+          message:'Thành công: '+p.op,
+          actor:String(p.email||guest.account?.email||code),
+          method:'POST',path:'/api/guest',status:200,durationMs:Date.now()-t0,ip:reqIp(req),
+          meta:{op:p.op,code,nickname:p.nickname||out?.profile?.nickname||''}
+        });
+      }
+      return send(res,200,out);
+    }
     if(guest.account&&['issue','recover'].includes(p.type))check(false,'Vui lòng đăng xuất trước khi chuyển hồ sơ khách.');
-    if(p.type==='recover')return send(res,200,await redeem(req,res,guest,p.secret));
-    if(p.type==='issue')return send(res,200,await issue(guest));
+    if(p.type==='recover'){
+      const out=await redeem(req,res,guest,p.secret);
+      logEvent({level:'info',category:'auth',action:'guest_recover',message:'Khôi phục hồ sơ khách thành công',actor:code,method:'POST',path:'/api/guest',status:200,durationMs:Date.now()-t0,ip:reqIp(req)});
+      return send(res,200,out);
+    }
+    if(p.type==='issue'){
+      const out=await issue(guest);
+      logEvent({level:'info',category:'auth',action:'guest_issue_code',message:'Tạo mã khôi phục hồ sơ khách',actor:code,method:'POST',path:'/api/guest',status:200,durationMs:Date.now()-t0,ip:reqIp(req)});
+      return send(res,200,out);
+    }
     if(p.type==='save'){
       check(slots.has(p.slot)&&Number.isSafeInteger(p.rev)&&typeof p.content==='string'&&Buffer.byteLength(p.content)<=4194304);
       try{JSON.parse(p.content)}catch{check(false)}
@@ -105,8 +131,18 @@ async function handle(req,res,local,send){
     const saves=init?await db.slots(owner,p.knownCode===code?p.known:null):undefined;
     return send(res,200,{code,revision,wallet:a,result,saves,account:!!guest.account});
   }catch(e){
+    const st=e.status||503;
     if(!e.status)console.error('Guest storage:',e.code||e.name);
-    send(res,e.status||503,{error:e.status?e.message:'Tạm thời không thể lưu dữ liệu.'});
+    logEvent({
+      level:st>=500?'error':'warn',
+      category:p?.type==='account'?'auth':'guest',
+      action:(p?.type==='account'&&p?.op)?('account_'+p.op+'_failed'):('guest_'+(p?.type||'error')),
+      message:e.status?e.message:(e.message||e.code||e.name||'Guest storage error'),
+      actor:String(p?.email||guestCode||'anonymous'),
+      method:'POST',path:'/api/guest',status:st,durationMs:Date.now()-t0,ip:reqIp(req),
+      meta:{type:p?.type||'',op:p?.op||'',code:e.code||''}
+    });
+    send(res,st,{error:e.status?e.message:'Tạm thời không thể lưu dữ liệu.'});
   }
 }
 const resolve=req=>players.resolve(req,identity(req));

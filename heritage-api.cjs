@@ -310,8 +310,29 @@ async function handle(req, res, parsedUrl) {
       return sendApiJson(req, res, 200, { ok: true, total: items.length, items });
     }
 
+    if (pathname === '/api/db/logs') {
+      const data = await db.getLogs({
+        page: sp.get('page') || 1,
+        limit: sp.get('limit') || 50,
+        level: sp.get('level') || '',
+        category: sp.get('category') || '',
+        q: sp.get('q') || ''
+      });
+      return sendApiJson(req, res, 200, { ok: true, ...data });
+    }
+
     return sendApiJson(req, res, 404, { ok: false, error: 'Endpoint không tồn tại' });
   } catch (err) {
+    db.addLog({
+      level: 'error',
+      category: 'db',
+      action: 'heritage_api_error',
+      message: err?.message || 'Database API error',
+      method: req.method,
+      path: pathname,
+      status: 500,
+      meta: { code: err?.code || '' }
+    }).catch(() => {});
     return sendApiJson(req, res, 500, { ok: false, error: 'Nguồn dữ liệu tạm thời không khả dụng' });
   }
 }

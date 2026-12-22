@@ -155,6 +155,27 @@ const server = http.createServer(async (req, res) => {
   }catch {res.writeHead(400);res.end();return;}
   const local=runtime.local(req.socket.remoteAddress)&&/^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(req.headers.host);
   if(pathname.startsWith('/api/')){
+    const t0=Date.now();
+    const clientIp=String(req.headers['x-forwarded-for']||req.socket?.remoteAddress||'').split(',')[0].trim();
+    if(pathname!=='/api/db/logs'&&pathname!=='/api/guest'&&pathname!=='/api/visit'&&pathname!=='/api/health'){
+      res.on('finish',()=>{
+        const st=res.statusCode||200;
+        const isMut=['POST','PUT','DELETE','PATCH'].includes(req.method);
+        if(st>=400||isMut){
+          heritageDb.addLog({
+            level:st>=500?'error':(st>=400?'warn':'info'),
+            category:st>=400?'http':'api',
+            action:req.method+' '+pathname,
+            message:st>=400?('HTTP '+st+' tại '+pathname):('Yêu cầu '+req.method+' thành công'),
+            method:req.method,
+            path:pathname,
+            status:st,
+            durationMs:Date.now()-t0,
+            ip:clientIp
+          }).catch(()=>{});
+        }
+      });
+    }
     res.setHeader('Cache-Control','no-store');
     if(pathname==='/api/upload-photo'&&(!local||!adminSession?.(req)||req.headers.origin!=='http://'+req.headers.host||req.headers['x-fh-admin']!=='1'))return sendJson(res,403,{error:'Ảnh toàn hệ thống cần được Admin phê duyệt'});
     if(req.method==='POST'&&pathname!=='/api/visit'&&!/^application\/json\b/i.test(req.headers['content-type']||''))return sendJson(res,415,{ok:false});
@@ -1141,10 +1162,27 @@ server.on('error', async err => {
 
 server.listen({port:Number(PORT),backlog:2048}, () => {
   require('./seed-heritage-db.cjs').ensureSeeded().catch(() => {});
+  heritageDb.addLog({
+    level: 'info',
+    category: 'system',
+    action: 'server_start',
+    message: `FootballHeritage server started on port ${PORT}`,
+    meta: { port: Number(PORT), node: process.version, platform: process.platform }
+  }).catch(() => {});
   ({adminSession,visit,fromWeb,notifyFeedback,notifyPhotoRequest,completedAt}=require('./admin-server.cjs')(Number(process.env.FH_ADMIN_PORT || Number(PORT) + 1)));
   openWeb();
   console.log('======================================================');
   console.log('  KITHERITAGE - BAO TANG LICH SU AO DAU BONG DA');
   console.log(`  Mo trinh duyet tai: http://localhost:${PORT}`);
   console.log('======================================================');
+});
+
+process.on('unhandledRejection', (err) => {
+  heritageDb.addLog({
+    level: 'error',
+    category: 'system',
+    action: 'unhandled_rejection',
+    message: err?.message || String(err),
+    meta: { stack: String(err?.stack || '').slice(0, 500) }
+  }).catch(() => {});
 });

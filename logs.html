@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Logs — FootballHeritage</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111c30;
+      --border: rgba(148, 179, 224, 0.2);
+      --text: #eef4ff;
+      --muted: #98aecb;
+      --gold: #ffcb59;
+      --info: #38bdf8;
+      --warn: #fbbf24;
+      --error: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+    }
+    .wrap { max-width: 1320px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 10px; }
+    a.back {
+      color: var(--gold); text-decoration: none; font-size: 14px; font-weight: 600;
+      border: 1px solid var(--border); padding: 7px 12px; border-radius: 10px; background: var(--panel);
+    }
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px; margin-bottom: 16px;
+    }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .card small { display: block; color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+    .card strong { font-size: 24px; }
+    .card.err strong { color: var(--error); }
+    .card.wrn strong { color: var(--warn); }
+    .card.inf strong { color: var(--info); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px; margin-bottom: 14px;
+    }
+    select, input[type="search"], button {
+      background: #0a111f; color: var(--text); border: 1px solid var(--border);
+      border-radius: 9px; padding: 8px 12px; font: inherit; font-size: 14px;
+    }
+    input[type="search"] { flex: 1; min-width: 220px; }
+    button { cursor: pointer; font-weight: 600; }
+    button.primary { background: var(--gold); color: #111a2b; border: 0; }
+    button:hover { border-color: var(--gold); }
+    label.auto { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; }
+    .table-wrap {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(148,179,224,0.12); vertical-align: top; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(255,255,255,0.02); }
+    tr:hover td { background: rgba(255,255,255,0.025); }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; text-transform: uppercase;
+    }
+    .lvl-info { background: rgba(56,189,248,0.16); color: var(--info); }
+    .lvl-warn { background: rgba(251,191,36,0.18); color: var(--warn); }
+    .lvl-error { background: rgba(248,113,113,0.2); color: var(--error); }
+    .cat { background: rgba(148,179,224,0.14); color: #d5e4fa; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; }
+    .muted { color: var(--muted); }
+    details summary { cursor: pointer; color: var(--gold); font-size: 12px; margin-top: 4px; }
+    pre {
+      margin: 6px 0 0; padding: 8px; background: #09101d; border-radius: 8px;
+      font-size: 12px; max-width: 420px; overflow-x: auto; color: #cbe1ff;
+    }
+    .pager {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-top: 14px; font-size: 13.5px; color: var(--muted);
+    }
+    .pager .btns { display: flex; gap: 8px; }
+    .empty { padding: 36px; text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>📋 Nhật ký hệ thống — FootballHeritage</h1>
+      <a class="back" href="./">← Về trang chủ</a>
+    </header>
+
+    <div class="cards" id="cards">
+      <div class="card"><small>Tổng log</small><strong id="sTotal">—</strong></div>
+      <div class="card err"><small>Error</small><strong id="sErr">—</strong></div>
+      <div class="card wrn"><small>Warn</small><strong id="sWrn">—</strong></div>
+      <div class="card inf"><small>Info</small><strong id="sInf">—</strong></div>
+      <div class="card"><small>Đăng nhập / Auth</small><strong id="sAuth">—</strong></div>
+      <div class="card"><small>API / HTTP</small><strong id="sHttp">—</strong></div>
+    </div>
+
+    <div class="toolbar">
+      <select id="fLevel">
+        <option value="all">Mọi mức độ</option>
+        <option value="info">INFO</option>
+        <option value="warn">WARN</option>
+        <option value="error">ERROR</option>
+      </select>
+      <select id="fCat">
+        <option value="all">Mọi nhóm</option>
+        <option value="auth">auth</option>
+        <option value="api">api</option>
+        <option value="http">http</option>
+        <option value="guest">guest</option>
+        <option value="db">db</option>
+        <option value="system">system</option>
+      </select>
+      <input id="fQ" type="search" placeholder="Tìm theo action, email, message, path, IP..." />
+      <button class="primary" id="btnReload">Tải lại</button>
+      <label class="auto"><input type="checkbox" id="chkAuto" checked /> Tự làm mới 10s</label>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Thời gian</th>
+            <th>Mức</th>
+            <th>Nhóm</th>
+            <th>Action / Endpoint</th>
+            <th>Nội dung</th>
+            <th>Actor / IP</th>
+            <th>HTTP</th>
+          </tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="7" class="empty">Đang tải log…</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pager">
+      <span id="pagerInfo">—</span>
+      <div class="btns">
+        <button id="btnPrev">← Trước</button>
+        <button id="btnNext">Sau →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let page = 1;
+    const limit = 50;
+    let total = 0;
+    let timer = null;
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fmtTime = (iso) => {
+      if (!iso) return '—';
+      try {
+        return new Date(iso).toLocaleString('vi-VN', { hour12: false });
+      } catch { return iso; }
+    };
+
+    async function loadLogs() {
+      const params = new URLSearchParams({
+        page: String(page),
+        limit: String(limit),
+        level: $('fLevel').value,
+        category: $('fCat').value,
+        q: $('fQ').value.trim()
+      });
+      try {
+        const res = await fetch('/api/db/logs?' + params.toString(), { cache: 'no-store' });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || 'HTTP ' + res.status);
+        total = data.total || 0;
+        const s = data.summary || {};
+        $('sTotal').textContent = (s.total ?? 0).toLocaleString('vi-VN');
+        $('sErr').textContent = (s.errors ?? 0).toLocaleString('vi-VN');
+        $('sWrn').textContent = (s.warns ?? 0).toLocaleString('vi-VN');
+        $('sInf').textContent = (s.infos ?? 0).toLocaleString('vi-VN');
+        $('sAuth').textContent = (s.auth_events ?? 0).toLocaleString('vi-VN');
+        $('sHttp').textContent = (s.http_events ?? 0).toLocaleString('vi-VN');
+
+        const items = data.items || [];
+        if (!items.length) {
+          $('rows').innerHTML = '<tr><td colspan="7" class="empty">Chưa có bản ghi log nào khớp bộ lọc.</td></tr>';
+        } else {
+          $('rows').innerHTML = items.map((r) => {
+            const hasMeta = r.meta && Object.keys(r.meta).length > 0;
+            const metaHtml = hasMeta
+              ? `<details><summary>Chi tiết meta</summary><pre>${esc(JSON.stringify(r.meta, null, 2))}</pre></details>`
+              : '';
+            const httpInfo = r.status
+              ? `<span class="mono">${esc(r.status)}</span>${r.duration_ms != null ? `<div class="muted mono">${r.duration_ms}ms</div>` : ''}`
+              : '<span class="muted">—</span>';
+            return `<tr>
+              <td class="mono" style="white-space:nowrap">${esc(fmtTime(r.created_at))}<div class="muted">#${r.id}</div></td>
+              <td><span class="badge lvl-${esc(r.level)}">${esc(r.level)}</span></td>
+              <td><span class="badge cat">${esc(r.category)}</span></td>
+              <td><div class="mono">${esc(r.action || '—')}</div>${r.path ? `<div class="muted mono">${esc(r.method ? r.method + ' ' : '')}${esc(r.path)}</div>` : ''}</td>
+              <td>${esc(r.message || '—')}${metaHtml}</td>
+              <td><div class="mono">${esc(r.actor || '—')}</div>${r.ip ? `<div class="muted mono">${esc(r.ip)}</div>` : ''}</td>
+              <td>${httpInfo}</td>
+            </tr>`;
+          }).join('');
+        }
+        const pages = Math.max(1, Math.ceil(total / limit));
+        $('pagerInfo').textContent = `Trang ${page} / ${pages} · Tổng ${total.toLocaleString('vi-VN')} log`;
+        $('btnPrev').disabled = page <= 1;
+        $('btnNext').disabled = page >= pages;
+      } catch (err) {
+        $('rows').innerHTML = `<tr><td colspan="7" class="empty">Không tải được log: ${esc(err.message)}</td></tr>`;
+      }
+    }
+
+    function resetTimer() {
+      clearInterval(timer);
+      if ($('chkAuto').checked) timer = setInterval(loadLogs, 10000);
+    }
+
+    $('btnReload').onclick = () => loadLogs();
+    $('fLevel').onchange = () => { page = 1; loadLogs(); };
+    $('fCat').onchange = () => { page = 1; loadLogs(); };
+    $('fQ').oninput = () => { clearTimeout(window._qT); window._qT = setTimeout(() => { page = 1; loadLogs(); }, 250); };
+    $('btnPrev').onclick = () => { if (page > 1) { page--; loadLogs(); } };
+    $('btnNext').onclick = () => { page++; loadLogs(); };
+    $('chkAuto').onchange = resetTimer;
+
+    loadLogs();
+    resetTimer();
+  </script>
+</body>
+</html>
