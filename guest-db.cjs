@@ -30,7 +30,9 @@ CREATE TABLE IF NOT EXISTS progress (
 let query,ready;
 function init(){
   if(process.env.FH_DATABASE_URL){
-    const pool=new (require('pg').Pool)({connectionString:process.env.FH_DATABASE_URL,max:12,connectionTimeoutMillis:4000});
+    const url=process.env.FH_DATABASE_URL;
+    const useSsl=/sslmode=require|neon\.tech|render\.com|supabase\.co|amazonaws\.com/i.test(url);
+    const pool=new (require('pg').Pool)({connectionString:url,max:10,connectionTimeoutMillis:12000,...(useSsl?{ssl:{rejectUnauthorized:false}}:{})});
     pool.on('error',()=>console.warn('PostgreSQL tạm mất kết nối'));
     query=async(sql,args)=>{
       let n=0;

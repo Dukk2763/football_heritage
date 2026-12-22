@@ -12,12 +12,12 @@
     "webp": "node optimize-images.cjs"
   },
   "optionalDependencies": {
-    "pg": "^8.16.0",
     "redis": "^5.8.0",
     "sharp": "^0.34.3"
   },
   "dependencies": {
     "google-auth-library": "^11.4.1",
-    "nodemailer": "^10.6.10"
+    "nodemailer": "^10.6.10",
+    "pg": "^8.16.0"
   }
 }

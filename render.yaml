@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: football-heritage
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=optional
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: FH_DATABASE_URL
+        sync: false

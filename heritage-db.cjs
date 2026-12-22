@@ -526,11 +526,14 @@ function getPool() {
   if (!isConfigured()) return null;
   if (!pool) {
     const { Pool } = require('pg');
+    const url = process.env.FH_DATABASE_URL;
+    const useSsl = /sslmode=require|neon\.tech|render\.com|supabase\.co|amazonaws\.com/i.test(url);
     pool = new Pool({
-      connectionString: process.env.FH_DATABASE_URL,
-      max: 16,
-      connectionTimeoutMillis: 4000,
-      idleTimeoutMillis: 30000
+      connectionString: url,
+      max: 10,
+      connectionTimeoutMillis: 12000,
+      idleTimeoutMillis: 30000,
+      ...(useSsl ? { ssl: { rejectUnauthorized: false } } : {})
     });
     pool.on('error', () => {});
   }
