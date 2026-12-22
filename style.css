@@ -10069,10 +10069,27 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
 @media(max-width:575px){.topbar-utils:has(#playerOpen){flex-wrap:wrap;gap:5px}}
 
 /* Player profile and account settings */
-#playerHub{width:min(496px,95vw);max-height:94dvh;padding:clamp(16px,4vw,24px);background:#101a2b;font-family:inherit;scrollbar-width:thin;scrollbar-color:#384d69 transparent}
-#playerHub header{margin-bottom:6px}
-#playerHub header button{padding:5px;width:34px;border-radius:50%;color:#c0cde0;background:transparent}
+#playerHub{position:fixed;inset:0;margin:auto;width:min(460px,94vw);max-height:92dvh;padding:clamp(20px,4vw,28px);background:linear-gradient(180deg,#132036 0%,#0e1727 100%);border:1px solid rgba(148,179,224,0.22);border-radius:20px;box-shadow:0 28px 90px rgba(0,0,0,0.72),inset 0 1px 0 rgba(255,255,255,0.06);font-family:inherit;scrollbar-width:thin;scrollbar-color:#384d69 transparent}
+#playerHub::backdrop{background:rgba(3,9,20,0.78);backdrop-filter:blur(4px)}
+#playerHub header{margin-bottom:12px}
+#playerHub h2{font-size:22px;font-weight:800;letter-spacing:-0.01em}
+#playerHub header button{display:grid;place-items:center;padding:0;width:34px;height:34px;flex:none;border-radius:50%;color:#9db2ce;background:rgba(255,255,255,0.04);border:1px solid rgba(148,179,224,0.2);font-size:20px;line-height:1;transition:background .15s,color .15s,border-color .15s}
+#playerHub header button:hover{background:rgba(255,255,255,0.1);color:#fff;border-color:#ffcb59}
+#playerHub nav{border-bottom:1px solid rgba(148,179,224,0.18);margin-bottom:4px}
+#playerHub nav button{padding:10px 8px;transition:color .15s}
+#playerHub nav button:hover{color:#f1f5ff}
+#playerHub nav [aria-pressed=true]{color:#ffd26c;border-bottom:2px solid #ffd26c}
 #playerHub nav .ph-back{flex:none;padding:10px 0;color:#ffcf66}
+#playerHub label{margin:14px 0 0;color:#dbe6f7;font-size:13.5px}
+#playerHub input:not([type=checkbox]){background:#0a1220;border:1px solid rgba(148,179,224,0.24);border-radius:11px;padding:12px 14px;margin-top:6px;font-size:15px;color:#f1f5ff;transition:border-color .15s,box-shadow .15s}
+#playerHub input:not([type=checkbox]):focus{outline:none;border-color:#ffcb59;box-shadow:0 0 0 3px rgba(255,203,89,0.18)}
+#playerHub input:-webkit-autofill,#playerHub input:-webkit-autofill:hover,#playerHub input:-webkit-autofill:focus{-webkit-text-fill-color:#f1f5ff;-webkit-box-shadow:0 0 0 1000px #0a1220 inset;box-shadow:0 0 0 1000px #0a1220 inset;border-color:rgba(148,179,224,0.28);caret-color:#f1f5ff;transition:background-color 9999s ease-in-out 0s}
+#playerHub .ph-primary{margin-top:18px;padding:13px 16px;border-radius:11px;font-size:15px;font-weight:700;box-shadow:0 8px 24px rgba(255,203,89,0.2);transition:background .15s,transform .12s}
+#playerHub .ph-primary:hover{background:#ffda82;transform:translateY(-1px)}
+#playerHub .ph-forgot{display:block;width:100%;margin-top:10px;padding:8px 10px;border:0;background:transparent;color:#9eb5d4;font-size:13.5px;font-weight:600;text-align:center;transition:color .15s}
+#playerHub .ph-forgot:hover{color:#ffd26c;text-decoration:underline;border-color:transparent}
+#playerHub #stay{margin-top:10px;padding:11px 10px 4px;border:0;border-top:1px solid rgba(148,179,224,0.14);border-radius:0;background:transparent;color:#9bb1ce;font-size:13.5px;font-weight:600;transition:color .15s}
+#playerHub #stay:hover{color:#f1f5ff;border-top-color:rgba(148,179,224,0.14)}
 #playerHub .ph-summary{padding:13px 15px;gap:14px;margin-top:16px;border:1px solid #314663;border-radius:15px;background:linear-gradient(110deg,#203450,#152238)}
 #playerHub .ph-summary .ph-pic{width:52px;height:52px;font-size:27px;overflow:hidden;box-shadow:0 0 0 2px #ffcc62;background:#0f1b2f}
 #playerHub .ph-pic img{width:100%;height:100%;object-fit:cover;border-radius:50%}

@@ -172,6 +172,7 @@
     if(create)bindPin();
     else{
       const forgot=ui('button','Quên mật khẩu?');
+      forgot.type='button';forgot.className='ph-forgot';
       forgot.onclick=()=>{const email=$('email').value;render('reset');$('email').value=email};
       $('stay').before(forgot);
     }
