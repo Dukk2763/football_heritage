@@ -2845,6 +2845,25 @@
     // Event bindings cho Lịch Thi Đấu Theo Ngày
     const dailySec = rootEl.querySelector('#tmDailySection');
     if (dailySec) {
+      const centerActiveDay = () => {
+        const strip = dailySec.querySelector('.tm-day-pills');
+        const active = strip && strip.querySelector('.tm-day-pill.active');
+        if (!strip || !active || strip.clientWidth <= 0) return false;
+        const target = active.offsetLeft - (strip.clientWidth - active.offsetWidth) / 2;
+        strip.scrollLeft = Math.max(0, Math.round(target));
+        return true;
+      };
+      requestAnimationFrame(() => {
+        if (!centerActiveDay() && typeof ResizeObserver !== 'undefined') {
+          const strip = dailySec.querySelector('.tm-day-pills');
+          if (strip) {
+            const ro = new ResizeObserver(() => {
+              if (centerActiveDay()) ro.disconnect();
+            });
+            ro.observe(strip);
+          }
+        }
+      });
       dailySec.addEventListener('click', (e) => {
         const pill = e.target.closest('[data-match-status]');
         if (pill) {

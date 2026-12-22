@@ -4253,7 +4253,10 @@ textarea {
 .tm-daily-lg-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  min-width: 0;
+  flex: 1 1 auto;
   background: none;
   border: none;
   color: var(--text-main);
@@ -4262,9 +4265,18 @@ textarea {
   text-align: left;
 }
 .tm-daily-lg-link:hover strong { color: var(--gold-bright); text-decoration: underline; }
-.tm-daily-lg-link img { width: 22px; height: 22px; object-fit: contain; }
+.tm-daily-lg-link img { width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; }
 .tm-daily-lg-link strong { font-size: 0.92rem; }
-.tm-daily-lg-region { font-size: 0.74rem; color: var(--text-muted); }
+.tm-daily-lg-region { font-size: 0.74rem; color: var(--text-muted); white-space: nowrap; }
+.tm-daily-lg-live,
+.tm-lg-live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  line-height: 1.2;
+}
 .tm-daily-lg-cnt {
   font-size: 0.72rem;
   font-weight: 700;
@@ -4273,6 +4285,7 @@ textarea {
   padding: 2px 9px;
   border-radius: 999px;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 .tm-daily-empty {
   text-align: center;
