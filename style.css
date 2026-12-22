@@ -10273,10 +10273,41 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     text-overflow: ellipsis;
   }
 
-  /* 0D. Modal chung & chi tiết đội/áo/huyền thoại/HLV: rộng rãi hơn + thanh chuyển 2 hàng không chồng chữ */
+  /* 0D. Modal chung & chi tiết đội/áo/huyền thoại/HLV: rộng rãi hơn + nút Đóng nổi rõ trên mobile */
+  .modal-backdrop {
+    padding: 48px 12px 76px !important;
+    align-items: flex-start !important;
+  }
   .modal-panel {
-    width: min(96vw, 480px) !important;
+    width: calc(100vw - 24px) !important;
+    max-width: 480px !important;
+    max-height: calc(100dvh - 126px) !important;
     padding: 16px 14px !important;
+  }
+  .fm-kit-card {
+    padding: 10px 8px !important;
+    gap: 6px !important;
+  }
+  .fm-kit-head {
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    font-size: 0.69rem !important;
+    min-height: 20px !important;
+    white-space: nowrap !important;
+  }
+  .fm-kit-head > span,
+  .fm-kit-head > small {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  .fm-kit-vis {
+    height: 156px !important;
+    padding: 8px !important;
+    flex: none !important;
+  }
+  .fm-kit-photo {
+    max-height: 140px !important;
   }
   .fm-logos {
     display: grid !important;
@@ -10625,7 +10656,7 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     overflow-y: auto;
   }
 
-  /* 0K. Fix Lịch sử vô địch bị cắt mất chữ bên phải trên mobile */
+  /* 0K. Fix Lịch sử vô địch: căn giữa ảnh, ép toàn bộ chữ xuống dòng trong thẻ không cắt mép phải */
   .ch-item {
     grid-template-columns: minmax(0, 1fr) !important;
     gap: 8px !important;
@@ -10636,27 +10667,60 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
     justify-content: flex-start !important;
   }
   .ch-year-line { display: none !important; }
-  .ch-card,
-  .ch-card-body,
-  .ch-card-head,
-  .ch-final-bar,
-  .ch-kit-mini {
+  .ch-card {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+  .ch-photo-wrap {
+    width: 100% !important;
+    min-height: 200px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .ch-photo {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+  .ch-body,
+  .ch-champ-row,
+  .ch-final-box,
+  .ch-story,
+  .ch-kit-strip,
+  .ch-kit-info {
     min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
   }
-  .ch-card { overflow: hidden !important; }
-  .ch-card-body { padding: 12px !important; }
-  .ch-card-body p,
-  .ch-card-head h3,
-  .ch-card-sub {
+  .ch-body {
+    padding: 14px 12px !important;
+    width: 100% !important;
+  }
+  .ch-champ-row h3,
+  .ch-story,
+  .ch-kit-info strong {
     overflow-wrap: anywhere !important;
     word-break: break-word !important;
+    white-space: normal !important;
   }
-  .ch-final-bar {
+  .ch-story {
+    font-size: 0.86rem !important;
+    line-height: 1.5 !important;
+  }
+  .ch-final-box {
     flex-wrap: wrap !important;
     gap: 6px !important;
+    padding: 8px 10px !important;
     font-size: 0.8rem !important;
+  }
+  .ch-kit-strip {
+    padding: 8px 10px !important;
+    gap: 10px !important;
   }
 
   /* 0L. Sơ đồ đội hình thi đấu (.mc-pitch) chuyển sang dạng ĐỐI ĐẦU DỌC chuẩn mobile */
@@ -10741,4 +10805,38 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
   padding: 9px 11px !important;
   font-size: 0.85rem !important;
   border-radius: 8px !important;
+}
+
+/* Match Center header meta: căn giữa 2 thông tin (Giải đấu + Ngày giờ) gọn đẹp */
+.mc-league-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 14px;
+  text-align: center;
+}
+
+/* Nút Đóng nổi cố định trên mọi modal ở mobile */
+.mob-modal-close-pill { display: none; }
+@media (max-width: 680px) {
+  .modal-backdrop:not(.hidden) > .mob-modal-close-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    position: fixed;
+    top: 8px;
+    right: 12px;
+    z-index: 2600;
+    background: rgba(11, 18, 32, 0.94);
+    border: 1px solid var(--gold);
+    color: var(--gold-bright);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
+  }
 }

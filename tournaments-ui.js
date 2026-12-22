@@ -1574,7 +1574,6 @@
         ${(done || live) ? renderScorersStrip(m.goals, 'tm-card-scorers') : ''}
         <div class="tm-venue">
           ${m.venue ? `<span>🏟 ${esc(m.venue)}</span>` : ''}
-          <span class="tm-tv-pill" title="Kênh bản quyền phát sóng">📺 ${esc(getTvChannel(league))}</span>
           ${done ? '' : renderBetBadgeHtml(league.id, m.id)}
           ${done ? '' : renderFollowBtnHtml(league.id, m.id, false)}
           <span class="tm-hint-pill">${done ? '📊 Thông số & đội hình' : '🎯 Tỉ lệ & đội hình'}</span>
@@ -2276,7 +2275,6 @@
         <div class="mc-league-top">
           <span>🏆 ${esc(d.leagueName)}</span>
           <span>📅 ${esc(fk.dateLabel)} · ${esc(fk.time)} (${esc(getActiveTzLabel())})</span>
-          <span class="tm-tv-pill">📺 ${esc(getTvChannel(league))}</span>
           ${d.state === 'post' ? '' : renderBetBadgeHtml(leagueId, eventId)}
           ${d.state !== 'post' ? renderFollowBtnHtml(leagueId, eventId, true) : ''}
           ${d.venue ? (window.__findIconicStadium?.(d.venue)
@@ -2603,7 +2601,6 @@
                 ${(done || live) ? renderScorersStrip(m.goals, 'tm-card-scorers') : ''}
                 <div class="tm-card-util-row">
                   <div class="tm-card-util-left">
-                    <span class="tm-tv-pill">📺 ${esc(getTvChannel(league))}</span>
                     ${done ? '' : renderBetBadgeHtml(league.id, m.id)}
                   </div>
                   ${done ? '' : renderFollowBtnHtml(league.id, m.id, false)}

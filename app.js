@@ -2966,6 +2966,35 @@
       const inMenu = d.contains(e.target) || d._panel?.contains(e.target);
       if(!inMenu||e.target.closest('button'))d.open=false;
     }));
+    // Đảm bảo mọi khung cửa sổ (.modal-backdrop) đều có nút "✕ Đóng" nổi rõ trên mobile
+    const attachClosePill = (backdrop) => {
+      if (!backdrop || backdrop.querySelector(':scope > .mob-modal-close-pill')) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mob-modal-close-pill';
+      btn.setAttribute('aria-label', 'Đóng cửa sổ');
+      btn.textContent = '✕ Đóng';
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const existingClose = backdrop.querySelector('.modal-close, .close-btn, [data-close-modal], #closeModalBtn, #fifaModalClose, #tmModalClose, #lgModalClose, #mgrModalClose, #chLbClose');
+        if (existingClose) existingClose.click();
+        else {
+          backdrop.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+          backdrop.classList.add('hidden');
+        }
+      });
+      backdrop.appendChild(btn);
+    };
+    document.querySelectorAll('.modal-backdrop').forEach(attachClosePill);
+    new MutationObserver((muts) => {
+      for (const m of muts) {
+        for (const n of m.addedNodes) {
+          if (n.nodeType !== 1) continue;
+          if (n.classList?.contains('modal-backdrop')) attachClosePill(n);
+          n.querySelectorAll?.('.modal-backdrop').forEach(attachClosePill);
+        }
+      }
+    }).observe(document.body, { childList: true, subtree: true });
     els.navBtns.forEach((btn) => {
       if (btn.dataset.view) btn.addEventListener('click', () => {
         if (btn.dataset.map) window.showFootballMap(btn.dataset.map === 'clubs');
