@@ -49,8 +49,10 @@ assets/fka/
 !local-services.cjs
 !national-roster.cjs
 !optimize-images.cjs
+!player-accounts.cjs
 !player-detail.cjs
 !player-mail.cjs
+!player-otp.cjs
 !player-test.cjs
 !public-cache.cjs
 !public-cache-test.cjs
