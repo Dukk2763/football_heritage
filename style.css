@@ -9168,6 +9168,12 @@ textarea {
   -webkit-overflow-scrolling: touch;
   padding-bottom: 6px;
 }
+html, body {
+  touch-action: manipulation;
+}
+button, a, input, select, textarea, summary, label, [role="button"], .card, .kit-card, .chip, .nav-btn {
+  touch-action: manipulation;
+}
 .sq-slot, .sq-player-row, .sim-ko-team {
   touch-action: manipulation;
 }

@@ -16,7 +16,9 @@ references-dtqg/
 fka-source/
 
 # Unused / temporary asset caches & generation grids
-assets/kit-studio/
+assets/kit-studio/*
+!assets/kit-studio/jersey-front-base.webp
+!assets/kit-studio/jersey-back-base.webp
 assets/clubs/cache/
 assets/cutouts/fka-studio/
 assets/cutouts/banana-v2/
@@ -25,7 +27,8 @@ assets/cutouts/gemini/
 
 # Bulk asset pools (only actively displayed assets are tracked explicitly)
 assets/cutouts/
-assets/real-photos/
+assets/real-photos/*
+!assets/real-photos/user-*
 assets/fka/
 
 # Local one-off batch / audit scripts & reports
