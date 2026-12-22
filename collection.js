@@ -558,14 +558,18 @@
         observe(root);
         for (const fb of root.querySelectorAll('[data-ms-filter]')) {
           fb.onclick = () => {
+            const y = window.scrollY;
             msFilter = fb.dataset.msFilter;
             render();
+            requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'instant' }));
           };
         }
         for (const sb of root.querySelectorAll('[data-tots-season]')) {
           sb.onclick = () => {
+            const y = window.scrollY;
             totsSeason = sb.dataset.totsSeason;
             render();
+            requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'instant' }));
           };
         }
         const buttons = root.querySelectorAll('[data-claim-ms], #ms-claim-all');
@@ -673,15 +677,21 @@
       for (const b of root.querySelectorAll('[data-album]'))
         b.onclick = () => {
           const nextTab = b.dataset.album;
-          const shouldJump = nextTab === 'goals' && unclaimedCount >= 1;
-          if (shouldJump) {
+          const prevY = window.scrollY;
+          const albumTop = Math.max(0, Math.round(root.getBoundingClientRect().top + window.scrollY - 108));
+          if (nextTab === 'goals' && unclaimedCount >= 1) {
             msFilter = 'all';
             totsSeason = 'all';
           }
           view = nextTab;
           query = '';
           limit = 40;
-          render('', shouldJump);
+          render('', false);
+          requestAnimationFrame(() => {
+            const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+            const targetY = prevY > albumTop ? albumTop : Math.min(prevY, maxScroll);
+            window.scrollTo({ top: Math.max(0, targetY), behavior: 'instant' });
+          });
         };
       const q = root.querySelector('#album-query');
       if (q)

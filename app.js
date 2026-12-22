@@ -3006,15 +3006,38 @@
       backdrop.appendChild(btn);
     };
     document.querySelectorAll('.modal-backdrop').forEach(attachClosePill);
+    // Đảm bảo mọi cửa sổ <dialog> trong Mini-Game (chi tiết đội, cầu thủ, trận đấu, thẻ...) luôn có nút "✕ Đóng" nổi rõ
+    const attachDialogClose = (dlg) => {
+      if (!dlg || dlg.tagName !== 'DIALOG' || dlg.id === 'playerHub') return;
+      if (dlg.querySelector(':scope > .fh-dialog-close-btn')) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'fh-dialog-close-btn';
+      btn.setAttribute('aria-label', 'Đóng cửa sổ');
+      btn.textContent = '✕ Đóng';
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        try { dlg.close(); } catch { dlg.removeAttribute('open'); }
+      });
+      dlg.prepend(btn);
+    };
+    document.querySelectorAll('dialog').forEach(attachDialogClose);
     new MutationObserver((muts) => {
       for (const m of muts) {
+        if (m.type === 'attributes' && m.target?.tagName === 'DIALOG' && m.target.open) {
+          attachDialogClose(m.target);
+          continue;
+        }
+        if (m.target?.tagName === 'DIALOG') attachDialogClose(m.target);
         for (const n of m.addedNodes) {
           if (n.nodeType !== 1) continue;
           if (n.classList?.contains('modal-backdrop')) attachClosePill(n);
+          if (n.tagName === 'DIALOG') attachDialogClose(n);
           n.querySelectorAll?.('.modal-backdrop').forEach(attachClosePill);
+          n.querySelectorAll?.('dialog').forEach(attachDialogClose);
         }
       }
-    }).observe(document.body, { childList: true, subtree: true });
+    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
     els.navBtns.forEach((btn) => {
       if (btn.dataset.view) btn.addEventListener('click', () => {
         if (btn.dataset.map) window.showFootballMap(btn.dataset.map === 'clubs');
