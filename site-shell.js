@@ -46,8 +46,9 @@
   const mark=byId('walletSeen'),list=byId('walletEvents');
   const key='fh.wallet.seen';
   const date=new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',dateStyle:'short',timeStyle:'short'});
-  const pendingKey='fh.feedback.pending',itemsKey='fh.feedback.completed',seenKey='fh.feedback.seen';
+  const pendingKey='fh.feedback.pending',itemsKey='fh.feedback.completed',seenKey='fh.feedback.seen',notifSeenSlot='fh.notif.seen';
   const stored=()=>JSON.parse(localStorage.getItem(itemsKey)||'[]');
+  const readSyncedSeen=()=>{try{return JSON.parse(localStorage.getItem(notifSeenSlot)||'null')||{}}catch{return {}}};
   let checking=false;
   function showReviewToast(text,isGain){
     const n=document.createElement('div');
@@ -100,8 +101,15 @@
   }
   function render(){
     const {ledger=[]}=FHWallet.read();
-    const notices=stored(),seen=Number(localStorage.getItem(seenKey)||0);
-    const pointUnread=Math.max(0,ledger.length-Number(localStorage.getItem(key)||0));
+    const notices=stored();
+    const synced=readSyncedSeen();
+    const seen=Math.max(Number(localStorage.getItem(seenKey)||0),Number(synced.feedbackTime||0));
+    const localWalletSeen=Number(localStorage.getItem(key)||0);
+    const syncedWalletCount=Number(synced.walletCount||0);
+    const syncedWalletTime=Number(synced.walletTime||0);
+    const countUnread=Math.max(0,ledger.length-Math.max(localWalletSeen,syncedWalletCount));
+    const timeUnread=syncedWalletTime>0?ledger.filter(item=>Number(item.time||0)>syncedWalletTime).length:countUnread;
+    const pointUnread=Math.min(countUnread,timeUnread);
     const unread=pointUnread+notices.filter(n=>n.time>seen).length;
     badge.hidden=!unread;
     badge.textContent=unread>99?'99+':unread;
@@ -161,13 +169,37 @@
     position();
   }
   mark.onclick=()=>{
-    localStorage.setItem(seenKey,String(stored()[0]?.time||0));
-    localStorage.setItem(key,String(FHWallet.read().ledger?.length||0));
+    const ledger=FHWallet.read().ledger||[];
+    const now=Date.now();
+    const feedbackTime=Math.max(Number(stored()[0]?.time||0),now);
+    const walletTime=Math.max(Number(ledger[0]?.time||0),now);
+    const walletCount=ledger.length;
+    localStorage.setItem(seenKey,String(feedbackTime));
+    localStorage.setItem(key,String(walletCount));
+    const prev=readSyncedSeen();
+    const next={
+      walletCount:Math.max(Number(prev.walletCount||0),walletCount),
+      walletTime:Math.max(Number(prev.walletTime||0),walletTime),
+      feedbackTime:Math.max(Number(prev.feedbackTime||0),feedbackTime),
+      updatedAt:now
+    };
+    localStorage.setItem(notifSeenSlot,JSON.stringify(next));
+    window.FHGuest?.save(notifSeenSlot);
     render();
   };
-  panel.addEventListener('toggle',()=>{render();if(panel.matches(':popover-open'))checkFeedback();});
+  panel.addEventListener('toggle',()=>{
+    render();
+    if(panel.matches(':popover-open')){
+      checkFeedback();
+      window.FHGuest?.syncNotifSeen?.(true);
+    }
+  });
   window.addEventListener('resize',()=>{if(panel.matches(':popover-open'))position()});
   window.addEventListener('wallet-change',render);
+  window.addEventListener('fh:notif-seen-sync',render);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)window.FHGuest?.syncNotifSeen?.()});
+  window.addEventListener('focus',()=>window.FHGuest?.syncNotifSeen?.());
+  setInterval(()=>{if(!document.hidden&&window.FHGuest?.signedIn)window.FHGuest.syncNotifSeen?.()},20000);
   window.addEventListener('fh:goal-notification',e=>{
     const item=e.detail;
     if(item&&item.id){
@@ -177,6 +209,6 @@
     }
     render();
   });
-  window.addEventListener('storage',e=>{if(!e.key||[key,itemsKey,seenKey,'fh.collection.1'].includes(e.key))render()});
+  window.addEventListener('storage',e=>{if(!e.key||[key,itemsKey,seenKey,notifSeenSlot,'fh.collection.1'].includes(e.key))render()});
   render();
 })();

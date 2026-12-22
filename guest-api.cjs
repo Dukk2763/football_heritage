@@ -8,7 +8,7 @@ const logEvent=(entry)=>{heritageDb.addLog(entry).catch(()=>{})};
 const {randomBytes,createHash,createCipheriv,createDecipheriv}=require('node:crypto');
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const slots=new Set(['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
-  'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs']);
+  'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs','fh.notif.seen']);
 function cookie(req,res,token){
   res.setHeader('Set-Cookie','fhGuest='+token+'; Path=/api; Max-Age=31536000; HttpOnly; SameSite=Strict'+(req.socket.encrypted||req.headers.origin?.startsWith('https://')?'; Secure':''));
 }
@@ -101,8 +101,11 @@ async function handle(req,res,local,send){
     }
     if(p.type==='save'){
       check(slots.has(p.slot)&&Number.isSafeInteger(p.rev)&&typeof p.content==='string'&&Buffer.byteLength(p.content)<=4194304);
-      try{JSON.parse(p.content)}catch{check(false)}
-      const result=await db.save(owner,p.slot,p.content,p.rev);
+      let parsed;
+      try{parsed=JSON.parse(p.content)}catch{check(false)}
+      const result=p.slot==='fh.notif.seen'
+        ? await db.mergeNotifSeen(owner,parsed)
+        : await db.save(owner,p.slot,p.content,p.rev);
       return send(res,result?200:409,result||{error:'Bản lưu đã thay đổi ở thẻ khác. Hãy tải lại trang.'});
     }
     let row=await db.read(owner);
@@ -128,7 +131,9 @@ async function handle(req,res,local,send){
       if(!await db.update(owner,revision,a))return await conflict();
       revision++;
     }else if(init)await db.touch(owner);
-    const saves=init?await db.slots(owner,p.knownCode===code?p.known:null):undefined;
+    const saves=(init||(p.type==='sync'&&p.known&&typeof p.known==='object'))
+      ? await db.slots(owner,init?(p.knownCode===code?p.known:null):p.known)
+      : undefined;
     return send(res,200,{code,revision,wallet:a,result,saves,account:!!guest.account});
   }catch(e){
     const st=e.status||503;

@@ -4,7 +4,8 @@
   const walletKey='fh.collection.1',identity='fh.guest.code';
   const codeBefore=localStorage.getItem(identity);
   const slots=['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
-    'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs'];
+    'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs','fh.notif.seen'];
+  const liveSlots=new Set(['fh.notif.seen']);
   let account=false,staticHost=false;
   let code,revision=0,wallet,tail=Promise.resolve(),initializing;
   const saved=new Map(),pending=new Map();
@@ -14,7 +15,23 @@
     (document.querySelector('dialog[open]')||document.body).append(toast);
     setTimeout(()=>toast.remove(),5500);
   }
+  function applyLiveSlots(list){
+    if(!Array.isArray(list))return;
+    for(const row of list){
+      if(!row||!liveSlots.has(row.slot)||row.content===undefined)continue;
+      const value=localStorage.getItem(row.slot);
+      saved.set(row.slot,{...row,content:row.content});
+      localStorage.setItem('fh.rev.'+row.slot,String(row.revision));
+      if(row.content!==(value??'null')){
+        if(row.content!=='null')localStorage.setItem(row.slot,row.content);
+        else localStorage.removeItem(row.slot);
+        localStorage.removeItem('fh.dirty.'+row.slot);
+        if(row.slot==='fh.notif.seen')window.dispatchEvent(new Event('fh:notif-seen-sync'));
+      }
+    }
+  }
   function accept(r){
+    if(r.saves)applyLiveSlots(r.saves);
     if(!r.wallet||r.revision<revision)return;
     const changed=revision!==r.revision;
     revision=r.revision;wallet=r.wallet;
@@ -41,7 +58,7 @@
     if(!slots.includes(slot))return;
     try{localStorage.setItem('fh.dirty.'+slot,'1')}catch{}
     clearTimeout(pending.get(slot));
-    pending.set(slot,setTimeout(()=>flush(slot),400));
+    pending.set(slot,setTimeout(()=>flush(slot),liveSlots.has(slot)?60:400));
   }
   async function flush(slot){
     clearTimeout(pending.get(slot));pending.delete(slot);
@@ -54,9 +71,14 @@
       const state={...prev,busy:true};saved.set(slot,state);
       try{
         const r=await request({type:'save',slot,content,rev:prev?.revision||0});
-        saved.set(slot,{content,revision:r.revision});
+        const finalContent=typeof r.content==='string'?r.content:content;
+        saved.set(slot,{content:finalContent,revision:r.revision});
         localStorage.setItem('fh.rev.'+slot,String(r.revision));
-        if(content!==(localStorage.getItem(slot)??'null'))save(slot);
+        if(typeof r.content==='string'&&r.content!==content){
+          localStorage.setItem(slot,r.content);
+          if(slot==='fh.notif.seen')window.dispatchEvent(new Event('fh:notif-seen-sync'));
+        }
+        if(finalContent!==(localStorage.getItem(slot)??'null'))save(slot);
         else localStorage.removeItem('fh.dirty.'+slot);
       }finally{state.busy=false}
     }catch(e){if(!staticHost&&e.message!=='static_host')notice(e.message)}
@@ -76,7 +98,7 @@
     code=data.code;
     localStorage.setItem(identity,code);
     if(switched){
-      for(const key of ['fh_collector_user_v1','fh_community_ratings_v1','fh.wallet.seen','fh.legacy.wallet'])localStorage.removeItem(key);
+      for(const key of ['fh_collector_user_v1','fh_community_ratings_v1','fh.wallet.seen','fh.feedback.seen','fh.notif.seen','fh.legacy.wallet'])localStorage.removeItem(key);
     }
     const remote=new Map(data.saves.map(s=>[s.slot,s]));
     let restore=false;
@@ -94,7 +116,9 @@
         if(row&&row.content!=='null')localStorage.setItem(slot,row.content);
         else localStorage.removeItem(slot);
         localStorage.removeItem('fh.dirty.'+slot);
-        restore=true;
+        if(liveSlots.has(slot)){
+          if(slot==='fh.notif.seen')window.dispatchEvent(new Event('fh:notif-seen-sync'));
+        }else restore=true;
       }else if(value!==null&&!row)save(slot);
     }
     if(restore){
@@ -138,7 +162,17 @@
     }
     return request(type==='account'?{type,...secret}:{type,secret});
   }
-  window.FHGuest={ready,action,save,notice,transfer,get signedIn(){return account},
+  let lastNotifSync=0;
+  function syncNotifSeen(force){
+    if(staticHost)return Promise.resolve();
+    const now=Date.now();
+    if(!force&&now-lastNotifSync<4500)return Promise.resolve();
+    lastNotifSync=now;
+    const known={};
+    for(const slot of slots)known[slot]=Number(localStorage.getItem('fh.rev.'+slot)||0);
+    return action('sync',{known}).catch(()=>{});
+  }
+  window.FHGuest={ready,action,save,notice,transfer,syncNotifSeen,get signedIn(){return account},
     async player(op,input={}){
       await ready();
       if(['register','login','google','logout','changePassword','changeEmail'].includes(op))return transfer('account',{op,...input});

@@ -73,6 +73,24 @@ exports.slots=async(owner,known)=>{
 exports.save=async(owner,slot,content,rev)=> (rev===0?
   await run('INSERT INTO progress VALUES(?,?,?,1) ON CONFLICT(owner,slot) DO NOTHING RETURNING revision',owner,slot,content):
   await run('UPDATE progress SET content=?,revision=revision+1 WHERE owner=? AND slot=? AND revision=? RETURNING revision',content,owner,slot,rev))[0];
+exports.mergeNotifSeen=async(owner,incoming)=>{
+  const existing=(await run('SELECT content,revision FROM progress WHERE owner=? AND slot=?',owner,'fh.notif.seen'))[0];
+  let cur={};
+  try{if(existing?.content)cur=JSON.parse(existing.content)||{}}catch{}
+  const inc=incoming&&typeof incoming==='object'?incoming:{};
+  const merged={
+    walletCount:Math.max(0,Number(cur.walletCount)||0,Number(inc.walletCount)||0),
+    walletTime:Math.max(0,Number(cur.walletTime)||0,Number(inc.walletTime)||0),
+    feedbackTime:Math.max(0,Number(cur.feedbackTime)||0,Number(inc.feedbackTime)||0),
+    updatedAt:Date.now()
+  };
+  const content=JSON.stringify(merged);
+  const row=(await run(
+    'INSERT INTO progress(owner,slot,content,revision) VALUES(?,?,?,1) ON CONFLICT(owner,slot) DO UPDATE SET content=excluded.content,revision=progress.revision+1 RETURNING revision',
+    owner,'fh.notif.seen',content
+  ))[0];
+  return row?{revision:row.revision,content}:null;
+};
 exports.run=run;
 exports.list=async(search,offset,registered=false)=>{
   const q='%'+search.toLowerCase().trim().slice(0,128)+'%';
