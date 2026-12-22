@@ -1,11 +1,11 @@
 (()=>{
   'use strict';
-  if(!/^https?:$/.test(location.protocol))return;
+  if(!/^https?:$/.test(location.protocol)||location.hostname.endsWith('.github.io'))return;
   const walletKey='fh.collection.1',identity='fh.guest.code';
   const codeBefore=localStorage.getItem(identity);
   const slots=['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
     'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs'];
-  let account=false;
+  let account=false,staticHost=false;
   let code,revision=0,wallet,tail=Promise.resolve(),initializing;
   const saved=new Map(),pending=new Map();
   function notice(message){
@@ -25,8 +25,10 @@
     }
   }
   async function request(payload){
+    if(staticHost)throw Error('static_host');
     const response=await fetch('/api/guest',{method:'POST',headers:{'Content-Type':'application/json','X-FH-Guest':'1'},
       body:JSON.stringify({...payload,code,revision}),cache:'no-store',signal:AbortSignal.timeout(payload.op==='otp'?45000:20000)});
+    if(response.status===404||response.status===405){staticHost=true;throw Error('static_host');}
     const data=await response.json();
     if(!response.ok){
       if(account&&response.status===401){location.reload();throw Error('Phiên đã hết hạn.')}
@@ -43,6 +45,7 @@
   }
   async function flush(slot){
     clearTimeout(pending.get(slot));pending.delete(slot);
+    if(staticHost)return;
     try{
       await ready();
       const prev=saved.get(slot),content=localStorage.getItem(slot)??'null';
@@ -56,7 +59,7 @@
         if(content!==(localStorage.getItem(slot)??'null'))save(slot);
         else localStorage.removeItem('fh.dirty.'+slot);
       }finally{state.busy=false}
-    }catch(e){notice(e.message)}
+    }catch(e){if(!staticHost&&e.message!=='static_host')notice(e.message)}
   }
   async function init(){
     const raw=localStorage.getItem(walletKey);
@@ -156,5 +159,5 @@
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden)for(const slot of pending.keys())flush(slot);
   });
-  ready().catch(()=>notice('Chưa kết nối được hồ sơ khách. Hãy tải lại để đồng bộ.'));
+  ready().catch(e=>{if(!staticHost&&e?.message!=='static_host')notice('Chưa kết nối được hồ sơ khách. Hãy tải lại để đồng bộ.')});
 })();
