@@ -311,6 +311,47 @@ async function handle(req, res, parsedUrl) {
     }
 
     if (pathname === '/api/db/logs') {
+      const isLocal =
+        !req.headers['x-forwarded-for'] &&
+        ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket?.remoteAddress || '') &&
+        /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(req.headers.host || '');
+
+      let allowed = isLocal;
+      if (!allowed && process.env.FH_LOGS_KEY) {
+        const provided = String(req.headers['x-fh-logs-key'] || '');
+        const expected = String(process.env.FH_LOGS_KEY);
+        if (provided.length === expected.length && provided.length > 0) {
+          try {
+            allowed = crypto.timingSafeEqual(Buffer.from(provided), Buffer.from(expected));
+          } catch {}
+        }
+      }
+      if (!allowed) {
+        try {
+          const guest = await require('./guest-api.cjs').resolve(req);
+          if (guest?.account && guest.owner) {
+            const adminEmails = new Set(
+              String(process.env.FH_ADMIN_EMAILS || 'ducc2763@gmail.com')
+                .split(',')
+                .map((s) => s.trim().toLowerCase())
+                .filter(Boolean)
+            );
+            const rows = await require('./guest-db.cjs').run(
+              'SELECT email FROM player_accounts WHERE owner=? AND locked=0',
+              guest.owner
+            );
+            const email = String(rows?.[0]?.email || '').trim().toLowerCase();
+            if (email && adminEmails.has(email)) allowed = true;
+          }
+        } catch {}
+      }
+      if (!allowed) {
+        return sendApiJson(req, res, 403, {
+          ok: false,
+          authRequired: true,
+          error: 'Chỉ tài khoản quản trị mới được xem nhật ký hệ thống.'
+        });
+      }
       const data = await db.getLogs({
         page: sp.get('page') || 1,
         limit: sp.get('limit') || 50,

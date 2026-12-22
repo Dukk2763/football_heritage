@@ -89,6 +89,14 @@
     }
     .pager .btns { display: flex; gap: 8px; }
     .empty { padding: 36px; text-align: center; color: var(--muted); }
+    .lock-box {
+      max-width: 440px; margin: 40px auto; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 16px; padding: 24px; text-align: center;
+    }
+    .lock-box h2 { margin: 0 0 8px; font-size: 19px; color: var(--gold); }
+    .lock-box p { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+    .lock-form { display: flex; gap: 8px; margin-bottom: 12px; }
+    .lock-form input { flex: 1; background: #0a111f; color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 9px 12px; font: inherit; }
   </style>
 </head>
 <body>
@@ -98,6 +106,18 @@
       <a class="back" href="./">← Về trang chủ</a>
     </header>
 
+    <div id="lockScreen" class="lock-box" hidden>
+      <h2>🔒 Khu vực quản trị</h2>
+      <p>Vui lòng <strong>đăng nhập bằng tài khoản quản trị</strong> ở trang chủ rồi quay lại, hoặc nhập khóa bảo mật <code>FH_LOGS_KEY</code> bên dưới.</p>
+      <form class="lock-form" id="lockForm">
+        <input id="lockKey" type="password" placeholder="Nhập khóa FH_LOGS_KEY..." autocomplete="off" />
+        <button type="submit" class="primary">Mở khóa</button>
+      </form>
+      <div id="lockErr" style="color:var(--error);font-size:13px;min-height:18px;margin-bottom:10px;"></div>
+      <a class="back" href="./">← Về trang chủ để đăng nhập</a>
+    </div>
+
+    <div id="logContent">
     <div class="cards" id="cards">
       <div class="card"><small>Tổng log</small><strong id="sTotal">—</strong></div>
       <div class="card err"><small>Error</small><strong id="sErr">—</strong></div>
@@ -154,6 +174,7 @@
         <button id="btnNext">Sau →</button>
       </div>
     </div>
+    </div>
   </div>
 
   <script>
@@ -180,9 +201,22 @@
         q: $('fQ').value.trim()
       });
       try {
-        const res = await fetch('/api/db/logs?' + params.toString(), { cache: 'no-store' });
+        const headers = {};
+        const savedKey = sessionStorage.getItem('fh_logs_key') || '';
+        if (savedKey) headers['X-FH-Logs-Key'] = savedKey;
+        const res = await fetch('/api/db/logs?' + params.toString(), { cache: 'no-store', headers });
         const data = await res.json();
+        if (res.status === 403 && data.authRequired) {
+          $('lockScreen').hidden = false;
+          $('logContent').hidden = true;
+          clearInterval(timer);
+          if (savedKey) $('lockErr').textContent = 'Khóa bảo mật không đúng hoặc tài khoản chưa có quyền quản trị.';
+          return;
+        }
         if (!res.ok || !data.ok) throw new Error(data.error || 'HTTP ' + res.status);
+        $('lockScreen').hidden = true;
+        $('logContent').hidden = false;
+        $('lockErr').textContent = '';
         total = data.total || 0;
         const s = data.summary || {};
         $('sTotal').textContent = (s.total ?? 0).toLocaleString('vi-VN');
@@ -236,6 +270,14 @@
     $('btnPrev').onclick = () => { if (page > 1) { page--; loadLogs(); } };
     $('btnNext').onclick = () => { page++; loadLogs(); };
     $('chkAuto').onchange = resetTimer;
+    $('lockForm').onsubmit = (e) => {
+      e.preventDefault();
+      const k = $('lockKey').value.trim();
+      if (!k) return;
+      sessionStorage.setItem('fh_logs_key', k);
+      $('lockKey').value = '';
+      loadLogs().then(resetTimer);
+    };
 
     loadLogs();
     resetTimer();
