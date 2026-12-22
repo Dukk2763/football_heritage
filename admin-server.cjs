@@ -390,6 +390,21 @@ module.exports = function admin(port, opts = {}) {
     }
 
     // -------------------- POST ENDPOINTS --------------------
+    if (req.method === 'GET' && pathname === '/logs/data') {
+      try {
+        const result = await heritageDb.getLogs({
+          page: params.get('page') || 1,
+          limit: params.get('limit') || 50,
+          level: params.get('level') || '',
+          category: params.get('category') || '',
+          q: params.get('q') || ''
+        });
+        return send(200, { ok: true, ...result });
+      } catch (e) {
+        return send(500, { ok: false, error: e.message });
+      }
+    }
+
     if (req.method !== 'POST' || req.headers.origin !== origin) return send(403, null);
 
     if(pathname==='/players/mail'){
@@ -486,21 +501,6 @@ module.exports = function admin(port, opts = {}) {
         }
       } catch (e) {
         return send(e.status || 400, null);
-      }
-    }
-
-    if (req.method === 'GET' && pathname === '/logs/data') {
-      try {
-        const result = await heritageDb.getLogs({
-          page: params.get('page') || 1,
-          limit: params.get('limit') || 50,
-          level: params.get('level') || '',
-          category: params.get('category') || '',
-          q: params.get('q') || ''
-        });
-        return send(200, { ok: true, ...result });
-      } catch (e) {
-        return send(500, { ok: false, error: e.message });
       }
     }
 

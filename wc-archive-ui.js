@@ -1272,16 +1272,22 @@
         <button type="button" class="seg-btn ${state.scope === 'club' ? 'active' : ''}" data-wca-scope="club">Cúp Câu lạc bộ (${clubCnt} giải — UCL, UEL, UECL, ACL, Libertadores, CWC, Intercontinental...)</button>
       </div>
 
-      <div class="wca-tour-switcher" id="wcaTourSwitcher">
-        ${visTours.map((t) => `
-          <button type="button" class="wca-tour-btn ${t.id === tour.id ? 'active' : ''}" data-wca-tour="${esc(t.id)}">
-            <img loading="lazy" class="wca-tour-logo" src="${esc(t.badgeLogo)}" alt="" onerror="this.style.display='none'" />
-            <div class="wca-tour-btxt">
-              <strong>${esc(t.short)}</strong>
-              <small>${t.editions.length} kỳ · ${esc(t.editions[t.editions.length - 1].year)}–${esc(t.editions[0].year)}</small>
-            </div>
-          </button>`).join('')}
-      </div>
+      <details class="mob-drop-list" ${window.innerWidth > 680 ? 'open' : ''}>
+        <summary class="mob-drop-toggle">
+          <span>🏆 Chọn giải đấu: <strong>${esc(tour.short)}</strong> (${visTours.length} giải)</span>
+          <span class="mob-drop-arrow">▾</span>
+        </summary>
+        <div class="wca-tour-switcher" id="wcaTourSwitcher">
+          ${visTours.map((t) => `
+            <button type="button" class="wca-tour-btn ${t.id === tour.id ? 'active' : ''}" data-wca-tour="${esc(t.id)}">
+              <img loading="lazy" class="wca-tour-logo" src="${esc(t.badgeLogo)}" alt="" onerror="this.style.display='none'" />
+              <div class="wca-tour-btxt">
+                <strong>${esc(t.short)}</strong>
+                <small>${t.editions.length} kỳ · ${esc(t.editions[t.editions.length - 1].year)}–${esc(t.editions[0].year)}</small>
+              </div>
+            </button>`).join('')}
+        </div>
+      </details>
 
       <div class="wca-year-bar">
         <button class="wca-nav-btn" id="wcaPrevBtn" title="Kỳ mới hơn (←)">‹</button>

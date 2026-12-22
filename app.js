@@ -2910,9 +2910,15 @@
         panel.style.top = top + 'px';
         panel.style.display = 'flex';
         if (panel.parentNode !== document.body) document.body.appendChild(panel);
+        const sumRect = menu.querySelector('summary')?.getBoundingClientRect();
+        const pw = panel.offsetWidth || 230;
+        const rawLeft = sumRect ? Math.round(sumRect.left) : 12;
+        const clampedLeft = Math.max(12, Math.min(rawLeft, window.innerWidth - pw - 12));
+        panel.style.left = clampedLeft + 'px';
       } else {
         panel.classList.remove('mobile-nav-portal');
         panel.style.top = '';
+        panel.style.left = '';
         panel.style.display = '';
         if (panel.parentNode !== menu) menu.appendChild(panel);
       }

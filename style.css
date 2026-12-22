@@ -10132,8 +10132,8 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
 @media(max-width:400px){#playerHub #avatars{gap:4px}#playerHub .ph-summary{padding:10px;gap:10px}#playerHub #stats{font-size:12px}}
 
 /* ===== MOBILE HORIZONTAL & COMPACT GRID OVERRIDES ===== */
-.hero-toc-wrap { margin: 0; }
-.hero-toc-toggle { display: none; }
+.hero-toc-wrap, .mob-drop-list { margin: 0; }
+.hero-toc-toggle, .mob-drop-toggle { display: none; }
 
 @media (max-width: 680px) {
   /* 0. Header topbar: luôn nằm gọn 1 hàng ngang, không rớt nút mặt trời xuống dòng */
@@ -10591,31 +10591,154 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
   .mgr-pitch-label { padding: 2px 4px !important; gap: 3px !important; }
   .mgr-pitch-flag { width: 12px !important; height: 9px !important; }
   .mgr-pitch-label strong { font-size: 0.62rem !important; }
+
+  /* 0J. Danh sách giải dài (Vô địch & Bracket 23 giải) thu gọn thành dropdown đóng/mở trên mobile */
+  .mob-drop-list {
+    margin: 8px 0 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 13px;
+    overflow: hidden;
+  }
+  .mob-drop-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 13px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-main);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  .mob-drop-toggle strong { color: var(--gold-bright); }
+  .mob-drop-toggle::-webkit-details-marker { display: none; }
+  .mob-drop-arrow { transition: transform 0.2s ease; color: var(--gold-bright); }
+  .mob-drop-list[open] .mob-drop-arrow { transform: rotate(180deg); }
+  .mob-drop-list > .filter-group,
+  .mob-drop-list > .wca-tour-switcher {
+    padding: 0 10px 10px !important;
+    margin: 0 !important;
+    max-height: 52vh;
+    overflow-y: auto;
+  }
+
+  /* 0K. Fix Lịch sử vô địch bị cắt mất chữ bên phải trên mobile */
+  .ch-item {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+  .ch-year-col {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+  }
+  .ch-year-line { display: none !important; }
+  .ch-card,
+  .ch-card-body,
+  .ch-card-head,
+  .ch-final-bar,
+  .ch-kit-mini {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .ch-card { overflow: hidden !important; }
+  .ch-card-body { padding: 12px !important; }
+  .ch-card-body p,
+  .ch-card-head h3,
+  .ch-card-sub {
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+  .ch-final-bar {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    font-size: 0.8rem !important;
+  }
+
+  /* 0L. Sơ đồ đội hình thi đấu (.mc-pitch) chuyển sang dạng ĐỐI ĐẦU DỌC chuẩn mobile */
+  .mc-pitch {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+    min-height: 620px !important;
+    padding: 14px 8px !important;
+    background:
+      repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0 38px, transparent 38px 76px),
+      linear-gradient(180deg, #0f5c31, #147a42 50%, #0e542c) !important;
+  }
+  .mc-pitch-midline {
+    display: block !important;
+    top: 50% !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: 2px !important;
+    transform: translateY(-50%) !important;
+  }
+  .mc-pitch-circle {
+    display: block !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 72px !important;
+    height: 72px !important;
+  }
+  .mc-pitch-half {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    gap: 10px !important;
+  }
+  .mc-pitch-half.away {
+    flex-direction: column-reverse !important;
+  }
+  .mc-pitch-rows {
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+  .mc-pitch-row {
+    flex-direction: row !important;
+    justify-content: space-around !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
+  .mc-pnode {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: 84px !important;
+  }
+  .mc-pname {
+    max-width: 100% !important;
+    font-size: 0.62rem !important;
+  }
 }
 
-/* Mobile topbar dropdown portal (attached to body to bypass backdrop-filter/overflow clipping on iOS/mobile) */
+/* Mobile topbar dropdown portal (compact, anchored under tapped tab) */
 .nav-drop-menu.mobile-nav-portal {
   position: fixed !important;
-  left: 12px !important;
-  right: 12px !important;
-  width: auto !important;
-  min-width: 0 !important;
+  right: auto !important;
+  width: max-content !important;
+  min-width: 200px !important;
+  max-width: min(275px, calc(100vw - 24px)) !important;
   max-height: calc(100dvh - 180px) !important;
   overflow-y: auto !important;
   z-index: 2500 !important;
   display: flex !important;
   flex-direction: column !important;
-  gap: 4px !important;
-  padding: 8px !important;
+  gap: 3px !important;
+  padding: 6px !important;
   background: rgba(11, 18, 32, 0.98) !important;
   border: 1px solid rgba(245, 196, 81, 0.4) !important;
-  border-radius: 14px !important;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72) !important;
+  border-radius: 13px !important;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.72) !important;
 }
 .nav-drop-menu.mobile-nav-portal .nav-drop-item {
   width: 100% !important;
   text-align: left !important;
-  padding: 10px 12px !important;
-  font-size: 0.88rem !important;
-  border-radius: 9px !important;
+  padding: 9px 11px !important;
+  font-size: 0.85rem !important;
+  border-radius: 8px !important;
 }
