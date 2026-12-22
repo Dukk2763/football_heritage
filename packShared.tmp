@@ -1,0 +1,33 @@
+  // December 2026. International retirement alone does not end a club career.
+  const playing = new Set(('messi cristiano-ronaldo ramos modric neuer benzema lewandowski suarez neymar mbappe rodri salah son-heung-min kane de-bruyne haaland muller-thomas kante van-dijk di-maria thibaut-courtois alisson-becker emiliano-martinez keisuke-honda antoine-griezmann sadio-mane').split(' ').map(id=>'icon-'+id));
+  function openPacks(a,request,normal,icons,random){
+    const count=request.count===undefined?1:request.count;
+    if(count!==1&&count!==10)throw Error('Số pack không hợp lệ.');
+    const trade=request.trade;
+    if(trade!==undefined){
+      if(count!==1||!Array.isArray(trade)||trade.length!==30)throw Error('Chọn đúng 30 thẻ trùng.');
+      const allowed=new Set([...normal,...icons]), used=new Map();
+      for(const k of trade){
+        const n=(used.get(k)||0)+1;
+        if(!allowed.has(k)||!(a.owned[k]>n))throw Error('Không đủ bản trùng để đổi.');
+        used.set(k,n);
+      }
+    }
+    const cost=trade?0:count===10?90:10;
+    if(a.points<cost)throw Error('Không đủ điểm mở pack.');
+    const active=icons.filter(k=>playing.has(k)), retired=icons.filter(k=>!playing.has(k));
+    if(!normal.length||!active.length||!retired.length)throw Error('Chưa tải đủ danh sách cầu thủ.');
+    const pick=xs=>xs[random(xs.length)], cards=[];
+    for(let i=0;i<count;i++){
+      const roll=random(1000), slot=roll<75?random(10):-1;
+      for(let j=0;j<10;j++)cards.push(pick(j!==slot?normal:roll<50?active:retired));
+    }
+    credit(a,-cost,trade?'Đổi 30 thẻ trùng lấy 1 pack':count===10?'Mở 10 pack':'Mở pack');
+    if(trade){
+      for(const k of trade)a.owned[k]--;
+      a.exchanges=(a.exchanges||0)+1;
+    }
+    a.opened+=count;
+    a.last=cards;
+    for(const key of cards)a.owned[key]=(a.owned[key]||0)+1;
+  }

@@ -1,0 +1,14 @@
+      const spare=owned.filter(k=>a.owned[k]>1&&catalog.has(k)).sort((x,y)=>Number(x.startsWith('icon-'))-Number(y.startsWith('icon-'))||a.owned[y]-a.owned[x]);
+      const duplicates=spare.reduce((n,k)=>n+a.owned[k]-1,0);
+      root.innerHTML = `<section class="album-desk">
+        <div><h2>Album cầu thủ</h2>
+        <div class="album-totals"><span><b>${a.points}</b> điểm</span><span><b>${owned.length}</b> cầu thủ</span><span><b>${duplicates}</b> thẻ trùng</span></div>
+        <small>Đã mở ${a.opened} pack · Điểm danh hôm nay +${bonuses[((a.streak || 1)-1)%7]} điểm</small>
+        <div class="album-links"><button id="pack-quiz">Thử thách hôm nay</button>${guest?'<button data-recovery>Mã khôi phục</button>':''}</div>
+        ${guest?.code?'<small>Mã khách '+esc(guest.code)+'</small>':''}</div>
+        <div class="album-shop">
+        <button data-buy="1" id="pack-buy" ${a.points<10?'disabled':''}><span>Mở 1 pack <small>10 thẻ</small></span><b>10 điểm</b></button>
+        <button data-buy="10" ${a.points<90?'disabled':''}><span>Mở 10 pack <small>100 thẻ</small></span><b>90 điểm</b></button>
+        <button id="trade-open"><span>Đổi 30 thẻ trùng</span><b>1 pack</b></button>
+        <details><summary>Tỷ lệ ICON mỗi pack</summary>5% cầu thủ còn thi đấu · 2,5% cầu thủ đã giải nghệ. Mỗi pack có tối đa một ICON. Mở 10 pack tính riêng từng pack.</details>
+        </div></section>

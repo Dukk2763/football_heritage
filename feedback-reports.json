@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fb_1797264501538",
+    "category": "kit",
+    "url": "http://localhost:8090/?view=champions",
+    "message": "a",
+    "source": "",
+    "createdAt": "2026-12-14T16:08:21.538Z"
+  },
+  {
+    "id": "fb_40f77dc3-c7d8-459f-b281-51c462c3d43b",
+    "category": "kit",
+    "url": "http://localhost:8090/?view=community",
+    "message": "ádfghfdsadf",
+    "source": "",
+    "createdAt": "2026-12-16T00:09:41.402Z"
+  },
+  {
+    "id": "fb_3ff2eb9b-c006-4666-9be5-66db2baeea40",
+    "category": "kit",
+    "url": "http://localhost:8090/?view=club-map",
+    "message": "k",
+    "source": "",
+    "createdAt": "2026-12-16T00:13:18.899Z"
+  },
+  {
+    "id": "fb_9cf23a15-834b-4b3f-8ae1-e5ef8f930907",
+    "category": "player",
+    "url": "http://localhost:8090/?view=club-map&map=clubs",
+    "message": "3",
+    "source": "",
+    "createdAt": "2026-12-16T00:27:35.555Z"
+  },
+  {
+    "id": "fb_b498f934-6c9e-4a85-af11-9af773830710",
+    "category": "kit",
+    "url": "http://localhost:8090/",
+    "message": "a",
+    "source": "",
+    "createdAt": "2026-12-16T00:41:43.643Z",
+    "sender": "9b41c9263fe3844624729e635c11bc45f2c0a64e09ec1e81e0a5a0176989ead0"
+  },
+  {
+    "id": "fb_241e3038-864d-4119-88c8-bbc4a17d4f47",
+    "category": "kit",
+    "url": "http://localhost:8090/",
+    "message": "a",
+    "source": "",
+    "createdAt": "2026-12-16T04:32:28.476Z",
+    "sender": "9b41c9263fe3844624729e635c11bc45f2c0a64e09ec1e81e0a5a0176989ead0"
+  }
+]

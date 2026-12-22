@@ -1,0 +1,46 @@
+{
+  "ratings": {
+    "w-arg-2026-home": {
+      "sum": 5,
+      "cnt": 1,
+      "users": {
+        "Dukk": {
+          "stars": 5,
+          "tier": "S"
+        }
+      },
+      "tiers": {
+        "S": 3,
+        "A": 2,
+        "B": 1
+      },
+      "topTier": "S"
+    },
+    "vn-2026-home": {
+      "sum": 5,
+      "cnt": 1,
+      "users": {
+        "Dukk": {
+          "stars": 5,
+          "tier": "S"
+        }
+      },
+      "tiers": {
+        "S": 1
+      },
+      "topTier": "S"
+    }
+  },
+  "closets": {
+    "Dukk": {
+      "owned": [
+        "de-1990",
+        "vn-2026-home"
+      ],
+      "wishlist": [
+        "w-arg-2026-home",
+        "w-rus-2026-home"
+      ]
+    }
+  }
+}

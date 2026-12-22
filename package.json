@@ -1,0 +1,23 @@
+{
+  "name": "football-heritage",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "db:seed": "node seed-heritage-db.cjs",
+    "test": "node guest-test.cjs && node player-test.cjs && node cup-test.cjs && node club-cup-test.cjs && node season-test.cjs && node heritage-db-test.cjs",
+    "bench": "node guest-test.cjs --bench && node public-cache-test.cjs",
+    "webp": "node optimize-images.cjs"
+  },
+  "optionalDependencies": {
+    "pg": "^8.16.0",
+    "redis": "^5.8.0",
+    "sharp": "^0.34.3"
+  },
+  "dependencies": {
+    "google-auth-library": "^11.4.1",
+    "nodemailer": "^10.6.10"
+  }
+}

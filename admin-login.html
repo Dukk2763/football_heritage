@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng nhập quản trị · FootballHeritage</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#192b47,#090f1c 70%);color:#f4f7ff;font:16px/1.5 system-ui;min-height:100svh;display:grid;place-items:center;padding:20px}
+main{width:min(100%,430px);padding:clamp(22px,5vw,36px);border:1px solid #334560;background:#101b2dee;border-radius:20px;box-shadow:0 22px 75px #0004}
+strong{color:#ffd063;font-size:14px;letter-spacing:.04em}h1{font-size:26px;margin:14px 0}label{display:block;font-weight:600;font-size:14px;margin-top:16px}
+input,button{width:100%;padding:13px;border-radius:10px;border:1px solid #435477;background:#0b1322;color:inherit;font:inherit;margin-top:6px}input:focus-visible{outline:2px solid #ffce59}
+button{background:#ffcb58;border:none;font-weight:700;color:#091020;margin-top:22px;cursor:pointer}button:disabled{opacity:.6}p{color:#adbed6;font-size:14px}code{overflow-wrap:anywhere;color:#ffe5a6}#error{color:#ffaca5;margin-bottom:0}#error:empty{display:none}
+[hidden]{display:none!important}a{color:#ffda84}#request{background:#243955;color:#fff;margin:0}#notice{color:#abdfcb}
+</style>
+<script defer src="/login.js"></script>
+</head>
+<body><main><strong>FootballHeritage / Quản trị</strong>
+<h1>Đăng nhập</h1>
+<p id="notice" role="status"></p>
+<div id="recover" hidden><p>Tạo mã trên máy chủ, sau đó mở tệp dưới đây để lấy mã. Mã chỉ dùng được một lần trong 10 phút.</p>
+<p><code>%LOCALAPPDATA%\FootballHeritage\admin\recovery.txt</code></p>
+<button type="button" id="request">Tạo mã khôi phục</button><p role="status" id="issued"></p></div>
+<form>
+<label hidden id="old">Mật khẩu hiện tại<input name="current" type="password" maxlength="256" autocomplete="current-password"></label>
+<div id="setup" hidden><p>Mở tệp sau trên máy chủ và nhập mã dùng một lần.</p><code>%LOCALAPPDATA%\FootballHeritage\admin\setup.txt</code>
+<label><span id="codeTitle">Mã thiết lập</span><input name="code" autocomplete="off" spellcheck="false"></label></div>
+<label>Tên tài khoản<input name="username" maxlength="64" autocomplete="username" required spellcheck="false" autocapitalize="none"></label>
+<label><span id="passwordTitle">Mật khẩu</span><input name="password" type="password" maxlength="256" autocomplete="current-password" required></label>
+<label hidden id="repeat">Nhập lại mật khẩu<input name="confirm" type="password" autocomplete="new-password" maxlength="256"></label>
+<p role="alert" id="error"></p><button>Đăng nhập</button>
+</form><p><a hidden id="back" href="/login">Quay lại đăng nhập</a><a hidden id="forgot" href="/login?forgot">Quên mật khẩu?</a></p></main></body></html>

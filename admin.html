@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quản trị · FootballHeritage</title>
+  <link rel="stylesheet" href="/admin.css?v=20261216m12">
+  <script defer src="/feedback-types.js?v=20261216m12"></script>
+  <script defer src="/admin.js?v=20261216m13"></script>
+</head>
+<body>
+<div class="adminLayout">
+  <aside class="sidebar" aria-label="Điều hướng quản trị">
+    <div class="brandBox">
+      <span class="brandMark" aria-hidden="true">
+        <svg viewBox="0 0 42 46" width="36" height="40" fill="none">
+          <path d="M21 2L39 8.5V22.5C39 33.5 31 41 21 44C11 41 3 33.5 3 22.5V8.5L21 2Z" fill="url(#adminCrestGrad)" stroke="#F5C451" stroke-width="2"/>
+          <circle cx="21" cy="23" r="10.5" fill="#0B101B" stroke="#F5C451" stroke-width="1.5"/>
+          <polygon points="21,16.5 25.8,20 24,25.8 18,25.8 16.2,20" fill="#F5C451"/>
+          <path d="M21 12.5V16.5M29.8 18.6L25.8 20M27.2 29.8L24 25.8M14.8 29.8L18 25.8M12.2 18.6L16.2 20" stroke="#F5C451" stroke-width="1.25" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="adminCrestGrad" x1="3" y1="2" x2="39" y2="44" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#F5C451"/>
+              <stop offset="1" stop-color="#B9831B"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <div>
+        <strong class="brandTitle">FOOTBALL<span>HERITAGE</span></strong>
+        <small class="brandSub">Trung tâm Quản trị Hệ thống</small>
+      </div>
+    </div>
+
+    <nav class="sideNav" id="sideNav">
+      <div class="navGroupLabel">BẢNG ĐIỀU KHIỂN</div>
+      <a href="/overview" data-page="overview" class="navItem active">
+        <span class="navIcon" aria-hidden="true">📊</span>
+        <span class="navText">Tổng quan &amp; Lưu lượng</span>
+      </a>
+
+      <div class="navGroupLabel">CƠ SỞ DỮ LIỆU &amp; BỘ ĐỆM</div>
+      <a href="/database" data-page="database" class="navItem">
+        <span class="navIcon" aria-hidden="true">🗄️</span>
+        <span class="navText">Bảng PostgreSQL</span>
+        <span class="navBadge" id="navPgBadge">—</span>
+      </a>
+      <a href="/redis" data-page="redis" class="navItem">
+        <span class="navIcon" aria-hidden="true">⚡</span>
+        <span class="navText">Redis Cache &amp; TTL</span>
+        <span class="navBadge accent" id="navRedisBadge">—</span>
+      </a>
+
+      <div class="navGroupLabel">VẬN HÀNH &amp; CỘNG ĐỒNG</div>
+      <a href="/visitors" data-page="visitors" class="navItem">
+        <span class="navIcon" aria-hidden="true">👥</span>
+        <span class="navText">Khách &amp; Trực tuyến</span>
+        <span class="navBadge ok" id="navOnlineBadge">0</span>
+      </a>
+      <a href="/sources" data-page="sources" class="navItem">
+        <span class="navIcon" aria-hidden="true">🔄</span>
+        <span class="navText">Nguồn &amp; Đồng bộ</span>
+        <span class="navBadge" id="ready">—</span>
+      </a>
+      <a href="/photo-requests" data-page="photo-requests" class="navItem">
+        <span class="navIcon" aria-hidden="true">🖼️</span>
+        <span class="navText">Duyệt ảnh áo đấu</span>
+        <span class="navBadge gold" id="pendingPhotosBadge">0</span>
+      </a>
+      <a href="/feedback" data-page="feedback" class="navItem">
+        <span class="navIcon" aria-hidden="true">💬</span>
+        <span class="navText">Báo lỗi &amp; Góp ý</span>
+        <span class="navBadge gold" id="newCount">0</span>
+      </a>
+    </nav>
+
+    <div class="sideHealth">
+      <div class="healthRow">
+        <span class="dot" id="sidePgDot"></span>
+        <span>PostgreSQL</span>
+        <strong id="sidePgState">Đang kiểm tra…</strong>
+      </div>
+      <div class="healthRow">
+        <span class="dot" id="sideRedisDot"></span>
+        <span>Redis TTL</span>
+        <strong id="sideRedisState">Đang kiểm tra…</strong>
+      </div>
+      <div class="healthRow">
+        <span class="dot ok" id="sideStreamDot"></span>
+        <span>Thông báo</span>
+        <strong id="streamState">Đang kết nối…</strong>
+      </div>
+    </div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="pageHeading">
+        <h1 id="pageTitle">Tổng quan hệ thống</h1>
+        <p id="message" role="status">Đang đồng bộ dữ liệu quản trị…</p>
+      </div>
+      <div class="topActions">
+        <a class="ghostBtn" href="/change-password">Đổi mật khẩu</a>
+        <button type="button" class="ghostBtn" id="adminLogout">Đăng xuất</button>
+        <a id="openPublicSite" class="ghostBtn" href="http://localhost:8090" target="_blank" rel="noopener">↗ Mở trang Web</a>
+        <div class="alerts">
+          <button type="button" id="bell" class="iconBtn" aria-label="Thông báo" aria-controls="alertsPanel" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 7 0 0 1 14 0c0 5 2 5 2 7H3c0-2 2-2 2-7M10 20a2.5 2.5 0 0 0 4 0M12 2v1"/></svg>
+            <b id="unread" hidden></b>
+          </button>
+          <aside id="alertsPanel" hidden>
+            <div class="row">
+              <h2>Thông báo mới</h2>
+              <button type="button" id="markAll" class="textBtn">Đánh dấu đã đọc</button>
+            </div>
+            <ul id="alertsList"></ul>
+            <a href="/feedback" id="alertsSeeAll">Xem toàn bộ hộp thư góp ý →</a>
+          </aside>
+        </div>
+        <button type="button" id="reload" class="primaryBtn">↻ Làm mới</button>
+      </div>
+    </header>
+
+    <main class="pageBody">
+      <!-- ==================== TRANG 1: TỔNG QUAN ==================== -->
+      <div class="adminPage" id="page-overview">
+        <div class="kpiGrid">
+          <section class="kpiCard">
+            <span class="kpiLabel">Lượt xem hôm nay</span>
+            <b class="kpiValue" id="today">—</b>
+            <small>Tính theo múi giờ Việt Nam (UTC+7)</small>
+          </section>
+          <section class="kpiCard">
+            <span class="kpiLabel">Lượt xem 7 ngày</span>
+            <b class="kpiValue" id="week">—</b>
+            <small>Lưu trữ bền vững trên bảng traffic_daily</small>
+          </section>
+          <section class="kpiCard clickableCard" data-jump="database">
+            <span class="kpiLabel">Dữ liệu PostgreSQL</span>
+            <b class="kpiValue" id="pgTotal">—</b>
+            <small id="kpiPgSub">Quản lý trực tiếp 17 bảng →</small>
+          </section>
+          <section class="kpiCard clickableCard" data-jump="redis">
+            <span class="kpiLabel">Khóa Redis đang sống (TTL)</span>
+            <b class="kpiValue" id="redisTotal">—</b>
+            <small id="kpiRedisSub">Xem bộ đệm &amp; đếm ngược TTL →</small>
+          </section>
+        </div>
+
+        <div class="overviewGrid">
+          <section class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Biểu đồ lưu lượng truy cập</h2>
+                <small id="caption">Đang tải thống kê…</small>
+              </div>
+              <select id="range" aria-label="Khoảng thời gian">
+                <option value="7">7 ngày gần nhất</option>
+                <option value="30">30 ngày gần nhất</option>
+                <option value="90">90 ngày gần nhất</option>
+              </select>
+            </div>
+            <div id="chart" class="barChart"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Chuyên mục xem nhiều</h2>
+                <small>Top 6 trang có lượt truy cập cao nhất</small>
+              </div>
+            </div>
+            <div id="top" class="rankList"></div>
+          </section>
+        </div>
+
+        <section class="panel">
+          <div class="panelHead">
+            <div>
+              <h2>Lối tắt quản trị nhanh</h2>
+              <small>Mỗi phân hệ được tách thành một trang làm việc độc lập</small>
+            </div>
+          </div>
+          <div class="quickTiles">
+            <button type="button" class="quickTile" data-jump="database">
+              <strong>🗄️ Quản trị 17 bảng PostgreSQL</strong>
+              <span>Thêm, sửa, xóa áo đấu, ĐTQG, CLB, cầu thủ, đội hình, SVĐ, bóng &amp; giải thưởng.</span>
+            </button>
+            <button type="button" class="quickTile" data-jump="redis">
+              <strong>⚡ Bộ nhớ đệm Redis &amp; TTL</strong>
+              <span>Kiểm tra trực tiếp từng key cache, dung lượng, JSON và thời gian sống còn lại (TTL).</span>
+            </button>
+            <button type="button" class="quickTile" data-jump="visitors">
+              <strong>👥 Khách trực tuyến &amp; Hồ sơ</strong>
+              <span>Theo dõi người dùng đang online trong 60 giây qua và tra cứu ví điểm / pack của khách.</span>
+            </button>
+            <button type="button" class="quickTile" data-jump="sources">
+              <strong>🔄 Nguồn dữ liệu &amp; Đặt lịch</strong>
+              <span>Đồng bộ FIFA, ESPN, đối đầu quốc tế và kiểm tra toàn bộ tệp JS dự phòng.</span>
+            </button>
+            <button type="button" class="quickTile" data-jump="photo-requests">
+              <strong>🖼️ Duyệt ảnh áo đấu toàn hệ thống</strong>
+              <span>Xem trước và duyệt hoặc từ chối link ảnh do người dùng đề xuất áp dụng cho mọi user.</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== TRANG 2: BẢNG POSTGRESQL ==================== -->
+      <div class="adminPage" id="page-database" hidden>
+        <section id="dbManager" class="dbSplitLayout">
+          <aside class="panel dbCatalogPanel">
+            <div class="panelHead">
+              <div>
+                <h2>Danh mục bảng</h2>
+                <span id="dbTotalBadge" class="pillBadge">Đang tải…</span>
+              </div>
+            </div>
+            <input type="search" id="dbTableFilterInput" placeholder="Lọc nhanh tên bảng…" aria-label="Lọc tên bảng">
+            <div id="dbTableChips" class="dbTableNav" role="tablist" aria-label="Danh sách bảng PostgreSQL"></div>
+          </aside>
+
+          <div class="panel dbMainPanel">
+            <div class="panelHead">
+              <div>
+                <h2 id="dbActiveTableTitle">Bảng dữ liệu PostgreSQL</h2>
+                <small id="dbActiveTableGroup">Chỉnh sửa trực tiếp trên PostgreSQL · Tự động làm mới cache Redis · Giữ nguyên file JS dự phòng</small>
+              </div>
+              <div class="controls">
+                <button type="button" id="dbReseedBtn" class="ghostBtn" title="Đồng bộ các bản ghi còn thiếu từ file JS gốc vào PostgreSQL">Đồng bộ JS → PostgreSQL</button>
+                <button type="button" id="dbCreateBtn" class="primaryBtn">＋ Thêm bản ghi mới</button>
+              </div>
+            </div>
+
+            <div class="toolbarRow">
+              <select id="dbTableSelect" class="mobileOnlySelect" aria-label="Chọn bảng dữ liệu"></select>
+              <select id="dbFilterSelect" aria-label="Lọc theo phân nhóm" hidden></select>
+              <input type="search" id="dbSearchInput" placeholder="Tìm theo mã ID, tên, quốc gia, năm, nội dung…" aria-label="Tìm kiếm bản ghi">
+              <select id="dbLimitSelect" aria-label="Số dòng mỗi trang">
+                <option value="25">25 dòng / trang</option>
+                <option value="50">50 dòng / trang</option>
+                <option value="100">100 dòng / trang</option>
+              </select>
+              <button type="button" id="dbRefreshBtn">↻ Tải lại</button>
+            </div>
+
+            <div class="tableScroll tallTable">
+              <table>
+                <thead id="dbHead"></thead>
+                <tbody id="dbRows"></tbody>
+              </table>
+            </div>
+
+            <div class="pagerBar">
+              <button type="button" id="dbPrev">← Trang trước</button>
+              <span id="dbPageInfo" class="pagerInfo">Đang tải dữ liệu…</span>
+              <button type="button" id="dbNext">Trang sau →</button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== TRANG 3: REDIS CACHE & TTL ==================== -->
+      <div class="adminPage" id="page-redis" hidden>
+        <section id="redisManager" class="stackGap">
+          <div class="kpiGrid">
+            <div class="kpiCard">
+              <span class="kpiLabel">Trạng thái máy chủ Redis</span>
+              <b class="kpiValue smValue" id="redisCardState">Đang kiểm tra…</b>
+              <small id="redisCardVersion">Cổng nội bộ 127.0.0.1:56379</small>
+            </div>
+            <div class="kpiCard">
+              <span class="kpiLabel">Bộ nhớ Redis sử dụng</span>
+              <b class="kpiValue smValue" id="redisCardMemory">—</b>
+              <small id="redisCardPolicy">Chính sách thu hồi bộ nhớ</small>
+            </div>
+            <div class="kpiCard">
+              <span class="kpiLabel">Khóa đang đếm ngược TTL</span>
+              <b class="kpiValue smValue" id="redisCardTtlCount">—</b>
+              <small id="redisCardTotalKeys">Tổng khóa trong không gian tên fh:*</small>
+            </div>
+            <div class="kpiCard">
+              <span class="kpiLabel">Hiệu suất truy xuất Cache</span>
+              <b class="kpiValue smValue" id="redisCardHits">—</b>
+              <small id="redisCardUptime">Thời gian hoạt động</small>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Danh sách khóa Redis &amp; Bộ đếm ngược TTL <span id="redisStateBadge" class="pillBadge"></span></h2>
+                <small id="redisSummary">Thời gian sống (TTL) được cập nhật đếm ngược mỗi giây theo thời gian thực.</small>
+              </div>
+              <div class="controls">
+                <button type="button" id="redisWarmBtn" class="primaryBtn">⚡ Nạp sẵn Cache (TTL 1 giờ)</button>
+                <button type="button" id="redisNewKeyBtn">＋ Tạo key có TTL</button>
+                <button type="button" id="redisFlushBtn" class="dangerBtn">Xóa toàn bộ cache</button>
+              </div>
+            </div>
+
+            <div class="prefixFilterBar" id="redisPrefixChips" role="group" aria-label="Lọc nhanh theo nhóm key">
+              <button type="button" class="chipBtn active" data-prefix="">Tất cả</button>
+              <button type="button" class="chipBtn" data-prefix="demo">demo</button>
+              <button type="button" class="chipBtn" data-prefix="kits">kits</button>
+              <button type="button" class="chipBtn" data-prefix="bootstrap">bootstrap</button>
+              <button type="button" class="chipBtn" data-prefix="nations">nations</button>
+              <button type="button" class="chipBtn" data-prefix="clubs">clubs</button>
+              <button type="button" class="chipBtn" data-prefix="squads">squads</button>
+              <button type="button" class="chipBtn" data-prefix="h2h">h2h</button>
+              <button type="button" class="chipBtn" data-prefix="tournaments">tournaments</button>
+              <button type="button" class="chipBtn" data-prefix="awards">awards</button>
+              <button type="button" class="chipBtn" data-prefix="heritage">heritage</button>
+            </div>
+
+            <div class="toolbarRow">
+              <input type="search" id="redisSearchInput" placeholder="Tìm theo tên key Redis (vd: kits, THA|VIE, stadiums, demo)…" aria-label="Tìm key Redis">
+              <button type="button" id="redisRefreshBtn">↻ Đồng bộ TTL ngay</button>
+            </div>
+
+            <div class="tableScroll tallTable redisTableWrap">
+              <table class="redisTable">
+                <colgroup>
+                  <col class="colRedisKey">
+                  <col class="colRedisType">
+                  <col class="colRedisTtl">
+                  <col class="colRedisSize">
+                  <col class="colRedisPreview">
+                  <col class="colRedisAct">
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th>Tên khóa (Key)</th>
+                    <th>Kiểu</th>
+                    <th>TTL đếm ngược</th>
+                    <th>Dung lượng</th>
+                    <th>Xem trước dữ liệu</th>
+                    <th>Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody id="redisRows"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== TRANG 4: KHÁCH & TRỰC TUYẾN ==================== -->
+      <div class="adminPage" id="page-visitors" hidden>
+        <div class="stackGap">
+          <section id="online" class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Đang truy cập trực tuyến <span id="onlineCount" class="pillBadge ok">0</span></h2>
+                <small id="onlineInfo" role="status">Trong 60 giây gần nhất · Cập nhật tự động mỗi 5 giây</small>
+              </div>
+              <input id="onlineSearch" type="search" placeholder="Tìm mã khách, IP hoặc trang đang xem…" aria-label="Tìm khách đang truy cập">
+            </div>
+            <div class="tableScroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Mã khách</th>
+                    <th>Địa chỉ IP</th>
+                    <th>Chuyên mục đang xem</th>
+                    <th>Truy cập lúc</th>
+                    <th>Hoạt động cuối</th>
+                  </tr>
+                </thead>
+                <tbody id="onlineRows"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <details class="panel" id="otpPanel" open>
+            <summary>Gmail gửi mã OTP <span id="mailState" role="status">Đang kiểm tra…</span></summary>
+            <ol class="otpSteps">
+              <li><a href="https://myaccount.google.com/signinoptions/two-step-verification" target="_blank" rel="noopener noreferrer">Bật xác minh 2 bước ↗</a> trên Gmail dùng để gửi mã.</li>
+              <li><a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener noreferrer">Tạo mật khẩu ứng dụng ↗</a> với tên FootballHeritage OTP.</li>
+              <li>Dán mã 16 ký tự bên dưới. Không nhập mật khẩu đăng nhập Gmail.</li>
+            </ol>
+            <button id="switchSender" type="button" hidden>Đổi Gmail gửi OTP</button>
+            <form id="mailSetup" autocomplete="off">
+              <label>Gmail gửi thư<input type="email" id="mailUser" required placeholder="ten@gmail.com"></label>
+              <label>Mật khẩu ứng dụng<input type="password" id="mailPass" autocomplete="new-password" required placeholder="16 ký tự"></label>
+              <button>Kiểm tra và lưu</button><button type="button" id="cancelSender" hidden>Hủy</button>
+
+            </form>
+          </details>
+          <dialog id="sessionPanel" aria-labelledby="sessionTitle">
+            <div class="dialogHead"><h2 id="sessionTitle">Phiên đăng nhập</h2><button id="closeSessions">Đóng</button></div>
+            <p id="sessionEmail"></p><div id="sessionRows" aria-live="polite"></div>
+          </dialog>
+          <section id="guestDirectory" class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Người chơi <span id="guestTotal" class="pillBadge"></span></h2>
+                <small>Quản lý tài khoản và phiên đăng nhập</small>
+              </div>
+              <select id="guestFilter" aria-label="Loại hồ sơ"><option value="0">Tất cả hồ sơ</option><option value="1">Đã đăng ký</option></select>
+              <input type="search" id="guestSearch" placeholder="Mã, email, tên…" aria-label="Tìm hồ sơ" maxlength="128">
+            </div>
+            <div class="tableScroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Mã khách</th>
+                    <th>Ngày tạo</th>
+                    <th>Truy cập cuối</th>
+                    <th>Điểm</th>
+                    <th>Pack đã mở</th><th>Tài khoản</th><th>Trạng thái</th><th>Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody id="guestRows"></tbody>
+              </table>
+            </div>
+            <div class="pagerBar">
+              <button type="button" id="guestPrev">← Trang trước</button>
+              <span id="guestPage" class="pagerInfo"></span>
+              <button type="button" id="guestNext">Trang sau →</button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== TRANG 5: NGUỒN & ĐỒNG BỘ ==================== -->
+      <div class="adminPage" id="page-sources" hidden>
+        <div class="stackGap">
+          <section id="data" class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Nguồn dữ liệu trực tuyến &amp; Tệp JS dự phòng</h2>
+                <small>Đồng bộ tự động ghi thẳng vào PostgreSQL + làm mới Redis Cache, đồng thời duy trì tệp JS dự phòng.</small>
+              </div>
+              <button type="button" id="syncAll" class="primaryBtn" disabled>⚡ Cập nhật tất cả nguồn</button>
+            </div>
+            <p id="batch" role="status" class="batchNote"></p>
+            <div class="toolbarRow">
+              <input type="search" id="search" placeholder="Tìm tên nguồn, nhà cung cấp (FIFA, ESPN) hoặc tên tệp…" aria-label="Tìm nguồn">
+              <label class="checkLabel"><input id="static" type="checkbox" checked> Hiển thị cả tệp JS dự phòng</label>
+            </div>
+            <div id="sources" class="sourceList"></div>
+          </section>
+
+          <section id="updates" class="panel">
+            <div class="panelHead">
+              <div>
+                <h2>Lịch sử chạy đồng bộ</h2>
+                <small>Nhật ký các phiên cập nhật tự động theo lịch và thủ công</small>
+              </div>
+              <select id="historyFilter" aria-label="Lọc lịch sử theo nguồn">
+                <option value="">Tất cả nguồn dữ liệu</option>
+              </select>
+            </div>
+            <div id="history" class="historyList"></div>
+            <div class="pagerBar">
+              <button type="button" id="more" hidden>Xem thêm lịch sử ↓</button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== TRANG 6: DUYỆT ẢNH ÁO ĐẤU TOÀN USER ==================== -->
+      <div class="adminPage" id="page-photo-requests" hidden>
+        <section id="photoApprovalPanel" class="panel">
+          <div class="panelHead">
+            <div>
+              <h2>Xét duyệt Ảnh Áo Đấu Toàn Hệ Thống <span id="photoReqCount" class="pillBadge">0</span></h2>
+              <small>Khi người dùng đề xuất thay đổi ảnh cho toàn bộ user (BST ĐTQG &amp; BST CLB), link sẽ chờ tại đây. Duyệt hoặc từ chối đều gửi thông báo ngược lại cho user.</small>
+            </div>
+            <div class="controls">
+              <select id="photoReqColFilter" aria-label="Lọc theo bộ sưu tập">
+                <option value="">Tất cả Bộ sưu tập</option>
+                <option value="nations">BST ĐTQG</option>
+                <option value="clubs">BST CLB (5 Châu Lục)</option>
+                <option value="vn-clubs">BST CLB Việt Nam</option>
+              </select>
+              <select id="photoReqStatusFilter" aria-label="Lọc trạng thái duyệt">
+                <option value="">Tất cả trạng thái</option>
+                <option value="pending">⏳ Đang chờ duyệt</option>
+                <option value="approved">✓ Đã duyệt</option>
+                <option value="rejected">✕ Đã từ chối</option>
+              </select>
+            </div>
+          </div>
+          <div class="toolbarRow">
+            <input type="search" id="photoReqSearch" placeholder="Tìm theo tên mẫu áo, mã ID, mã khách hoặc link ảnh…" aria-label="Tìm yêu cầu duyệt ảnh">
+            <button type="button" id="photoReqRefreshBtn">↻ Tải lại danh sách</button>
+          </div>
+          <div id="photoReqList" class="photoReqGrid"></div>
+        </section>
+      </div>
+
+      <!-- ==================== TRANG 7: BÁO LỖI & GÓP Ý ==================== -->
+      <div class="adminPage" id="page-feedback" hidden>
+        <section id="inbox" class="panel">
+          <div class="panelHead">
+            <div>
+              <h2>Hộp thư Báo lỗi &amp; Góp ý <span id="reportCount" class="pillBadge">0</span></h2>
+              <small>Lưu trữ trên bảng feedback_reports (PostgreSQL) · Nhận thông báo tức thì qua EventSource</small>
+            </div>
+            <div class="controls">
+              <select id="categoryFilter" aria-label="Loại góp ý">
+                <option value="">Tất cả phân loại</option>
+              </select>
+              <select id="filter" aria-label="Lọc theo trạng thái">
+                <option value="">Tất cả trạng thái</option>
+              </select>
+            </div>
+          </div>
+          <div class="reportHead" aria-hidden="true">
+            <span>Thời gian gửi</span>
+            <span>Phân loại</span>
+            <span>Nội dung phản hồi</span>
+            <span>Chi tiết</span>
+            <span>Trạng thái</span>
+          </div>
+          <div id="reports" class="reportsList"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ==================== DIALOGS ==================== -->
+<dialog id="recordEditor" class="wideDialog" aria-labelledby="recordEditorTitle">
+  <form id="recordForm">
+    <div class="dialogHead">
+      <h2 id="recordEditorTitle">Chỉnh sửa bản ghi</h2>
+    </div>
+    <div id="recordFields" class="editorGrid"></div>
+    <div id="recordError" class="warn" role="alert"></div>
+    <div class="dialogFoot">
+      <button type="button" id="recordDeleteBtn" class="dangerBtn" hidden>Xóa bản ghi này</button>
+      <div class="controls">
+        <button type="submit" id="recordSaveBtn" class="primaryBtn">Lưu vào PostgreSQL</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="redisDetailDialog" class="wideDialog" aria-labelledby="redisDetailTitle">
+  <div class="dialogHead">
+    <h2 id="redisDetailTitle">Chi tiết khóa Redis</h2>
+  </div>
+  <p id="redisDetailMeta" class="dialogMeta"></p>
+  <pre id="redisDetailValue" class="codeBox"></pre>
+  <div class="dialogFoot">
+    <button type="button" id="redisDetailDelete" class="dangerBtn">Xóa key này</button>
+    <button type="button" id="redisDetailExtend" class="primaryBtn">+ Gia hạn TTL lên 1 giờ (3600s)</button>
+  </div>
+</dialog>
+
+<dialog id="redisCreateDialog" aria-labelledby="redisCreateTitle">
+  <form id="redisCreateForm">
+    <div class="dialogHead">
+      <h2 id="redisCreateTitle">Tạo / Cập nhật Cache Redis có TTL</h2>
+    </div>
+    <label>Tên key Redis
+      <input type="text" id="redisKeyInput" required value="fh:cache:v1:demo:test-ttl" placeholder="fh:cache:v1:demo:key">
+    </label>
+    <label>Thời gian sống TTL (giây)
+      <input type="number" id="redisTtlInput" min="10" max="604800" required value="3600">
+    </label>
+    <label>Giá trị lưu trữ (JSON hoặc chuỗi)
+      <textarea id="redisValInput" rows="5" required>{"app":"FootballHeritage","engine":"PostgreSQL + Redis","note":"Cache đang hoạt động với TTL"}</textarea>
+    </label>
+    <div class="dialogFoot">
+      <button type="submit" class="primaryBtn">Lưu vào Redis</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="reportDetail" aria-labelledby="reportTitle">
+  <div class="dialogHead">
+    <h2 id="reportTitle">Chi tiết phản hồi</h2>
+    <time id="reportTime"></time>
+  </div>
+  <div id="reportMeta" class="categoryTag"></div>
+  <h3 class="subHeading">Nội dung người dùng gửi</h3>
+  <div id="reportBody" class="bodyBox"></div>
+  <dl id="reportLinks" class="metaGrid"></dl>
+  <div class="dialogFoot">
+    <label for="reportStatus" class="inlineLabel">Trạng thái xử lý</label>
+    <select id="reportStatus" aria-label="Trạng thái xử lý"></select>
+  </div>
+  <div role="status" id="reportNotice"></div>
+</dialog>
+
+<dialog id="scheduler">
+  <form id="rule">
+    <div class="dialogHead">
+      <h2 id="scheduleTitle">Đặt lịch tự động</h2>
+    </div>
+    <label>Chế độ chạy tự động
+      <select id="mode">
+        <option value="off">Tắt tự động</option>
+        <option value="interval">Lặp theo chu kỳ (phút)</option>
+        <option value="daily">Chạy cố định hằng ngày</option>
+      </select>
+    </label>
+    <label id="minutesLabel">Chu kỳ lặp lại (phút)
+      <input type="number" id="minutes" min="5" max="10080" required value="60">
+    </label>
+    <label id="timeLabel">Giờ chạy (Múi giờ Việt Nam)
+      <input type="time" id="time" required value="06:00">
+    </label>
+    <div class="dialogFoot">
+      <button id="save" class="primaryBtn">Lưu lịch</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toasts" role="status" aria-live="polite" aria-relevant="additions"></div>
+</body>
+</html>

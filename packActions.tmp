@@ -1,0 +1,48 @@
+      async function buy(count,trade){
+        if(busy)return;
+        busy=true;
+        root.querySelectorAll('[data-buy],#trade-open').forEach(b=>b.disabled=true);
+        try{
+          const request={count,trade};
+          if(guest)await guest.action('pack',request);
+          else openPack(read(),request);
+          const last=read().last, rare=last.filter(k=>k.startsWith('icon-'));
+          view='last';limit=last.length;query='';
+          render((trade?'Đã đổi 30 thẻ trùng. ':'')+'Đã nhận '+last.length+' thẻ'+(rare.length?' · '+rare.length+' ICON':''));
+          const grid=root.querySelector('#pack-cards .fh-cards');
+          if(grid&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+            grid.scrollIntoView({behavior:'smooth',block:'nearest'});
+            Array.from(grid.children).forEach((el,i)=>{
+              el.animate([{opacity:0,transform:'perspective(650px) rotateY(105deg) translateY(24px)'},{opacity:1,transform:'perspective(650px) rotateY(0deg)'}],{duration:540,delay:Math.min(i,15)*60,fill:'backwards',easing:'ease-out'});
+              if(last[i]?.startsWith('icon-'))el.animate([{filter:'brightness(1)'},{filter:'brightness(1.6) drop-shadow(0 0 12px #edb94e)'},{filter:'brightness(1)'}],{duration:850,delay:420+Math.min(i,15)*60});
+            });
+          }
+        }catch(err){render(err.message)}finally{busy=false}
+      }
+      root.querySelectorAll('[data-buy]').forEach(btn=>btn.onclick=()=>buy(Number(btn.dataset.buy)));
+      root.querySelector('#trade-open').onclick=()=>{
+        const dlg=document.createElement('dialog');
+        dlg.className='album-trade';
+        dlg.innerHTML=`<h2>Đổi thẻ trùng</h2><p>Chọn 30 bản trùng để nhận 10 thẻ mới. Album luôn giữ lại một bản mỗi cầu thủ.</p>
+        <button id="trade-auto">Chọn nhanh thẻ thường</button> <button id="trade-reset">Bỏ chọn</button>
+        <div class="trade-list">${spare.map((k,i)=>'<label><span>'+esc(catalog.get(k).name)+(k.startsWith('icon-')?' · ICON':'')+' · '+esc(catalog.get(k).c)+'</span><small>Có '+(a.owned[k]-1)+' bản trùng</small><input type="number" min="0" max="'+Math.min(30,a.owned[k]-1)+'" value="0"></label>').join('')||'Bạn chưa có thẻ trùng.'}</div>
+        <footer><strong></strong><button id="trade-cancel">Hủy</button><button id="trade-ok">Đổi và mở pack</button></footer>`;
+        document.body.append(dlg);
+        dlg.onclose=()=>dlg.remove();
+        const inputs=[...dlg.querySelectorAll('input')],ok=dlg.querySelector('#trade-ok');
+        function update(){
+          const total=inputs.reduce((n,input)=>n+Number(input.value),0);
+          dlg.querySelector('strong').textContent=total+'/30';
+          ok.disabled=total!==30||inputs.some(i=>!i.validity.valid);
+        }
+        dlg.oninput=update;
+        dlg.querySelector('#trade-auto').onclick=()=>{
+          let n=30;
+          inputs.forEach((input,i)=>{input.value=spare[i].startsWith('icon-')?0:Math.min(n,Number(input.max));n-=Number(input.value)});
+          update();
+        };
+        dlg.querySelector('#trade-reset').onclick=()=>{inputs.forEach(i=>i.value=0);update()};
+        dlg.querySelector('#trade-cancel').onclick=()=>dlg.close();
+        ok.onclick=()=>{update();if(ok.disabled)return;const trade=inputs.flatMap((input,i)=>Array(Number(input.value)).fill(spare[i]));dlg.close();buy(1,trade)};
+        update();dlg.showModal();
+      };

@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FootballHeritage — Bách Khoa Bóng Đá Thế Giới: Áo Đấu, Lịch Live, BXH &amp; Huyền Thoại (1916–2026)</title>
+  <meta name="description" content="FootballHeritage: Bách khoa bóng đá thế giới toàn diện với kho áo đấu ĐTQG, lịch thi đấu & BXH live 111 giải đấu, Bracket 23 giải đấu ĐTQG & CLB, Huyền thoại, Quả Bóng Vàng, Puskás và Mini-game tương tác." />
+  <meta property="og:title" content="FootballHeritage — Bách Khoa Bóng Đá Thế Giới (1916–2026)" />
+  <meta property="og:description" content="Khám phá lịch sử áo đấu 211 ĐTQG, Lịch & BXH live 111 giải đấu, Bracket 23 giải đấu ĐTQG & CLB, Huyền thoại, Quả Bóng Vàng, Giày Vàng, Găng Tay Vàng & Cậu Bé Vàng." />
+  <meta property="og:image" content="assets/real-photos/world/ESP-home.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0b101b" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/pwa-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=profile4" />
+  <link rel="stylesheet" href="cup.css?v=finals2">
+  <link rel="stylesheet" href="club-cup.css?v=tree4">
+  <link rel="stylesheet" href="football-hub.css?v=20261220q111797922413635">
+  <link rel="stylesheet" href="site-shell.css?v=20261216m22">
+</head>
+<body>
+  <!-- Background Ambient Glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="pitch-lines"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-row-main">
+        <a href="./" class="brand" id="brandHomeLink" title="Về Trang chủ FootballHeritage">
+          <span class="brand-crest">
+            <svg viewBox="0 0 42 46" width="36" height="40" fill="none">
+              <path d="M21 2L39 8.5V22.5C39 33.5 31 41 21 44C11 41 3 33.5 3 22.5V8.5L21 2Z" fill="url(#crestGrad)" stroke="#F5C451" stroke-width="2"/>
+              <circle cx="21" cy="23" r="10.5" fill="#0B101B" stroke="#F5C451" stroke-width="1.5"/>
+              <polygon points="21,16.5 25.8,20 24,25.8 18,25.8 16.2,20" fill="#F5C451"/>
+              <path d="M21 12.5V16.5M29.8 18.6L25.8 20M27.2 29.8L24 25.8M14.8 29.8L18 25.8M12.2 18.6L16.2 20" stroke="#F5C451" stroke-width="1.25" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="crestGrad" x1="3" y1="2" x2="39" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F5C451"/>
+                  <stop offset="1" stop-color="#B9831B"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <div class="brand-text">
+            <span class="brand-title">FOOTBALL<span>HERITAGE</span></span>
+            <span class="brand-sub">Bách Khoa Bóng Đá Thế Giới · Áo Đấu · Lịch Live · Huyền Thoại</span>
+          </div>
+        </a>
+
+        <div class="topbar-utils">
+          <button type="button" class="gs-trigger-btn" id="globalSearchTrigger" title="Tìm kiếm toàn cục (Ctrl+K)">
+            <span class="gs-trig-short">Tìm</span>
+            <span class="gs-trig-txt">Tìm nhanh... Ctrl+K</span>
+          </button>
+          <button class="nav-btn util-btn" data-view="community">Cộng Đồng &amp; Tủ Áo</button>
+          <button class="nav-btn util-btn" data-view="compare">
+            So Sánh H2H
+            <span class="compare-badge" id="compareCount">2</span>
+          </button>
+          <button class="nav-btn util-btn" data-view="quiz">Mini-Game</button>
+          <button type="button" id="playerOpen" class="theme-toggle-btn" hidden aria-label="Tài khoản và bảng xếp hạng" title="Tài khoản và bảng xếp hạng"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></svg></button>
+          <button type="button" id="walletBell" class="theme-toggle-btn" popovertarget="walletInbox" aria-label="Thông báo" title="Thông báo">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M18.5 10a6.5 6.5 0 0 0-13 0c0 4.4-2.5 5-2.5 7h18c0-2-2.5-2.6-2.5-7M10 20a2.5 2.5 0 0 0 4 0M12 2v1.5"/></svg>
+            <span hidden></span>
+          </button>
+          <button type="button" class="theme-toggle-btn" id="radioToggle" aria-label="Phát nhạc" title="Phát nhạc">♫</button>
+          <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Chuyển chế độ Nền Sáng / Nền Tối" title="Chuyển chế độ Nền Sáng / Nền Tối">☀️</button>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Điều hướng chính">
+        <details class="nav-drop fh-drop"><summary class="nav-btn" id="galleryNavSummary">Bộ Sưu Tập ▾</summary>
+          <div class="nav-drop-menu">
+            <button class="nav-btn nav-drop-item active" data-view="gallery" data-collection="nations">Bộ Sưu Tập ĐTQG</button>
+            <button class="nav-btn nav-drop-item" data-view="gallery" data-collection="clubs">Bộ Sưu Tập CLB (5 Châu Lục)</button>
+            <button class="nav-btn nav-drop-item" data-view="gallery" data-collection="vn-clubs">Bộ Sưu Tập CLB Việt Nam</button>
+            <button class="nav-btn nav-drop-item" data-view="match-balls">Trái Bóng Thi Đấu (1930–2026)</button>
+            <button class="nav-btn nav-drop-item" data-view="kit-studio">Phòng Thiết Kế Áo Đấu</button>
+          </div>
+        </details>
+        <details class="nav-drop fh-drop"><summary class="nav-btn" id="timelineNavSummary">Dòng Thời Gian ▾</summary>
+          <div class="nav-drop-menu">
+            <button class="nav-btn nav-drop-item" data-view="timeline" data-tl-mode="nations">Dòng Thời Gian ĐTQG</button>
+            <button class="nav-btn nav-drop-item" data-view="timeline" data-tl-mode="clubs">Dòng Thời Gian CLB</button>
+            <button class="nav-btn nav-drop-item" data-view="timeline" data-tl-mode="vn-clubs">Dòng Thời Gian CLB Việt Nam</button>
+          </div>
+        </details>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <details class="nav-drop fh-drop"><summary class="nav-btn">Bản đồ bóng đá ▾</summary>
+          <div class="nav-drop-menu">
+            <button class="nav-btn nav-drop-item" data-view="club-map" data-map="world">Quốc gia</button>
+            <button class="nav-btn nav-drop-item" data-view="club-map" data-map="clubs">Câu lạc bộ</button>
+            <button class="nav-btn nav-drop-item" data-view="stadiums">Thánh Địa Sân Vận Động</button>
+          </div>
+        </details>
+
+<details class="nav-drop fh-drop"><summary class="nav-btn">Giải đấu ▾</summary><div class="nav-drop-menu">        <button class="nav-btn nav-drop-item" data-view="tournaments">Lịch &amp; BXH</button>
+        <button class="nav-btn nav-drop-item" data-view="champions">Lịch Sử Vô Địch</button>
+        <button class="nav-btn nav-drop-item" data-view="wc-archive">Bracket &amp; Giải Đấu</button></div></details>
+        <button class="nav-btn" data-view="fifa">BXH FIFA</button>
+        <details class="nav-drop fh-drop" id="marketValueNavDrop"><summary class="nav-btn">Định Giá ▾</summary>
+          <div class="nav-drop-menu">
+            <button class="nav-btn nav-drop-item" data-view="market-value" data-mv-nav="nations">Giá Trị ĐTQG</button>
+            <button class="nav-btn nav-drop-item" data-view="market-value" data-mv-nav="clubs">Giá Trị CLB</button>
+            <button class="nav-btn nav-drop-item" data-view="market-value" data-mv-nav="players">Giá Trị Cầu Thủ</button>
+            <button class="nav-btn nav-drop-item" data-view="transfers">Kỷ Lục Chuyển Nhượng</button>
+          </div>
+        </details>
+        <span class="nav-sep" aria-hidden="true"></span>
+
+<details class="nav-drop fh-drop"><summary class="nav-btn">Cầu thủ &amp; HLV ▾</summary><div class="nav-drop-menu">        <button class="nav-btn nav-drop-item" data-view="legends">Huyền Thoại Sân Cỏ</button>
+        <button class="nav-btn nav-drop-item" data-view="managers">HLV Vĩ Đại Thế Giới</button>
+        <button class="nav-btn nav-drop-item" data-view="stats">Ghi Bàn &amp; Kiến Tạo</button>
+        <button class="nav-btn nav-drop-item" data-view="fc-awards">TOTY &amp; TOTS</button></div></details>
+        <details class="nav-drop fh-drop" id="awardsNavDrop">
+          <summary class="nav-btn" id="awardsNavTrigger">Giải Thưởng ▾</summary>
+          <div class="nav-drop-menu" role="menu">
+            <button type="button" class="nav-drop-item" data-award-view="ballondor">Quả Bóng Vàng (1956–2026)</button>
+            <button type="button" class="nav-drop-item" data-award-view="puskas">Bàn Thắng Puskás (2009–2025)</button>
+            <button type="button" class="nav-drop-item" data-award-view="golden-shoe">Chiếc Giày Vàng (1968–2026)</button>
+            <button type="button" class="nav-drop-item" data-award-view="yashin">Găng Tay Vàng &amp; Yashin</button>
+            <button type="button" class="nav-drop-item" data-award-view="golden-boy">Cậu Bé Vàng (Golden Boy)</button>
+          </div>
+        </details>
+        <details class="nav-drop fh-drop" id="chroniclesNavDrop"><summary class="nav-btn">Hồ Sơ Lịch Sử ▾</summary>
+          <div class="nav-drop-menu">
+            <button class="nav-btn nav-drop-item" data-view="classic-matches">Trận Cầu Kinh Điển &amp; Sa Bàn</button>
+            <button class="nav-btn nav-drop-item" data-view="on-this-day">Ngày Này Năm Xưa (366 Ngày)</button>
+            <button class="nav-btn nav-drop-item" data-view="superlatives">Những Cái &quot;Nhất&quot; Lịch Sử</button>
+            <button class="nav-btn nav-drop-item" data-view="scandals">Bê Bối &amp; Scandal Chấn Động</button>
+          </div>
+        </details>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">BÁCH KHOA BÓNG ĐÁ THẾ GIỚI • 211 QUỐC GIA • 111 GIẢI ĐẤU LIVE • HUYỀN THOẠI</div>
+        <h1>Trọn vẹn di sản <span class="gold-text">bóng đá thế giới</span> từ sân cỏ hôm nay đến lịch sử trăm năm.</h1>
+        <p class="hero-desc">
+          Kho lưu trữ toàn diện <strong>211 ĐTQG FIFA &amp; các CLB (<span data-kit-years></span>)</strong> với <strong><span data-kit-total></span> mẫu áo đấu thực tế</strong>, <strong>lịch thi đấu &amp; BXH trực tiếp 111 giải đấu</strong>, <strong>Bracket 23 giải đấu</strong> cùng <strong>Ngôi Đền Huyền Thoại, Quả Bóng Vàng &amp; Puskás</strong> (cập nhật 12/2026).
+        </p>
+        <div class="hero-quick-links">
+          <button class="btn-gold btn-sm hero-jump" data-jump="gallery">Áo Đấu 211 Quốc Gia</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="kit-studio">Thiết Kế Áo Đấu</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="tournaments">111 Giải Đấu Live</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="wc-archive">Bracket 23 Giải Đấu</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="legends">Huyền Thoại &amp; QBV</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="managers">HLV Vĩ Đại</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="market-value">Định Giá Thị Trường</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="transfers">Kỷ Lục Chuyển Nhượng</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="stadiums">Thánh Địa SVĐ</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="classic-matches">Sa Bàn Kinh Điển</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="on-this-day">Ngày Này Năm Xưa</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="superlatives">Những Cái &quot;Nhất&quot;</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="scandals">Hồ Sơ Scandal</button>
+          <button class="btn-ghost btn-sm hero-jump" data-jump="fifa">BXH FIFA 12/2026</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong id="statNations">211</strong>
+            <span>Quốc gia &amp; vùng lãnh thổ</span>
+          </div>
+          <div class="stat-card">
+            <strong id="statKits">—</strong>
+            <span>Mẫu áo lịch sử (<span data-kit-years></span>)</span>
+          </div>
+          <div class="stat-card">
+            <strong id="statPhotos">—</strong>
+            <span>Mẫu áo có hình ảnh</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Interactive Showcase -->
+      <div class="hero-stage" id="heroStage">
+        <div class="stage-spotlight"></div>
+        <div class="stage-card" id="heroKitCard">
+          <div class="stage-top-bar">
+            <span class="stage-badge" id="heroEraBadge">HUYỀN THOẠI NỔI BẬT</span>
+            <img loading="lazy" id="heroFedCrest" class="stage-fed-logo" src="assets/crests/vietnam.png" alt="Logo liên đoàn" />
+          </div>
+          <div class="stage-svg-wrap" id="heroSvgContainer"></div>
+          <div class="stage-meta">
+            <div class="stage-country" id="heroCountryName">Đang tải...</div>
+            <div class="stage-kit-title" id="heroKitTitle"></div>
+            <div class="stage-actions">
+              <button class="btn-gold btn-sm" id="heroInspectBtn">Xem chi tiết áo đấu</button>
+              <button class="btn-ghost btn-sm" id="heroNextBtn">Mẫu khác →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="container main-content">
+    <!-- VIEW 1: GALLERY BY COUNTRY & ERA -->
+    <section class="view-section active" id="view-gallery">
+      <!-- Ngày Này Năm Xưa (On This Day) -->
+      <div class="cup" id="dailyWallet"></div>
+      <div id="onThisDayBox"></div>
+
+      <div id="galleryKitsWrap">
+
+      <div class="controls-bar">
+        <div class="controls-top-row">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Tìm nhanh quốc gia, hãng áo (Nike, Adidas, Puma...), năm (1998, 2018, 2026)..." autocomplete="off" />
+            <button class="clear-search hidden" id="clearSearchBtn" aria-label="Xóa tìm kiếm">✕</button>
+          </div>
+          <select id="nationSelect" class="nation-select" aria-label="Chọn nhanh 1 trong 211 quốc gia & vùng lãnh thổ">
+            <option value="ALL">🌍 Chọn nhanh 1 trong 211 quốc gia...</option>
+          </select>
+          <button class="btn-ghost btn-sm hidden" id="resetFiltersBtn" title="Xóa toàn bộ bộ lọc đang áp dụng">↻ Đặt lại</button>
+          <button class="btn-ghost btn-sm" id="shareGalleryFilterBtn" title="Sao chép đường dẫn bộ lọc hiện tại để chia sẻ">🔗 Chia sẻ</button>
+        </div>
+
+        <div class="filter-group" id="continentFilters">
+          <button class="chip active" data-confed="ALL">Tất cả châu lục</button>
+          <button class="chip" data-confed="AFC">Châu Á (AFC)</button>
+          <button class="chip" data-confed="UEFA">Châu Âu (UEFA)</button>
+          <button class="chip" data-confed="CONMEBOL">Nam Mỹ (CONMEBOL)</button>
+          <button class="chip" data-confed="CONCACAF">Bắc Trung Mỹ (CONCACAF)</button>
+          <button class="chip" data-confed="CAF">Châu Phi (CAF)</button>
+          <button class="chip" data-confed="OFC">Châu Đại Dương (OFC)</button>
+        </div>
+
+        <div class="filter-group hidden" id="vnLeagueFilters">
+          <button class="chip active" data-vn-league="ALL">🇻🇳 Tất cả 95 CLB</button>
+          <button class="chip" data-vn-league="vleague-1"><img src="assets/tour-logos/vn-vleague-1.webp" alt="" style="width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px;" />V.League 1 (14)</button>
+          <button class="chip" data-vn-league="vleague-2"><img src="assets/tour-logos/vn-vleague-2.webp" alt="" style="width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px;" />V.League 2 (14)</button>
+          <button class="chip" data-vn-league="hang-nhi"><img src="assets/tour-logos/vn-hang-nhi.webp" alt="" style="width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px;" />Hạng Nhì QG (14)</button>
+          <button class="chip" data-vn-league="hang-ba"><img src="assets/tour-logos/vn-hang-ba.webp" alt="" style="width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px;" />Hạng Ba QG (12)</button>
+          <button class="chip" data-vn-league="cqg"><img src="assets/tour-logos/vn-cqg.webp" alt="" style="width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px;" />Cúp Quốc gia</button>
+          <button class="chip" data-vn-league="historical">🏛 CLB Lịch sử (44)</button>
+        </div>
+
+        <div class="filter-row-bottom">
+          <div class="era-pills" id="eraFilters">
+            <span class="filter-label">Giai đoạn:</span>
+            <button class="era-pill active" data-era="ALL">Mọi thời kỳ</button>
+            <button class="era-pill" data-era="1930-1969">Trước 1970</button>
+            <button class="era-pill" data-era="1970-1989">1970–89</button>
+            <button class="era-pill" data-era="1990-2009">1990–09</button>
+            <button class="era-pill" data-era="2010-2026">2010–26</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Nation Selector Ribbon with Federation Crests -->
+      <div class="nation-ribbon-wrap">
+        <div class="nation-ribbon" id="nationRibbon" aria-label="Chọn nhanh đội tuyển nổi bật"></div>
+      </div>
+
+      <!-- Results Summary -->
+      <div class="results-header">
+        <h2 id="resultsTitle">Bộ sưu tập theo Liên đoàn Bóng đá Quốc gia</h2>
+        <span class="results-count" id="resultsCount"></span>
+      </div>
+
+      <!-- Countries & Kits Container -->
+      <div id="countriesContainer" class="countries-list"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 1B: OFFICIAL MATCH BALLS (1930–2026) -->
+    <section class="view-section" id="view-match-balls">
+      <div id="matchBallsApp"></div>
+    </section>
+
+    <!-- VIEW 2: CHRONOLOGICAL WORLD TIMELINE -->
+    <section class="view-section" id="view-timeline">
+      <div class="section-intro">
+        <h2 id="tlMainTitle">Biên Niên Sử Tiến Hóa Áo Đấu 211 Quốc Gia &amp; Vùng Lãnh Thổ (<span data-kit-years></span>)</h2>
+        <p id="tlMainDesc">Khám phá <span data-kit-total></span> mốc lịch sử áo đấu thực tế của toàn bộ 211 quốc gia &amp; vùng lãnh thổ FIFA.</p>
+      </div>
+      <div class="tl-mode-bar" id="tlModeSwitch" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+        <button type="button" class="chip active" data-tl-scope="nations">🌐 Dòng Thời Gian Áo ĐTQG</button>
+        <button type="button" class="chip" data-tl-scope="clubs">🏟️ Dòng Thời Gian Áo CLB</button>
+        <button type="button" class="chip" data-tl-scope="vn-clubs">🇻🇳 Dòng Thời Gian Áo CLB Việt Nam</button>
+      </div>
+      <div class="era-story-cards" id="eraStoryBanner"></div>
+      <div class="tl-toolbar">
+        <select id="tlCountrySelect" class="fifa-select" aria-label="Chọn quốc gia trên dòng thời gian">
+          <option value="ALL">🌍 Toàn thế giới (211 quốc gia &amp; vùng lãnh thổ)</option>
+        </select>
+        <select id="tlConfedSelect" class="fifa-select" aria-label="Lọc liên đoàn châu lục">
+          <option value="ALL">Tất cả châu lục</option>
+          <option value="UEFA">UEFA (Châu Âu)</option>
+          <option value="AFC">AFC (Châu Á)</option>
+          <option value="CAF">CAF (Châu Phi)</option>
+          <option value="CONMEBOL">CONMEBOL (Nam Mỹ)</option>
+          <option value="CONCACAF">CONCACAF</option>
+          <option value="OFC">OFC (Châu Đại Dương)</option>
+        </select>
+        <div class="search-box fifa-search">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="tlSearch" placeholder="Tìm quốc gia, năm (1978, 1994, 2008, 2026), mã FIFA..." autocomplete="off" />
+        </div>
+      </div>
+      <div class="tl-decade-bar">
+        <div class="era-pills" id="tlDecadeFilters">
+          <span class="filter-label">Mốc thập niên:</span>
+          <button class="era-pill active" data-dec="ALL">Tất cả (<span data-kit-years></span>)</button>
+          <button class="era-pill" data-dec="1930-1969">Trước 1970</button>
+          <button class="era-pill" data-dec="1970-1979">1970s</button>
+          <button class="era-pill" data-dec="1980-1989">1980s</button>
+          <button class="era-pill" data-dec="1990-1999">1990s</button>
+          <button class="era-pill" data-dec="2000-2009">2000s</button>
+          <button class="era-pill" data-dec="2010-2019">2010s</button>
+          <button class="era-pill" data-dec="2020-2026">2020–2026</button>
+        </div>
+        <span class="results-count" id="tlCount"></span>
+      </div>
+      <div class="timeline-track" id="timelineContainer"></div>
+      <div class="gallery-pagination" id="tlPagination"></div>
+    </section>
+
+    <!-- VIEW 3: HEAD-TO-HEAD & SIDE-BY-SIDE COMPARISON -->
+    <section class="view-section" id="view-compare">
+      <div class="section-intro">
+        <h2>Phòng So Sánh Trực Diện (Head-to-Head) — Áo Đấu, Cầu Thủ &amp; ĐTQG</h2>
+        <p>Đối chiếu trực tiếp 2 mẫu áo đấu thực tế qua các thời kỳ, đặt cạnh nhau 2 Huyền thoại (Quả bóng Vàng, danh hiệu, bàn thắng ĐTQG), hoặc so sánh lịch sử đối đầu &amp; chức vô địch của 2 ĐTQG.</p>
+      </div>
+
+      <div id="h2hApp"></div>
+
+      <div id="kitComparePanel">
+        <div id="kitCompareToolbar" class="kit-compare-toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;"></div>
+        <div class="compare-selectors">
+          <div class="compare-slot-picker">
+            <label for="compareSelectA">Mẫu áo thứ nhất (A)</label>
+            <select id="compareSelectA"></select>
+          </div>
+          <button class="btn-ghost swap-btn" id="swapCompareBtn" title="Đổi vị trí">⇄ Đổi bên</button>
+          <div class="compare-slot-picker">
+            <label for="compareSelectB">Mẫu áo thứ hai (B)</label>
+            <select id="compareSelectB"></select>
+          </div>
+        </div>
+
+        <div class="compare-arena" id="compareArena"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: INTERACTIVE MINI-GAMES HUB -->
+    <section class="view-section" id="view-club-map"></section>
+    <section class="view-section" id="view-fc-awards"></section>
+    <section class="view-section" id="view-quiz">
+      <div id="gamesHubApp"></div>
+      <div class="quiz-wrapper hidden" id="classicQuizPanel">
+        <div id="dailyQuizChallengeBox"></div>
+        <div class="quiz-header">
+          <div>
+            <span class="eyebrow">THỬ THÁCH KIẾN THỨC ÁO ĐẤU</span>
+            <h2>Nhận Diện Chiếc Áo Đấu Ngoài Đời Thực</h2>
+            <p>Dựa trên màu sắc, kiểu cổ và họa tiết đặc trưng của ảnh áo đấu thực tế, bạn có đoán ra đúng đội tuyển và năm lịch sử?</p>
+          </div>
+          <div class="quiz-scoreboard">
+            <div class="score-pill">Điểm: <strong id="quizScore">0</strong></div>
+            <div class="score-pill">Chuỗi thắng: <strong id="quizStreak">0</strong> 🔥</div>
+          </div>
+        </div>
+
+        <div class="quiz-stage" id="quizStage"></div>
+      </div>
+    </section>
+    <!-- VIEW 5: LIVE TOURNAMENTS — LỊCH THI ĐẤU, BXH & KẾT QUẢ (12/2026) -->
+    <section class="view-section" id="view-tournaments">
+      <div class="section-intro">
+        <h2>Lịch Thi Đấu, Bảng Xếp Hạng &amp; Kết Quả 111 Giải Đấu &amp; Cúp CLB Thế Giới (12/2026)</h2>
+        <p>Sắp xếp từ cao đến thấp bắt đầu từ Top 5 giải lớn nhất châu Âu (Premier League, La Liga, Bundesliga, Ligue 1, Serie A), tiếp theo là Cúp Châu lục &amp; CLB Thế giới (UCL, UEL, UECL, ACL, Libertadores…), Cúp Quốc gia &amp; Siêu cúp (FA Cup, Carabao Cup, Copa del Rey, DFB-Pokal, Coppa Italia, Copa do Brasil…), cùng đầy đủ giải VĐQG &amp; Hạng Nhất toàn thế giới. Bấm vào tên đội để xem hồ sơ &amp; đội hình, bấm vào trận để xem thông số &amp; thứ hạng live.</p>
+      </div>
+      <details id="livePredictions" class="cup"></details>
+      <div id="tournamentsApp"></div>
+    </section>
+
+    <!-- VIEW 5B: CHAMPIONS TIMELINE — LỊCH SỬ VÔ ĐỊCH CÁC GIẢI ĐẤU LỚN -->
+    <section class="view-section" id="view-champions">
+      <div class="section-intro">
+        <h2>Timeline Lịch Sử Vô Địch Các Giải Đấu Lớn Thế Giới (1916 – 2026)</h2>
+        <p>Tổng hợp lịch sử vô địch 23 giải đấu ĐTQG &amp; Cúp CLB (World Cup, EURO, Copa América, Asian Cup, AFCON, CONCACAF, AFF/EAFF/SAFF/WAFF/CAFA, UCL, UEL, UECL, ACL, ACL2, Copa Libertadores, Sudamericana, FIFA Club World Cup, FIFA Intercontinental Cup...). Các kỳ có ảnh tư liệu nâng cúp sẽ hiển thị ảnh thật; các kỳ chưa có ảnh nâng cúp hiển thị logo trên áo đấu ĐTQG / logo CLB vô địch.</p>
+      </div>
+      <div id="championsApp"></div>
+    </section>
+
+    <!-- VIEW 5C: WORLD CUP & CONTINENTAL ARCHIVE -->
+    <section class="view-section" id="view-wc-archive">
+      <div class="section-intro">
+        <h2>Kho Lưu Trữ Vòng Bảng, Bracket &amp; Chung Kết 23 Giải Đấu ĐTQG &amp; Cúp CLB Thế Giới</h2>
+        <p>Đầy đủ Vòng bảng, nhánh đấu loại trực tiếp (Bracket), chung kết lịch sử và Đội hình Tiêu biểu của toàn bộ 23 giải đấu quốc tế từ Lịch Sử Vô Địch (12 giải ĐTQG: World Cup, EURO, Copa América, Asian Cup, AFCON, Gold Cup, ASEAN/AFF Cup, OFC, EAFF, SAFF, WAFF, CAFA &amp; 11 Cúp CLB: UCL, UEL, UECL, ACL Elite, ACL2, Libertadores, Sudamericana, CAF CL, CONCACAF CL, FIFA Club World Cup, FIFA Intercontinental Cup). Ấn vào bất kỳ trận đấu nào để xem chi tiết tỉ số, địa điểm &amp; cầu thủ ghi bàn.</p>
+      </div>
+      <div id="wcArchiveApp"></div>
+    </section>
+
+    <!-- VIEW 5D: WORLD FOOTBALL LEGENDS HALL OF FAME -->
+    <section class="view-section" id="view-legends">
+      <div class="section-intro">
+        <h2>Ngôi Đền Huyền Thoại Bóng Đá Thế Giới (World Football Legends)</h2>
+        <p>Tôn vinh những biểu tượng vĩ đại nhất lịch sử túc cầu qua mọi thời đại — kèm ảnh chân dung thời thi đấu, tiểu sử, số áo gắn liền làm nên thương hiệu, thành tích cá nhân (Quả bóng Vàng, Chiếc giày Vàng…) và trọn bộ vinh quang cấp Câu lạc bộ lẫn Đội tuyển Quốc gia.</p>
+      </div>
+      <div id="legendsApp"></div>
+    </section>
+
+    <!-- VIEW 5D-2: GREATEST FOOTBALL MANAGERS HALL OF FAME -->
+    <section class="view-section" id="view-managers">
+      <div class="section-intro">
+        <h2>👔 Ngôi Đền Huấn Luyện Viên Vĩ Đại &amp; Giàu Thành Tích Nhất Thế Giới (1930 – 2026)</h2>
+        <p>Tôn vinh 38 bộ óc chiến thuật kiệt xuất và giàu danh hiệu nhất lịch sử túc cầu cấp Câu lạc bộ lẫn Đội tuyển Quốc gia — kèm đầy đủ logo hành trình cầm quân, Đội hình mạnh nhất từng dẫn dắt trong sự nghiệp (Best XI) và Bàn cân So sánh Trực diện HLV vs HLV.</p>
+      </div>
+      <div id="managersApp"></div>
+    </section>
+
+    <!-- VIEW 5D-3: WORLD FOOTBALL MARKET VALUATION HUB -->
+    <section class="view-section" id="view-market-value">
+      <div class="section-intro">
+        <h2>Bảng Định Giá Thị Trường Bóng Đá Thế Giới — ĐTQG, CLB &amp; Cầu Thủ</h2>
+        <p>Tra cứu và sắp xếp hai chiều giá trị thị trường của toàn bộ <strong>211 Đội tuyển Quốc gia FIFA</strong>, <strong>1.140 Câu lạc bộ</strong> toàn cầu &amp; V.League cùng <strong>33.960 Cầu thủ chuyên nghiệp</strong>. Ấn vào ĐTQG hoặc CLB để xem tổng giá trị, lọc theo từng tuyến và giá trị từng cầu thủ; ấn vào cầu thủ để mở hồ sơ chân dung và biểu đồ biến động giá 5 năm.</p>
+      </div>
+      <div id="marketValueApp"></div>
+    </section>
+
+    <!-- VIEW 5D-4: FOOTBALL SUPERLATIVES — NHỮNG CÁI "NHẤT" TRONG LỊCH SỬ BÓNG ĐÁ -->
+    <section class="view-section" id="view-superlatives">
+      <div class="section-intro">
+        <h2>Những Cái &quot;Nhất&quot; Trong Lịch Sử Bóng Đá Thế Giới &amp; Việt Nam (1857 – 2026)</h2>
+        <p>Bách khoa toàn thư những kỷ lục độc nhất vô nhị và cột mốc không tưởng của túc cầu giáo: từ cầu thủ nhiều cúp nhất, ghi bàn nhiều nhất, CLB &amp; giải đấu cổ nhất hành tinh (1857), trận cầu 199.854 khán giả, tỷ số 31–0 &amp; 149–0 đến những kỷ lục bất hủ của bóng đá Việt Nam. Ấn vào từng thẻ để đọc bài phân tích lịch sử chi tiết.</p>
+      </div>
+      <div id="superlativesApp"></div>
+    </section>
+
+    <!-- VIEW 5D-5: FOOTBALL SCANDALS — NHỮNG BÊ BỐI & SCANDAL CHẤN ĐỘNG LỊCH SỬ BÓNG ĐÁ -->
+    <section class="view-section" id="view-scandals">
+      <div class="section-intro">
+        <h2>Hồ Sơ Những Bê Bối &amp; Scandal Chấn Động Lịch Sử Bóng Đá Thế Giới</h2>
+        <p>Biên niên sử tư liệu khách quan về 28 cơn địa chấn lớn nhất lịch sử túc cầu: từ đại án Calciopoli 2006, Totonero 1980, FIFA Gate 2015, hồ sơ Negreira, Nỗi ô nhục Gijón 1982 làm FIFA đổi luật vĩnh viễn, Bàn tay Thierry Henry, trọng tài Byron Moreno, cú húc đầu của Zidane, vụ Bacolod 2005 đến &quot;siêu lừa thế kỷ&quot; Carlos Kaiser. Ấn vào từng hồ sơ để đọc đầy đủ bối cảnh, diễn biến, phán quyết và hệ quả lịch sử.</p>
+      </div>
+      <div id="scandalsApp"></div>
+    </section>
+
+    <!-- VIEW 5D-6: CUSTOM KIT DESIGNER STUDIO -->
+    <section class="view-section" id="view-kit-studio">
+      <div class="section-intro">
+        <h2>Phòng Thiết Kế Áo Đấu 3D Studio &amp; Bình Chọn Tuần</h2>
+        <p>Tự tay thiết kế từ phôi áo 3D Studio trống hoàn toàn: tùy chọn 22 họa tiết dệt thân áo, 10 kiểu cổ áo 3D, 8 kiểu cầu vai, 6 kiểu bo gấu tay, 16 logo hãng thể thao nổi tiếng (Adidas 3-Stripes, Adidas Trefoil, Nike, Puma, New Balance, Umbro, Kappa, Macron...), huy hiệu &amp; quốc kỳ, phối 5 vùng màu độc lập, in tên &amp; số áo tùy chọn và xuất ảnh PNG 3D Full-HD.</p>
+      </div>
+      <div id="kitStudioRoot"></div>
+    </section>
+
+    <!-- VIEW 5D-7: TRANSFER RECORDS & HIT / FLOP RATINGS -->
+    <section class="view-section" id="view-transfers">
+      <div class="section-intro">
+        <h2>Lịch Sử Kỷ Lục Chuyển Nhượng &amp; Xếp Hạng &quot;Bom Tấn / Bom Xịt&quot; (1973 – 2026)</h2>
+        <p>Bảng xếp hạng và phân tích chuyên sâu 45 thương vụ chuyển nhượng đắt giá &amp; bước ngoặt nhất lịch sử túc cầu: đối chiếu mức phí gốc, giá trị quy đổi trượt giá 2026 với số bàn thắng và danh hiệu thực tế tại CLB mua để chấm điểm hiệu quả từ Siêu bom tấn để đời đến Bom xịt đắt giá.</p>
+      </div>
+      <div id="transfersApp"></div>
+    </section>
+
+    <!-- VIEW 5D-8: ICONIC STADIUMS ENCYCLOPEDIA -->
+    <section class="view-section" id="view-stadiums">
+      <div class="section-intro">
+        <h2>Bách Khoa Thánh Địa Sân Vận Động Thế Giới &amp; Việt Nam</h2>
+        <p>Hồ sơ toàn diện 32 thánh địa bất tử từ Maracanã, Wembley, Azteca, Santiago Bernabéu, Camp Nou, San Siro, Old Trafford, Anfield, Lusail, MetLife đến Mỹ Đình, Hàng Đẫy, Thiên Trường, Lạch Tray, Thống Nhất và Pleiku — kèm sức chứa, kỷ lục khán giả, kiến trúc và các trận chung kết lịch sử từng đăng cai.</p>
+      </div>
+      <div id="stadiumsApp"></div>
+    </section>
+
+    <!-- VIEW 5D-9: CLASSIC MATCHES REPLAY & TACTICAL BOARD -->
+    <section class="view-section" id="view-classic-matches">
+      <div class="section-intro">
+        <h2>Tái Hiện Trận Cầu Kinh Điển &amp; Sa Bàn Chiến Thuật Theo Từng Phút</h2>
+        <p>Dựng lại 33 trận cầu bất hủ từ 1950 đến 2026 của bóng đá thế giới và Việt Nam (Maracanazo 1950, Phép màu Bern 1954, Hampden Park 1960, Đêm Sevilla 1982, Đêm Istanbul 2005, Camp Nou 1999, Cú vô-lê Zidane 2002, Thường Châu 2018, Mỹ Đình Mùng 1 Tết 2022, Chung kết World Cup 2022 &amp; 2026...): mô phỏng động 153 bàn thắng với 22 cầu thủ di chuyển theo thời gian thực trên sa bàn, thanh tua diễn biến theo từng phút và phân tích chiến thuật chuyên sâu.</p>
+      </div>
+      <div id="classicMatchesApp"></div>
+    </section>
+
+    <!-- VIEW 5D-10: ON THIS DAY — 366-DAY FOOTBALL CALENDAR -->
+    <section class="view-section" id="view-on-this-day">
+      <div class="section-intro">
+        <h2>Chuyên Mục &quot;Ngày Này Năm Xưa&quot; — Trọn Bộ 366 Ngày Lịch Sử Bóng Đá</h2>
+        <p>Cuốn lịch biên niên sử 366 ngày hoàn chỉnh với hơn 1.720 sự kiện bóng đá có thật: các trận Chung kết World Cup &amp; Cúp C1, những cột mốc vàng son của Bóng đá Việt Nam, ngày thành lập các CLB hàng đầu, siêu phẩm Puskás và ngày sinh của các Huyền thoại &amp; HLV vĩ đại.</p>
+      </div>
+      <div id="onThisDayApp"></div>
+    </section>
+
+    <!-- VIEW 5E: BALLON D'OR HALL OF FAME (1956–2026) -->
+    <section class="view-section" id="view-ballondor">
+      <div class="section-intro">
+        <h2>Quả Bóng Vàng Thế Giới — Ballon d'Or (1956 – 2026)</h2>
+        <p>Lưu trữ trọn vẹn 70 kỳ trao giải Quả bóng Vàng từ Sir Stanley Matthews (1956) đến Ousmane Dembélé (2025) &amp; Harry Kane (2026), gồm Top 3 bảng bầu chọn, ảnh cầu thủ thời thi đấu, số áo biểu tượng, thông tin cá nhân và đầy đủ thành tích CLB &amp; ĐTQG.</p>
+      </div>
+      <div id="ballondorApp"></div>
+    </section>
+
+    <!-- VIEW 5F: FIFA PUSKÁS AWARD (2009–2025) -->
+    <section class="view-section" id="view-puskas">
+      <div class="section-intro">
+        <h2>Giải Thưởng Bàn Thắng Đẹp Nhất Năm — FIFA Puskás Award (2009 – 2025)</h2>
+        <p>Tổng hợp trọn bộ 17 siêu phẩm đoạt giải FIFA Puskás từ siêu đại bác của Cristiano Ronaldo (2009) đến Alejandro Garnacho (2024) &amp; Santiago Montiel (2025) — kèm Video bàn thắng trực tiếp, số áo gắn liền, thông tin cá nhân và thành tích CLB &amp; ĐTQG của từng cầu thủ.</p>
+      </div>
+      <div id="puskasApp"></div>
+    </section>
+
+    <!-- VIEW 5G: EUROPEAN GOLDEN SHOE (1968–2026) -->
+    <section class="view-section" id="view-golden-shoe">
+      <div class="section-intro">
+        <h2>👟 Chiếc Giày Vàng Châu Âu — European Golden Shoe (1968 – 2026)</h2>
+        <p>Vinh danh những cỗ máy săn bàn vĩ đại nhất các giải VĐQG châu Âu từ Eusébio (1968), Gerd Müller, Ronaldo Nazário, Thierry Henry, Cristiano Ronaldo (4×), kỷ lục 6× của Lionel Messi đến Erling Haaland, Kylian Mbappé &amp; Harry Kane (2026).</p>
+      </div>
+      <div id="goldenShoeApp"></div>
+    </section>
+
+    <!-- VIEW 5H: YASHIN TROPHY & WORLD CUP GOLDEN GLOVE -->
+    <section class="view-section" id="view-yashin">
+      <div class="section-intro">
+        <h2>🧤 Găng Tay Vàng — Yashin Trophy &amp; World Cup Golden Glove (1994 – 2026)</h2>
+        <p>Tôn vinh những người gác đền xuất sắc nhất thế giới: trọn bộ danh sách chủ nhân Yashin Trophy của France Football (2019–2026) và Găng Tay Vàng World Cup từ Michel Preud'homme (1994) đến Unai Simón (2026).</p>
+      </div>
+      <div id="yashinApp"></div>
+    </section>
+
+    <!-- VIEW 5I: GOLDEN BOY AWARD (2003–2026) -->
+    <section class="view-section" id="view-golden-boy">
+      <div class="section-intro">
+        <h2>🌟 Cậu Bé Vàng — Golden Boy Award (2003 – 2026)</h2>
+        <p>Bệ phóng của những siêu sao U21 xuất sắc nhất bóng đá châu Âu do Tuttosport bình chọn: Wayne Rooney, Lionel Messi, Sergio Agüero, Kylian Mbappé, Erling Haaland, Pedri, Jude Bellingham, Lamine Yamal, Désiré Doué &amp; Estêvão (2026).</p>
+      </div>
+      <div id="goldenBoyApp"></div>
+    </section>
+
+    <!-- VIEW 5J: VUA PHÁ LƯỚI, VUA KIẾN TẠO & KỶ LỤC LỊCH SỬ BÓNG ĐÁ -->
+    <section class="view-section" id="view-stats">
+      <div class="section-intro">
+        <h2>🎯 Vua Phá Lưới, Vua Kiến Tạo &amp; Kỷ Lục Lịch Sử Bóng Đá (1930 – 12/2026)</h2>
+        <p>Tra cứu đầy đủ danh sách Vua phá lưới &amp; Vua kiến tạo theo từng kỳ World Cup, EURO, Copa América, AFCON (CAF), Asian Cup, Gold Cup, ASEAN Cup và các giải CLB hàng đầu (EPL, La Liga, Champions League, Serie A, Bundesliga, Ligue 1, ACL, V-League — cập nhật trực tiếp mùa 2026/27) cùng 13 Bảng xếp hạng Top Ghi Bàn &amp; Kiến Tạo mọi thời đại. Nhấn vào bất kỳ cầu thủ nào để xem ảnh và hồ sơ sự nghiệp chi tiết.</p>
+      </div>
+      <div id="statsApp"></div>
+    </section>
+
+    <!-- VIEW 6: FIFA WORLD RANKING -->
+    <section class="view-section" id="view-fifa">
+      <div class="section-intro">
+        <h2>Bảng Xếp Hạng FIFA — Toàn bộ Quốc gia &amp; Vùng lãnh thổ</h2>
+        <p>Dữ liệu lấy trực tiếp từ FIFA, kèm quốc kỳ và logo Liên đoàn bóng đá của từng thành viên.</p>
+      </div>
+
+      <div class="fifa-toolbar">
+        <div class="mode-seg" id="fifaGenderSeg">
+          <button class="seg-btn active" data-gender="men">⚽ Bảng Nam</button>
+          <button class="seg-btn" data-gender="women">⚽ Bảng Nữ</button>
+        </div>
+        <div class="search-box fifa-search">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="fifaSearch" placeholder="Tìm theo tên, mã đội hoặc thứ hạng (Việt Nam, VIE, 110, #110)" autocomplete="off" />
+        </div>
+        <select id="fifaConfed" class="fifa-select">
+          <option value="ALL">Tất cả liên đoàn</option>
+          <option value="UEFA">UEFA (Châu Âu)</option>
+          <option value="CAF">CAF (Châu Phi)</option>
+          <option value="AFC">AFC (Châu Á)</option>
+          <option value="CONCACAF">CONCACAF</option>
+          <option value="CONMEBOL">CONMEBOL (Nam Mỹ)</option>
+          <option value="OFC">OFC (Châu Đại Dương)</option>
+        </select>
+        <button class="btn-gold btn-sm" id="fifaRefreshBtn">↻ Cập nhật ngay</button>
+      </div>
+
+      <div class="fifa-status" id="fifaStatus"></div>
+      <div class="fifa-podium" id="fifaPodium"></div>
+
+      <div class="fifa-table-wrap">
+        <table class="fifa-table">
+          <thead>
+            <tr>
+              <th>Hạng</th>
+              <th>+/-</th>
+              <th>Quốc gia / Vùng lãnh thổ</th>
+              <th>Liên đoàn BD</th>
+              <th>Khu vực</th>
+              <th class="num">Điểm</th>
+              <th class="num">Điểm trước</th>
+              <th class="num">+/- điểm</th>
+            </tr>
+          </thead>
+          <tbody id="fifaTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VIEW 7: COMMUNITY RATINGS, TIER LIST & PERSONAL KIT CLOSET -->
+    <section class="view-section" id="view-community">
+      <div class="section-intro">
+        <h2>Cộng Đồng Đánh Giá Áo Đấu, Bảng Tier List &amp; Tủ Áo Cá Nhân</h2>
+        <p>Chấm điểm 1–5 sao, xếp hạng Tier S/A/B/C cho các mẫu áo đấu lịch sử, khám phá Top 10 đẹp/xấu nhất do cộng đồng bình chọn và quản lý Tủ Áo Cá Nhân (Đã sở hữu / Muốn mua) với tiến độ sưu tầm theo từng đội tuyển.</p>
+      </div>
+      <div id="communityApp"></div>
+    </section>
+    <section class="view-section" id="view-about" aria-labelledby="introTitle">
+      <div class="intro-lead">
+        <div><p class="shell-label">Giới thiệu</p>
+          <h1 id="introTitle">Football<span>Heritage</span></h1>
+          <p>Một chiếc áo có thể gợi lại cả một mùa hè. FootballHeritage lưu giữ những câu chuyện ấy qua màu áo, cầu thủ và các giải đấu trên khắp thế giới.</p>
+          <a class="intro-start" href="?view=gallery">Khám phá bộ sưu tập</a>
+        </div>
+        <dl><div><dt>Đội tuyển trên bản đồ</dt><dd id="aboutTeams"></dd></div>
+        <div><dt>Mẫu áo trong bộ sưu tập</dt><dd id="aboutKits"></dd></div>
+        <div><dt>Kỳ giải trong lịch sử vô địch</dt><dd id="aboutEditions"></dd></div></dl>
+      </div>
+      <div class="intro-stories">
+        <article><h2>Nhìn lại một mùa giải</h2><p>Chọn một năm trên dòng thời gian để xem áo đấu của các đội. Từ kho giải, bạn có thể lần theo từng nhánh đấu và xem lại trận chung kết.</p><a href="?view=timeline">Dòng thời gian</a></article>
+        <article><h2>Theo dõi đội bóng</h2><p>Tra lịch thi đấu, bảng xếp hạng và kết quả. Mở một trận để xem đội hình, diễn biến và các thông số có sẵn.</p><a href="?view=tournaments">Lịch và bảng xếp hạng</a></article>
+        <article><h2>Thử sức làm huấn luyện viên</h2><p>Chọn một đội tuyển hoặc câu lạc bộ, xếp đội hình và thay đổi chiến thuật trong trận. Kết quả giả lập được lưu riêng với lịch sử thi đấu thực tế.</p><a href="?view=simulator&amp;tab=setup">Tạo giải đấu</a></article>
+      </div>
+      <div class="intro-note"><h2>Điểm và bộ sưu tập cá nhân</h2><p>Bạn có thể kiếm điểm khi điểm danh và chơi trò chơi, rồi dùng điểm để mở thẻ hoặc dự đoán kết quả. Điểm chỉ dùng trong FootballHeritage. Máy chủ lưu ví điểm, album, tủ áo và tiến trình theo mã khách của trình duyệt. Tạo và cất mã khôi phục trước khi xóa cookie hoặc đổi thiết bị. Mã dùng một lần trong 90 ngày. Nếu dùng chung máy, mỗi người nên dùng một hồ sơ trình duyệt riêng.</p><p>Để theo dõi lượt truy cập, trang dùng cookie tạo mã khách ngẫu nhiên. Quản trị viên có thể xem mã khách rút gọn, địa chỉ IP kết nối và mục vừa xem trong 60 giây kể từ lần hoạt động gần nhất. Hồ sơ quản trị lưu mã khách, thời điểm truy cập, số điểm và số pack đã mở.</p></div>
+    </section>
+  </main>
+
+  <!-- Detailed Kit & Real Photo Studio Modal -->
+  <div class="modal-backdrop hidden" id="kitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-grid">
+        <!-- Left Column: Real Life Photo Showcase & Uploader -->
+        <div class="modal-visual-col">
+          <div class="modal-stage-wrap">
+            <button class="stage-nav-btn prev" id="modalPrevKitBtn" title="Chuyển mẫu áo trước (←)" aria-label="Mẫu áo trước">‹</button>
+            <div class="modal-kit-stage" id="modalKitStage">
+              <!-- Rendered dynamically: Real Photo -->
+            </div>
+            <button class="stage-nav-btn next" id="modalNextKitBtn" title="Chuyển mẫu áo tiếp (→)" aria-label="Mẫu áo tiếp">›</button>
+          </div>
+          <div class="modal-era-pager" id="modalEraPager"></div>
+
+          <div class="photo-studio-box" id="photoStudioBox">
+            <div class="photo-studio-head">
+              <strong id="photoStudioTitle">📷 Đề xuất ảnh thực tế</strong>
+              <span class="studio-hint">Dán đường dẫn ảnh. Ảnh sẽ hiển thị cho mọi người sau khi admin duyệt.</span>
+            </div>
+            <form id="photoProposalForm" class="photo-studio-actions" novalidate>
+              <input type="url" id="realPhotoUrlInput" class="url-mini-input" aria-label="Đường dẫn ảnh thực tế" placeholder="Dán link ảnh (https://...)" required />
+              <button type="submit" class="btn-gold btn-sm" id="proposeGlobalPhotoBtn">🌐 Đề xuất toàn server</button>
+            </form>
+            <div class="photo-pending-banner hidden" id="photoPendingBanner"></div>
+            <div class="photo-status-msg hidden" id="photoStatusMsg"></div>
+          </div>
+
+          <div class="color-palette-box">
+            <span class="palette-label">Bảng màu nguyên bản:</span>
+            <div class="swatches" id="modalSwatches"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Federation Badge, Specs & Historical Story -->
+        <div class="modal-info-col">
+          <div class="modal-fed-banner" id="modalFedBanner"></div>
+          <h2 id="modalTitle" class="modal-title"></h2>
+          <div class="modal-tags" id="modalTags"></div>
+
+          <div class="modal-story-block">
+            <h3>Câu chuyện lịch sử &amp; Đặc điểm nhận diện thực tế</h3>
+            <p id="modalStory"></p>
+          </div>
+
+          <div class="modal-specs-grid" id="modalSpecs"></div>
+
+          <div id="modalCrossExtras"></div>
+
+          <div class="modal-evolution-strip">
+            <h4>Các mẫu áo lịch sử khác của đội tuyển này</h4>
+            <div class="mini-kits-row" id="modalSiblingKits"></div>
+          </div>
+
+          <div class="modal-footer-actions">
+            <button class="btn-gold" id="modalCompareBtn">⚖ Đưa vào phòng So Sánh</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside id="walletInbox" popover="auto" aria-label="Thông báo">
+    <header><h2>Thông báo</h2><button type="button" id="walletSeen">Đánh dấu đã đọc</button></header>
+    <div id="walletEvents"></div>
+    <a href="?view=album&amp;section=history">Xem lịch sử điểm</a>
+  </aside>
+  <footer class="heritage-footer">
+    <div class="container foot-grid">
+      <div class="foot-mast">
+        <a href="?view=gallery"><svg viewBox="0 0 42 46" width="36" height="40" fill="none">
+              <path d="M21 2L39 8.5V22.5C39 33.5 31 41 21 44C11 41 3 33.5 3 22.5V8.5L21 2Z" fill="url(#footGrad)" stroke="#F5C451" stroke-width="2"/>
+              <circle cx="21" cy="23" r="10.5" fill="#0B101B" stroke="#F5C451" stroke-width="1.5"/>
+              <polygon points="21,16.5 25.8,20 24,25.8 18,25.8 16.2,20" fill="#F5C451"/>
+              <path d="M21 12.5V16.5M29.8 18.6L25.8 20M27.2 29.8L24 25.8M14.8 29.8L18 25.8M12.2 18.6L16.2 20" stroke="#F5C451" stroke-width="1.25" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="footGrad" x1="3" y1="2" x2="39" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F5C451"/>
+                  <stop offset="1" stop-color="#B9831B"/>
+                </linearGradient>
+              </defs>
+            </svg><span>FOOTBALL<strong>HERITAGE</strong></span></a>
+        <p>Khám phá lịch sử bóng đá thế giới qua những chiếc áo đấu, các kỳ giải và những cầu thủ làm nên lịch sử.</p>
+        <div id="footNumbers"></div>
+        <a href="?view=champions" id="footHistory"></a>
+      </div>
+      <nav aria-label="Khám phá">
+        <h2>Khám phá</h2>
+        <a href="?view=gallery">Bộ sưu tập</a>
+        <a href="?view=timeline">Dòng thời gian</a>
+        <a href="?view=club-map">Bản đồ bóng đá</a>
+        <a href="?view=market-value&amp;tab=nations">Định giá 16/12/2026</a>
+        <a href="?view=superlatives">Những cái &quot;Nhất&quot; lịch sử</a>
+        <a href="?view=scandals">Hồ sơ Scandal lịch sử</a>
+        <a href="?view=community">Cộng đồng và tủ áo</a>
+        <a href="?view=about">Giới thiệu</a>
+      </nav>
+      <nav aria-label="Giải đấu và trò chơi">
+        <h2>Giải đấu &amp; trò chơi</h2>
+        <a href="?view=tournaments">Lịch và BXH</a>
+        <a href="?view=wc-archive">Nhánh đấu</a>
+        <a href="?view=champions">Lịch sử vô địch</a>
+        <a href="?view=simulator">Giả lập giải đấu</a>
+        <a href="?view=album">Mở pack và album</a>
+      </nav>
+      <nav aria-label="Cầu thủ và giải thưởng">
+        <h2>Cầu thủ, HLV &amp; giải thưởng</h2>
+        <a href="?view=legends">Huyền thoại sân cỏ</a>
+        <a href="?view=managers">HLV vĩ đại thế giới</a>
+        <a href="?view=ballondor">Quả bóng vàng</a>
+        <a href="?view=golden-shoe">Chiếc giày vàng</a>
+        <a href="?view=yashin">Găng tay vàng</a>
+        <a href="?view=golden-boy">Cậu bé vàng</a>
+        <a href="?view=puskas">Giải Puskás</a>
+      </nav>
+    </div>
+    <small>© FootballHeritage</small>
+  </footer>
+  <button type="button" class="back-to-top hidden" id="backToTopBtn" title="Lên đầu trang" aria-label="Lên đầu trang">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+  </button>
+
+  <button class="feedback-float-btn" id="feedbackFloatBtn" title="Báo lỗi dữ liệu hoặc đóng góp thông tin mới" aria-label="Báo lỗi / Đóng góp dữ liệu">🛠 <span>Báo lỗi / Góp ý</span></button>
+
+  <!-- Mobile Bottom Navigation Bar (<= 860px) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Điều hướng di động">
+    <button type="button" class="mbn-btn active" data-mbn-view="gallery"><span>👕</span><small>Áo Đấu</small></button>
+    <button type="button" class="mbn-btn" data-mbn-view="tournaments"><span>📅</span><small>Lịch Live</small></button>
+    <button type="button" class="mbn-btn" data-mbn-view="ballondor"><span>🏆</span><small>Giải Thưởng</small></button>
+    <button type="button" class="mbn-btn" data-mbn-view="quiz"><span>🎮</span><small>Mini-Game</small></button>
+    <button type="button" class="mbn-btn" id="mbnDrawerOpen"><span>☰</span><small>Menu</small></button>
+  </nav>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="m-drawer-backdrop hidden" id="mobileDrawerBackdrop">
+    <aside class="m-drawer-panel" role="dialog" aria-label="Menu FootballHeritage">
+      <div class="m-drawer-head">
+        <strong>FOOTBALL<span class="gold-text">HERITAGE</span></strong>
+      </div>
+      <div class="m-drawer-body">
+        <div class="m-drawer-group">Khám Phá Di Sản</div>
+        <button class="m-drawer-link" data-drawer-view="about">Giới thiệu FootballHeritage</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="gallery" data-collection="nations">Bộ Sưu Tập ĐTQG</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="gallery" data-collection="clubs">Bộ Sưu Tập CLB (5 Châu Lục)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="gallery" data-collection="vn-clubs">Bộ Sưu Tập CLB Việt Nam</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="match-balls">Trái Bóng Thi Đấu (1930–2026)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="kit-studio">Phòng Thiết Kế Áo Đấu</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="timeline">🕰 Dòng Thời Gian (<span data-kit-years></span>)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="champions">👑 Lịch Sử Vô Địch</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="wc-archive">🗺 Bracket &amp; Giải Đấu</button>
+        <div class="m-drawer-group">Trực Tiếp, Xếp Hạng &amp; Định Giá</div>
+        <button type="button" class="m-drawer-link" data-drawer-view="tournaments">📅 Lịch Thi Đấu &amp; BXH (111 Giải)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="fifa">🏆 BXH FIFA (12/2026)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="market-value" data-mv-tab="nations">🌐 Giá Trị ĐTQG</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="market-value" data-mv-tab="clubs">🏟️ Giá Trị Câu Lạc Bộ (16/12/2026)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="market-value" data-mv-tab="players">⭐ Giá Trị Cầu Thủ (16/12/2026)</button>
+        <div class="m-drawer-group">Hồ Sơ Lịch Sử Đặc Biệt</div>
+        <button type="button" class="m-drawer-link" data-drawer-view="superlatives">🏅 Những Cái &quot;Nhất&quot; Lịch Sử Bóng Đá</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="scandals">⚡ Bê Bối &amp; Scandal Chấn Động Lịch Sử</button>
+        <div class="m-drawer-group">Huyền Thoại, HLV &amp; Giải Thưởng</div>
+        <button type="button" class="m-drawer-link" data-drawer-view="legends">⭐ Ngôi Đền Huyền Thoại</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="managers">👔 HLV Vĩ Đại Thế Giới</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="ballondor">🥇 Quả Bóng Vàng (1956–2026)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="puskas">⚽ Bàn Thắng Puskás</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="golden-shoe">👟 Chiếc Giày Vàng Châu Âu</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="yashin">🧤 Găng Tay Vàng &amp; Yashin</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="golden-boy">🌟 Cậu Bé Vàng (Golden Boy)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="stats">🎯 Vua Phá Lưới &amp; Kiến Tạo (Live 26/27 &amp; Lịch Sử)</button>
+        <div class="m-drawer-group">Tương Tác &amp; Cộng Đồng</div>
+        <button type="button" class="m-drawer-link" data-drawer-view="community">🏅 Cộng Đồng, Tier List &amp; Tủ Áo</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="compare">⚖ So Sánh Head-to-Head</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="club-map" data-map="world">🌐 Bản đồ Quốc gia</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="club-map" data-map="clubs">📍 Bản đồ Câu lạc bộ</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="fc-awards">🏅 TOTY & TOTS</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="quiz">🎮 Mini-Game (Đoán Áo · Đội Hình · Bracket)</button>
+      </div>
+    </aside>
+  </div>
+
+<template id="versus">
+  <script src="nation-h2h-data.js?v=20261214details"></script>
+</template>
+<template id="worldData">
+  <script src="world-shapes.js?v=20261216m5"></script>
+</template>
+<template id="clubData">
+  <script src="club-atlas-index.js?v=20261216m65"></script>
+  <script src="map-clubs.js?v=20261216m3"></script>
+</template>
+<template id="simulationData">
+  <script src="nation-h2h-data.js?v=20261214details"></script>
+  <script src="cup-model.js?v=coach2"></script>
+  <script src="cup-squads.js?v=1"></script>
+  <script src="cup-match.js?v=pg2"></script>
+  <script src="career-calendar.js"></script>
+  <script src="coach-career.js?v=archive3"></script>
+  <script src="club-roster.js?v=pg1"></script>
+  <script src="club-pool.js?v=20261216m2"></script>
+  <script src="club-cup.js?v=20261216m8"></script>
+  <script src="club-ui.js?v=pg1"></script>
+  <script src="cup-ui.js?v=20261216m2"></script>
+</template>
+<template id="clubPlayersBackup"><script src="club-players.js"></script></template>
+<template id="marketValuesBackup"><script src="market-values-data.js?v=20261216m36"></script></template>
+  <script src="feature-loader.js?v=pg2"></script>
+  <script src="guest-rules.js?v=20261220q111797922413635"></script>
+  <script src="guest-client.js?v=player3"></script>
+  <script src="player-ui.js?v=4" defer></script>
+  <script src="recovery.js?v=20261216m2" defer></script>
+  <script src="fifa-meta.js"></script>
+  <script src="fifa-rankings-data.js"></script>
+  <script src="fifa-team-info.js"></script>
+  <script src="tournaments-data.js?v=20261219m100"></script>
+  <script src="team-squads-data.js?v=20261216m35"></script>
+  <script src="kits-data.js?v=20261220q111797922413635"></script>
+  <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261220q111797922413635"></script></template>
+  <script src="champion-kits-data.js?v=20261220q102"></script>
+  <script src="club-kits-data.js?v=20261216m64"></script>
+  <script src="vn-club-kits-data.js?v=20261216m65"></script>
+  <script src="/api/db/live-catalog.js?v=20261220q111797922413635"></script>
+  <script>
+// Apply the same rule to cached PostgreSQL catalogs and the static fallback.
+(() => {
+  const visible = kit => !kit.qualityHidden || !!kit.customPhoto;
+  for (const country of COUNTRIES_DATA) {
+    country.kits = country.kits.filter(visible);
+  }
+  ALL_KITS.splice(0, ALL_KITS.length, ...ALL_KITS.filter(visible));
+})();
+</script>
+  <script src="db-client.js?v=20261216m22"></script>
+  <script src="studio-photos-map.js?v=20261220q102"></script>
+  <script src="champions-data.js?v=20261216m40"></script>
+  <script src="wc-archive-data.js?v=20261213zb"></script>
+  <script src="wc-matches-details.js?v=20261213zb"></script>
+  <script src="continental-archive-data.js?v=20261213zb"></script>
+  <script src="legends-data.js?v=20261216m41"></script>
+  <script src="managers-data.js?v=20261216m15"></script>
+  <script src="superlatives-data.js?v=20261216m21"></script>
+  <script src="scandals-data.js?v=20261216m21"></script>
+  <script src="stadiums-data.js?v=20261216m36"></script>
+  <template id="encPlusData">
+    <script src="transfers-data.js?v=20261216m45"></script>
+    <script src="classic-matches-data.js?v=20261216m40"></script>
+    <script src="on-this-day-data.js?v=20261216m38"></script>
+  </template>
+  <script src="ballondor-data.js?v=20261214h"></script>
+  <script src="puskas-data.js?v=20261213zb"></script>
+  <script src="wc-entries.js?v=20261216m41"></script>
+  <script src="site-labels.js?v=20261216m45"></script>
+  <script src="player-nav.js?v=20261214t"></script>
+  <script src="compare-search.js?v=20261216m41"></script>
+  <script src="app.js?v=20261220q111797922413635"></script>
+  <script src="fifa-ui.js?v=rank10"></script>
+  <script src="match-stats.js?v=1"></script>
+  <script src="tournaments-ui.js?v=20261219m100"></script>
+  <script src="club-finals-data.js?v=20261216m38"></script>
+  <script src="champions-extra.js?v=20261216m38"></script>
+  <script src="champions-timeline.js?v=20261216m38"></script>
+  <script src="champions-ui.js?v=20261216m40"></script>
+  <script src="wc-squads-history.js?v=1"></script>
+  <script src="archive-stats-data.js?v=1"></script>
+  <script src="bracket-lines.js?v=mobile9"></script>
+  <script src="honours-data.js"></script>
+  <script src="honours-people.js"></script>
+  <script src="honours-ui.js?v=20261216m45"></script>
+  <script src="club-logos-map.js?v=20261216m41"></script>
+  <script src="extra-tournaments-archive.js?v=20261216m40"></script>
+  <script src="wc-archive-ui.js?v=20261216m40"></script>
+  <script src="player-honors.js?v=1"></script>
+  <script src="legends-ui.js?v=20261216m45"></script>
+  <script src="managers-ui.js?v=20261216m15"></script>
+  <script src="market-values-ui.js?v=20261216m21"></script>
+  <script src="heritage-chronicles-ui.js?v=20261216m17"></script>
+  <script src="classic-goal-replays.js?v=20261216m40"></script>
+  <script src="encyclopedia-plus-ui.js?v=20261216m40"></script>
+  <script src="kit-studio-ui.js?v=20261216m32"></script>
+  <script src="awards-ui.js?v=20261216m45"></script>
+  <script src="extra-awards-profiles.js?v=20261214i"></script>
+  <script src="award-national-teams.js?v=20261214v"></script>
+  <script src="extra-awards-ui.js?v=20261216m45"></script>
+  <script src="stats-profiles.js?v=20261214l"></script>
+  <script src="stats-data.js?v=20261214p"></script>
+  <script src="stats-ui.js?v=20261216m45"></script>
+  <script src="community-store.js?v=player1"></script>
+  <script src="insights-ui.js?v=20261216m45"></script>
+  <script src="cup-national.js?v=20261215packs"></script>
+  <script src="player-bios.js?v=20261216m1"></script>
+  <script src="bio-extra.js?v=20261216m1"></script>
+  <script src="collection.js?v=20261220q111797922413635"></script>
+  <script src="points.js?v=player1"></script>
+  <script src="feedback-types.js"></script>
+  <script src="site-shell.js?v=20261216m17" defer></script>
+  <script src="league-points.js?v=20261216m36"></script>
+  <script src="lower-leagues.js?v=local3"></script>
+
+  <script src="football-pages.js?v=20261216m65"></script>
+  <template id="careerData"><script src="career-squads.js?v=careerhistory1"></script></template>
+  <script src="games-ui.js?v=20261220q111797922413635"></script>
+  <script src="community-ui.js?v=20261216m21"></script>
+  <script src="platform-enhancements.js?v=20261220q111797922413635"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 155">
+  <!-- Single Gold Star for 2010 World Cup Champions -->
+  <polygon points="60,4 64.5,17.5 78.8,17.5 67.2,26 71.6,39.5 60,31.2 48.4,39.5 52.8,26 41.2,17.5 55.5,17.5" fill="#FACC15" stroke="#B45309" stroke-width="1"/>
+  <!-- RFEF Red & Gold Shield -->
+  <path d="M14,46 H106 V98 C106,126 84,142 60,150 C36,142 14,126 14,98 Z" fill="#DC2626" stroke="#FACC15" stroke-width="5"/>
+  <!-- Royal Crown -->
+  <path d="M38,68 C36,58 46,55 60,55 C74,55 84,58 82,68 Z" fill="none" stroke="#FACC15" stroke-width="3"/>
+  <line x1="60" y1="49" x2="60" y2="68" stroke="#FACC15" stroke-width="2.5"/>
+  <rect x="38" y="67" width="44" height="5" rx="1.5" fill="#FACC15"/>
+  <!-- Pillars of Hercules -->
+  <rect x="24" y="74" width="7" height="38" fill="#FACC15"/>
+  <rect x="89" y="74" width="7" height="38" fill="#FACC15"/>
+  <!-- Coat of Arms Quarters -->
+  <rect x="38" y="75" width="44" height="40" rx="4" fill="#B91C1C" stroke="#FACC15" stroke-width="2.5"/>
+  <line x1="60" y1="75" x2="60" y2="115" stroke="#FACC15" stroke-width="2"/>
+  <line x1="38" y1="95" x2="82" y2="95" stroke="#FACC15" stroke-width="2"/>
+  <circle cx="60" cy="95" r="6" fill="#1D4ED8" stroke="#FACC15" stroke-width="1.8"/>
+  <!-- RFEF Circle 1909 -->
+  <circle cx="60" cy="131" r="12" fill="none" stroke="#FACC15" stroke-width="2.2"/>
+  <text x="60" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#FACC15">RF</text>
+  <text x="60" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#FACC15">EF</text>
+  <text x="38" y="134" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="9" fill="#FACC15">19</text>
+  <text x="82" y="134" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="9" fill="#FACC15">09</text>
+</svg>
