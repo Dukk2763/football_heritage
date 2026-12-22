@@ -430,7 +430,7 @@
       ? `
         <div class="fm-nav-bar">
           <button class="fm-nav-btn" id="fmPrevTeam" title="Đội trước (←)">‹ #${prevTeam.rank} ${esc(viName(prevTeam.code, prevTeam.nameEn))}</button>
-          <span class="fm-nav-meta">Đội <strong>${navIdx + 1} / ${navList.length}</strong> · Phím ← →</span>
+          <span class="fm-nav-meta">Đội <strong>${navIdx + 1} / ${navList.length}</strong><span class="fm-kbd-hint"> · Phím ← →</span></span>
           <button class="fm-nav-btn" id="fmNextTeam" title="Đội tiếp (→)">#${nextTeam.rank} ${esc(viName(nextTeam.code, nextTeam.nameEn))} ›</button>
         </div>`
       : '';

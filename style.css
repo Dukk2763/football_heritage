@@ -10117,3 +10117,428 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
 #playerHub #exit:hover{background:#ff887712}
 #playerHub button:focus-visible{outline:2px solid #ffcf66;outline-offset:2px}
 @media(max-width:400px){#playerHub #avatars{gap:4px}#playerHub .ph-summary{padding:10px;gap:10px}#playerHub #stats{font-size:12px}}
+
+/* ===== MOBILE HORIZONTAL & COMPACT GRID OVERRIDES ===== */
+.hero-toc-wrap { margin: 0; }
+.hero-toc-toggle { display: none; }
+
+@media (max-width: 680px) {
+  /* 0. Header topbar: luôn nằm gọn 1 hàng ngang, không rớt nút mặt trời xuống dòng */
+  .topbar-inner {
+    gap: 6px !important;
+    padding: 8px 10px !important;
+    flex-wrap: nowrap !important;
+  }
+  .brand {
+    gap: 6px !important;
+    min-width: 0 !important;
+    flex-shrink: 1 !important;
+  }
+  .brand-crest,
+  .brand-crest svg {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .brand-title {
+    font-size: 0.9rem !important;
+    letter-spacing: 0.02em !important;
+    white-space: nowrap !important;
+  }
+  .brand-sub { display: none !important; }
+  .topbar-utils {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 5px !important;
+    flex-shrink: 0 !important;
+  }
+  .topbar-utils .gs-trigger-btn {
+    height: 32px !important;
+    padding: 0 9px !important;
+    font-size: 0.76rem !important;
+    min-width: auto !important;
+  }
+  .topbar-utils .theme-toggle-btn {
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    padding: 0 !important;
+    font-size: 0.86rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .topbar-utils .theme-toggle-btn svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* 0B. Mục lục chuyên mục thu gọn 1 thanh bấm mở + 3 ô thống kê xếp ngang 3 cột */
+  .hero-toc-wrap {
+    margin: 12px 0 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .hero-toc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 14px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--gold-bright);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  .hero-toc-toggle::-webkit-details-marker { display: none; }
+  .hero-toc-wrap[open] .hero-toc-arrow { transform: rotate(180deg); }
+  .hero-toc-arrow { transition: transform 0.2s ease; font-size: 0.9rem; }
+  .hero-toc-wrap .hero-quick-links {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+    padding: 0 10px 12px !important;
+    margin: 0 !important;
+  }
+  .hero-toc-wrap .hero-jump {
+    width: 100%;
+    padding: 8px 6px !important;
+    font-size: 0.74rem !important;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .hero-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin-top: 12px !important;
+  }
+  .hero-stats .stat-card {
+    padding: 10px 8px !important;
+    text-align: center;
+  }
+  .hero-stats .stat-card strong { font-size: 1.05rem !important; }
+  .hero-stats .stat-card span { font-size: 0.68rem !important; line-height: 1.25; }
+
+  /* 0C. Timeline mode chips cuộn ngang 1 dòng + sửa tràn select Toàn thế giới */
+  .tl-mode-bar {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+  .tl-mode-bar::-webkit-scrollbar { display: none; }
+  .tl-mode-bar .chip {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    font-size: 0.76rem !important;
+    padding: 7px 11px !important;
+  }
+  .tl-toolbar,
+  .fifa-toolbar {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 10px !important;
+    overflow: hidden !important;
+  }
+  .tl-toolbar .fifa-select,
+  .fifa-toolbar .fifa-select,
+  .tl-toolbar .fifa-search,
+  .fifa-toolbar .fifa-search {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 0D. Modal chung & chi tiết đội/áo/huyền thoại/HLV: rộng rãi hơn + thanh chuyển 2 hàng không chồng chữ */
+  .modal-panel {
+    width: min(96vw, 480px) !important;
+    padding: 16px 14px !important;
+  }
+  .fm-logos {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin: 12px 0 !important;
+  }
+  .fm-logos figure {
+    margin: 0 !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 10px 8px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+  }
+  .fm-logos img {
+    width: 68px !important;
+    height: 68px !important;
+    object-fit: contain !important;
+  }
+  .fm-logos figcaption {
+    font-size: 0.71rem !important;
+    line-height: 1.3 !important;
+  }
+  .fm-nav-bar,
+  .fm-nav-bar.player-nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 10px !important;
+  }
+  .fm-nav-bar .fm-nav-meta,
+  .player-nav .fm-nav-meta {
+    grid-column: 1 / -1 !important;
+    order: -1 !important;
+    width: 100% !important;
+    font-size: 0.72rem !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    text-align: center !important;
+  }
+  .fm-nav-bar .fm-nav-btn,
+  .player-profile .fm-nav-btn {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    font-size: 0.74rem !important;
+    padding: 7px 10px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    text-align: center !important;
+  }
+  .fm-kbd-hint { display: none !important; }
+
+  /* 0E. Fix tràn ngang 763px ở Bracket 23 Giải Đấu (wc-archive) */
+  .wca-hero {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .wca-hero > *,
+  .wca-hero-main,
+  .wca-logo-stage,
+  .wca-group-card {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  .wca-group-card {
+    overflow-x: auto !important;
+  }
+
+  /* 0F. Fix chồng chữ footer lên mô tả ở Thánh Địa SVĐ (stadiums) */
+  .std-card,
+  .std-card-body {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-rows: none !important;
+  }
+  .std-card-body {
+    flex: 1 1 auto !important;
+    gap: 8px !important;
+  }
+  .std-card-body p {
+    margin: 0 !important;
+  }
+  .std-card-foot {
+    position: static !important;
+    margin-top: auto !important;
+    padding-top: 8px !important;
+  }
+
+  /* 0G. Fix tràn nhẹ thẻ trận đấu trong 111 Giải Đấu Live */
+  .tm-match-card {
+    grid-template-columns: minmax(0, 1fr) 62px minmax(0, 1fr) !important;
+    gap: 6px !important;
+    padding: 10px 8px !important;
+    overflow: hidden !important;
+  }
+  .tm-match-card > *,
+  .tm-team-side,
+  .tm-team-meta,
+  .tm-country-tag {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* 1. 4 áo mỗi đội: xếp hàng ngang cuộn mượt thay vì xếp dọc hết màn hình */
+  .country-section {
+    padding: 14px 12px;
+    margin-bottom: 16px;
+  }
+  .country-header {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .country-extra-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 6px;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  .country-extra-actions::-webkit-scrollbar { display: none; }
+  .country-extra-actions > button { flex: 0 0 auto; white-space: nowrap; }
+
+  .kits-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+    padding: 2px 2px 8px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(245, 196, 81, 0.35) transparent;
+  }
+  .kits-grid .kit-card {
+    flex: 0 0 174px;
+    min-width: 174px;
+    max-width: 186px;
+    padding: 10px;
+    scroll-snap-align: start;
+  }
+  /* Khi mở rộng trọn bộ (>= 9 áo): chuyển sang lưới 2 cột gọn */
+  .kits-grid:has(.kit-card:nth-child(9)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-x: visible;
+    scroll-snap-type: none;
+    gap: 10px;
+    padding-bottom: 0;
+  }
+  .kits-grid:has(.kit-card:nth-child(9)) .kit-card {
+    flex: none;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .kit-card-top { gap: 4px; min-height: 22px; margin-bottom: 4px; }
+  .kit-mini-crest { width: 18px; height: 18px; padding: 1px; }
+  .kit-year-badge { font-size: 0.96rem; }
+  .kit-brand-tag { display: none; }
+  .kit-type-pill { font-size: 0.62rem; padding: 2px 7px; max-width: 86px; }
+  .confed-pill, .filter-pill, .chip-btn { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .kit-visual-box { height: 138px; margin: 4px 0 8px; padding: 6px; border-radius: 10px; }
+  .kit-visual-box svg,
+  .card-real-photo,
+  .card-real-photo.card-photo-full,
+  .no-photo-placeholder { height: 124px; padding: 2px; }
+  .kit-card-title { font-size: 0.82rem; line-height: 1.3; min-height: 2.6em; margin-bottom: 4px; }
+  .kit-tournament { font-size: 0.7rem; margin-bottom: 5px; }
+  .kit-snippet { -webkit-line-clamp: 2; min-height: 2.6em; font-size: 0.72rem; line-height: 1.35; margin-bottom: 8px; }
+  .kit-card-footer { padding-top: 7px; gap: 4px; }
+  .kit-legend-tag { font-size: 0.68rem; }
+
+  /* 2. Các khu vực Top 3 / Podium / Stories / Preview áo: xếp hàng ngang cuộn mượt */
+  .fifa-podium,
+  .st-podium,
+  .wca-podium-grid,
+  .fm-kits-preview,
+  .club-kits-2627-grid,
+  .era-story-cards,
+  .otd-grid,
+  .intro-stories {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px !important;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(245, 196, 81, 0.35) transparent;
+  }
+  .fifa-podium > *,
+  .st-podium > * {
+    flex: 0 0 68%;
+    min-width: 190px;
+    scroll-snap-align: start;
+  }
+  .wca-podium-grid > *,
+  .fm-kits-preview > *,
+  .club-kits-2627-grid > * {
+    flex: 0 0 174px;
+    min-width: 174px;
+    scroll-snap-align: start;
+  }
+  .era-story-cards > *,
+  .otd-grid > *,
+  .intro-stories > * {
+    flex: 0 0 80%;
+    min-width: 245px;
+    scroll-snap-align: start;
+  }
+
+  /* 3. Các lưới nhiều ô thẻ / KPI / danh sách dài: chuyển sang 2 cột ngang thay vì 1 cột dọc */
+  .tm-kpi-grid,
+  .cm-closet-kpis,
+  .fm-ranks,
+  .fm-facts-grid,
+  .lg-grid,
+  .patches-grid,
+  .cm-closet-grid,
+  .hr-grid,
+  .ea-grid,
+  .pk-grid,
+  .wca-1950-grid,
+  .cm-tier-results,
+  .cm-progress-grid,
+  .tm-squad-grid,
+  #fhAlbum .album-shop {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .tm-kpi,
+  .cm-kpi,
+  .patch-card,
+  .cm-closet-item {
+    padding: 10px;
+  }
+  .cm-ci-img { height: 112px; padding: 6px; }
+
+  /* 0H. Fix ô kết quả Tìm nhanh (#globalSearchModal) bị bóp chữ còn 26px trên màn nhỏ */
+  .gs-item {
+    display: grid !important;
+    grid-template-columns: 40px minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 4px 10px !important;
+    height: auto !important;
+    padding: 10px !important;
+  }
+  .gs-item-media { grid-row: 1 / span 2; }
+  .gs-item-text { min-width: 0 !important; width: 100% !important; }
+  .gs-item-text strong,
+  .gs-item-text small {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .gs-item-cat {
+    grid-column: 2 !important;
+    justify-self: start !important;
+    font-size: 0.68rem !important;
+    padding: 2px 7px !important;
+    max-width: 100% !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

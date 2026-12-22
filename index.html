@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=profile5" />
+  <link rel="stylesheet" href="style.css?v=mobile5" />
   <link rel="stylesheet" href="cup.css?v=finals2">
   <link rel="stylesheet" href="club-cup.css?v=tree4">
   <link rel="stylesheet" href="football-hub.css?v=20261220q111797922413635">
@@ -152,22 +152,38 @@
         <p class="hero-desc">
           Kho lưu trữ toàn diện <strong>211 ĐTQG FIFA &amp; các CLB (<span data-kit-years></span>)</strong> với <strong><span data-kit-total></span> mẫu áo đấu thực tế</strong>, <strong>lịch thi đấu &amp; BXH trực tiếp 111 giải đấu</strong>, <strong>Bracket 23 giải đấu</strong> cùng <strong>Ngôi Đền Huyền Thoại, Quả Bóng Vàng &amp; Puskás</strong> (cập nhật 12/2026).
         </p>
-        <div class="hero-quick-links">
-          <button class="btn-gold btn-sm hero-jump" data-jump="gallery">Áo Đấu 211 Quốc Gia</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="kit-studio">Thiết Kế Áo Đấu</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="tournaments">111 Giải Đấu Live</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="wc-archive">Bracket 23 Giải Đấu</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="legends">Huyền Thoại &amp; QBV</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="managers">HLV Vĩ Đại</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="market-value">Định Giá Thị Trường</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="transfers">Kỷ Lục Chuyển Nhượng</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="stadiums">Thánh Địa SVĐ</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="classic-matches">Sa Bàn Kinh Điển</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="on-this-day">Ngày Này Năm Xưa</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="superlatives">Những Cái &quot;Nhất&quot;</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="scandals">Hồ Sơ Scandal</button>
-          <button class="btn-ghost btn-sm hero-jump" data-jump="fifa">BXH FIFA 12/2026</button>
-        </div>
+        <details class="hero-toc-wrap" id="heroTocWrap" open>
+          <summary class="hero-toc-toggle">
+            <span>📑 Mục lục chuyên mục (14)</span>
+            <span class="hero-toc-arrow">▾</span>
+          </summary>
+          <div class="hero-quick-links">
+            <button class="btn-gold btn-sm hero-jump" data-jump="gallery">Áo Đấu 211 Quốc Gia</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="kit-studio">Thiết Kế Áo Đấu</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="tournaments">111 Giải Đấu Live</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="wc-archive">Bracket 23 Giải Đấu</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="legends">Huyền Thoại &amp; QBV</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="managers">HLV Vĩ Đại</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="market-value">Định Giá Thị Trường</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="transfers">Kỷ Lục Chuyển Nhượng</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="stadiums">Thánh Địa SVĐ</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="classic-matches">Sa Bàn Kinh Điển</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="on-this-day">Ngày Này Năm Xưa</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="superlatives">Những Cái &quot;Nhất&quot;</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="scandals">Hồ Sơ Scandal</button>
+            <button class="btn-ghost btn-sm hero-jump" data-jump="fifa">BXH FIFA 12/2026</button>
+          </div>
+        </details>
+        <script>
+          (() => {
+            const toc = document.getElementById('heroTocWrap');
+            if (!toc) return;
+            if (window.innerWidth <= 680) toc.removeAttribute('open');
+            toc.addEventListener('click', (e) => {
+              if (window.innerWidth <= 680 && e.target.closest('.hero-jump')) toc.removeAttribute('open');
+            });
+          })();
+        </script>
         <div class="hero-stats">
           <div class="stat-card">
             <strong id="statNations">211</strong>
@@ -883,7 +899,7 @@
   <script src="player-nav.js?v=20261214t"></script>
   <script src="compare-search.js?v=20261216m41"></script>
   <script src="app.js?v=20261220q111797922413635"></script>
-  <script src="fifa-ui.js?v=rank10"></script>
+  <script src="fifa-ui.js?v=rank11"></script>
   <script src="match-stats.js?v=1"></script>
   <script src="tournaments-ui.js?v=20261219m100"></script>
   <script src="club-finals-data.js?v=20261216m38"></script>
