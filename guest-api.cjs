@@ -7,7 +7,7 @@ const reqIp=req=>String(req.headers['x-forwarded-for']||req.socket?.remoteAddres
 const logEvent=(entry)=>{heritageDb.addLog(entry).catch(()=>{})};
 const {randomBytes,createHash,createCipheriv,createDecipheriv}=require('node:crypto');
 const hash=s=>createHash('sha256').update(s).digest('hex');
-const slots=new Set(['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
+const slots=new Set(['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1','fh_career_path_stats_v1','fh_bookmarks_v1',
   'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs','fh.notif.seen']);
 function cookie(req,res,token){
   res.setHeader('Set-Cookie','fhGuest='+token+'; Path=/api; Max-Age=31536000; HttpOnly; SameSite=Strict'+(req.socket.encrypted||req.headers.origin?.startsWith('https://')?'; Secure':''));

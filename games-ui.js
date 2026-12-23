@@ -1,4 +1,1236 @@
 // ============================================================================
+// HERITAGE HUB PLUS — FOOTBALL HERITAGE
+// 1. Thẻ "Hôm Nay Trong Lịch Sử" tự động nạp từ kho 366 ngày ngay đầu trang chủ
+// 2. Hệ thống Đánh Dấu Yêu Thích (Bookmarks: Trận kinh điển · Huyền thoại · SVĐ)
+// 3. Hồ Sơ Người Dùng, XP, Cấp Bậc & 12 Huy Hiệu Thành Tích (Profile & Badges)
+// 4. Mini-Game: Đoán Cầu Thủ Qua Sự Nghiệp (Career Path — 5 lượt, Daily & Vô tận)
+// ============================================================================
+(function () {
+  'use strict';
+
+  const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase().trim();
+
+  // ==========================================================================
+  // 1. BOOKMARKS STORE (localStorage: fh_bookmarks_v1)
+  // ==========================================================================
+  const LS_BM = 'fh_bookmarks_v1';
+  const bmListeners = new Set();
+
+  function loadBookmarks() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(LS_BM) || '[]');
+      return Array.isArray(raw) ? raw : [];
+    } catch (_) { return []; }
+  }
+  function saveBookmarks(list) {
+    try {
+      localStorage.setItem(LS_BM, JSON.stringify(list));
+      window.FHGuest?.save?.(LS_BM);
+    } catch (_) {}
+    bmListeners.forEach((fn) => { try { fn(list); } catch (_) {} });
+  }
+
+  const FHBookmarks = {
+    getAll: loadBookmarks,
+    has(type, id) {
+      return loadBookmarks().some((x) => x.type === type && x.id === id);
+    },
+    toggle(item) {
+      if (!item || !item.type || !item.id) return false;
+      const list = loadBookmarks();
+      const idx = list.findIndex((x) => x.type === item.type && x.id === item.id);
+      let saved = false;
+      if (idx >= 0) {
+        list.splice(idx, 1);
+        saved = false;
+      } else {
+        list.unshift({
+          type: item.type,
+          id: item.id,
+          title: item.title || item.id,
+          sub: item.sub || '',
+          ts: Date.now()
+        });
+        saved = true;
+      }
+      saveBookmarks(list);
+      return saved;
+    },
+    remove(type, id) {
+      const list = loadBookmarks().filter((x) => !(x.type === type && x.id === id));
+      saveBookmarks(list);
+    },
+    subscribe(fn) { bmListeners.add(fn); }
+  };
+  window.FHBookmarks = FHBookmarks;
+
+  // Bookmarks Modal
+  let bmFilter = 'all';
+  function ensureBookmarksModal() {
+    let m = document.getElementById('fhBookmarksModal');
+    if (m) return m;
+    m = document.createElement('div');
+    m.id = 'fhBookmarksModal';
+    m.className = 'modal-backdrop hidden';
+    m.innerHTML = `<div class="modal-panel lg-modal fh-bm-modal"><div id="fhBookmarksBody"></div></div>`;
+    document.body.appendChild(m);
+    const close = () => { m.classList.add('hidden'); document.body.style.overflow = ''; };
+    m.addEventListener('click', (e) => { if (e.target === m) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !m.classList.contains('hidden')) close(); });
+    return m;
+  }
+
+  function openBookmarkItem(item) {
+    const m = document.getElementById('fhBookmarksModal');
+    if (m) { m.classList.add('hidden'); document.body.style.overflow = ''; }
+    if (item.type === 'match') {
+      window.__kitRouter?.go('classic-matches', {});
+      setTimeout(() => {
+        const btn = document.querySelector(`[data-cm-pick="${CSS.escape(item.id)}"]`);
+        if (btn) btn.click();
+      }, 280);
+    } else if (item.type === 'legend') {
+      window.__kitRouter?.go('legends', { id: item.id });
+    } else if (item.type === 'stadium') {
+      if (typeof window.__openStadiumDetailById === 'function') {
+        window.__openStadiumDetailById(item.id, { standalone: true });
+      } else {
+        window.__kitRouter?.go('stadiums', {});
+      }
+    }
+  }
+
+  function renderBookmarksModal() {
+    const m = ensureBookmarksModal();
+    const body = m.querySelector('#fhBookmarksBody');
+    const all = FHBookmarks.getAll();
+    const filtered = bmFilter === 'all' ? all : all.filter((x) => x.type === bmFilter);
+    const typeLabel = { match: '⚽ Trận kinh điển', legend: '⭐ Huyền thoại', stadium: '🏟 Sân vận động' };
+    body.innerHTML = `
+      <div class="fh-bm-head">
+        <div>
+          <span class="eyebrow">LƯU TRỮ CÁ NHÂN</span>
+          <h3>★ Mục Yêu Thích Đã Đánh Dấu (${all.length})</h3>
+        </div>
+        <button type="button" class="btn-ghost btn-xs" id="fhBmCloseBtn">✕ Đóng</button>
+      </div>
+      <div class="chip-row" style="margin:10px 0 14px;">
+        ${[
+          ['all', `Tất cả (${all.length})`],
+          ['match', `Trận kinh điển (${all.filter((x) => x.type === 'match').length})`],
+          ['legend', `Huyền thoại (${all.filter((x) => x.type === 'legend').length})`],
+          ['stadium', `Sân vận động (${all.filter((x) => x.type === 'stadium').length})`]
+        ].map(([k, lbl]) => `<button type="button" class="chip sm ${bmFilter === k ? 'active' : ''}" data-bm-filt="${k}">${esc(lbl)}</button>`).join('')}
+      </div>
+      ${filtered.length ? `
+        <div class="fh-bm-list">
+          ${filtered.map((it) => `
+            <div class="fh-bm-item">
+              <button type="button" class="fh-bm-open" data-bm-open-type="${esc(it.type)}" data-bm-open-id="${esc(it.id)}">
+                <span class="fh-bm-tag">${typeLabel[it.type] || '★ Mục đã lưu'}</span>
+                <strong>${esc(it.title)}</strong>
+                ${it.sub ? `<small>${esc(it.sub)}</small>` : ''}
+              </button>
+              <button type="button" class="btn-ghost btn-xs fh-bm-del" title="Bỏ lưu" data-bm-del-type="${esc(it.type)}" data-bm-del-id="${esc(it.id)}">✕</button>
+            </div>
+          `).join('')}
+        </div>
+      ` : `
+        <div class="fh-bm-empty">
+          <p>Chưa có mục nào trong danh sách này.</p>
+          <small>Bấm nút <strong>☆ Lưu</strong> trên bất kỳ <em>Trận Cầu Kinh Điển</em>, <em>Huyền Thoại</em> hoặc <em>Sân Vận Động</em> nào để đánh dấu xem lại nhanh!</small>
+        </div>
+      `}
+    `;
+    body.querySelector('#fhBmCloseBtn')?.addEventListener('click', () => {
+      m.classList.add('hidden');
+      document.body.style.overflow = '';
+    });
+    body.querySelectorAll('[data-bm-filt]').forEach((b) => b.addEventListener('click', () => {
+      bmFilter = b.dataset.bmFilt;
+      renderBookmarksModal();
+    }));
+    body.querySelectorAll('[data-bm-open-id]').forEach((b) => b.addEventListener('click', () => {
+      const it = all.find((x) => x.type === b.dataset.bmOpenType && x.id === b.dataset.bmOpenId);
+      if (it) openBookmarkItem(it);
+    }));
+    body.querySelectorAll('[data-bm-del-id]').forEach((b) => b.addEventListener('click', () => {
+      FHBookmarks.remove(b.dataset.bmDelType, b.dataset.bmDelId);
+      renderBookmarksModal();
+    }));
+  }
+
+  window.__openBookmarksModal = () => {
+    const m = ensureBookmarksModal();
+    renderBookmarksModal();
+    m.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  };
+
+  function injectHeaderBookmarkBtn() {
+    const utilRow = document.querySelector('.util-btn[data-view="community"]')?.parentElement;
+    if (!utilRow || document.getElementById('fhHeaderBookmarksBtn')) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'fhHeaderBookmarksBtn';
+    btn.className = 'nav-btn util-btn';
+    btn.addEventListener('click', () => window.__openBookmarksModal());
+    const updateLabel = () => {
+      const n = FHBookmarks.getAll().length;
+      btn.innerHTML = `★ Yêu Thích${n ? ` <span class="fh-bm-count">${n}</span>` : ''}`;
+    };
+    updateLabel();
+    FHBookmarks.subscribe(updateLabel);
+    utilRow.appendChild(btn);
+  }
+
+  // Auto-inject Bookmark buttons onto Classic Matches, Legends, and Stadiums
+  function makeBookmarkBtn(type, id, title, sub) {
+    const saved = FHBookmarks.has(type, id);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `fh-bm-pin ${saved ? 'is-saved' : ''}`;
+    btn.dataset.fhBmType = type;
+    btn.dataset.fhBmId = id;
+    btn.dataset.fhBmTitle = title;
+    btn.dataset.fhBmSub = sub || '';
+    btn.innerHTML = saved ? '★ Đã lưu' : '☆ Lưu';
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      const nowSaved = FHBookmarks.toggle({ type, id, title, sub });
+      btn.classList.toggle('is-saved', nowSaved);
+      btn.innerHTML = nowSaved ? '★ Đã lưu' : '☆ Lưu';
+    });
+    return btn;
+  }
+
+  function syncInjectedBookmarkButtons() {
+    // 1. Classic Matches: active scoreboard + compact star button on every match card
+    const activePick = document.querySelector('#classicMatchesApp .cm-sel-card.active');
+    const sbCenter = document.querySelector('#classicMatchesApp .cm-sb-center');
+    if (activePick && sbCenter) {
+      const mid = activePick.dataset.cmPick;
+      const existing = sbCenter.querySelector('.fh-bm-pin');
+      if (!existing || existing.dataset.fhBmId !== mid) {
+        if (existing) existing.remove();
+        const mObj = (window.CLASSIC_MATCHES_DATA || []).find((x) => x.id === mid);
+        if (mObj) {
+          const btn = makeBookmarkBtn('match', mObj.id, mObj.title, `${mObj.competition} · ${mObj.date}`);
+          btn.style.marginTop = '6px';
+          sbCenter.appendChild(btn);
+        }
+      }
+    }
+    document.querySelectorAll('#classicMatchesApp .cm-sel-card[data-cm-pick]').forEach((card) => {
+      if (card.querySelector('.fh-bm-pin')) return;
+      const mid = card.dataset.cmPick;
+      const mObj = (window.CLASSIC_MATCHES_DATA || []).find((x) => x.id === mid);
+      if (!mObj) return;
+      const top = card.querySelector('.cm-sel-top');
+      if (top) {
+        const btn = makeBookmarkBtn('match', mObj.id, mObj.title, `${mObj.competition} · ${mObj.date}`);
+        btn.style.padding = '1px 7px';
+        btn.style.fontSize = '0.68rem';
+        top.appendChild(btn);
+      }
+    });
+    // 2. Stadium cards
+    document.querySelectorAll('#stadiumsApp .std-card[data-open-std-enc]').forEach((card) => {
+      if (card.querySelector('.fh-bm-pin')) return;
+      const sid = card.dataset.openStdEnc;
+      const sObj = (window.STADIUMS_DATA || []).find((x) => x.id === sid);
+      if (!sObj) return;
+      const loc = card.querySelector('.std-card-loc');
+      if (loc) {
+        const btn = makeBookmarkBtn('stadium', sObj.id, sObj.name, `${sObj.city || ''} · ${sObj.capacity ? sObj.capacity.toLocaleString('vi-VN') + ' chỗ' : ''}`);
+        btn.style.marginLeft = 'auto';
+        loc.appendChild(btn);
+      }
+    });
+    // 3. Legend cards (data-open-legend)
+    document.querySelectorAll('#view-legends .lg-card[data-open-legend]').forEach((card) => {
+      if (card.querySelector('.fh-bm-pin')) return;
+      const lid = card.dataset.openLegend;
+      const lObj = (window.LEGENDS_DATA || []).find((x) => x.id === lid);
+      if (!lObj) return;
+      const top = card.querySelector('.lg-card-top');
+      if (top) {
+        const btn = makeBookmarkBtn('legend', lObj.id, lObj.name, `${lObj.countryVi || lObj.countryCode || ''} · ${lObj.posVi || lObj.pos || ''}`);
+        btn.style.marginLeft = 'auto';
+        top.appendChild(btn);
+      }
+    });
+  }
+
+  // ==========================================================================
+  // 2. THẺ "HÔM NAY TRONG LỊCH SỬ" NGAY ĐẦU TRANG CHỦ (TỪ KHO 366 NGÀY)
+  // ==========================================================================
+  let homeOtdIdx = 0;
+  function renderHomeOtdBanner() {
+    const box = document.getElementById('onThisDayBox');
+    if (!box) return;
+    const data = window.ON_THIS_DAY_DATA;
+    if (!data) return;
+
+    const now = new Date();
+    const dd = String(now.getDate()).padStart(2, '0');
+    const mm = String(now.getMonth() + 1).padStart(2, '0');
+    const key = `${mm}-${dd}`;
+    const events = Array.isArray(data[key]) ? data[key] : [];
+    if (!events.length) return;
+
+    const safeIdx = ((homeOtdIdx % events.length) + events.length) % events.length;
+    const ev = events[safeIdx];
+    const catBadge = {
+      vietnam: '🇻🇳 Bóng đá Việt Nam',
+      matches: '⚽ Trận đấu lịch sử',
+      birthdays: '🎂 Sinh nhật huyền thoại',
+      clubs: '🏛 Ngày thành lập CLB',
+      records: '🏆 Kỷ lục & Danh hiệu'
+    }[ev.category] || '📅 Lịch sử bóng đá';
+
+    const md = ev.matchDetail;
+    const scorePill = md && md.hn && md.an ? `<span class="fh-otd-score">${esc(md.hn)} <strong>${esc(md.hs)}–${esc(md.as)}</strong> ${esc(md.an)}</span>` : '';
+
+    let host = document.getElementById('fhHomeOtd366');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'fhHomeOtd366';
+      host.className = 'fh-home-otd-card';
+      box.prepend(host);
+    }
+
+    host.innerHTML = `
+      <div class="fh-home-otd-top">
+        <div class="fh-home-otd-eyebrow">
+          <span class="fh-otd-pill">📅 HÔM NAY TRONG LỊCH SỬ · ${dd}/${mm}</span>
+          <span class="fh-otd-cat">${catBadge} · Năm ${esc(ev.year)}</span>
+        </div>
+        <div class="fh-home-otd-nav">
+          <button type="button" class="btn-ghost btn-xs" id="fhOtdPrev" aria-label="Sự kiện trước">‹</button>
+          <span class="fh-otd-counter">${safeIdx + 1}/${events.length}</span>
+          <button type="button" class="btn-ghost btn-xs" id="fhOtdNext" aria-label="Sự kiện tiếp">›</button>
+          <button type="button" class="btn-gold btn-xs" id="fhOtdOpenAll">Khám phá 366 ngày →</button>
+        </div>
+      </div>
+      <div class="fh-home-otd-body">
+        ${ev.clubLogo ? `<img class="fh-otd-thumb" src="${esc(ev.clubLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ev.countryCode ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
+        <div class="fh-home-otd-copy">
+          <h4>${esc(ev.title)}</h4>
+          <p>${esc(ev.desc)}</p>
+          ${scorePill}
+        </div>
+      </div>
+    `;
+
+    host.querySelector('#fhOtdPrev')?.addEventListener('click', () => { homeOtdIdx = safeIdx - 1; renderHomeOtdBanner(); });
+    host.querySelector('#fhOtdNext')?.addEventListener('click', () => { homeOtdIdx = safeIdx + 1; renderHomeOtdBanner(); });
+    host.querySelector('#fhOtdOpenAll')?.addEventListener('click', () => {
+      window.__kitRouter?.go('on-this-day', {});
+    });
+  }
+
+  function scheduleHomeOtdLoad() {
+    const run = () => {
+      if (window.ON_THIS_DAY_DATA) { renderHomeOtdBanner(); return; }
+      if (typeof window.loadFeature === 'function' && document.getElementById('encPlusData')) {
+        window.loadFeature('encPlusData').then(() => renderHomeOtdBanner()).catch(() => {});
+      }
+    };
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(run, { timeout: 2200 });
+    } else {
+      setTimeout(run, 1200);
+    }
+  }
+
+  // ==========================================================================
+  // 3. MINI-GAME: ĐOÁN CẦU THỦ QUA SỰ NGHIỆP (CAREER PATH — 5 LƯỢT)
+  // ==========================================================================
+  const LS_CP = 'fh_career_path_stats_v1';
+  const CP_DAILY_RESET_TOKEN = '2026-12-23-r2';
+  function loadCpStats() {
+    let st;
+    try { st = JSON.parse(localStorage.getItem(LS_CP)) || { played: 0, won: 0, streak: 0, best: 0, score: 0, dailyDone: '' }; }
+    catch (_) { st = { played: 0, won: 0, streak: 0, best: 0, score: 0, dailyDone: '' }; }
+    if (st.resetToken !== CP_DAILY_RESET_TOKEN) {
+      if (st.dailyDone === '2026-12-23') st.dailyDone = '';
+      if (st.dailyRewardDate === '2026-12-23') st.dailyRewardDate = '';
+      if (st.dailyState && (st.dailyState.date === '2026-12-23' || st.dailyState.day === '2026-12-23')) delete st.dailyState;
+      st.resetToken = CP_DAILY_RESET_TOKEN;
+      try { localStorage.setItem(LS_CP, JSON.stringify(st)); } catch (_) {}
+    }
+    return st;
+  }
+  function saveCpStats(s) {
+    try { localStorage.setItem(LS_CP, JSON.stringify(s)); window.FHGuest?.save?.(LS_CP); } catch (_) {}
+  }
+
+  const BASE_CAREER_POOL = [
+    { name: 'Lionel Messi', aliases: ['messi', 'leo messi'], nat: 'Argentina 🇦🇷', pos: 'Tiền đạo cánh / Số 10', hint: '8 Quả Bóng Vàng · Vô địch World Cup 2022', clubs: [['FC Barcelona', '2004–2021'], ['Paris Saint-Germain', '2021–2023'], ['Inter Miami', '2023–nay']] },
+    { name: 'Cristiano Ronaldo', aliases: ['ronaldo', 'cr7', 'cristiano'], nat: 'Bồ Đào Nha 🇵🇹', pos: 'Tiền đạo', hint: '5 Quả Bóng Vàng · Vua phá lưới C1 mọi thời đại', clubs: [['Sporting CP', '2002–2003'], ['Manchester United', '2003–2009'], ['Real Madrid', '2009–2018'], ['Juventus', '2018–2021'], ['Manchester United', '2021–2022'], ['Al-Nassr', '2023–nay']] },
+    { name: 'Zlatan Ibrahimović', aliases: ['zlatan', 'ibrahimovic', 'ibra'], nat: 'Thụy Điển 🇸🇪', pos: 'Trung phong', hint: 'Chủ nhân giải Puskás 2013 · Vô địch tại 4 giải lớn châu Âu', clubs: [['Malmö FF', '1999–2001'], ['Ajax', '2001–2004'], ['Juventus', '2004–2006'], ['Inter Milan', '2006–2009'], ['FC Barcelona', '2009–2010'], ['AC Milan', '2010–2012'], ['PSG', '2012–2016'], ['Man Utd', '2016–2018'], ['AC Milan', '2020–2023']] },
+    { name: 'Ronaldo Nazário', aliases: ['ronaldo r9', 'r9', 'ronaldo beo', 'ronaldo brazil'], nat: 'Brazil 🇧🇷', pos: 'Trung phong', hint: 'Người ngoài hành tinh · 2 World Cup & 2 Quả Bóng Vàng', clubs: [['Cruzeiro', '1993–1994'], ['PSV Eindhoven', '1994–1996'], ['FC Barcelona', '1996–1997'], ['Inter Milan', '1997–2002'], ['Real Madrid', '2002–2007'], ['AC Milan', '2007–2008'], ['Corinthians', '2009–2011']] },
+    { name: 'Ronaldinho', aliases: ['ronaldinho gaucho', 'ro vau'], nat: 'Brazil 🇧🇷', pos: 'Tiền vệ công', hint: 'Ảo thuật gia sân cỏ · Quả Bóng Vàng 2005', clubs: [['Grêmio', '1998–2001'], ['Paris Saint-Germain', '2001–2003'], ['FC Barcelona', '2003–2008'], ['AC Milan', '2008–2011'], ['Flamengo', '2011–2012'], ['Atlético Mineiro', '2012–2014']] },
+    { name: 'David Beckham', aliases: ['beckham', 'becks'], nat: 'Anh 🏴󠁧󠁢󠁥󠁮󠁧󠁿', pos: 'Tiền vệ phải', hint: 'Chuyên gia đá phạt & tạt bóng số 7 huyền thoại', clubs: [['Manchester United', '1992–2003'], ['Real Madrid', '2003–2007'], ['LA Galaxy', '2007–2012'], ['AC Milan (mượn)', '2009, 2010'], ['Paris Saint-Germain', '2013']] },
+    { name: 'Thierry Henry', aliases: ['henry', 'titi'], nat: 'Pháp 🇫🇷', pos: 'Tiền đạo', hint: 'Đứa con của thần gió · Huyền thoại The Invincibles', clubs: [['AS Monaco', '1994–1999'], ['Juventus', '1999'], ['Arsenal', '1999–2007'], ['FC Barcelona', '2007–2010'], ['New York Red Bulls', '2010–2014']] },
+    { name: 'Zinédine Zidane', aliases: ['zidane', 'zizou'], nat: 'Pháp 🇫🇷', pos: 'Tiền vệ công', hint: 'Quả Bóng Vàng 1998 · Cú vô-lê thiên thần 2002', clubs: [['AS Cannes', '1989–1992'], ['Girondins Bordeaux', '1992–1996'], ['Juventus', '1996–2001'], ['Real Madrid', '2001–2006']] },
+    { name: 'Kaká', aliases: ['kaka', 'ricardo kaka'], nat: 'Brazil 🇧🇷', pos: 'Tiền vệ công', hint: 'Thiên thần sân cỏ · Quả Bóng Vàng 2007', clubs: [['São Paulo', '2001–2003'], ['AC Milan', '2003–2009'], ['Real Madrid', '2009–2013'], ['AC Milan', '2013–2014'], ['Orlando City', '2014–2017']] },
+    { name: 'Luka Modrić', aliases: ['modric'], nat: 'Croatia 🇭🇷', pos: 'Tiền vệ trung tâm', hint: 'Quả Bóng Vàng 2018 · 6 lần vô địch Champions League', clubs: [['Dinamo Zagreb', '2003–2008'], ['Tottenham Hotspur', '2008–2012'], ['Real Madrid', '2012–2025'], ['AC Milan', '2025–nay']] },
+    { name: 'Toni Kroos', aliases: ['kroos'], nat: 'Đức 🇩🇪', pos: 'Tiền vệ trung tâm', hint: 'Nhà vô địch World Cup 2014 · 6 Cúp C1 châu Âu', clubs: [['Bayern Munich', '2007–2014'], ['Bayer Leverkusen (mượn)', '2009–2010'], ['Real Madrid', '2014–2024']] },
+    { name: 'Andrés Iniesta', aliases: ['iniesta'], nat: 'Tây Ban Nha 🇪🇸', pos: 'Tiền vệ trung tâm', hint: 'Ghi bàn phút 116 Chung kết World Cup 2010', clubs: [['FC Barcelona', '2002–2018'], ['Vissel Kobe', '2018–2023'], ['Emirates Club', '2023–2024']] },
+    { name: 'Andrea Pirlo', aliases: ['pirlo'], nat: 'Ý 🇮🇹', pos: 'Tiền vệ kiến thiết lùi sâu', hint: 'Kiến trúc sư từng khoác áo cả 3 ông lớn nước Ý', clubs: [['Brescia', '1995–1998'], ['Inter Milan', '1998–2001'], ['AC Milan', '2001–2011'], ['Juventus', '2011–2015'], ['New York City FC', '2015–2017']] },
+    { name: 'Gianluigi Buffon', aliases: ['buffon', 'gigi buffon'], nat: 'Ý 🇮🇹', pos: 'Thủ môn', hint: 'Thủ môn vĩ đại nhất lịch sử Serie A · Vô địch WC 2006', clubs: [['Parma', '1995–2001'], ['Juventus', '2001–2018'], ['Paris Saint-Germain', '2018–2019'], ['Juventus', '2019–2021'], ['Parma', '2021–2023']] },
+    { name: 'Kylian Mbappé', aliases: ['mbappe'], nat: 'Pháp 🇫🇷', pos: 'Tiền đạo', hint: 'Hat-trick Chung kết World Cup 2022 · Tốc độ tia chớp', clubs: [['AS Monaco', '2015–2017'], ['Paris Saint-Germain', '2017–2024'], ['Real Madrid', '2024–nay']] },
+    { name: 'Erling Haaland', aliases: ['haaland'], nat: 'Na Uy 🇳🇴', pos: 'Trung phong', hint: 'Kỷ lục 36 bàn trong 1 mùa Ngoại Hạng Anh', clubs: [['Molde FK', '2017–2019'], ['Red Bull Salzburg', '2019–2020'], ['Borussia Dortmund', '2020–2022'], ['Manchester City', '2022–nay']] },
+    { name: 'Neymar Jr', aliases: ['neymar'], nat: 'Brazil 🇧🇷', pos: 'Tiền đạo cánh', hint: 'Bản hợp đồng kỷ lục thế giới €222 triệu', clubs: [['Santos', '2009–2013'], ['FC Barcelona', '2013–2017'], ['Paris Saint-Germain', '2017–2023'], ['Al-Hilal', '2023–2025'], ['Santos', '2025–nay']] },
+    { name: 'Robert Lewandowski', aliases: ['lewandowski', 'lewy'], nat: 'Ba Lan 🇵🇱', pos: 'Trung phong', hint: 'Ghi 5 bàn trong 9 phút tại Bundesliga', clubs: [['Lech Poznań', '2008–2010'], ['Borussia Dortmund', '2010–2014'], ['Bayern Munich', '2014–2022'], ['FC Barcelona', '2022–nay']] },
+    { name: 'Luis Suárez', aliases: ['suarez', 'el pistolero'], nat: 'Uruguay 🇺🇾', pos: 'Trung phong', hint: '2 Chiếc Giày Vàng châu Âu · Bộ ba MSN huyền thoại', clubs: [['Nacional', '2005–2006'], ['Groningen', '2006–2007'], ['Ajax', '2007–2011'], ['Liverpool', '2011–2014'], ['FC Barcelona', '2014–2020'], ['Atlético Madrid', '2020–2022'], ['Inter Miami', '2024–nay']] },
+    { name: 'Karim Benzema', aliases: ['benzema', 'kb9'], nat: 'Pháp 🇫🇷', pos: 'Trung phong', hint: 'Quả Bóng Vàng 2022 · 5 lần vô địch Champions League', clubs: [['Olympique Lyonnais', '2005–2009'], ['Real Madrid', '2009–2023'], ['Al-Ittihad', '2023–nay']] },
+    { name: 'Mohamed Salah', aliases: ['salah', 'mo salah'], nat: 'Ai Cập 🇪🇬', pos: 'Tiền đạo cánh phải', hint: 'Vị Vua Ai Cập tại Anfield · 3+ Chiếc Giày Vàng NHA', clubs: [['FC Basel', '2012–2014'], ['Chelsea', '2014–2016'], ['Fiorentina (mượn)', '2015'], ['AS Roma', '2015–2017'], ['Liverpool', '2017–nay']] },
+    { name: 'Kevin De Bruyne', aliases: ['de bruyne', 'kdb'], nat: 'Bỉ 🇧🇪', pos: 'Tiền vệ công', hint: 'Vua kiến tạo Ngoại Hạng Anh · Nhạc trưởng Man City', clubs: [['Genk', '2008–2012'], ['Chelsea', '2012–2014'], ['Werder Bremen (mượn)', '2012–2013'], ['VfL Wolfsburg', '2014–2015'], ['Manchester City', '2015–2025']] },
+    { name: 'Wayne Rooney', aliases: ['rooney', 'wazza'], nat: 'Anh 🏴󠁧󠁢󠁥󠁮󠁧󠁿', pos: 'Tiền đạo', hint: 'Chân sút số 1 lịch sử Manchester United (253 bàn)', clubs: [['Everton', '2002–2004'], ['Manchester United', '2004–2017'], ['Everton', '2017–2018'], ['D.C. United', '2018–2019'], ['Derby County', '2020–2021']] },
+    { name: 'Didier Drogba', aliases: ['drogba'], nat: 'Bờ Biển Ngà 🇨🇮', pos: 'Trung phong', hint: 'Voi rừng · Người hùng Chung kết C1 2012 tại Munich', clubs: [['Guingamp', '2002–2003'], ['Marseille', '2003–2004'], ['Chelsea', '2004–2012'], ['Shanghai Shenhua', '2012'], ['Galatasaray', '2013–2014'], ['Chelsea', '2014–2015']] },
+    { name: 'Eden Hazard', aliases: ['hazard'], nat: 'Bỉ 🇧🇪', pos: 'Tiền đạo cánh trái', hint: 'Ảo thuật gia số 10 Stamford Bridge', clubs: [['Lille OSC', '2007–2012'], ['Chelsea', '2012–2019'], ['Real Madrid', '2019–2023']] },
+    { name: 'Gareth Bale', aliases: ['bale'], nat: 'Xứ Wales 🏴󠁧󠁢󠁷󠁬󠁳󠁿', pos: 'Tiền đạo cánh phải', hint: 'Cú xe đạp chổng ngược Chung kết C1 2018', clubs: [['Southampton', '2006–2007'], ['Tottenham Hotspur', '2007–2013'], ['Real Madrid', '2013–2022'], ['Tottenham (mượn)', '2020–2021'], ['LAFC', '2022–2023']] },
+    { name: 'Harry Kane', aliases: ['kane'], nat: 'Anh 🏴󠁧󠁢󠁥󠁮󠁧󠁿', pos: 'Trung phong', hint: 'Chân sút số 1 lịch sử Tuyển Anh & Tottenham', clubs: [['Tottenham Hotspur', '2011–2023'], ['Leicester City (mượn)', '2013'], ['Bayern Munich', '2023–nay']] },
+    { name: 'Son Heung-min', aliases: ['son', 'sonny'], nat: 'Hàn Quốc 🇰🇷', pos: 'Tiền đạo cánh trái', hint: 'Chủ nhân Puskás 2020 & Vua phá lưới NHA châu Á đầu tiên', clubs: [['Hamburger SV', '2010–2013'], ['Bayer Leverkusen', '2013–2015'], ['Tottenham Hotspur', '2015–2025']] },
+    { name: 'Park Ji-sung', aliases: ['park ji sung'], nat: 'Hàn Quốc 🇰🇷', pos: 'Tiền vệ', hint: '"Ba lá phổi" châu Á đầu tiên vô địch Champions League', clubs: [['Kyoto Purple Sanga', '2000–2003'], ['PSV Eindhoven', '2003–2005'], ['Manchester United', '2005–2012'], ['QPR', '2012–2014']] },
+    { name: 'Virgil van Dijk', aliases: ['van dijk', 'vvd'], nat: 'Hà Lan 🇳🇱', pos: 'Trung vệ', hint: 'Á quân Quả Bóng Vàng 2019 · Thủ quân Liverpool', clubs: [['Groningen', '2011–2013'], ['Celtic', '2013–2015'], ['Southampton', '2015–2018'], ['Liverpool', '2018–nay']] },
+    { name: 'Sergio Ramos', aliases: ['ramos'], nat: 'Tây Ban Nha 🇪🇸', pos: 'Trung vệ', hint: 'Cú đánh đầu 92:48 mở ra La Décima', clubs: [['Sevilla', '2004–2005'], ['Real Madrid', '2005–2021'], ['Paris Saint-Germain', '2021–2023'], ['Sevilla', '2023–2024'], ['Monterrey', '2025–nay']] },
+    { name: 'Ángel Di María', aliases: ['di maria'], nat: 'Argentina 🇦🇷', pos: 'Tiền vệ cánh', hint: 'Ghi bàn ở cả Chung kết Olympic, Copa 2021 & World Cup 2022', clubs: [['Rosario Central', '2005–2007'], ['Benfica', '2007–2010'], ['Real Madrid', '2010–2014'], ['Man Utd', '2014–2015'], ['PSG', '2015–2022'], ['Juventus', '2022–2023'], ['Benfica', '2023–2025']] },
+    { name: 'Samuel Eto\'o', aliases: ['etoo', 'eto o'], nat: 'Cameroon 🇨🇲', pos: 'Trung phong', hint: 'Cầu thủ duy nhất giành 2 Cú Ăn Ba liên tiếp với 2 CLB khác nhau', clubs: [['Real Madrid', '1997–2000'], ['Mallorca', '2000–2004'], ['FC Barcelona', '2004–2009'], ['Inter Milan', '2009–2011'], ['Anzhi', '2011–2013'], ['Chelsea', '2013–2014']] },
+    { name: 'Mesut Özil', aliases: ['ozil'], nat: 'Đức 🇩🇪', pos: 'Tiền vệ công', hint: 'Vua kiến tạo World Cup 2014 & số 10 tài hoa', clubs: [['Schalke 04', '2006–2008'], ['Werder Bremen', '2008–2010'], ['Real Madrid', '2010–2013'], ['Arsenal', '2013–2021'], ['Fenerbahçe', '2021–2022']] },
+    { name: 'Sergio Agüero', aliases: ['aguero', 'kun aguero'], nat: 'Argentina 🇦🇷', pos: 'Trung phong', hint: 'Khoảnh khắc 93:20 lịch sử Ngoại Hạng Anh', clubs: [['Independiente', '2003–2006'], ['Atlético Madrid', '2006–2011'], ['Manchester City', '2011–2021'], ['FC Barcelona', '2021']] },
+    { name: 'Carlos Tévez', aliases: ['tevez'], nat: 'Argentina 🇦🇷', pos: 'Tiền đạo', hint: 'Từng vô địch Ngoại Hạng Anh cùng cả Man Utd lẫn Man City', clubs: [['Boca Juniors', '2001–2004'], ['Corinthians', '2005–2006'], ['West Ham', '2006–2007'], ['Man Utd', '2007–2009'], ['Man City', '2009–2013'], ['Juventus', '2013–2015'], ['Boca Juniors', '2015–2021']] },
+    { name: 'Jude Bellingham', aliases: ['bellingham'], nat: 'Anh 🏴󠁧󠁢󠁥󠁮󠁧󠁿', pos: 'Tiền vệ', hint: 'Cậu Bé Vàng 2023 · Số 5 bùng nổ tại Bernabéu', clubs: [['Birmingham City', '2019–2020'], ['Borussia Dortmund', '2020–2023'], ['Real Madrid', '2023–nay']] },
+    { name: 'Antoine Griezmann', aliases: ['griezmann'], nat: 'Pháp 🇫🇷', pos: 'Tiền đạo / Hộ công', hint: 'Chân sút vĩ đại nhất lịch sử Atlético Madrid · Vô địch WC 2018', clubs: [['Real Sociedad', '2009–2014'], ['Atlético Madrid', '2014–2019'], ['FC Barcelona', '2019–2021'], ['Atlético Madrid', '2021–nay']] },
+    { name: 'Nguyễn Quang Hải', aliases: ['quang hai'], nat: 'Việt Nam 🇻🇳', pos: 'Tiền vệ công', hint: 'Chủ nhân "Cầu vồng trong tuyết" Thường Châu & QBV Việt Nam 2018', clubs: [['CLB Hà Nội', '2016–2022'], ['Pau FC (Pháp)', '2022–2023'], ['Công An Hà Nội', '2023–nay']] },
+    { name: 'Lê Công Vinh', aliases: ['cong vinh', 'cv9'], nat: 'Việt Nam 🇻🇳', pos: 'Tiền đạo', hint: 'Cú đánh đầu ngược phút 90+4 Mỹ Đình · 3 QBV Việt Nam', clubs: [['Sông Lam Nghệ An', '2004–2008'], ['Hà Nội T&T', '2008–2011'], ['Leixões (Bồ Đào Nha)', '2009'], ['Consadole Sapporo (Nhật)', '2013'], ['Becamex Bình Dương', '2015–2016']] },
+    { name: 'Nguyễn Công Phượng', aliases: ['cong phuong'], nat: 'Việt Nam 🇻🇳', pos: 'Tiền đạo', hint: 'Số 10 kỹ thuật từng xuất ngoại sang Nhật Bản, Hàn Quốc & Bỉ', clubs: [['Hoàng Anh Gia Lai', '2015–2022'], ['Mito HollyHock (mượn)', '2016'], ['Incheon United (mượn)', '2019'], ['Sint-Truidense (mượn)', '2019'], ['Yokohama FC', '2023–2024'], ['Bình Phước', '2024–nay']] },
+    { name: 'Nguyễn Xuân Son', aliases: ['xuan son', 'rafaelson'], nat: 'Việt Nam 🇻🇳', pos: 'Trung phong', hint: 'Vua phá lưới & Cầu thủ xuất sắc nhất ASEAN Cup 2024', clubs: [['Vitória (Brazil)', '2015–2018'], ['Vegalta Sendai (Nhật)', '2018'], ['Næstved (Đan Mạch)', '2019'], ['Nam Định', '2020'], ['SHB Đà Nẵng', '2021'], ['Bình Định', '2022–2023'], ['Thép Xanh Nam Định', '2023–nay']] },
+    { name: 'Đoàn Văn Hậu', aliases: ['van hau'], nat: 'Việt Nam 🇻🇳', pos: 'Hậu vệ trái', hint: 'Hậu vệ trái tài năng từng khoác áo SC Heerenveen tại Hà Lan', clubs: [['CLB Hà Nội', '2017–2022'], ['SC Heerenveen (mượn)', '2019–2020'], ['Công An Hà Nội', '2023–nay']] },
+    { name: 'Nguyễn Hoàng Đức', aliases: ['hoang duc'], nat: 'Việt Nam', pos: 'Tiền vệ trung tâm', hint: '2 Quả Bóng Vàng Việt Nam (2021, 2023)', clubs: [['Thể Công - Viettel', '2017–2024'], ['Phù Đổng Ninh Bình', '2024–nay']] },
+    { name: 'Rodri', aliases: ['rodrigo hernandez'], nat: 'Tây Ban Nha', pos: 'Tiền vệ phòng ngự', hint: 'Quả Bóng Vàng 2024 · Ghi bàn Chung kết C1 2023', clubs: [['Villarreal', '2015–2018'], ['Atlético Madrid', '2018–2019'], ['Manchester City', '2019–nay']] },
+    { name: 'Vinícius Júnior', aliases: ['vinicius', 'vini jr'], nat: 'Brazil', pos: 'Tiền đạo cánh trái', hint: 'Ghi bàn ở 2 trận Chung kết C1 (2022, 2024) · FIFA The Best 2024', clubs: [['Flamengo', '2017–2018'], ['Real Madrid', '2018–nay']] },
+    { name: 'Emiliano Martínez', aliases: ['dibu martinez', 'emi martinez'], nat: 'Argentina', pos: 'Thủ môn', hint: '2× Cúp Yashin (2023, 2024) · Găng Tay Vàng World Cup 2022', clubs: [['Arsenal', '2012–2020'], ['Getafe (mượn)', '2017–2018'], ['Aston Villa', '2020–nay']] },
+    { name: 'Thibaut Courtois', aliases: ['courtois'], nat: 'Bỉ', pos: 'Thủ môn', hint: 'Cúp Yashin 2022 · Găng Tay Vàng World Cup 2018', clubs: [['Genk', '2009–2011'], ['Atlético Madrid (mượn)', '2011–2014'], ['Chelsea', '2014–2018'], ['Real Madrid', '2018–nay']] },
+    { name: 'Gianluigi Donnarumma', aliases: ['donnarumma'], nat: 'Ý', pos: 'Thủ môn', hint: 'Cúp Yashin 2021 · Cầu thủ xuất sắc nhất EURO 2020', clubs: [['AC Milan', '2015–2021'], ['Paris Saint-Germain', '2021–nay']] },
+    { name: 'Alisson Becker', aliases: ['alisson'], nat: 'Brazil', pos: 'Thủ môn', hint: 'Chủ nhân Cúp Yashin đầu tiên (2019) · Vô địch C1 & Copa 2019', clubs: [['Internacional', '2013–2016'], ['AS Roma', '2016–2018'], ['Liverpool', '2018–nay']] },
+    { name: 'Pedri', aliases: ['pedri gonzalez'], nat: 'Tây Ban Nha', pos: 'Tiền vệ trung tâm', hint: 'Cậu Bé Vàng (Golden Boy) 2021 · Vô địch EURO 2024', clubs: [['Las Palmas', '2019–2020'], ['FC Barcelona', '2020–nay']] },
+    { name: 'Florian Wirtz', aliases: ['wirtz'], nat: 'Đức', pos: 'Tiền vệ công', hint: 'Cầu thủ xuất sắc nhất Bundesliga 2023/24 bất bại cùng Leverkusen', clubs: [['Bayer Leverkusen', '2020–2025'], ['Liverpool', '2025–nay']] },
+    { name: 'Cole Palmer', aliases: ['palmer'], nat: 'Anh', pos: 'Tiền vệ công', hint: 'Ghi bàn Chung kết EURO 2024 · Ngôi sao số 1 Chelsea', clubs: [['Manchester City', '2020–2023'], ['Chelsea', '2023–nay']] },
+    { name: 'Lautaro Martínez', aliases: ['lautaro'], nat: 'Argentina', pos: 'Trung phong', hint: 'Vua phá lưới Copa América 2024 & Serie A 2023/24', clubs: [['Racing Club', '2015–2018'], ['Inter Milan', '2018–nay']] },
+    { name: 'Julián Álvarez', aliases: ['julian alvarez', 'alvarez'], nat: 'Argentina', pos: 'Tiền đạo', hint: 'Vô địch World Cup, Copa América, C1 & Libertadores trước tuổi 24', clubs: [['River Plate', '2018–2022'], ['Manchester City', '2022–2024'], ['Atlético Madrid', '2024–nay']] },
+    { name: 'Ousmane Dembélé', aliases: ['dembele'], nat: 'Pháp', pos: 'Tiền đạo cánh', hint: 'Vô địch World Cup 2018 · Quả Bóng Vàng 2025', clubs: [['Stade Rennais', '2015–2016'], ['Borussia Dortmund', '2016–2017'], ['FC Barcelona', '2017–2023'], ['Paris Saint-Germain', '2023–nay']] },
+    { name: 'N\'Golo Kanté', aliases: ['kante', 'ngolo kante'], nat: 'Pháp', pos: 'Tiền vệ phòng ngự', hint: 'Vô địch NHA liên tiếp cùng Leicester & Chelsea · Vô địch WC 2018', clubs: [['Caen', '2013–2015'], ['Leicester City', '2015–2016'], ['Chelsea', '2016–2023'], ['Al-Ittihad', '2023–nay']] }
+  ];
+
+  const NAT_TO_FIFA = {
+    'argentina': 'ARG', 'bo dao nha': 'POR', 'thuy dien': 'SWE', 'brazil': 'BRA',
+    'anh': 'ENG', 'phap': 'FRA', 'croatia': 'CRO', 'duc': 'GER', 'tay ban nha': 'ESP',
+    'y': 'ITA', 'na uy': 'NOR', 'ba lan': 'POL', 'uruguay': 'URU', 'ai cap': 'EGY',
+    'bi': 'BEL', 'bo bien nga': 'CIV', 'xu wales': 'WAL', 'han quoc': 'KOR',
+    'ha lan': 'NED', 'cameroon': 'CMR', 'viet nam': 'VIE', 'hungary': 'HUN',
+    'nhat ban': 'JPN', 'colombia': 'COL', 'chile': 'CHI', 'mexico': 'MEX',
+    'scotland': 'SCO', 'ireland': 'IRL', 'bac ireland': 'NIR', 'dan mach': 'DEN',
+    'cong hoa sec': 'CZE', 'ch sec': 'CZE', 'tiep khac': 'CZE', 'nga': 'RUS',
+    'lien xo': 'RUS', 'ukraine': 'UKR', 'bulgaria': 'BUL', 'romania': 'ROU',
+    'serbia': 'SRB', 'nam tu': 'SRB', 'ao': 'AUT', 'thuy si': 'SUI',
+    'tho nhi ky': 'TUR', 'hy lap': 'GRE', 'nigeria': 'NGA', 'ghana': 'GHA',
+    'senegal': 'SEN', 'ma roc': 'MAR', 'algeria': 'ALG', 'liberia': 'LBR',
+    'hoa ky': 'USA', 'my': 'USA', 'canada': 'CAN', 'uc': 'AUS', 'iran': 'IRN',
+    'peru': 'PER', 'paraguay': 'PAR', 'ecuador': 'ECU', 'costa rica': 'CRC',
+    'slovakia': 'SVK', 'slovenia': 'SVN', 'bosnia': 'BIH', 'georgia': 'GEO',
+    'gabon': 'GAB', 'guinea': 'GUI', 'mali': 'MLI', 'nam phi': 'RSA'
+  };
+
+  function cleanNatLabel(raw) {
+    return String(raw || '').replace(/[\u{1F1E6}-\u{1F1FF}\u{1F3F4}\u{E0060}-\u{E007F}]+/gu, '').trim();
+  }
+
+  function resolveCountryCode(rawNat, existingCode) {
+    if (existingCode && /^[A-Z]{3}$/.test(existingCode)) return existingCode;
+    const clean = norm(cleanNatLabel(rawNat));
+    return NAT_TO_FIFA[clean] || '';
+  }
+
+  function renderFlagImg(code, natLabel) {
+    if (!code) return '';
+    return `<img class="fh-cp-flag" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(natLabel || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+  }
+
+  function mapPosShort(pos) {
+    const p = norm(pos);
+    if (/thu mon|gk/.test(p)) return 'GK';
+    if (/hau ve|trung ve|df|cb|lb|rb/.test(p)) return 'DF';
+    if (/tien ve|mf|cm|cdm|cam/.test(p)) return 'MF';
+    return 'FW';
+  }
+
+  function renderPlayerPortraitHtml(target) {
+    const code = target.countryCode || 'FIFA';
+    const pos = mapPosShort(target.pos);
+    const apiUrl = `/api/player-photo?name=${encodeURIComponent(target.name)}&code=${encodeURIComponent(code)}&pos=${encodeURIComponent(pos)}&full=1`;
+    if (target.legendId) {
+      const legUrl = `assets/legends/${esc(target.legendId)}.jpg?v=11`;
+      return `<img class="fh-cp-res-img" src="${legUrl}" alt="${esc(target.name)}" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${apiUrl}';}else{this.style.display='none';}" />`;
+    }
+    return `<img class="fh-cp-res-img" src="${apiUrl}" alt="${esc(target.name)}" onerror="this.style.display='none'" />`;
+  }
+
+  const canonName = (s) => norm(s).replace(/[.'’\-]/g, '').replace(/\s+/g, ' ').trim();
+
+  // Tự động gộp toàn bộ Huyền thoại, Icon, Quả Bóng Vàng, Giày Vàng, Cậu Bé Vàng, Găng Tay Vàng & Top Ghi Bàn/Kiến Tạo
+  const CAREER_POOL = (() => {
+    const allExternal = [
+      ...(Array.isArray(window.LEGENDS_DATA) ? window.LEGENDS_DATA : []),
+      ...(window.EXTRA_AWARD_PROFILES ? (Array.isArray(window.EXTRA_AWARD_PROFILES) ? window.EXTRA_AWARD_PROFILES : Object.values(window.EXTRA_AWARD_PROFILES)) : []),
+      ...(window.STATS_EXTRA_PROFILES ? (Array.isArray(window.STATS_EXTRA_PROFILES) ? window.STATS_EXTRA_PROFILES : Object.values(window.STATS_EXTRA_PROFILES)) : [])
+    ];
+    const extByName = new Map();
+    for (const ex of allExternal) {
+      if (ex && ex.name && !extByName.has(canonName(ex.name))) extByName.set(canonName(ex.name), ex);
+    }
+
+    const formatNt = (nt, natClean) => {
+      if (!nt) return `ĐTQG ${natClean}`;
+      if (typeof nt === 'string') return nt;
+      const str = [nt.period, nt.stats, nt.honors].filter(Boolean).slice(0, 2).join(' · ');
+      return str || `ĐTQG ${natClean}`;
+    };
+
+    const out = BASE_CAREER_POOL.map((pl) => {
+      const ex = extByName.get(canonName(pl.name));
+      const natClean = cleanNatLabel(pl.nat);
+      const code = resolveCountryCode(natClean, ex ? (ex.countryCode || ex.code) : '');
+      const hasLegendImg = !!(ex && (window.LEGENDS_DATA || []).some((l) => l.id === ex.id));
+      return {
+        ...pl,
+        nat: natClean,
+        countryCode: code,
+        ntInfo: formatNt(ex ? ex.nationalTeam : null, natClean),
+        legendId: hasLegendImg ? ex.id : '',
+        ballonDor: ex ? (Number(ex.ballonDor) || 0) : 0
+      };
+    });
+    const seen = new Set(out.map((x) => canonName(x.name)));
+    const legendIds = new Set((window.LEGENDS_DATA || []).map((l) => l.id));
+
+    function expandClubEntry(rawName, rawPeriod) {
+      const nameStr = String(rawName || '').trim();
+      const per = String(rawPeriod || '').trim();
+      if (!nameStr) return [];
+      // Protect genuine "&" club names like "Brighton & Hove Albion"
+      const safe = nameStr.replace(/Brighton\s*&\s*Hove(\s+Albion)?/gi, 'Brighton_AMP_Hove$1');
+      const parts = safe
+        .split(/\s*\/\s*|\s*,\s*|\s+&\s+|\s*[·•]\s*/)
+        .map((s) => s.replace(/_AMP_/g, ' & ').trim())
+        .filter((s) => s.length >= 2 && !/^và$/i.test(s));
+      return (parts.length ? parts : [nameStr]).map((p) => [p, per]);
+    }
+
+    for (const lg of allExternal) {
+      if (!lg || !lg.name || seen.has(canonName(lg.name))) continue;
+      const rawClubs = Array.isArray(lg.clubs) ? lg.clubs : [];
+      const clubs = [];
+      for (const c of rawClubs) {
+        if (c && c.name) clubs.push(...expandClubEntry(c.name, c.period));
+      }
+      if (clubs.length < 2) continue;
+      seen.add(canonName(lg.name));
+      const bd = Number(lg.ballonDor) || 0;
+      const hintParts = [];
+      if (bd > 0) hintParts.push(`🏆 ${bd}× Quả Bóng Vàng`);
+      else if (Array.isArray(lg.individualHonors) && lg.individualHonors.length) {
+        hintParts.push(String(lg.individualHonors[0]).slice(0, 72));
+      }
+      if (lg.nickname) hintParts.push(String(lg.nickname).split('•')[0].trim());
+      if (lg.shirtNumber) hintParts.push(`Số áo #${lg.shirtNumber}`);
+      if (!hintParts.length && lg.era) hintParts.push(`Kỷ nguyên ${lg.era}`);
+      const aliases = [];
+      if (lg.fullName && norm(lg.fullName) !== norm(lg.name)) aliases.push(lg.fullName);
+      if (lg.wiki && norm(lg.wiki) !== norm(lg.name)) aliases.push(lg.wiki);
+      const parts = String(lg.name).trim().split(/\s+/);
+      if (parts.length >= 2 && parts[parts.length - 1].length >= 4) aliases.push(parts[parts.length - 1]);
+      const natClean = cleanNatLabel(lg.countryVi || lg.countryCode || lg.code || 'Quốc tế');
+      const code = resolveCountryCode(natClean, lg.countryCode || lg.code);
+      out.push({
+        name: lg.name,
+        aliases,
+        nat: natClean,
+        countryCode: code,
+        ntInfo: formatNt(lg.nationalTeam, natClean),
+        pos: lg.posVi || lg.pos || 'Danh thủ',
+        hint: hintParts.slice(0, 2).join(' · ') || 'Danh thủ bóng đá thế giới',
+        clubs,
+        legendId: legendIds.has(lg.id) ? lg.id : '',
+        ballonDor: bd
+      });
+    }
+    return out;
+  })();
+
+  const todayKey = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh' });
+  function hashSeed(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return Math.abs(h);
+  }
+
+  const cpState = {
+    mode: 'daily', // 'daily' | 'endless'
+    targetIdx: 0,
+    revealed: 2,
+    guesses: [],
+    status: 'playing', // 'playing' | 'won' | 'lost'
+    lastReward: 0,
+    creditedWallet: false,
+    inputVal: ''
+  };
+  const careerReward = (attempt) => Math.max(10, 30 - 5 * (attempt - 1));
+
+  function persistDailyState() {
+    if (cpState.mode !== 'daily') return;
+    const st = loadCpStats();
+    const target = CAREER_POOL[cpState.targetIdx];
+    st.dailyState = {
+      date: todayKey(),
+      targetName: target ? target.name : '',
+      guesses: cpState.guesses,
+      revealed: cpState.revealed,
+      status: cpState.status,
+      lastReward: cpState.lastReward,
+      creditedWallet: cpState.creditedWallet
+    };
+    saveCpStats(st);
+  }
+
+  function startCareerRound(mode) {
+    if (mode) cpState.mode = mode;
+    if (cpState.mode === 'daily') {
+      cpState.targetIdx = hashSeed(`cp-${todayKey()}`) % CAREER_POOL.length;
+      const target = CAREER_POOL[cpState.targetIdx];
+      const st = loadCpStats();
+      const saved = st.dailyState;
+      if (saved && saved.date === todayKey() && saved.targetName === target.name) {
+        cpState.guesses = Array.isArray(saved.guesses) ? saved.guesses.slice() : [];
+        cpState.revealed = Number(saved.revealed) || Math.min(2, target.clubs.length);
+        cpState.status = saved.status || 'playing';
+        cpState.lastReward = Number(saved.lastReward) || 0;
+        cpState.creditedWallet = !!saved.creditedWallet;
+        cpState.inputVal = '';
+        return;
+      }
+    } else {
+      let pick = Math.floor(Math.random() * CAREER_POOL.length);
+      if (CAREER_POOL.length > 1 && pick === cpState.targetIdx) {
+        pick = (pick + 1) % CAREER_POOL.length;
+      }
+      cpState.targetIdx = pick;
+    }
+    const target = CAREER_POOL[cpState.targetIdx];
+    cpState.revealed = Math.min(2, target.clubs.length);
+    cpState.guesses = [];
+    cpState.status = 'playing';
+    cpState.lastReward = 0;
+    cpState.creditedWallet = false;
+    cpState.inputVal = '';
+  }
+  startCareerRound('daily');
+
+  function matchPlayerGuess(raw, target) {
+    const q = canonName(raw);
+    if (!q) return false;
+    const allNames = [target.name, ...(target.aliases || [])].map(canonName);
+    return allNames.some((n) => n === q);
+  }
+
+  const CLUB_LOGO_ALIASES = {
+    'man utd': 'Manchester United',
+    'man city': 'Manchester City',
+    'psg': 'Paris Saint-Germain',
+    'tottenham': 'Tottenham Hotspur',
+    'clb ha noi': 'Hà Nội FC',
+    'ha noi t&t': 'Hà Nội FC',
+    'thep xanh nam dinh': 'Nam Định',
+    'the cong - viettel': 'Thể Công Viettel',
+    'becamex binh duong': 'Bình Dương',
+    'shb da nang': 'SHB Đà Nẵng',
+    'genk': 'KRC Genk',
+    'guingamp': 'EA Guingamp',
+    'molde fk': 'Molde',
+    'qpr': 'Queens Park Rangers',
+    'west ham': 'West Ham United',
+    'marseille': 'Olympique de Marseille',
+    'olympique lyonnais': 'Lyon',
+    'girondins bordeaux': 'Bordeaux',
+    'as monaco': 'Monaco',
+    'new york red bulls': 'New York Red Bulls',
+    'la galaxy': 'LA Galaxy',
+    'lafc': 'LAFC',
+    'fenerbahce': 'Fenerbahçe',
+    'galatasaray': 'Galatasaray',
+    'fc basel': 'FC Basel',
+    'schalke 04': 'Schalke 04'
+  };
+
+  const CAREER_EXTRA_CLUB_LOGOS = {
+    'genk': 'https://a.espncdn.com/i/teamlogos/soccer/500/938.png',
+    'groningen': 'https://a.espncdn.com/i/teamlogos/soccer/500/145.png',
+    'sc heerenveen': 'https://a.espncdn.com/i/teamlogos/soccer/500/146.png',
+    'guingamp': 'https://a.espncdn.com/i/teamlogos/soccer/500/171.png',
+    'rc lens': 'https://a.espncdn.com/i/teamlogos/soccer/500/175.png',
+    'lens': 'https://a.espncdn.com/i/teamlogos/soccer/500/175.png',
+    'hoffenheim': 'https://a.espncdn.com/i/teamlogos/soccer/500/7911.png',
+    'tsg hoffenheim': 'https://a.espncdn.com/i/teamlogos/soccer/500/7911.png',
+    'brighton': 'https://a.espncdn.com/i/teamlogos/soccer/500/331.png',
+    'brighton & hove albion': 'https://a.espncdn.com/i/teamlogos/soccer/500/331.png',
+    'ca osasuna': 'https://a.espncdn.com/i/teamlogos/soccer/500/97.png',
+    'osasuna': 'https://a.espncdn.com/i/teamlogos/soccer/500/97.png',
+    'angers sco': 'https://a.espncdn.com/i/teamlogos/soccer/500/7868.png',
+    'angers': 'https://a.espncdn.com/i/teamlogos/soccer/500/7868.png',
+    'caen': 'https://a.espncdn.com/i/teamlogos/soccer/500/2927.png',
+    'sm caen': 'https://a.espncdn.com/i/teamlogos/soccer/500/2927.png',
+    'como 1907': 'https://a.espncdn.com/i/teamlogos/soccer/500/2572.png',
+    'como': 'https://a.espncdn.com/i/teamlogos/soccer/500/2572.png',
+    'bg pathum': 'https://a.espncdn.com/i/teamlogos/soccer/500/8519.png',
+    'bg pathum united': 'https://a.espncdn.com/i/teamlogos/soccer/500/8519.png',
+    'al jazira': 'https://a.espncdn.com/i/teamlogos/soccer/500/8364.png',
+    'bangu': 'https://a.espncdn.com/i/teamlogos/soccer/500/10265.png',
+    'ifk norrkoping': 'https://a.espncdn.com/i/teamlogos/soccer/500/8544.png',
+    'jef united ichihara': 'https://a.espncdn.com/i/teamlogos/soccer/500/7111.png',
+    'mechelen': 'https://a.espncdn.com/i/teamlogos/soccer/500/7879.png',
+    'kv mechelen': 'https://a.espncdn.com/i/teamlogos/soccer/500/7879.png',
+    'novara': 'https://a.espncdn.com/i/teamlogos/soccer/500/3954.png',
+    'reggina': 'https://a.espncdn.com/i/teamlogos/soccer/500/117.png',
+    'tours': 'https://a.espncdn.com/i/teamlogos/soccer/500/6992.png',
+    'vitoria de setubal': 'https://a.espncdn.com/i/teamlogos/soccer/500/5308.png',
+    'messina': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Logo_of_ACR_Messina.svg/250px-Logo_of_ACR_Messina.svg.png',
+    'pro vercelli': 'https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/FC_Pro_Vercelli_1892_crest.svg/250px-FC_Pro_Vercelli_1892_crest.svg.png',
+    'tampa bay mutiny': 'https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Tampa_Bay_Mutiny_logo.svg/250px-Tampa_Bay_Mutiny_logo.svg.png',
+    'tonnerre yaounde': 'https://upload.wikimedia.org/wikipedia/en/6/6a/Tonnere_Yound%C3%A9_Logo.png',
+    'toulon': 'https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/SC_Toulon_logo.svg/250px-SC_Toulon_logo.svg.png',
+    'næstved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
+    'naestved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
+    'binh phuoc': 'assets/club-crests/vn-dong-nai.png',
+    'molde fk': 'https://a.espncdn.com/i/teamlogos/soccer/500/955.png',
+    'malmo ff': 'https://a.espncdn.com/i/teamlogos/soccer/500/980.png',
+    'lech poznan': 'https://a.espncdn.com/i/teamlogos/soccer/500/2743.png',
+    'lafc': 'https://a.espncdn.com/i/teamlogos/soccer/500/18966.png',
+    'd.c. united': 'https://a.espncdn.com/i/teamlogos/soccer/500/193.png',
+    'new york city fc': 'https://a.espncdn.com/i/teamlogos/soccer/500/17606.png',
+    'orlando city': 'https://a.espncdn.com/i/teamlogos/soccer/500/12011.png',
+    'shanghai shenhua': 'https://a.espncdn.com/i/teamlogos/soccer/500/3322.png',
+    'sint-truidense': 'https://a.espncdn.com/i/teamlogos/soccer/500/945.png',
+    'vitoria': 'https://a.espncdn.com/i/teamlogos/soccer/500/3457.png',
+    'yokohama fc': 'https://a.espncdn.com/i/teamlogos/soccer/500/5867.png',
+    'vegalta sendai': 'https://a.espncdn.com/i/teamlogos/soccer/500/4907.png',
+    'kyoto purple sanga': 'https://a.espncdn.com/i/teamlogos/soccer/500/4901.png',
+    'mito hollyhock': 'https://a.espncdn.com/i/teamlogos/soccer/500/6737.png',
+    'anzhi': 'https://a.espncdn.com/i/teamlogos/soccer/500/5855.png',
+    'leixoes': 'https://a.espncdn.com/i/teamlogos/soccer/500/3835.png',
+    'emirates club': 'https://a.espncdn.com/i/teamlogos/soccer/500/11104.png',
+    'clb ha noi': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
+    'ha noi t&t': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
+    'phu dong ninh binh': 'assets/club-crests/vn-phu-dong-ninh-binh.png'
+  };
+
+  function getCareerClubLogo(rawClub) {
+    const clean = String(rawClub || '').replace(/\s*\([^)]*\)\s*/g, '').trim();
+    const map = window.CLUB_LOGOS_MAP || {};
+    const champ = window.CLUB_CHAMPION_LOGOS || {};
+    if (map[clean]) return map[clean];
+    if (champ[clean]) return champ[clean];
+    const nClean = norm(clean);
+    if (CAREER_EXTRA_CLUB_LOGOS[nClean]) return CAREER_EXTRA_CLUB_LOGOS[nClean];
+    const alias = CLUB_LOGO_ALIASES[nClean];
+    if (alias && (map[alias] || champ[alias])) return map[alias] || champ[alias];
+    for (const [k, v] of Object.entries(map)) {
+      const nk = norm(k);
+      if (nk === nClean || (nClean.length >= 4 && (nk.includes(nClean) || nClean.includes(nk)))) return v;
+    }
+    return '';
+  }
+
+  function getCareerClubInitials(rawClub) {
+    const clean = String(rawClub || '').replace(/\s*\([^)]*\)\s*/g, '').trim();
+    const words = clean.split(/\s+/).filter(Boolean);
+    return (words.length >= 2 ? words[0][0] + words[1][0] : clean.slice(0, 2)).toUpperCase();
+  }
+
+  function renderCareerPathHtml() {
+    const stats = loadCpStats();
+    const target = CAREER_POOL[cpState.targetIdx];
+    const maxTries = 5;
+    const triesLeft = maxTries - cpState.guesses.length;
+    const clubsShown = target.clubs.slice(0, cpState.status === 'playing' ? cpState.revealed : target.clubs.length);
+    const hiddenCount = target.clubs.length - clubsShown.length;
+    const showNat = cpState.guesses.length >= 1 || cpState.revealed >= 3 || cpState.status !== 'playing';
+    const showPos = cpState.guesses.length >= 2 || cpState.revealed >= 4 || cpState.status !== 'playing';
+    const showHint = cpState.guesses.length >= 3 || cpState.status !== 'playing';
+    const isLoan = (club) => /\(mượn\)/i.test(club);
+    const cleanClub = (club) => String(club || '').replace(/\s*\(mượn\)\s*/i, '').trim();
+
+    const lifeDots = Array.from({ length: maxTries }, (_, i) => {
+      const g = cpState.guesses[i];
+      const cls = g ? (g.ok ? 'is-win' : 'is-miss') : 'is-left';
+      return `<span class="fh-cp-dot ${cls}" title="Lượt ${i + 1}"></span>`;
+    }).join('');
+
+    const legendMatch = (window.LEGENDS_DATA || []).find((l) => norm(l.name) === norm(target.name));
+
+    return `
+      <div class="fh-cp-shell">
+        <div class="fh-cp-head">
+          <div class="fh-cp-title-wrap">
+            <span class="eyebrow">CAREER PATH · 5 LƯỢT ĐOÁN</span>
+            <h3>🧭 Đoán Cầu Thủ Qua Hành Trình Sự Nghiệp</h3>
+            <p class="muted">Nhìn logo CLB &amp; mốc năm thi đấu theo thứ tự thời gian để tìm ra danh tính cầu thủ!</p>
+          </div>
+          <div class="fh-cp-stats">
+            <div><small>Thắng</small><strong>${stats.won}/${stats.played}</strong></div>
+            <div><small>Streak</small><strong>🔥 ${stats.streak}</strong></div>
+            <div><small>Kỷ lục</small><strong>🏆 ${stats.best}</strong></div>
+            ${window.FHWallet?.read ? `<div><small>Ví mở pack</small><strong id="fhCpWalletPts">💰 ${(window.FHWallet.read()?.points || 0).toLocaleString('vi-VN')}</strong></div>` : ''}
+          </div>
+        </div>
+
+        <div class="fh-cp-mode-bar">
+          <div class="chip-row">
+            <button type="button" class="chip sm ${cpState.mode === 'daily' ? 'active' : ''}" data-cp-mode="daily">📅 Thử thách hôm nay (${todayKey()})</button>
+            <button type="button" class="chip sm ${cpState.mode === 'endless' ? 'active' : ''}" data-cp-mode="endless">♾ Chơi tự do (${CAREER_POOL.length} danh thủ)</button>
+          </div>
+          <div class="fh-cp-tries-box">
+            <div class="fh-cp-dots">${lifeDots}</div>
+            <span class="fh-cp-tries">Còn <strong>${triesLeft}/${maxTries}</strong> lượt</span>
+          </div>
+        </div>
+
+        <div class="fh-cp-journey">
+          ${clubsShown.map(([club, yrs], i) => {
+            const logo = getCareerClubLogo(club);
+            const loan = isLoan(club);
+            const label = cleanClub(club);
+            return `
+              ${i > 0 ? '<div class="fh-cp-arrow" aria-hidden="true">→</div>' : ''}
+              <div class="fh-cp-step">
+                <div class="fh-cp-step-top">
+                  <span class="fh-cp-step-no">Chặng ${i + 1}</span>
+                  <span class="fh-cp-yrs">${esc(yrs)}</span>
+                </div>
+                <div class="fh-cp-club-row">
+                  <div class="fh-cp-crest">
+                    ${logo
+                      ? `<img src="${esc(logo)}" alt="${esc(label)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><span class="fh-cp-crest-fb" style="display:none">${esc(getCareerClubInitials(club))}</span>`
+                      : `<span class="fh-cp-crest-fb">${esc(getCareerClubInitials(club))}</span>`}
+                  </div>
+                  <div class="fh-cp-club-meta">
+                    <strong>${esc(label)}</strong>
+                    ${loan ? '<span class="fh-cp-loan-pill">Cho mượn</span>' : '<span class="fh-cp-era-sub">CLB chính thức</span>'}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('')}
+          ${hiddenCount > 0 ? `
+            <div class="fh-cp-arrow is-dim" aria-hidden="true">→</div>
+            <button type="button" class="fh-cp-step is-locked" id="fhCpLockedRevealBtn" title="Bấm để mở thêm CLB tiếp theo">
+              <div class="fh-cp-step-top">
+                <span class="fh-cp-step-no">?</span>
+                <span class="fh-cp-yrs">+${hiddenCount} chặng</span>
+              </div>
+              <div class="fh-cp-club-row">
+                <div class="fh-cp-crest is-locked-crest">🔒</div>
+                <div class="fh-cp-club-meta">
+                  <strong>CLB tiếp theo đang ẩn</strong>
+                  <span class="fh-cp-era-sub">Bấm để mở gợi ý</span>
+                </div>
+              </div>
+            </button>
+          ` : ''}
+        </div>
+
+        <div class="fh-cp-clues">
+          <div class="fh-cp-clue ${showNat ? 'is-open' : ''}">
+            <small>🌍 QUỐC TỊCH &amp; ĐTQG</small>
+            <strong class="fh-cp-nat-line">${showNat ? `${renderFlagImg(target.countryCode, target.nat)}<span>${esc(target.nat)}${target.ntInfo && target.ntInfo !== 'ĐTQG ' + target.nat ? ` · ${esc(target.ntInfo)}` : ''}</span>` : '🔒 Mở sau lượt 1'}</strong>
+          </div>
+          <div class="fh-cp-clue ${showPos ? 'is-open' : ''}">
+            <small>📌 VỊ TRÍ</small>
+            <strong>${showPos ? esc(target.pos) : '🔒 Mở sau lượt 2'}</strong>
+          </div>
+          <div class="fh-cp-clue ${showHint ? 'is-open' : ''}">
+            <small>💡 DẤU ẤN SỰ NGHIỆP</small>
+            <strong>${showHint ? esc(target.hint) : '🔒 Mở sau lượt 3'}</strong>
+          </div>
+        </div>
+
+        ${cpState.guesses.length ? `
+          <div class="fh-cp-history">
+            ${cpState.guesses.map((g, i) => `
+              <div class="fh-cp-guess-row ${g.ok ? 'ok' : 'bad'}">
+                <span class="fh-cp-g-idx">Lượt ${i + 1}</span>
+                <strong>${esc(g.text)}</strong>
+                <span>${g.ok ? '✅ Chính xác!' : '❌ Chưa đúng'}</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${cpState.status === 'playing' ? `
+          <div class="fh-cp-input-wrap">
+            <div class="fh-cp-ac-box">
+              <span class="fh-cp-inp-ico">🔍</span>
+              <input type="text" id="fhCpInput" value="${esc(cpState.inputVal)}" placeholder="Nhập tên cầu thủ (VD: Messi, Ronaldo, Son Heung-min, Quang Hải...)" autocomplete="off" />
+              <div class="fh-cp-ac-list" id="fhCpAcList" hidden></div>
+            </div>
+            <button type="button" class="btn-gold btn-sm" id="fhCpSubmitBtn">Đoán ngay</button>
+            ${hiddenCount > 0 ? `<button type="button" class="btn-ghost btn-sm" id="fhCpRevealBtn">+ Mở thêm CLB</button>` : ''}
+            <button type="button" class="btn-ghost btn-sm" id="fhCpSkipBtn">Đầu hàng</button>
+          </div>
+        ` : `
+          <div class="fh-cp-result ${cpState.status}">
+            ${renderPlayerPortraitHtml(target)}
+            <div class="fh-cp-res-body">
+              <h4>${cpState.status === 'won'
+                ? `🎉 XUẤT SẮC! Bạn đoán đúng sau ${cpState.guesses.length} lượt${cpState.creditedWallet && cpState.lastReward ? ` · +${cpState.lastReward} điểm mở pack!` : ''}!`
+                : '😅 Hết lượt! Đáp án chính xác là:'}</h4>
+              <div class="fh-cp-answer">
+                <strong>${esc(target.name)}</strong>
+                <span class="fh-cp-nat-inline">${renderFlagImg(target.countryCode, target.nat)} ${esc(target.nat)}</span>
+                <span>· ${esc(target.pos)}</span>
+              </div>
+              ${target.ntInfo ? `<div class="fh-cp-nt-sub">🏳️ ${esc(target.ntInfo)}</div>` : ''}
+              <p class="muted" style="margin:4px 0 12px;">${esc(target.hint)}</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn-gold btn-sm" id="fhCpNextBtn">▶ Câu tiếp theo (Ngẫu nhiên)</button>
+                <button type="button" class="btn-ghost btn-sm" id="fhCpShareBtn">📋 Copy kết quả</button>
+              </div>
+            </div>
+          </div>
+        `}
+      </div>
+    `;
+  }
+
+  function bindCareerPath(container, rerender) {
+    const target = CAREER_POOL[cpState.targetIdx];
+
+    container.querySelectorAll('[data-cp-mode]').forEach((b) => b.addEventListener('click', () => {
+      startCareerRound(b.dataset.cpMode);
+      rerender();
+    }));
+
+    function submitGuess(rawText) {
+      const text = String(rawText || '').trim();
+      if (!text || cpState.status !== 'playing') return;
+      const ok = matchPlayerGuess(text, target);
+      cpState.guesses.push({ text, ok });
+      cpState.inputVal = '';
+      if (ok) {
+        cpState.status = 'won';
+        const st = loadCpStats();
+        const pts = careerReward(cpState.guesses.length);
+        const isFirstDailyToday = cpState.mode === 'daily' && st.dailyRewardDate !== todayKey();
+        cpState.lastReward = pts;
+        cpState.creditedWallet = false;
+        st.played += 1;
+        st.won += 1;
+        st.streak += 1;
+        st.best = Math.max(st.best, st.streak);
+        st.score = (st.score || 0) + pts;
+        if (cpState.mode === 'daily') st.dailyDone = todayKey();
+        saveCpStats(st);
+        persistDailyState();
+        if (isFirstDailyToday) {
+          const showCareerToast = (rewardPts) => {
+            try {
+              const toast = document.createElement('div');
+              toast.className = 'point-toast';
+              toast.setAttribute('role', 'status');
+              toast.textContent = `🎉 +${rewardPts} điểm mở pack · Đoán cầu thủ (Career Path) lượt ${cpState.guesses.length}/5`;
+              (document.querySelector('dialog[open]') || document.body).append(toast);
+              setTimeout(() => toast.remove(), 6000);
+            } catch (_) {}
+          };
+          const finishCredit = (rewardPts) => {
+            const earned = Number(rewardPts) > 0 ? Number(rewardPts) : pts;
+            const st2 = loadCpStats();
+            st2.dailyRewardDate = todayKey();
+            saveCpStats(st2);
+            cpState.creditedWallet = true;
+            cpState.lastReward = earned;
+            persistDailyState();
+            window.dispatchEvent(new Event('wallet-change'));
+            showCareerToast(earned);
+            rerender();
+          };
+          const localFallbackCredit = () => {
+            if (window.FHWallet?.read && window.FHWallet?.credit) {
+              try {
+                const w = window.FHWallet.read();
+                if (w) {
+                  window.FHWallet.credit(w, pts, `Đoán cầu thủ (Career Path) · Lượt ${cpState.guesses.length}/5`);
+                  window.FHWallet.store?.(w);
+                  finishCredit(pts);
+                }
+              } catch (_) {}
+            }
+          };
+          if (window.FHGuest?.action) {
+            window.FHGuest.action('career', { day: todayKey(), attempt: cpState.guesses.length })
+              .then((res) => {
+                const earned = Number(res);
+                if (earned > 0) finishCredit(earned);
+                else {
+                  const st2 = loadCpStats();
+                  st2.dailyRewardDate = todayKey();
+                  saveCpStats(st2);
+                  rerender();
+                }
+              })
+              .catch(() => localFallbackCredit());
+          } else {
+            localFallbackCredit();
+          }
+        }
+      } else if (cpState.guesses.length >= 5) {
+        cpState.status = 'lost';
+        const st = loadCpStats();
+        st.played += 1;
+        st.streak = 0;
+        if (cpState.mode === 'daily') st.dailyDone = todayKey();
+        saveCpStats(st);
+        persistDailyState();
+      } else {
+        cpState.revealed = Math.min(target.clubs.length, cpState.revealed + 1);
+        persistDailyState();
+      }
+      rerender();
+    }
+
+    const inp = container.querySelector('#fhCpInput');
+    const ac = container.querySelector('#fhCpAcList');
+    if (inp && ac) {
+      const updateAc = () => {
+        const q = norm(inp.value);
+        cpState.inputVal = inp.value;
+        if (q.length < 1) { ac.hidden = true; return; }
+        const matches = CAREER_POOL.filter((pl) => [pl.name, ...(pl.aliases || [])].some((a) => norm(a).includes(q))).slice(0, 7);
+        if (!matches.length) { ac.hidden = true; return; }
+        ac.innerHTML = matches.map((pl) => `<button type="button" class="fh-cp-ac-item" data-cp-pick="${esc(pl.name)}"><strong>${esc(pl.name)}</strong><small class="fh-cp-nat-inline">${renderFlagImg(pl.countryCode, pl.nat)} ${esc(pl.nat)}</small></button>`).join('');
+        ac.hidden = false;
+        ac.querySelectorAll('[data-cp-pick]').forEach((item) => item.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+          submitGuess(item.dataset.cpPick);
+        }));
+      };
+      inp.addEventListener('input', updateAc);
+      inp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const first = ac.querySelector('[data-cp-pick]');
+          submitGuess(!ac.hidden && first ? first.dataset.cpPick : inp.value);
+        }
+      });
+      inp.addEventListener('blur', () => setTimeout(() => { ac.hidden = true; }, 160));
+    }
+
+    container.querySelector('#fhCpSubmitBtn')?.addEventListener('click', () => {
+      submitGuess(inp ? inp.value : cpState.inputVal);
+    });
+    const revealNextClub = () => {
+      if (cpState.status !== 'playing') return;
+      cpState.revealed = Math.min(target.clubs.length, cpState.revealed + 1);
+      persistDailyState();
+      rerender();
+    };
+    container.querySelector('#fhCpRevealBtn')?.addEventListener('click', revealNextClub);
+    container.querySelector('#fhCpLockedRevealBtn')?.addEventListener('click', revealNextClub);
+    container.querySelector('#fhCpSkipBtn')?.addEventListener('click', () => {
+      if (cpState.status !== 'playing') return;
+      cpState.status = 'lost';
+      const st = loadCpStats();
+      st.played += 1;
+      st.streak = 0;
+      if (cpState.mode === 'daily') st.dailyDone = todayKey();
+      saveCpStats(st);
+      persistDailyState();
+      rerender();
+    });
+    container.querySelector('#fhCpNextBtn')?.addEventListener('click', () => {
+      startCareerRound('endless');
+      rerender();
+    });
+    container.querySelector('#fhCpShareBtn')?.addEventListener('click', (e) => {
+      const grid = cpState.guesses.map((g) => (g.ok ? '🟩' : '🟥')).join('');
+      const msg = `Football Heritage · Career Path (${cpState.mode === 'daily' ? todayKey() : 'Tự do'})\n${grid} (${cpState.status === 'won' ? cpState.guesses.length + '/5' : 'X/5'})\nĐáp án: ${target.name}`;
+      navigator.clipboard?.writeText(msg).then(() => { e.target.textContent = '✅ Đã copy!'; }).catch(() => {});
+    });
+  }
+
+  window.addEventListener('wallet-change', () => {
+    const el = document.getElementById('fhCpWalletPts');
+    if (el && window.FHWallet?.read) {
+      el.textContent = '💰 ' + (window.FHWallet.read()?.points || 0).toLocaleString('vi-VN');
+    }
+  });
+
+  window.FHCareerPathGame = {
+    render: renderCareerPathHtml,
+    bind: bindCareerPath
+  };
+
+  // ==========================================================================
+  // 4. HỒ SƠ NGƯỜI DÙNG, XP, CẤP BẬC & 12 HUY HIỆU THÀNH TÍCH
+  // ==========================================================================
+  function getProfileMetrics() {
+    const C = window.KitCommunity;
+    const closet = C ? C.getCloset() : { owned: [], wishlist: [] };
+    const ratings = C && C.getMyRatings ? Object.keys(C.getMyRatings()).length : 0;
+    const user = C && C.getUser ? C.getUser() : null;
+    const cp = loadCpStats();
+    let guesser = { streak: 0, best: 0, solved: 0 };
+    try { guesser = JSON.parse(localStorage.getItem('fh_kit_guesser_stats_v1')) || guesser; } catch (_) {}
+    let daily = { streak: 0, best: 0, doneCount: 0 };
+    try {
+      const d = JSON.parse(localStorage.getItem('fh_daily_quiz_v1') || '{}');
+      daily = { streak: d.streak || 0, best: d.bestStreak || d.streak || 0, doneCount: d.totalDone || (d.lastDate ? 1 : 0) };
+    } catch (_) {}
+    const bookmarks = FHBookmarks.getAll();
+    const studioCount = window.KitStudio?.getMyDesigns ? window.KitStudio.getMyDesigns().length : 0;
+
+    const xp =
+      closet.owned.length * 25 +
+      closet.wishlist.length * 5 +
+      ratings * 15 +
+      guesser.solved * 30 +
+      cp.won * 40 +
+      daily.streak * 35 +
+      bookmarks.length * 10 +
+      studioCount * 40;
+
+    const tiers = [
+      { min: 0, title: 'Tân Binh Sân Cỏ', icon: '🌱' },
+      { min: 150, title: 'Người Hâm Mộ Nhiệt Thành', icon: '⚽' },
+      { min: 400, title: 'Nhà Sưu Tầm Áo Đấu', icon: '👕' },
+      { min: 800, title: 'Chuyên Gia Chiến Thuật', icon: '🧠' },
+      { min: 1500, title: 'Sử Gia Bóng Đá', icon: '📜' },
+      { min: 3000, title: 'Huyền Thoại Di Sản', icon: '👑' }
+    ];
+    let curTier = tiers[0];
+    let nextTier = tiers[1];
+    for (let i = 0; i < tiers.length; i++) {
+      if (xp >= tiers[i].min) {
+        curTier = tiers[i];
+        nextTier = tiers[i + 1] || null;
+      }
+    }
+    const pct = nextTier ? Math.min(100, Math.round(((xp - curTier.min) / (nextTier.min - curTier.min)) * 100)) : 100;
+
+    const badges = [
+      { icon: '👕', name: 'Chiếc Áo Đầu Tiên', desc: 'Thêm ít nhất 1 áo vào Tủ áo sở hữu', ok: closet.owned.length >= 1 },
+      { icon: '🏛', name: 'Nhà Sưu Tầm', desc: 'Sở hữu từ 10 mẫu áo đấu trở lên', ok: closet.owned.length >= 10 },
+      { icon: '⭐', name: 'Giám Khảo Công Tâm', desc: 'Chấm điểm / xếp Tier ít nhất 5 áo đấu', ok: ratings >= 5 },
+      { icon: '🎨', name: 'Nhà Thiết Kế', desc: 'Tạo ít nhất 1 mẫu áo tại Phòng Thiết Kế', ok: studioCount >= 1 },
+      { icon: '★', name: 'Người Lưu Giữ Ký Ức', desc: 'Đánh dấu ít nhất 3 mục Yêu thích', ok: bookmarks.length >= 3 },
+      { icon: '📚', name: 'Thư Viện Di Sản', desc: 'Đánh dấu từ 10 mục Yêu thích trở lên', ok: bookmarks.length >= 10 },
+      { icon: '🔍', name: 'Thám Tử Áo Đấu', desc: 'Giải đúng ít nhất 3 câu Kit Guesser', ok: guesser.solved >= 3 },
+      { icon: '🧭', name: 'Thám Tử Sự Nghiệp', desc: 'Đoán đúng cầu thủ đầu tiên ở Career Path', ok: cp.won >= 1 },
+      { icon: '🔥', name: 'Chuỗi Bất Bại Career', desc: 'Đạt chuỗi thắng 5 liên tiếp ở Career Path', ok: cp.best >= 5 },
+      { icon: '📅', name: 'Chăm Chỉ Mỗi Ngày', desc: 'Đạt Streak 3 ngày Daily Challenge', ok: daily.best >= 3 },
+      { icon: '🧠', name: 'Chuyên Gia Di Sản', desc: 'Đạt mốc 800 XP tổng hợp', ok: xp >= 800 },
+      { icon: '👑', name: 'Huyền Thoại Sân Cỏ', desc: 'Đạt mốc 3.000 XP tổng hợp', ok: xp >= 3000 }
+    ];
+
+    return { user, closet, ratings, cp, guesser, daily, bookmarks, studioCount, xp, curTier, nextTier, pct, badges };
+  }
+
+  function renderProfileTabHtml() {
+    const m = getProfileMetrics();
+    const unlocked = m.badges.filter((b) => b.ok).length;
+    const displayName = (m.user && m.user.name) || 'Khách Di Sản';
+    return `
+      <div class="fh-prof-wrap">
+        <div class="fh-prof-hero">
+          <div class="fh-prof-avatar">${m.curTier.icon}</div>
+          <div class="fh-prof-info">
+            <span class="eyebrow">HỒ SƠ DI SẢN &amp; THÀNH TÍCH</span>
+            <h3>${esc(displayName)} <span class="fh-prof-rank-pill">${m.curTier.icon} ${esc(m.curTier.title)}</span></h3>
+            <div class="fh-prof-xp-row">
+              <strong>${m.xp.toLocaleString('vi-VN')} XP</strong>
+              <span>${m.nextTier ? `Còn ${(m.nextTier.min - m.xp).toLocaleString('vi-VN')} XP để lên "${esc(m.nextTier.title)}"` : 'Đã đạt cấp bậc tối đa!'}</span>
+            </div>
+            <div class="fh-prof-bar"><div class="fh-prof-bar-fill" style="width:${m.pct}%"></div></div>
+          </div>
+          <div class="fh-prof-actions">
+            <button type="button" class="btn-gold btn-xs" onclick="window.__kitRouter?.go('quiz');window.__showGame?.('career')">🧭 Chơi Career Path</button>
+            <button type="button" class="btn-ghost btn-xs" onclick="window.__openBookmarksModal?.()">★ Mục Yêu Thích (${m.bookmarks.length})</button>
+          </div>
+        </div>
+
+        <div class="fh-prof-kpis">
+          <div class="fh-prof-kpi"><small>👕 Áo sở hữu</small><strong>${m.closet.owned.length}</strong></div>
+          <div class="fh-prof-kpi"><small>⭐ Đánh giá áo</small><strong>${m.ratings}</strong></div>
+          <div class="fh-prof-kpi"><small>🧭 Career Path</small><strong>${m.cp.won} thắng (🔥${m.cp.best})</strong></div>
+          <div class="fh-prof-kpi"><small>🔍 Kit Guesser</small><strong>${m.guesser.solved} đúng</strong></div>
+          <div class="fh-prof-kpi"><small>📅 Daily Streak</small><strong>🔥 ${m.daily.streak} ngày</strong></div>
+          <div class="fh-prof-kpi"><small>★ Bookmarks</small><strong>${m.bookmarks.length} mục</strong></div>
+        </div>
+
+        <div class="fh-prof-badges-head">
+          <h4>🏅 Bộ Huy Hiệu Thành Tích (${unlocked}/${m.badges.length} đã mở khóa)</h4>
+        </div>
+        <div class="fh-prof-badges-grid">
+          ${m.badges.map((b) => `
+            <div class="fh-badge-card ${b.ok ? 'is-unlocked' : 'is-locked'}">
+              <div class="fh-badge-ico">${b.icon}</div>
+              <div>
+                <strong>${esc(b.name)}</strong>
+                <small>${esc(b.desc)}</small>
+              </div>
+              <span class="fh-badge-st">${b.ok ? '✓ Đã mở' : '🔒 Chưa mở'}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  window.FHProfile = {
+    getMetrics: getProfileMetrics,
+    renderTabHtml: renderProfileTabHtml
+  };
+
+  // ==========================================================================
+  // 5. BOOTSTRAP & OBSERVERS
+  // ==========================================================================
+  function boot() {
+    injectHeaderBookmarkBtn();
+    scheduleHomeOtdLoad();
+    syncInjectedBookmarkButtons();
+
+    const obs = new MutationObserver(() => {
+      syncInjectedBookmarkButtons();
+    });
+    ['classicMatchesApp', 'stadiumsApp', 'view-legends'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) obs.observe(el, { childList: true, subtree: true });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();
+
+
+// ============================================================================
 // TRUNG TÂM MINI-GAME TƯƠNG TÁC FOOTBALL HERITAGE
 // 1. Đoán ĐTQG qua Áo Đấu (Kit Guesser — Wordle hàng ngày, làm mờ logo/hãng)
 // 2. Xây dựng Đội Hình Trong Mơ (Squad Builder — kéo thả 200+ Huyền thoại + chọn áo + Xuất PNG Watermark)
@@ -47,11 +1279,29 @@
     return (window.STUDIO_PHOTOS_MAP && window.STUDIO_PHOTOS_MAP[k.id]) || k.realPhoto || '';
   }
 
-  let activeMode = /[?#&](?:cup|clubCup)=/.test(location.href) ? 'simulator' : window.__gameMode||'guesser';
+  const VALID_GMODES = new Set(['guesser', 'career', 'squad', 'simulator', 'classic', 'album']);
+  const initGSp = new URLSearchParams(location.search);
+  const initRawView = initGSp.get('view') || '';
+  const initUrlMode = VALID_GMODES.has(initRawView)
+    ? initRawView
+    : (initRawView === 'quiz' && VALID_GMODES.has(initGSp.get('mode')) ? initGSp.get('mode') : '');
+  let activeMode = /[?#&](?:cup|clubCup)=/.test(location.href) ? 'simulator' : (initUrlMode || window.__gameMode || 'guesser');
   window.__gameMode=activeMode;
   window.__showGame=mode=>{
-    if(activeMode!==mode){activeMode=mode;renderHub()}else if(mode==='simulator')window.CupGame?.route()
-  }; // 'guesser' | 'squad' | 'simulator' | 'classic'
+    if(activeMode!==mode){
+      activeMode=window.__gameMode=mode;
+      window.__kitRouter?.setSubParams('quiz', {}, false);
+      renderHub();
+    }else if(mode==='simulator')window.CupGame?.route()
+  };
+  window.__applyQuizUrl = (sp) => {
+    const rv = sp.get('view') || '';
+    const m = /[?#&](?:cup|clubCup)=/.test(location.href)
+      ? 'simulator'
+      : (VALID_GMODES.has(rv) ? rv : (VALID_GMODES.has(sp.get('mode')) ? sp.get('mode') : 'guesser'));
+    activeMode = window.__gameMode = m;
+    renderHub();
+  };
 
   // ==========================================================================
   // 1. KIT GUESSER (WORDLE HÀNG NGÀY + CHẾ ĐỘ VÔ TẬN)
@@ -1042,13 +2292,14 @@
     root.innerHTML = `
       <div class="gm-mode-tabs" id="gmModeTabs">
         <button class="seg-btn ${activeMode === 'guesser' ? 'active' : ''}" data-gmode="guesser">👕 Đoán Áo Đấu (ĐTQG &amp; CLB)</button>
+        <button class="seg-btn ${activeMode === 'career' ? 'active' : ''}" data-gmode="career">🧭 Đoán Cầu Thủ (Career Path)</button>
         <button class="seg-btn ${activeMode === 'squad' ? 'active' : ''}" data-gmode="squad">⚽ Đội Hình Trong Mơ</button>
         <button class="seg-btn ${activeMode === 'simulator' ? 'active' : ''}" data-gmode="simulator">🏆 Giả Lập Nhánh Đấu</button>
         <button class="seg-btn ${activeMode === 'classic' ? 'active' : ''}" data-gmode="classic">🎯 Trắc Nghiệm 4 Đáp Án</button>
         <button class="seg-btn ${activeMode === 'album' ? 'active' : ''}" data-gmode="album">🎁 Mở pack & Album</button>
       </div>
       <div id="gmModeBody">
-        ${activeMode === 'guesser' ? renderKitGuesser() : activeMode === 'squad' ? renderSquadBuilder() : activeMode === 'simulator' ? '<div class="cup" id="cup-game"></div>' : ''}
+        ${activeMode === 'guesser' ? renderKitGuesser() : activeMode === 'career' ? (window.FHCareerPathGame ? window.FHCareerPathGame.render() : '<div class="muted">Đang tải Career Path...</div>') : activeMode === 'squad' ? renderSquadBuilder() : activeMode === 'simulator' ? '<div class="cup" id="cup-game"></div>' : ''}
       </div>
     `;
 
@@ -1063,7 +2314,7 @@
       const b = e.target.closest('[data-gmode]');
       if (!b) return;
       activeMode = window.__gameMode = b.dataset.gmode;
-      window.__kitRouter.setSubParams('quiz',{});
+      window.__kitRouter?.setSubParams('quiz', {}, false);
       renderHub();
     });
 
@@ -1375,6 +2626,9 @@
       const panel=root.querySelector('#cup-game');
       if(window.CupGame)window.CupGame.mount(panel);
       else window.loadPanel(panel,'simulationData',()=>window.CupGame.mount(panel));
+    }
+    if (activeMode === 'career' && window.FHCareerPathGame) {
+      window.FHCareerPathGame.bind(root.querySelector('#gmModeBody'), () => renderHub());
     }
     if (activeMode === 'album') {
       root.querySelector('#gmModeBody').innerHTML='<div class="cup" id="fhAlbum"></div>';

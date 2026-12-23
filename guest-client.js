@@ -4,7 +4,7 @@
   const walletKey='fh.collection.1',identity='fh.guest.code';
   const codeBefore=localStorage.getItem(identity);
   const slots=['fh_collector_closets_v1','fh.guest.closet-name','fh.dream.xi','fh.coach.v1','fh_daily_quiz_v1','fh_kit_guesser_stats_v1','fh_club_kit_guesser_stats_v1',
-    'heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs','fh.notif.seen'];
+    'fh_career_path_stats_v1','fh_bookmarks_v1','heritage.cup.1','heritage.cup.1.mode','heritage.cup.1.saves','heritage.cup.1.clubs','fh.notif.seen'];
   const liveSlots=new Set(['fh.notif.seen']);
   let account=false,staticHost=false;
   let code,revision=0,wallet,tail=Promise.resolve(),initializing;

@@ -365,7 +365,7 @@
   }
 
   function syncUrl(replace = true) {
-    if (!window.__kitRouter) return;
+    if (state.overlayOnly || !window.__kitRouter) return;
     const params = { tab: state.tab };
     if (state.page > 1) params.page = String(state.page);
     if (state.modalKind && state.modalId) {
@@ -376,13 +376,15 @@
   }
 
   function closeModal() {
+    const wasOverlay = !!state.overlayOnly;
+    state.overlayOnly = false;
     state.modalKind = '';
     state.modalId = '';
     state.modalLine = 'ALL';
     state.backTeam = null;
     modal.classList.add('hidden');
     document.body.style.overflow = '';
-    syncUrl(true);
+    if (!wasOverlay) syncUrl(true);
   }
 
   function restoreTeamScroll(scrollTop) {
@@ -1549,8 +1551,16 @@
     });
   };
 
+  window.__openMarketValuePlayerOverlay = (id) => {
+    ensureDataLoaded().then(() => {
+      state.overlayOnly = true;
+      openPlayerModal(id, null);
+    });
+  };
+
   window.__openMarketValueEntity = (kind, id) => {
     ensureDataLoaded().then(() => {
+      state.overlayOnly = false;
       if (kind === 'nation') {
         state.tab = 'nations';
         render();

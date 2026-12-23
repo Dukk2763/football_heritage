@@ -311,6 +311,7 @@
     }
     return raw;
   }
+  window.getEffectiveRealPhoto = getEffectiveRealPhoto;
 
   function syncCombinedCustomPhotos() {
     state.customPhotos = { ...state.globalCustomPhotos };
@@ -428,8 +429,8 @@
   // --------------------------------------------------------------------------
   const heritageViews = [];
   let heritageTab = 'kits';
-  const gameViews=['guesser','squad','simulator','classic','album'];
-  const VALID_VIEWS = new Set(['about', 'gallery', 'match-balls', 'timeline', 'champions', 'wc-archive', 'legends', 'managers', 'market-value', 'superlatives', 'scandals', 'kit-studio', 'transfers', 'stadiums', 'classic-matches', 'on-this-day', 'ballondor', 'puskas', 'golden-shoe', 'yashin', 'golden-boy', 'stats', 'tournaments', 'fifa', 'compare', 'quiz', 'community', 'club-map', 'fc-awards']);
+  const gameViews=['guesser','career','squad','simulator','classic','album'];
+  const VALID_VIEWS = new Set(['about', 'gallery', 'match-balls', 'sponsors', 'timeline', 'champions', 'wc-archive', 'legends', 'managers', 'market-value', 'superlatives', 'scandals', 'kit-studio', 'transfers', 'stadiums', 'classic-matches', 'on-this-day', 'ballondor', 'puskas', 'golden-shoe', 'yashin', 'golden-boy', 'stats', 'tournaments', 'fifa', 'compare', 'quiz', 'community', 'club-map', 'fc-awards']);
   const IS_HTTP_ORIGIN = window.location.protocol === 'http:' || window.location.protocol === 'https:';
   let routerSubParams = {};
   let isApplyingFromUrl = false;
@@ -510,7 +511,8 @@
       const game=gameViews.includes(rawView);
       const view = game?'quiz':VALID_VIEWS.has(rawView)?rawView:'gallery';
       if(view==='quiz'){
-        window.__gameMode=game?rawView:(sp.has('cup')||location.hash.startsWith('#cup=')?'simulator':'guesser');
+        const mParam = sp.get('mode');
+        window.__gameMode=game?rawView:(gameViews.includes(mParam)?mParam:(sp.has('cup')||location.hash.startsWith('#cup=')?'simulator':'guesser'));
         window.__showGame?.(window.__gameMode);
       }
       const pg = Math.max(1, parseInt(sp.get('page') || '1', 10) || 1);
@@ -587,6 +589,12 @@
         window.__applyTournamentsUrl(sp);
       } else if (view === 'stats' && typeof window.__applyStatsUrl === 'function') {
         window.__applyStatsUrl(sp);
+      } else if (view === 'community' && typeof window.__applyCommunityUrl === 'function') {
+        window.__applyCommunityUrl(sp);
+      } else if (view === 'sponsors' && typeof window.__applySponsorsUrl === 'function') {
+        window.__applySponsorsUrl(sp);
+      } else if (view === 'quiz' && typeof window.__applyQuizUrl === 'function') {
+        window.__applyQuizUrl(sp);
       }
 
       if(view==='club-map')window.showFootballMap?.(sp.get('map')==='clubs');
@@ -629,6 +637,7 @@
       else if (viewName === 'puskas' && typeof window.__applyPuskasUrl === 'function') window.__applyPuskasUrl(sp);
       else if (viewName === 'champions' && typeof window.__applyChampionsUrl === 'function') window.__applyChampionsUrl(sp);
       else if (viewName === 'tournaments' && typeof window.__applyTournamentsUrl === 'function') window.__applyTournamentsUrl(sp);
+      else if (viewName === 'sponsors' && typeof window.__applySponsorsUrl === 'function') window.__applySponsorsUrl(sp);
       else if (viewName === 'stats' && typeof window.__applyStatsUrl === 'function') window.__applyStatsUrl(sp);
       else if (viewName === 'club-map') window.showFootballMap?.(sp.get('map') === 'clubs');
       else if (viewName === 'gallery') {
@@ -796,6 +805,8 @@
       (!btn.dataset.tlMode || btn.dataset.tlMode === state.tlMode)
     ));
     els.views.forEach((sec) => sec.classList.toggle('active', sec.id === `view-${viewName}`));
+    if (viewName === 'match-balls') window.__renderMatchBallsPage?.();
+    if (viewName === 'sponsors') window.__renderSponsorsPage?.();
     // Ẩn banner Hero lớn khi chuyển sang các tab chuyên mục hoặc Bộ sưu tập CLB để người dùng thấy ngay nội dung chính
     if (els.heroSection) {
       els.heroSection.classList.toggle('hidden', viewName !== 'gallery' || state.collectionMode === 'clubs' || state.collectionMode === 'vn-clubs');
@@ -1840,6 +1851,7 @@
   // --------------------------------------------------------------------------
   // MODAL CHI TIẾT ÁO ĐẤU + STUDIO ĐỐI CHIẾU & THÊM ẢNH ĐỜI THỰC
   // --------------------------------------------------------------------------
+  window.openKitModal = openKitModal;
   function openKitModal(kitId, preferredTab) {
     const kit = getKitById(kitId);
     if (!kit) return;

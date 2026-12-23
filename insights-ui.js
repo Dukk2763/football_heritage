@@ -185,6 +185,11 @@
           if (a) h2hState.nA = a;
           if (b) h2hState.nB = b;
           h2hState.mode = 'nations';
+        } else {
+          const tab = u.searchParams.get('tab');
+          if (['kits', 'clubs', 'mv-players', 'players', 'nations'].includes(tab)) {
+            h2hState.mode = tab;
+          }
         }
       } catch (_) {}
     }
@@ -194,11 +199,21 @@
         const u = new URL(location.href);
         const curView = u.searchParams.get('view');
         if (curView !== 'compare') return;
-        ['h2h', 'h2h-nt', 'h2h-cl', 'h2h-mv'].forEach((k) => u.searchParams.delete(k));
-        if (h2hState.mode === 'players') u.searchParams.set('h2h', `${h2hState.pA}-vs-${h2hState.pB}`);
-        else if (h2hState.mode === 'nations') u.searchParams.set('h2h-nt', `${h2hState.nA}-vs-${h2hState.nB}`);
-        else if (h2hState.mode === 'clubs' && h2hState.cA && h2hState.cB) u.searchParams.set('h2h-cl', `${h2hState.cA}-vs-${h2hState.cB}`);
-        else if (h2hState.mode === 'mv-players' && h2hState.mpA && h2hState.mpB) u.searchParams.set('h2h-mv', `${h2hState.mpA}-vs-${h2hState.mpB}`);
+        ['h2h', 'h2h-nt', 'h2h-kit', 'h2h-cl', 'h2h-mv', 'tab'].forEach((k) => u.searchParams.delete(k));
+        if (h2hState.mode === 'kits') {
+          const kp = window.__getH2HKitsPair?.() || {};
+          if (kp.a && kp.b) u.searchParams.set('h2h-kit', `${kp.a}-vs-${kp.b}`);
+        } else if (h2hState.mode === 'players') {
+          u.searchParams.set('h2h', `${h2hState.pA}-vs-${h2hState.pB}`);
+        } else if (h2hState.mode === 'nations') {
+          u.searchParams.set('h2h-nt', `${h2hState.nA}-vs-${h2hState.nB}`);
+        } else if (h2hState.mode === 'clubs') {
+          if (h2hState.cA && h2hState.cB) u.searchParams.set('h2h-cl', `${h2hState.cA}-vs-${h2hState.cB}`);
+          else u.searchParams.set('tab', 'clubs');
+        } else if (h2hState.mode === 'mv-players') {
+          if (h2hState.mpA && h2hState.mpB) u.searchParams.set('h2h-mv', `${h2hState.mpA}-vs-${h2hState.mpB}`);
+          else u.searchParams.set('tab', 'mv-players');
+        }
         history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString());
       } catch (_) {}
     }
@@ -762,7 +777,6 @@
         }
       }
       if (kitComparePanel) kitComparePanel.classList.toggle('hidden', h2hState.mode !== 'kits');
-      syncH2HToUrl();
       h2hRoot.innerHTML = `
         <div class="h2h-top-bar">
           <div class="gm-mode-tabs" id="h2hModeTabs">
@@ -786,6 +800,7 @@
                   : ''}
         </div>
       `;
+      syncH2HToUrl();
 
       h2hRoot.querySelector('#h2hCopyLinkBtn')?.addEventListener('click', (e) => {
         const u = new URL(location.href);
@@ -854,7 +869,11 @@
         h2hState.mpA = p1; h2hState.mpB = p2; renderH2H();
       }));
       h2hRoot.querySelectorAll('[data-h2h-mv-player]').forEach((b) => b.addEventListener('click', () => {
-        window.__kitRouter?.go('market-value', { tab: 'players', kind: 'player', id: b.dataset.h2hMvPlayer });
+        if (typeof window.__openMarketValuePlayerOverlay === 'function') {
+          window.__openMarketValuePlayerOverlay(b.dataset.h2hMvPlayer);
+        } else {
+          window.__kitRouter?.go('market-value', { tab: 'players', kind: 'player', id: b.dataset.h2hMvPlayer });
+        }
       }));
       h2hRoot.querySelector('#h2hPlayerA')?.addEventListener('change', (e) => { h2hState.pA = e.target.value; renderH2H(); });
       h2hRoot.querySelector('#h2hPlayerB')?.addEventListener('change', (e) => { h2hState.pB = e.target.value; renderH2H(); });

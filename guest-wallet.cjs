@@ -237,6 +237,17 @@ function setAlias(a,p){
   a.alias=clean;
   return clean;
 }
+function career(a,p,day){
+  check(p.day===day,'Đã sang ngày mới. Hãy tải lại trang.');
+  const attempt=Number(p.attempt);
+  check(Number.isInteger(attempt)&&attempt>=1&&attempt<=5,'Số lượt không hợp lệ.');
+  const store=(a.careerDays??={});
+  if(store[day])return 0;
+  const reward=Math.max(10,30-5*(attempt-1));
+  store[day]=reward;
+  credit(a,reward,'Đoán cầu thủ (Career Path) · Lượt '+attempt+'/5');
+  return reward;
+}
 async function apply(a,p){
   const day=today();
   switch(p.type){
@@ -245,6 +256,7 @@ async function apply(a,p){
     case 'claim':return claim(a,p);
     case 'quizSet':check(p.day===day,'Đã sang ngày mới. Hãy tải lại trang.');return quizSet(a,day);
     case 'daily':return daily(a,p,day);
+    case 'career':return career(a,p,day);
     case 'guess':case 'hint':return kit(a,p,day);
     case 'predict':case 'settle':return match(p,a);
     case 'parlay_predict':case 'parlay_settle':return parlay(p,a);

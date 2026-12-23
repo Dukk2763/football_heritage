@@ -1196,7 +1196,13 @@
       'abreu': 13, 'scotti': 19, 'appiah': 10, 'adiyiah': 18,
       'heinz': 18, 'bosvelt': 21,
       'xuan truong': 6, 'minh vuong': 14, 'baha faisal': 9, 'ahmed samir': 10, 'ahmad ersan': 14,
-      'hai long': 24, 'quang hai': 19, 'tien linh': 22
+      'hai long': 24, 'quang hai': 19, 'tien linh': 22,
+      'torres': 9, 'mata': 13, 'eder': 9, 'moutinho': 8, 'nanninga': 20, 'voller': 9, 'bale': 11, 'de rossi': 4,
+      'weghorst': 19, 'koopmeiners': 20, 'berghuis': 11, 'fabregas': 10, 'gotze': 19, 'palmer': 24,
+      'oyarzabal': 21, 'berardi': 11, 'paredes': 5, 'lo celso': 16, 'coutinho': 10, 'wirtz': 10,
+      'palacios': 25, 'grimaldo': 20, 'sidorov': 19, 'duc chinh': 13, 'manh dung': 17,
+      'nani': 17, 'anderson': 8, 'giggs': 11, 'anelka': 39, 'kalou': 21, 'belletti': 35,
+      'lewandowski': 9, 'rodriguez': 10, 'gomes': 21
     };
 
     function clampPct(v, lo, hi) {
@@ -2814,6 +2820,7 @@
               ['ALL', `Tất cả (${items.length} trận bất hủ)`],
               ['worldcup', 'FIFA World Cup'],
               ['euro', 'UEFA EURO'],
+              ['copa', 'Copa América'],
               ['ucl', 'Cúp C1 / Champions League'],
               ['vietnam', 'Hùng Ca Việt Nam'],
               ['tactics', 'Kiệt Tác Chiến Thuật & Kinh Điển CLB']

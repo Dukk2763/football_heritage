@@ -8,8 +8,11 @@
   if (!root || !window.KitCommunity) return;
 
   const C = window.KitCommunity;
+  const VALID_TABS = new Set(['rankings', 'tierlist', 'studio', 'closet', 'profile']);
+  const initSp = new URLSearchParams(location.search);
+  const initTab = initSp.get('view') === 'community' && VALID_TABS.has(initSp.get('tab')) ? initSp.get('tab') : 'rankings';
   const state = {
-    tab: 'rankings', // 'rankings' | 'tierlist' | 'closet'
+    tab: initTab, // 'rankings' | 'tierlist' | 'studio' | 'closet' | 'profile'
     closetFilter: 'owned', // 'owned' | 'wishlist'
     tierSearch: '',
     selectedTierTarget: 'S'
@@ -305,6 +308,7 @@
         <button class="seg-btn ${state.tab === 'tierlist' ? 'active' : ''}" data-cm-tab="tierlist">Bảng Tier List S / A / B / C</button>
         <button class="seg-btn ${state.tab === 'studio' ? 'active' : ''}" data-cm-tab="studio">Áo Thiết Kế &amp; Bình Chọn Tuần</button>
         <button class="seg-btn ${state.tab === 'closet' ? 'active' : ''}" data-cm-tab="closet">Tủ Áo Cá Nhân (${C.getCloset().owned.length})</button>
+        <button class="seg-btn ${state.tab === 'profile' ? 'active' : ''}" data-cm-tab="profile">🏅 Hồ Sơ &amp; Huy Hiệu</button>
       </div>
       <div class="cm-panel">
         ${state.tab === 'rankings'
@@ -313,7 +317,9 @@
             ? renderTierListTab()
             : state.tab === 'studio'
               ? renderStudioShowcaseTab()
-              : renderClosetTab()}
+              : state.tab === 'profile'
+                ? (window.FHProfile ? window.FHProfile.renderTabHtml() : '')
+                : renderClosetTab()}
       </div>
     `;
 
@@ -321,6 +327,7 @@
       const b = e.target.closest('[data-cm-tab]');
       if (!b) return;
       state.tab = b.dataset.cmTab;
+      window.__kitRouter?.setSubParams('community', state.tab === 'rankings' ? {} : { tab: state.tab }, false);
       render();
     });
 
@@ -426,6 +433,12 @@
       window.__openKitModalById(openK.dataset.openKit);
     }
   });
+
+  window.__applyCommunityUrl = (sp) => {
+    const t = sp.get('tab') || 'rankings';
+    state.tab = VALID_TABS.has(t) ? t : 'rankings';
+    render();
+  };
 
   C.subscribe(() => render());
   window.KitStudio?.subscribe?.(() => { if (state.tab === 'studio' || state.tab === 'closet') render(); });

@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="style.css?v=mobile14-nozoom" />
   <link rel="stylesheet" href="cup.css?v=finals3">
   <link rel="stylesheet" href="club-cup.css?v=tree4">
-  <link rel="stylesheet" href="football-hub.css?v=20261222mobile13">
+  <link rel="stylesheet" href="football-hub.css?v=20261223sponsors6">
   <link rel="stylesheet" href="site-shell.css?v=20261216m22">
 </head>
 <body>
@@ -83,6 +83,7 @@
             <button class="nav-btn nav-drop-item" data-view="gallery" data-collection="clubs">Bộ Sưu Tập CLB (5 Châu Lục)</button>
             <button class="nav-btn nav-drop-item" data-view="gallery" data-collection="vn-clubs">Bộ Sưu Tập CLB Việt Nam</button>
             <button class="nav-btn nav-drop-item" data-view="match-balls">Trái Bóng Thi Đấu (1930–2026)</button>
+            <button class="nav-btn nav-drop-item" data-view="sponsors">Nhà Tài Trợ Áo Đấu</button>
             <button class="nav-btn nav-drop-item" data-view="kit-studio">Phòng Thiết Kế Áo Đấu</button>
           </div>
         </details>
@@ -297,6 +298,15 @@
     <!-- VIEW 1B: OFFICIAL MATCH BALLS (1930–2026) -->
     <section class="view-section" id="view-match-balls">
       <div id="matchBallsApp"></div>
+    </section>
+
+    <!-- VIEW 1C: KIT SPONSORS & MANUFACTURERS ENCYCLOPEDIA -->
+    <section class="view-section" id="view-sponsors">
+      <div class="section-intro">
+        <h2>Bách Khoa Nhà Tài Trợ &amp; Hãng Sản Xuất Áo Đấu</h2>
+        <p>Tổng hợp toàn bộ các nhà tài trợ trang phục thi đấu xuất hiện trên Football Heritage — từ Tứ Đại Ông Lớn (Adidas, Nike, Puma, Umbro), các di sản châu Âu, châu Á đến những thương hiệu Việt Nam đồng hành cùng bóng đá nước nhà: lịch sử ra đời, quá trình hình thành phát triển, dấu ấn kinh điển và bộ sưu tập áo đấu thực tế.</p>
+      </div>
+      <div id="sponsorsApp"></div>
     </section>
 
     <!-- VIEW 2: CHRONOLOGICAL WORLD TIMELINE -->
@@ -792,6 +802,7 @@
         <button type="button" class="m-drawer-link" data-drawer-view="gallery" data-collection="clubs">Bộ Sưu Tập CLB (5 Châu Lục)</button>
         <button type="button" class="m-drawer-link" data-drawer-view="gallery" data-collection="vn-clubs">Bộ Sưu Tập CLB Việt Nam</button>
         <button type="button" class="m-drawer-link" data-drawer-view="match-balls">Trái Bóng Thi Đấu (1930–2026)</button>
+        <button type="button" class="m-drawer-link" data-drawer-view="sponsors">Nhà Tài Trợ Áo Đấu</button>
         <button type="button" class="m-drawer-link" data-drawer-view="kit-studio">Phòng Thiết Kế Áo Đấu</button>
         <button type="button" class="m-drawer-link" data-drawer-view="timeline">🕰 Dòng Thời Gian (<span data-kit-years></span>)</button>
         <button type="button" class="m-drawer-link" data-drawer-view="champions">👑 Lịch Sử Vô Địch</button>
@@ -850,7 +861,7 @@
 </template>
 <template id="clubPlayersBackup"><script src="club-players.js"></script></template>
 <template id="marketValuesBackup"><script src="market-values-data.js?v=20261216m36"></script></template>
-  <script src="feature-loader.js?v=pg2"></script>
+  <script src="feature-loader.js?v=20261223lazy5"></script>
   <script src="guest-rules.js?v=20261220q111797922413635"></script>
   <script src="guest-client.js?v=player5"></script>
   <script src="player-ui.js?v=5" defer></script>
@@ -858,12 +869,16 @@
   <script src="fifa-meta.js"></script>
   <script src="fifa-rankings-data.js"></script>
   <script src="fifa-team-info.js"></script>
-  <script src="tournaments-data.js?v=20261219m100"></script>
+  <template id="tournamentsLazyData">
+    <script src="tournaments-data.js?v=20261219m100"></script>
+    <script src="match-stats.js?v=1"></script>
+    <script src="tournaments-ui.js?v=20261222m102"></script>
+  </template>
   <script src="team-squads-data.js?v=20261216m35"></script>
   <script src="kits-data.js?v=20261220q111797922413635"></script>
-  <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261220q111797922413635"></script></template>
+  <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261223brandfix1"></script></template>
   <script src="champion-kits-data.js?v=20261220q102"></script>
-  <script src="club-kits-data.js?v=20261216m64"></script>
+  <script src="club-kits-data.js?v=20261223brandfix2"></script>
   <script src="vn-club-kits-data.js?v=20261216m65"></script>
   <script src="/api/db/live-catalog.js?v=20261223kits27b"></script>
   <script src="national-additions.js?v=20261223kits27b"></script>
@@ -881,8 +896,15 @@
   <script src="studio-photos-map.js?v=20261220q102"></script>
   <script src="champions-data.js?v=20261216m40"></script>
   <script src="wc-archive-data.js?v=20261213zb"></script>
-  <script src="wc-matches-details.js?v=20261213zb"></script>
   <script src="continental-archive-data.js?v=20261213zb"></script>
+  <template id="wcArchiveLazyData">
+    <script src="wc-matches-details.js?v=20261213zb"></script>
+    <script src="wc-squads-history.js?v=1"></script>
+    <script src="archive-stats-data.js?v=1"></script>
+    <script src="bracket-lines.js?v=mobile9"></script>
+    <script src="extra-tournaments-archive.js?v=20261216m40"></script>
+    <script src="wc-archive-ui.js?v=20261222m41"></script>
+  </template>
   <script src="legends-data.js?v=20261216m41"></script>
   <script src="managers-data.js?v=20261216m15"></script>
   <script src="superlatives-data.js?v=20261216m21"></script>
@@ -890,7 +912,8 @@
   <script src="stadiums-data.js?v=20261216m36"></script>
   <template id="encPlusData">
     <script src="transfers-data.js?v=20261216m45"></script>
-    <script src="classic-matches-data.js?v=20261216m40"></script>
+    <script src="classic-matches-data.js?v=20261223cm88"></script>
+    <script src="classic-goal-replays.js?v=20261223cm88"></script>
     <script src="on-this-day-data.js?v=20261216m38"></script>
   </template>
   <script src="ballondor-data.js?v=20261214h"></script>
@@ -899,30 +922,22 @@
   <script src="site-labels.js?v=20261216m45"></script>
   <script src="player-nav.js?v=20261214t"></script>
   <script src="compare-search.js?v=20261216m41"></script>
-  <script src="app.js?v=20261223kits27b-nozoom"></script>
+  <script src="app.js?v=20261223sponsors4"></script>
   <script src="fifa-ui.js?v=rank12"></script>
-  <script src="match-stats.js?v=1"></script>
-  <script src="tournaments-ui.js?v=20261222m102"></script>
   <script src="club-finals-data.js?v=20261216m38"></script>
   <script src="champions-extra.js?v=20261216m38"></script>
   <script src="champions-timeline.js?v=20261216m38"></script>
   <script src="champions-ui.js?v=20261222m41-nozoom"></script>
-  <script src="wc-squads-history.js?v=1"></script>
-  <script src="archive-stats-data.js?v=1"></script>
-  <script src="bracket-lines.js?v=mobile9"></script>
   <script src="honours-data.js"></script>
   <script src="honours-people.js"></script>
   <script src="honours-ui.js?v=20261216m45"></script>
   <script src="club-logos-map.js?v=20261216m41"></script>
-  <script src="extra-tournaments-archive.js?v=20261216m40"></script>
-  <script src="wc-archive-ui.js?v=20261222m41"></script>
   <script src="player-honors.js?v=1"></script>
   <script src="legends-ui.js?v=20261216m45"></script>
   <script src="managers-ui.js?v=20261216m15"></script>
-  <script src="market-values-ui.js?v=20261216m21"></script>
+  <script src="market-values-ui.js?v=20261223overlay1"></script>
   <script src="heritage-chronicles-ui.js?v=20261216m17"></script>
-  <script src="classic-goal-replays.js?v=20261216m40"></script>
-  <script src="encyclopedia-plus-ui.js?v=20261216m40"></script>
+  <script src="encyclopedia-plus-ui.js?v=20261223cm88"></script>
   <script src="kit-studio-ui.js?v=20261216m32"></script>
   <script src="awards-ui.js?v=20261216m45"></script>
   <script src="extra-awards-profiles.js?v=20261214i"></script>
@@ -932,7 +947,7 @@
   <script src="stats-data.js?v=20261214p"></script>
   <script src="stats-ui.js?v=20261216m45"></script>
   <script src="community-store.js?v=player1"></script>
-  <script src="insights-ui.js?v=20261216m45-nozoom"></script>
+  <script src="insights-ui.js?v=20261223h2hurl1"></script>
   <script src="cup-national.js?v=20261215packs"></script>
   <script src="player-bios.js?v=20261216m1"></script>
   <script src="bio-extra.js?v=20261216m1"></script>
@@ -945,8 +960,10 @@
 
   <script src="football-pages.js?v=20261216m65"></script>
   <template id="careerData"><script src="career-squads.js?v=careerhistory1"></script></template>
-  <script src="games-ui.js?v=20261222mobile13"></script>
-  <script src="community-ui.js?v=20261216m21"></script>
-  <script src="platform-enhancements.js?v=20261222mobile13"></script>
+  <script src="games-ui.js?v=20261223career14"></script>
+  <script src="sponsors-data.js?v=20261223sponsors1"></script>
+  <script src="sponsors-ui.js?v=20261223sponsors13"></script>
+  <script src="community-ui.js?v=20261223route1"></script>
+  <script src="platform-enhancements.js?v=20261223sponsors2"></script>
 </body>
 </html>

@@ -31,8 +31,16 @@
         if(clubIds.length)await window.FHDatabase.ensureClubSquads(clubIds);
       }catch{}
     }
-    const files=document.getElementById(id).content.querySelectorAll('script');
-    await Promise.all([...files].map(file=>load(file.getAttribute('src')||file.src)));
+    if(id==='simulationData'){
+      if(!window.WC_MATCHES_DETAILS&&document.getElementById('wcArchiveLazyData'))await window.loadFeature('wcArchiveLazyData');
+      if(!window.TOURNAMENTS_INITIAL_DATA&&document.getElementById('tournamentsLazyData'))await window.loadFeature('tournamentsLazyData');
+    }
+    const tpl=document.getElementById(id);
+    if(!tpl||!tpl.content)return;
+    const files=tpl.content.querySelectorAll('script');
+    for(const file of files){
+      await load(file.getAttribute('src')||file.src);
+    }
     if(id==='simulationData'&&!window.CupGame)throw Error('Không tải được giải đấu.');
   };
   window.loadPanel=async (node,id,draw)=>{
@@ -48,4 +56,41 @@
       node.replaceChildren('Chưa tải được dữ liệu. ',retry);
     }
   };
+
+  // Lazy-load heavy view bundles on demand when their section becomes active
+  function bindLazyView(viewId, featureId) {
+    const el = document.getElementById(viewId);
+    if (!el) return;
+    let started = false;
+    const trigger = () => {
+      if (started || !el.classList.contains('active')) return;
+      started = true;
+      window.loadFeature(featureId).catch((e) => { started = false; console.error(e); });
+    };
+    new MutationObserver(trigger).observe(el, { attributes: true, attributeFilter: ['class'] });
+    trigger();
+  }
+  const initLazyViews = () => {
+    bindLazyView('view-tournaments', 'tournamentsLazyData');
+    bindLazyView('view-wc-archive', 'wcArchiveLazyData');
+    bindLazyView('view-champions', 'wcArchiveLazyData');
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initLazyViews);
+  else initLazyViews();
+
+  // Transparent lazy-proxy stubs so callers work before heavy bundles finish loading
+  function installLazyStub(fnName, featureId) {
+    if (typeof window[fnName] === 'function') return;
+    const stub = function (...args) {
+      window.loadFeature(featureId).then(() => {
+        if (typeof window[fnName] === 'function' && window[fnName] !== stub) {
+          window[fnName](...args);
+        }
+      }).catch(console.error);
+    };
+    window[fnName] = stub;
+  }
+  installLazyStub('openNationMatch', 'wcArchiveLazyData');
+  installLazyStub('__applyWcArchiveUrl', 'wcArchiveLazyData');
+  installLazyStub('__applyTournamentsUrl', 'tournamentsLazyData');
 })();

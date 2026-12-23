@@ -1,6 +1,6 @@
 // ============================================================================
-// DỮ LIỆU SA BÀN BÀN THẮNG & LOẠT SÚT LUÂN LƯU THỰC TẾ — 51 TRẬN CẦU KINH ĐIỂN
-// (221 BÀN THẮNG TRONG TRẬN + 95 LƯỢT SÚT LUÂN LƯU 11M LỊCH SỬ)
+// DỮ LIỆU SA BÀN BÀN THẮNG & LOẠT SÚT LUÂN LƯU THỰC TẾ — 88 TRẬN CẦU KINH ĐIỂN
+// (343 BÀN THẮNG TRONG TRẬN + 154 LƯỢT SÚT LUÂN LƯU 11M LỊCH SỬ)
 // Tọa độ chuẩn sân 100 x 100:
 // - Đội chủ nhà (home, bên trái) tấn công từ Trái -> Phải vào khung thành [99.2, 43..57]
 //   (Chấm phạt đền phải: [88.8, 50] · Góc phạt góc phải-trên: [98, 3.5] · Phải-dưới: [98, 96.5])
@@ -12041,6 +12041,6147 @@
         }
       ]
     }
+  ],
+  "cm-euro1984-fra-por": [
+    {
+      "no": 1,
+      "min": "24'",
+      "scorer": "Jean-François Domergue",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "24'",
+      "label": "Bàn 1 (24') · Domergue 1–0",
+      "summary": "Hậu vệ trái Jean-François Domergue bất ngờ tung cú sút phạt chân trái cực căng găm thẳng góc cao mở tỉ số.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            34
+          ],
+          "to": [
+            77,
+            36
+          ],
+          "actor": "M. Platini",
+          "desc": "Platini chạy đà giả đánh lừa hàng rào Bồ Đào Nha rồi đẩy nhẹ cho Domergue",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            77,
+            36
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "curve": [
+            89,
+            39
+          ],
+          "actor": "J.-F. Domergue",
+          "desc": "Domergue tung cú đá phạt chân trái như búa bổ găm vào góc cao khung thành Bento! (1–0)",
+          "dur": 640
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "74'",
+      "scorer": "Rui Jordão",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "74'",
+      "label": "Bàn 2 (74') · Jordão 1–1",
+      "summary": "Fernando Chalana đi bóng cánh trái rồi treo bóng chuẩn xác để Rui Jordão bật cao đánh đầu gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            26,
+            16
+          ],
+          "to": [
+            12,
+            12
+          ],
+          "curve": [
+            18,
+            13
+          ],
+          "actor": "F. Chalana",
+          "desc": "Chalana đảo chân vượt qua hậu vệ biên Pháp bên hành lang trái",
+          "dur": 680
+        },
+        {
+          "type": "cross",
+          "from": [
+            12,
+            12
+          ],
+          "to": [
+            10,
+            52
+          ],
+          "curve": [
+            9,
+            32
+          ],
+          "actor": "F. Chalana",
+          "desc": "Chalana tạt bóng xoáy vào cột xa cho Rui Jordão băng vào",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            10,
+            52
+          ],
+          "to": [
+            0.8,
+            55.2
+          ],
+          "actor": "R. Jordão",
+          "desc": "Rui Jordão bật cao đánh đầu hiểm hóc đánh bại Joël Bats! (1–1)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "98'",
+      "scorer": "Rui Jordão",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "98'",
+      "label": "Bàn 3 (98') · Jordão 1–2",
+      "summary": "Lại là Chalana tạt bóng từ biên trái để Rui Jordão bắt vô-lê đập đất bay cầu vồng qua đầu Bats đưa Bồ Đào Nha dẫn 2–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            28,
+            18
+          ],
+          "to": [
+            13,
+            14
+          ],
+          "actor": "F. Chalana",
+          "desc": "Chalana tiếp tục làm khổ hành lang phải tuyển Pháp trong hiệp phụ",
+          "dur": 660
+        },
+        {
+          "type": "cross",
+          "from": [
+            13,
+            14
+          ],
+          "to": [
+            12,
+            62
+          ],
+          "curve": [
+            10,
+            38
+          ],
+          "actor": "F. Chalana",
+          "desc": "Quả tạt sâu ra cột xa cực kỳ chuẩn xác của Chalana",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            12,
+            62
+          ],
+          "to": [
+            0.8,
+            46.2
+          ],
+          "curve": [
+            6,
+            54
+          ],
+          "actor": "R. Jordão",
+          "desc": "Jordão bắt vô-lê đập đất đầy bất ngờ bay qua đầu Bats vào góc xa! (1–2)",
+          "dur": 620
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "114'",
+      "scorer": "Jean-François Domergue",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "114'",
+      "label": "Bàn 4 (114') · Domergue 2–2",
+      "summary": "Platini đột phá trung lộ làm rối loạn hàng thủ Bồ Đào Nha để Domergue băng vào sút bồi quyết đoán gỡ hòa 2–2.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            74,
+            48
+          ],
+          "to": [
+            88,
+            50
+          ],
+          "actor": "M. Platini",
+          "desc": "Platini dẫn bóng xuyên thẳng trung lộ khiến hàng thủ Bồ Đào Nha rối loạn",
+          "dur": 680
+        },
+        {
+          "type": "pass",
+          "from": [
+            88,
+            50
+          ],
+          "to": [
+            90,
+            58
+          ],
+          "actor": "Y. Le Roux",
+          "desc": "Bóng bật ra trong vòng cấm đúng tầm băng lên của Domergue",
+          "dur": 480
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            58
+          ],
+          "to": [
+            99.2,
+            54.5
+          ],
+          "actor": "J.-F. Domergue",
+          "desc": "Domergue tung cú sút bồi uy lực găm tung lưới Bento gỡ hòa 2–2!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "119'",
+      "scorer": "Michel Platini",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 2,
+      "tlMin": "119'",
+      "label": "Bàn 5 (119') · Platini 3–2",
+      "summary": "Jean Tigana bứt tốc ngoạn mục dọc biên phải ở phút 119 rồi trả ngược để Michel Platini bình tĩnh sút tung nóc lưới ấn định 3–2.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            54,
+            18
+          ],
+          "to": [
+            91,
+            20
+          ],
+          "curve": [
+            74,
+            14
+          ],
+          "actor": "J. Tigana",
+          "desc": "Jean Tigana mở hết tốc lực vượt qua hai hậu vệ Bồ Đào Nha dọc biên phải ở phút 119!",
+          "dur": 820
+        },
+        {
+          "type": "pass",
+          "from": [
+            91,
+            20
+          ],
+          "to": [
+            91,
+            47
+          ],
+          "actor": "J. Tigana",
+          "desc": "Tigana trả ngược cực kỳ tỉnh táo vào trung lộ cho Michel Platini",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            91,
+            47
+          ],
+          "to": [
+            99.2,
+            45.5
+          ],
+          "actor": "M. Platini",
+          "desc": "Platini hãm bóng một nhịp rồi vung chân sút tung nóc lưới Bento ấn định chiến thắng 3–2!",
+          "dur": 600
+        }
+      ]
+    }
+  ],
+  "cm-euro1992-final": [
+    {
+      "no": 1,
+      "min": "18'",
+      "scorer": "John Jensen",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "18'",
+      "label": "Bàn 1 (18') · John Jensen 1–0",
+      "summary": "Flemming Povlsen cướp bóng bên cánh phải rồi nhả ngược để John Jensen tung cú đại bác cháy góc chữ A.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            74,
+            18
+          ],
+          "to": [
+            88,
+            22
+          ],
+          "actor": "F. Povlsen",
+          "desc": "Povlsen pressing đoạt bóng từ chân Brehme rồi bứt xuống sát biên phải",
+          "dur": 640
+        },
+        {
+          "type": "pass",
+          "from": [
+            88,
+            22
+          ],
+          "to": [
+            82,
+            42
+          ],
+          "actor": "F. Povlsen",
+          "desc": "Povlsen căng ngược đúng tầm băng lên từ tuyến hai của John Jensen",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            82,
+            42
+          ],
+          "to": [
+            99.2,
+            44.2
+          ],
+          "actor": "J. Jensen",
+          "desc": "John Jensen nã đại bác chân phải không thể cản phá găm thẳng góc cao khung thành Illgner! (1–0)",
+          "dur": 600
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "78'",
+      "scorer": "Kim Vilfort",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "78'",
+      "label": "Bàn 2 (78') · Kim Vilfort 2–0",
+      "summary": "Kim Vilfort khống chế bóng loại bỏ hai hậu vệ Đức trước vòng cấm rồi sút chân trái dội mép trong cột dọc vào lưới ấn định 2–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            58,
+            62
+          ],
+          "to": [
+            76,
+            56
+          ],
+          "actor": "K. Christofte",
+          "desc": "Đan Mạch phất bóng phản công nhanh lên cho Kim Vilfort trước vòng cấm",
+          "dur": 600
+        },
+        {
+          "type": "dribble",
+          "from": [
+            76,
+            56
+          ],
+          "to": [
+            83,
+            46
+          ],
+          "curve": [
+            80,
+            52
+          ],
+          "actor": "K. Vilfort",
+          "desc": "Vilfort ngoặt bóng khéo léo vượt qua cả Helmer lẫn Brehme",
+          "dur": 700
+        },
+        {
+          "type": "shot",
+          "from": [
+            83,
+            46
+          ],
+          "to": [
+            99.2,
+            55.6
+          ],
+          "actor": "K. Vilfort",
+          "desc": "Vilfort tung cú sút chìm chân trái dội mép trong cột dọc bay vào lưới! Cổ tích 2–0!",
+          "dur": 620
+        }
+      ]
+    }
+  ],
+  "cm-euro2012-final": [
+    {
+      "no": 1,
+      "min": "14'",
+      "scorer": "David Silva",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "14'",
+      "label": "Bàn 1 (14') · David Silva 1–0",
+      "summary": "Iniesta chọc khe để Fàbregas thoát xuống đáy biên phải tạt ngược cho David Silva bật cao đánh đầu mở tỉ số.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            68,
+            42
+          ],
+          "to": [
+            91,
+            24
+          ],
+          "actor": "A. Iniesta",
+          "desc": "Iniesta chọc khe xé toang nách trái hàng thủ Ý cho Cesc Fàbregas",
+          "dur": 620
+        },
+        {
+          "type": "cross",
+          "from": [
+            91,
+            24
+          ],
+          "to": [
+            92,
+            50
+          ],
+          "curve": [
+            94,
+            37
+          ],
+          "actor": "C. Fàbregas",
+          "desc": "Fàbregas ngoặt qua Chiellini rồi tạt ngược vào giữa cho David Silva",
+          "dur": 580
+        },
+        {
+          "type": "header",
+          "from": [
+            92,
+            50
+          ],
+          "to": [
+            99.2,
+            46.5
+          ],
+          "actor": "D. Silva",
+          "desc": "David Silva bật cao đánh đầu tung nóc lưới Buffon mở tỉ số 1–0!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "41'",
+      "scorer": "Jordi Alba",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "41'",
+      "label": "Bàn 2 (41') · Jordi Alba 2–0",
+      "summary": "Jordi Alba bứt tốc 70m từ sân nhà đón đường chọc khe như đặt của Xavi rồi lạnh lùng hạ gục Buffon.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            36,
+            78
+          ],
+          "to": [
+            56,
+            56
+          ],
+          "actor": "J. Alba",
+          "desc": "Jordi Alba chuyền vào trung lộ cho Xavi rồi lập tức mở tốc độ lao lên",
+          "dur": 580
+        },
+        {
+          "type": "through",
+          "from": [
+            56,
+            56
+          ],
+          "to": [
+            87,
+            62
+          ],
+          "actor": "Xavi",
+          "desc": "Xavi chọc khe chuẩn từng centimet xé toang cặp trung vệ Barzagli – Bonucci",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            87,
+            62
+          ],
+          "to": [
+            99.2,
+            54.5
+          ],
+          "actor": "J. Alba",
+          "desc": "Jordi Alba dứt điểm chân trái gọn gàng đánh bại Buffon nâng tỉ số 2–0!",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "84'",
+      "scorer": "Fernando Torres",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 0,
+      "tlMin": "84'",
+      "label": "Bàn 3 (84') · Torres 3–0",
+      "summary": "Xavi tiếp tục chọc khe sắc lẹm để Fernando Torres thoát xuống cứa lòng tinh tế qua tay Buffon.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            66,
+            54
+          ],
+          "to": [
+            86,
+            60
+          ],
+          "actor": "Xavi",
+          "desc": "Xavi chọc khe loại bỏ toàn bộ hàng thủ Ý đã kiệt sức",
+          "dur": 620
+        },
+        {
+          "type": "shot",
+          "from": [
+            86,
+            60
+          ],
+          "to": [
+            99.2,
+            46
+          ],
+          "curve": [
+            93,
+            52
+          ],
+          "actor": "F. Torres",
+          "desc": "Fernando Torres cứa lòng chân phải điệu nghệ vào góc xa nâng tỉ số 3–0!",
+          "dur": 600
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "88'",
+      "scorer": "Juan Mata",
+      "side": "home",
+      "scoreH": 4,
+      "scoreA": 0,
+      "tlMin": "88'",
+      "label": "Bàn 4 (88') · Juan Mata 4–0",
+      "summary": "Busquets chọc khe cho Torres thoát xuống đối mặt rồi đồng đội căng ngang dọn cỗ để Juan Mata ấn định 4–0.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            68,
+            44
+          ],
+          "to": [
+            90,
+            38
+          ],
+          "actor": "S. Busquets",
+          "desc": "Busquets bấm bóng thông minh cho Fernando Torres thoát xuống vòng cấm",
+          "dur": 620
+        },
+        {
+          "type": "pass",
+          "from": [
+            90,
+            38
+          ],
+          "to": [
+            92,
+            54
+          ],
+          "actor": "F. Torres",
+          "desc": "Torres không ích kỷ căng ngang loại bỏ cả Buffon cho Juan Mata",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            92,
+            54
+          ],
+          "to": [
+            99.2,
+            52
+          ],
+          "actor": "J. Mata",
+          "desc": "Juan Mata dễ dàng đệm bóng vào lưới trống ấn định chiến thắng lịch sử 4–0!",
+          "dur": 520
+        }
+      ]
+    }
+  ],
+  "cm-euro2016-final": [
+    {
+      "no": 1,
+      "min": "109'",
+      "scorer": "Éder",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "109'",
+      "label": "Bàn 1 (109') · Éder 1–0",
+      "summary": "Nhận bóng từ João Moutinho, Éder tì đè loại bỏ Koscielny rồi tung cú sút xa 25m chìm hiểm hóc hạ gục Lloris.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            58,
+            72
+          ],
+          "to": [
+            68,
+            66
+          ],
+          "actor": "J. Moutinho",
+          "desc": "João Moutinho đoạt bóng giữa sân rồi chuyền dọc biên cho Éder",
+          "dur": 580
+        },
+        {
+          "type": "dribble",
+          "from": [
+            68,
+            66
+          ],
+          "to": [
+            77,
+            54
+          ],
+          "curve": [
+            73,
+            62
+          ],
+          "actor": "Éder",
+          "desc": "Éder che chắn cực khỏe vượt qua Laurent Koscielny rồi ngoặt vào trung lộ",
+          "dur": 760
+        },
+        {
+          "type": "shot",
+          "from": [
+            77,
+            54
+          ],
+          "to": [
+            99.2,
+            55.4
+          ],
+          "actor": "Éder",
+          "desc": "Éder tung cú nã đại bác chìm từ cự ly 25m găm sát cột dọc đánh bại Lloris! (1–0)",
+          "dur": 660
+        }
+      ]
+    }
+  ],
+  "cm-wc1978-final": [
+    {
+      "no": 1,
+      "min": "38'",
+      "scorer": "Mario Kempes",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "38'",
+      "label": "Bàn 1 (38') · Kempes 1–0",
+      "summary": "Luque chuyền bóng vào nách phải cho Mario Kempes tì đè bứt tốc rồi rướn người chích bóng qua Jongbloed.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            68,
+            36
+          ],
+          "to": [
+            82,
+            46
+          ],
+          "actor": "L. Luque",
+          "desc": "Leopoldo Luque chuyền khe vào vòng cấm cho Mario Kempes băng lên",
+          "dur": 580
+        },
+        {
+          "type": "dribble",
+          "from": [
+            82,
+            46
+          ],
+          "to": [
+            90,
+            50
+          ],
+          "actor": "M. Kempes",
+          "desc": "Kempes tì đè mạnh mẽ vượt qua sự truy cản của hậu vệ Hà Lan",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            50
+          ],
+          "to": [
+            99.2,
+            54
+          ],
+          "actor": "M. Kempes",
+          "desc": "Kempes rướn người chích mũi giày chân trái đánh bại Jongbloed! (1–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "82'",
+      "scorer": "Dick Nanninga",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "82'",
+      "label": "Bàn 2 (82') · Nanninga 1–1",
+      "summary": "René van de Kerkhof tạt bóng chuẩn xác từ cánh phải để Dick Nanninga bật cao đánh đầu gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            24,
+            84
+          ],
+          "to": [
+            12,
+            86
+          ],
+          "actor": "R. van de Kerkhof",
+          "desc": "René van de Kerkhof bứt tốc xuống biên phải rồi ngoặt bóng tạt vào",
+          "dur": 620
+        },
+        {
+          "type": "cross",
+          "from": [
+            12,
+            86
+          ],
+          "to": [
+            10,
+            48
+          ],
+          "curve": [
+            9,
+            68
+          ],
+          "actor": "R. van de Kerkhof",
+          "desc": "Đường tạt bổng điểm rơi chuẩn xác vào giữa vòng cấm Argentina",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            10,
+            48
+          ],
+          "to": [
+            0.8,
+            45.2
+          ],
+          "actor": "D. Nanninga",
+          "desc": "Tiền đạo dự bị Dick Nanninga bật cao đánh đầu dũng mãnh gỡ hòa 1–1!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "105'",
+      "scorer": "Mario Kempes",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "105'",
+      "label": "Bàn 3 (105') · Kempes 2–1",
+      "summary": "Mario Kempes đột phá xuyên qua hai hậu vệ Hà Lan rồi băng vào đá bồi qua vạch vôi trong hiệp phụ.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            74,
+            58
+          ],
+          "to": [
+            89,
+            52
+          ],
+          "curve": [
+            82,
+            56
+          ],
+          "actor": "M. Kempes",
+          "desc": "Kempes đi bóng lắt léo xuyên qua hai hậu vệ Hà Lan tiến thẳng vào vòng 5m50",
+          "dur": 740
+        },
+        {
+          "type": "shot",
+          "from": [
+            89,
+            52
+          ],
+          "to": [
+            94,
+            51
+          ],
+          "actor": "M. Kempes",
+          "desc": "Cú sút đầu tiên bật người thủ môn Jongbloed văng lên cao",
+          "dur": 460
+        },
+        {
+          "type": "shot",
+          "from": [
+            94,
+            51
+          ],
+          "to": [
+            99.2,
+            50
+          ],
+          "actor": "M. Kempes",
+          "desc": "Kempes ập vào sút bồi quyết đoán qua vạch vôi nâng tỉ số 2–1!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "115'",
+      "scorer": "Daniel Bertoni",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 1,
+      "tlMin": "115'",
+      "label": "Bàn 4 (115') · Bertoni 3–1",
+      "summary": "Bertoni bật tường một-hai với Kempes rồi dứt điểm chéo góc ấn định chức vô địch World Cup đầu tiên cho Argentina.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            76,
+            34
+          ],
+          "to": [
+            86,
+            44
+          ],
+          "actor": "D. Bertoni",
+          "desc": "Bertoni chuyền vào trung lộ cho Mario Kempes làm tường",
+          "dur": 540
+        },
+        {
+          "type": "pass",
+          "from": [
+            86,
+            44
+          ],
+          "to": [
+            89,
+            36
+          ],
+          "actor": "M. Kempes",
+          "desc": "Kempes đánh gót trả bóng lại đúng nhịp băng xuống của Bertoni",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            89,
+            36
+          ],
+          "to": [
+            99.2,
+            54.6
+          ],
+          "actor": "D. Bertoni",
+          "desc": "Daniel Bertoni sút chéo góc chuẩn xác ấn định chiến thắng 3–1!",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-wc1986-final": [
+    {
+      "no": 1,
+      "min": "23'",
+      "scorer": "José Luis Brown",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "23'",
+      "label": "Bàn 1 (23') · Brown 1–0",
+      "summary": "Burruchaga đá phạt treo bóng từ cánh phải, Schumacher ra lỡ trớn để trung vệ thòng José Luis Brown đánh đầu mở tỉ số.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            74,
+            16
+          ],
+          "to": [
+            91,
+            50
+          ],
+          "curve": [
+            84,
+            30
+          ],
+          "actor": "J. Burruchaga",
+          "desc": "Jorge Burruchaga đá phạt treo bóng cực xoáy từ cánh phải vào vòng cấm",
+          "dur": 680
+        },
+        {
+          "type": "header",
+          "from": [
+            91,
+            50
+          ],
+          "to": [
+            99.2,
+            52.5
+          ],
+          "actor": "J. L. Brown",
+          "desc": "Schumacher lao ra đấm hụt, José Luis Brown bật cao đánh đầu vào lưới trống! (1–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "56'",
+      "scorer": "Jorge Valdano",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "56'",
+      "label": "Bàn 2 (56') · Valdano 2–0",
+      "summary": "Maradona khởi xướng pha phản công mẫu mực, Héctor Enrique chọc khe để Valdano bình tĩnh cứa lòng góc xa nâng tỉ số 2–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            44,
+            52
+          ],
+          "to": [
+            56,
+            62
+          ],
+          "actor": "D. Maradona",
+          "desc": "Maradona xoay người thoát pressing rồi chuyền sang cánh trái cho Héctor Enrique",
+          "dur": 580
+        },
+        {
+          "type": "through",
+          "from": [
+            56,
+            62
+          ],
+          "to": [
+            84,
+            64
+          ],
+          "actor": "H. Enrique",
+          "desc": "Enrique chọc khe dài loại bỏ hàng thủ Đức cho Jorge Valdano bứt tốc",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            84,
+            64
+          ],
+          "to": [
+            99.2,
+            45.6
+          ],
+          "curve": [
+            92,
+            54
+          ],
+          "actor": "J. Valdano",
+          "desc": "Valdano bình tĩnh cứa lòng chân phải vào góc xa hạ gục Schumacher! (2–0)",
+          "dur": 600
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "74'",
+      "scorer": "Karl-Heinz Rummenigge",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "74'",
+      "label": "Bàn 3 (74') · Rummenigge 2–1",
+      "summary": "Brehme đá phạt góc, Rudi Völler đánh đầu nối để đội trưởng Rummenigge đá nối cận thành rút ngắn 1–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            11,
+            56
+          ],
+          "curve": [
+            5,
+            76
+          ],
+          "actor": "A. Brehme",
+          "desc": "Andreas Brehme đá phạt góc cực xoáy từ cánh phải vào vòng 5m50",
+          "dur": 660
+        },
+        {
+          "type": "header",
+          "from": [
+            11,
+            56
+          ],
+          "to": [
+            6,
+            46
+          ],
+          "actor": "R. Völler",
+          "desc": "Rudi Völler bật cao đánh đầu chuyền nối sang cột xa",
+          "dur": 500
+        },
+        {
+          "type": "shot",
+          "from": [
+            6,
+            46
+          ],
+          "to": [
+            0.8,
+            47
+          ],
+          "actor": "K.-H. Rummenigge",
+          "desc": "Rummenigge nhanh chân đệm bóng cận thành rút ngắn tỉ số xuống 1–2!",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "81'",
+      "scorer": "Rudi Völler",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "81'",
+      "label": "Bàn 4 (81') · Völler 2–2",
+      "summary": "Tiếp tục từ quả phạt góc của Brehme, Thomas Berthold đánh đầu ngược để Rudi Völler dứt điểm cận thành gỡ hòa 2–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            10,
+            40
+          ],
+          "curve": [
+            5,
+            22
+          ],
+          "actor": "A. Brehme",
+          "desc": "Brehme tiếp tục đá phạt góc chuẩn xác từ cánh trái",
+          "dur": 660
+        },
+        {
+          "type": "header",
+          "from": [
+            10,
+            40
+          ],
+          "to": [
+            6,
+            52
+          ],
+          "actor": "T. Berthold",
+          "desc": "Thomas Berthold đánh đầu ngược qua tầm với Pumpido",
+          "dur": 500
+        },
+        {
+          "type": "header",
+          "from": [
+            6,
+            52
+          ],
+          "to": [
+            0.8,
+            52.5
+          ],
+          "actor": "R. Völler",
+          "desc": "Rudi Völler ập vào đánh đầu cận thành gỡ hòa 2–2 đầy ngoạn mục!",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "84'",
+      "scorer": "Jorge Burruchaga",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 2,
+      "tlMin": "84'",
+      "label": "Bàn 5 (84') · Burruchaga 3–2",
+      "summary": "Maradona tung đường chọc khe một chạm thế kỷ từ giữa sân để Jorge Burruchaga bứt tốc 40m ấn định 3–2.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            50,
+            52
+          ],
+          "to": [
+            78,
+            34
+          ],
+          "actor": "D. Maradona",
+          "desc": "Maradona dù bị vây kín vẫn vẩy bóng một chạm xé toang hàng thủ Tây Đức!",
+          "dur": 680
+        },
+        {
+          "type": "dribble",
+          "from": [
+            78,
+            34
+          ],
+          "to": [
+            88,
+            42
+          ],
+          "actor": "J. Burruchaga",
+          "desc": "Burruchaga bứt tốc vượt qua Briegel tiến thẳng đối mặt Schumacher",
+          "dur": 720
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            42
+          ],
+          "to": [
+            99.2,
+            54.4
+          ],
+          "actor": "J. Burruchaga",
+          "desc": "Burruchaga đặt lòng chìm hiểm hóc hạ gục Schumacher ấn định ngôi vô địch 3–2!",
+          "dur": 600
+        }
+      ]
+    }
+  ],
+  "cm-wc2006-final": [
+    {
+      "no": 1,
+      "min": "7'",
+      "scorer": "Zinédine Zidane (Pen)",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "7'",
+      "label": "Bàn 1 (7') · Zidane 0–1 (Panenka)",
+      "summary": "Malouda kiếm phạt đền, Zidane thực hiện cú sút Panenka táo bạo dội mép dưới xà ngang qua vạch vôi mở tỉ số.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            24,
+            24
+          ],
+          "to": [
+            14,
+            34
+          ],
+          "actor": "F. Malouda",
+          "desc": "Malouda đột phá vào vòng cấm bị Materazzi truy cản ngã — Phạt đền cho Pháp!",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            11.2,
+            50
+          ],
+          "to": [
+            0.8,
+            49.5
+          ],
+          "curve": [
+            6,
+            44
+          ],
+          "actor": "Z. Zidane (11m)",
+          "desc": "Zidane sút Panenka cực kỳ táo bạo: bóng dội xà ngang rơi qua vạch vôi trước mắt Buffon! (0–1)",
+          "dur": 680
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "19'",
+      "scorer": "Marco Materazzi",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "19'",
+      "label": "Bàn 2 (19') · Materazzi 1–1",
+      "summary": "Andrea Pirlo đá phạt góc chuẩn xác từ cánh phải để Marco Materazzi bật cao hơn Patrick Vieira đánh đầu gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            98,
+            96.5
+          ],
+          "to": [
+            90,
+            50
+          ],
+          "curve": [
+            94,
+            74
+          ],
+          "actor": "A. Pirlo",
+          "desc": "Andrea Pirlo đá phạt góc chân phải cực xoáy từ góc phải vào trung lộ",
+          "dur": 680
+        },
+        {
+          "type": "header",
+          "from": [
+            90,
+            50
+          ],
+          "to": [
+            99.2,
+            45.8
+          ],
+          "actor": "M. Materazzi",
+          "desc": "Materazzi bật cao hơn Patrick Vieira đánh đầu dũng mãnh tung lưới Barthez! (1–1)",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-ucl1999-juve-manutd": [
+    {
+      "no": 1,
+      "min": "6'",
+      "scorer": "Filippo Inzaghi",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "6'",
+      "label": "Bàn 1 (6') · Inzaghi 1–0",
+      "summary": "Zidane treo bóng cực xoáy từ cánh trái, Inzaghi băng cắt cột xa đệm bóng mở tỉ số cho Juventus.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            78,
+            84
+          ],
+          "to": [
+            94,
+            42
+          ],
+          "curve": [
+            88,
+            66
+          ],
+          "actor": "Z. Zidane",
+          "desc": "Zidane tung quả tạt sâu cực xoáy từ cánh trái ra cột xa",
+          "dur": 660
+        },
+        {
+          "type": "shot",
+          "from": [
+            94,
+            42
+          ],
+          "to": [
+            99.2,
+            46.5
+          ],
+          "actor": "F. Inzaghi",
+          "desc": "Pippo Inzaghi lẻn sau hàng thủ Man Utd đệm bóng cận thành mở tỉ số 1–0!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "11'",
+      "scorer": "Filippo Inzaghi",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "11'",
+      "label": "Bàn 2 (11') · Inzaghi 2–0",
+      "summary": "Inzaghi thoát xuống vòng cấm dứt điểm chạm chân Jaap Stam đổi hướng bay qua đầu Schmeichel nhân đôi cách biệt.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            66,
+            48
+          ],
+          "to": [
+            88,
+            44
+          ],
+          "actor": "A. Di Livio",
+          "desc": "Juventus phản công nhanh chọc khe cho Inzaghi thoát xuống",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            44
+          ],
+          "to": [
+            99.2,
+            53
+          ],
+          "curve": [
+            93,
+            47
+          ],
+          "actor": "F. Inzaghi",
+          "desc": "Cú sút của Inzaghi chạm chân Stam đổi hướng bay cầu vồng qua đầu Schmeichel! (2–0)",
+          "dur": 600
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "24'",
+      "scorer": "Roy Keane",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "24'",
+      "label": "Bàn 3 (24') · Roy Keane 2–1",
+      "summary": "David Beckham đá phạt góc từ cánh phải để đội trưởng Roy Keane băng cắt đánh đầu hiểm hóc rút ngắn 1–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            10,
+            52
+          ],
+          "curve": [
+            5,
+            76
+          ],
+          "actor": "D. Beckham",
+          "desc": "David Beckham đá phạt góc cực chuẩn từ cánh phải vào vòng cấm Juventus",
+          "dur": 660
+        },
+        {
+          "type": "header",
+          "from": [
+            10,
+            52
+          ],
+          "to": [
+            0.8,
+            45.6
+          ],
+          "actor": "R. Keane",
+          "desc": "Đội trưởng Roy Keane bật cao đánh đầu lái bóng cực hiểm vào góc xa! (2–1)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "34'",
+      "scorer": "Dwight Yorke",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "34'",
+      "label": "Bàn 4 (34') · Dwight Yorke 2–2",
+      "summary": "Andy Cole tạt bóng như đặt từ cánh phải để Dwight Yorke bay người đánh đầu cận thành gỡ hòa 2–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            14,
+            82
+          ],
+          "to": [
+            9,
+            48
+          ],
+          "curve": [
+            10,
+            66
+          ],
+          "actor": "A. Cole",
+          "desc": "Andy Cole treo bóng chuẩn từng centimet từ hành lang phải vào cột gần",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            9,
+            48
+          ],
+          "to": [
+            0.8,
+            48
+          ],
+          "actor": "D. Yorke",
+          "desc": "Dwight Yorke bay người đánh đầu dũng mãnh đánh bại Peruzzi gỡ hòa 2–2!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "84'",
+      "scorer": "Andy Cole",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 3,
+      "tlMin": "84'",
+      "label": "Bàn 5 (84') · Andy Cole 2–3",
+      "summary": "Yorke thoát xuống bị Peruzzi cản ngã, bóng bật ra đúng vị trí để Andy Cole dễ dàng đệm vào lưới trống ấn định 3–2.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            36,
+            52
+          ],
+          "to": [
+            12,
+            46
+          ],
+          "actor": "D. Beckham",
+          "desc": "Man Utd phản công sắc bén chọc khe cho Dwight Yorke đối mặt Peruzzi",
+          "dur": 660
+        },
+        {
+          "type": "pass",
+          "from": [
+            12,
+            46
+          ],
+          "to": [
+            9,
+            58
+          ],
+          "actor": "D. Yorke",
+          "desc": "Peruzzi lao ra cản ngã Yorke nhưng bóng văng ngang sang cánh trái",
+          "dur": 480
+        },
+        {
+          "type": "shot",
+          "from": [
+            9,
+            58
+          ],
+          "to": [
+            0.8,
+            52.5
+          ],
+          "actor": "A. Cole",
+          "desc": "Andy Cole băng vào đệm bóng gọn gàng vào lưới trống ấn định chiến thắng 3–2 tại Turin!",
+          "dur": 540
+        }
+      ]
+    }
+  ],
+  "cm-ucl2009-chelsea-barca": [
+    {
+      "no": 1,
+      "min": "9'",
+      "scorer": "Michael Essien",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "9'",
+      "label": "Bàn 1 (9') · Essien 1–0",
+      "summary": "Bóng bật ra trước vòng cấm, Michael Essien vung chân trái bắt vô-lê một chạm dội xà ngang bay vào lưới Valdés.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            74
+          ],
+          "to": [
+            79,
+            52
+          ],
+          "actor": "F. Lampard",
+          "desc": "Cú đá của Lampard chạm hậu vệ Barça bật bổng ra ngay trước vạch 16m50",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            79,
+            52
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "curve": [
+            90,
+            47
+          ],
+          "actor": "M. Essien",
+          "desc": "SIÊU PHẨM! Michael Essien bắt vô-lê chân trái một chạm dội mép dưới xà ngang tung lưới! (1–0)",
+          "dur": 640
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "90+3'",
+      "scorer": "Andrés Iniesta",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "90+3'",
+      "label": "Bàn 2 (90+3') · Iniesta 1–1",
+      "summary": "Đúng phút 90+3, Messi nhả bóng ngang rìa vòng cấm để Andrés Iniesta vung má ngoài chân phải găm thẳng góc chữ A.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            18,
+            86
+          ],
+          "to": [
+            15,
+            58
+          ],
+          "actor": "D. Alves",
+          "desc": "Dani Alves tạt bóng từ cánh phải, Essien phá hụt tạo cơ hội cho Messi",
+          "dur": 600
+        },
+        {
+          "type": "pass",
+          "from": [
+            15,
+            58
+          ],
+          "to": [
+            19,
+            46
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi đi bóng cắt ngang rìa vòng cấm rồi nhả bóng cực vừa tầm cho Iniesta",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            19,
+            46
+          ],
+          "to": [
+            0.8,
+            44.2
+          ],
+          "curve": [
+            9,
+            44
+          ],
+          "actor": "A. Iniesta",
+          "desc": "INIESTAZO PHÚT 90+3! Iniesta sút má ngoài chân phải găm thẳng góc cao đánh bại Petr Čech! (1–1)",
+          "dur": 660
+        }
+      ]
+    }
+  ],
+  "cm-ucl2018-final": [
+    {
+      "no": 1,
+      "min": "51'",
+      "scorer": "Karim Benzema",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "51'",
+      "label": "Bàn 1 (51') · Benzema 1–0",
+      "summary": "Karius ném bóng bất cẩn đúng chân Karim Benzema đang ập vào, bóng lăn thẳng vào lưới mở tỉ số 1–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            94,
+            48
+          ],
+          "to": [
+            88,
+            52
+          ],
+          "actor": "L. Karius",
+          "desc": "Thủ môn Karius ném bóng bằng tay hướng ra cánh phải nhưng không để ý Benzema",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            52
+          ],
+          "to": [
+            99.2,
+            51.5
+          ],
+          "actor": "K. Benzema",
+          "desc": "Benzema nhanh chân thò mũi giày chặn bóng, bóng lăn từ từ vào lưới trong sự bàng hoàng! (1–0)",
+          "dur": 640
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "55'",
+      "scorer": "Sadio Mané",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "55'",
+      "label": "Bàn 2 (55') · Mané 1–1",
+      "summary": "Milner đá phạt góc để Dejan Lovren bật cao đánh đầu nối cho Sadio Mané đá nối cận thành gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            11,
+            44
+          ],
+          "curve": [
+            5,
+            72
+          ],
+          "actor": "J. Milner",
+          "desc": "James Milner đá phạt góc xoáy từ cánh phải vào vòng cấm Real",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            11,
+            44
+          ],
+          "to": [
+            5,
+            52
+          ],
+          "actor": "D. Lovren",
+          "desc": "Lovren bật cao hơn Ramos đánh đầu chuyền nối vào trước khung thành",
+          "dur": 480
+        },
+        {
+          "type": "shot",
+          "from": [
+            5,
+            52
+          ],
+          "to": [
+            0.8,
+            51
+          ],
+          "actor": "S. Mané",
+          "desc": "Sadio Mané rướn người đệm bóng nhanh như chớp gỡ hòa 1–1!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "64'",
+      "scorer": "Gareth Bale",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "64'",
+      "label": "Bàn 3 (64') · Bale 2–1 (Xe đạp)",
+      "summary": "Chỉ 2 phút sau khi vào sân, Gareth Bale tung cú xe đạp chổng ngược bất tử từ quả tạt chân phải của Marcelo.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            76,
+            82
+          ],
+          "to": [
+            87,
+            48
+          ],
+          "curve": [
+            83,
+            66
+          ],
+          "actor": "Marcelo",
+          "desc": "Marcelo ngoặt sang chân phải rồi tạt bổng vào chấm phạt đền",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            87,
+            48
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "curve": [
+            93,
+            45
+          ],
+          "actor": "G. Bale",
+          "desc": "KIỆT TÁC BẤT TỬ! Gareth Bale tung người móc xe đạp chổng ngược găm thẳng góc chữ A! (2–1)",
+          "dur": 680
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "83'",
+      "scorer": "Gareth Bale",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 1,
+      "tlMin": "83'",
+      "label": "Bàn 4 (83') · Bale 3–1",
+      "summary": "Gareth Bale tung cú sút xa 30m quỹ đạo knuckleball lắc mạnh khiến Karius bắt trượt bóng bay vào lưới ấn định 3–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            64,
+            28
+          ],
+          "to": [
+            72,
+            34
+          ],
+          "actor": "G. Bale",
+          "desc": "Gareth Bale đi bóng cắt từ cánh phải vào trung lộ ở cự ly gần 30m",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            72,
+            34
+          ],
+          "to": [
+            99.2,
+            48
+          ],
+          "curve": [
+            86,
+            40
+          ],
+          "actor": "G. Bale",
+          "desc": "Cú nã đại bác knuckleball của Bale lắc dữ dội khiến Karius bắt hụt! 3–1 cho Real Madrid!",
+          "dur": 680
+        }
+      ]
+    }
+  ],
+  "cm-arsenal-leicester-2004": [
+    {
+      "no": 1,
+      "min": "26'",
+      "scorer": "Paul Dickov",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "26'",
+      "label": "Bàn 1 (26') · Dickov 0–1",
+      "summary": "Frank Sinclair tạt bóng từ cánh phải để Paul Dickov bật cao đánh đầu mở tỉ số bất ngờ tại Highbury.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            14,
+            84
+          ],
+          "to": [
+            9,
+            50
+          ],
+          "curve": [
+            10,
+            68
+          ],
+          "actor": "F. Sinclair",
+          "desc": "Frank Sinclair treo bóng bổng từ biên phải vào vòng cấm Arsenal",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            9,
+            50
+          ],
+          "to": [
+            0.8,
+            46.5
+          ],
+          "actor": "P. Dickov",
+          "desc": "Paul Dickov đánh đầu hiểm hóc đánh bại Jens Lehmann mở tỉ số 1–0 cho Leicester!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "47'",
+      "scorer": "Thierry Henry (Pen)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "47'",
+      "label": "Bàn 2 (47') · Henry 1–1 (Pen)",
+      "summary": "Ashley Cole bị phạm lỗi trong vòng cấm, Thierry Henry thực hiện thành công quả phạt đền gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            76,
+            80
+          ],
+          "to": [
+            88,
+            66
+          ],
+          "actor": "A. Cole",
+          "desc": "Ashley Cole băng vào vòng cấm bị hậu vệ Leicester kéo ngã — Phạt đền!",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            55.2
+          ],
+          "actor": "T. Henry (11m)",
+          "desc": "Thierry Henry sút chìm cực căng vào góc trái đánh bại Ian Walker! (1–1)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "66'",
+      "scorer": "Patrick Vieira",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "66'",
+      "label": "Bàn 3 (66') · Vieira 2–1",
+      "summary": "Dennis Bergkamp xoay người tung đường chọc khe thiên tài để Patrick Vieira vượt qua thủ môn ấn định mùa giải bất bại 38 trận.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            68,
+            54
+          ],
+          "to": [
+            88,
+            44
+          ],
+          "actor": "D. Bergkamp",
+          "desc": "Dennis Bergkamp tung đường chọc khe nghệ thuật xé toang hàng thủ Leicester!",
+          "dur": 660
+        },
+        {
+          "type": "dribble",
+          "from": [
+            88,
+            44
+          ],
+          "to": [
+            94,
+            48
+          ],
+          "actor": "P. Vieira",
+          "desc": "Đội trưởng Patrick Vieira khéo léo đẩy bóng vượt qua thủ môn Ian Walker",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            94,
+            48
+          ],
+          "to": [
+            99.2,
+            50
+          ],
+          "actor": "P. Vieira",
+          "desc": "Vieira đệm bóng vào lưới trống ấn định 2–1 và chiến tích The Invincibles bất bại 38 trận!",
+          "dur": 520
+        }
+      ]
+    }
+  ],
+  "cm-manutd-mancity-1-6-2011": [
+    {
+      "no": 1,
+      "min": "22'",
+      "scorer": "Mario Balotelli",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "22'",
+      "label": "Bàn 1 (22') · Balotelli 0–1",
+      "summary": "James Milner trả ngược từ cánh trái để Mario Balotelli đặt lòng chân phải cực hiểm mở tỉ số và khoe áo \"Why Always Me?\".",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            20,
+            18
+          ],
+          "to": [
+            17,
+            46
+          ],
+          "actor": "J. Milner",
+          "desc": "David Silva mở bóng sang trái cho Milner trả ngược vào tuyến hai",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            17,
+            46
+          ],
+          "to": [
+            0.8,
+            55.2
+          ],
+          "actor": "M. Balotelli",
+          "desc": "Balotelli đặt lòng một chạm cực hiểm sát cột dọc mở tỉ số 1–0!",
+          "dur": 600
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "60'",
+      "scorer": "Mario Balotelli",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 2,
+      "tlMin": "60'",
+      "label": "Bàn 2 (60') · Balotelli 0–2",
+      "summary": "David Silva chọc khe cho Milner căng ngang dọn cỗ để Balotelli đệm bóng cận thành hoàn tất cú đúp.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            32,
+            42
+          ],
+          "to": [
+            10,
+            22
+          ],
+          "actor": "D. Silva",
+          "desc": "David Silva chọc khe tinh tế xé toang hành lang phải Man Utd cho Milner",
+          "dur": 600
+        },
+        {
+          "type": "pass",
+          "from": [
+            10,
+            22
+          ],
+          "to": [
+            6,
+            54
+          ],
+          "actor": "J. Milner",
+          "desc": "Milner căng ngang tầm thấp loại bỏ cả hàng thủ lẫn De Gea",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            6,
+            54
+          ],
+          "to": [
+            0.8,
+            52
+          ],
+          "actor": "M. Balotelli",
+          "desc": "Balotelli dễ dàng đệm bóng cận thành nhân đôi cách biệt 2–0!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "69'",
+      "scorer": "Sergio Agüero",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 3,
+      "tlMin": "69'",
+      "label": "Bàn 3 (69') · Agüero 0–3",
+      "summary": "Micah Richards bứt tốc biên phải căng ngang để Sergio Agüero băng cắt dứt điểm nâng tỉ số 3–0.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            34,
+            84
+          ],
+          "to": [
+            10,
+            82
+          ],
+          "actor": "M. Richards",
+          "desc": "Micah Richards mở tốc độ xé toang hành lang trái Man Utd",
+          "dur": 640
+        },
+        {
+          "type": "pass",
+          "from": [
+            10,
+            82
+          ],
+          "to": [
+            7,
+            50
+          ],
+          "actor": "M. Richards",
+          "desc": "Richards căng ngang cực căng cắt mặt khung thành De Gea",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            7,
+            50
+          ],
+          "to": [
+            0.8,
+            48
+          ],
+          "actor": "S. Agüero",
+          "desc": "Sergio Agüero băng vào đệm bóng gọn gàng nâng tỉ số lên 3–0!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "81'",
+      "scorer": "Darren Fletcher",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 3,
+      "tlMin": "81'",
+      "label": "Bàn 4 (81') · Fletcher 1–3",
+      "summary": "Darren Fletcher bật tường cùng Chicharito rồi cứa lòng chân phải điệu nghệ vào góc xa rút ngắn 1–3.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            46
+          ],
+          "to": [
+            81,
+            42
+          ],
+          "actor": "D. Fletcher",
+          "desc": "Fletcher phối hợp một-hai cùng đồng đội trước rìa vòng cấm Man City",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            81,
+            42
+          ],
+          "to": [
+            99.2,
+            55.4
+          ],
+          "curve": [
+            91,
+            49
+          ],
+          "actor": "D. Fletcher",
+          "desc": "Fletcher cứa lòng chân phải cực đẹp vào góc xa hạ gục Joe Hart! (1–3)",
+          "dur": 620
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "90'",
+      "scorer": "Edin Džeko",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 4,
+      "tlMin": "90'",
+      "label": "Bàn 5 (90') · Džeko 1–4",
+      "summary": "Từ quả phạt góc của Milner, Gareth Barry đánh đầu nối để Edin Džeko chạm bóng cận thành nâng tỉ số 4–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            11,
+            42
+          ],
+          "curve": [
+            5,
+            22
+          ],
+          "actor": "J. Milner",
+          "desc": "Milner đá phạt góc xoáy từ cánh trái vào cột gần",
+          "dur": 620
+        },
+        {
+          "type": "header",
+          "from": [
+            11,
+            42
+          ],
+          "to": [
+            6,
+            54
+          ],
+          "actor": "G. Barry",
+          "desc": "Gareth Barry đánh đầu nối sang cột xa cho Džeko",
+          "dur": 480
+        },
+        {
+          "type": "shot",
+          "from": [
+            6,
+            54
+          ],
+          "to": [
+            0.8,
+            53
+          ],
+          "actor": "E. Džeko",
+          "desc": "Edin Džeko chạm đầu gối cận thành nâng tỉ số lên 4–1!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "min": "90+1'",
+      "scorer": "David Silva",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 5,
+      "tlMin": "90+1'",
+      "label": "Bàn 6 (90+1') · David Silva 1–5",
+      "summary": "Džeko chọc khe phản công để David Silva bứt tốc rồi xâu kim De Gea nâng tỉ số lên 5–1.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            36,
+            48
+          ],
+          "to": [
+            13,
+            44
+          ],
+          "actor": "E. Džeko",
+          "desc": "Džeko chọc khe xé toang hàng thủ Man Utd dâng cao quá nửa sân",
+          "dur": 620
+        },
+        {
+          "type": "shot",
+          "from": [
+            13,
+            44
+          ],
+          "to": [
+            0.8,
+            49.5
+          ],
+          "actor": "D. Silva",
+          "desc": "David Silva bình tĩnh dứt điểm qua hai chân De Gea nâng tỉ số 5–1!",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "min": "90+3'",
+      "scorer": "Edin Džeko",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 6,
+      "tlMin": "90+3'",
+      "label": "Bàn 7 (90+3') · Džeko 1–6",
+      "summary": "David Silva tung đường chuyền vô-lê nửa sân ma thuật để Edin Džeko dứt điểm chéo góc ấn định tỷ số 6–1.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            48,
+            44
+          ],
+          "to": [
+            14,
+            58
+          ],
+          "curve": [
+            32,
+            48
+          ],
+          "actor": "D. Silva",
+          "desc": "ĐƯỜNG CHUYỀN MA THUẬT! David Silva vẩy vô-lê một chạm nửa sân loại bỏ toàn bộ hàng thủ Man Utd!",
+          "dur": 740
+        },
+        {
+          "type": "shot",
+          "from": [
+            14,
+            58
+          ],
+          "to": [
+            0.8,
+            45.8
+          ],
+          "actor": "E. Džeko",
+          "desc": "Edin Džeko dứt điểm chân trái chéo góc ấn định chiến thắng kinh hoàng 6–1 ngay tại Old Trafford!",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-dortmund-real-4-1-2013": [
+    {
+      "no": 1,
+      "min": "8'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "8'",
+      "label": "Bàn 1 (8') · Lewandowski 1–0",
+      "summary": "Mario Götze tạt bóng cực xoáy từ cánh trái để Lewandowski băng cắt trước Pepe đệm bóng mở tỉ số 1–0.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            78,
+            82
+          ],
+          "to": [
+            94,
+            46
+          ],
+          "curve": [
+            87,
+            66
+          ],
+          "actor": "M. Götze",
+          "desc": "Mario Götze treo bóng cực xoáy bằng chân phải từ hành lang trái",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            94,
+            46
+          ],
+          "to": [
+            99.2,
+            48
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Lewandowski rướn người đệm bóng cận thành qua tay Diego López! (1–0)",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "43'",
+      "scorer": "Cristiano Ronaldo",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "43'",
+      "label": "Bàn 2 (43') · Ronaldo 1–1",
+      "summary": "Higuaín cướp bóng từ sai lầm của Hummels rồi căng ngang để Cristiano Ronaldo dễ dàng đệm vào lưới trống gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            32,
+            66
+          ],
+          "to": [
+            14,
+            62
+          ],
+          "actor": "G. Higuaín",
+          "desc": "Higuaín cướp đường chuyền về lỗi của Hummels rồi bứt tốc vào vòng cấm",
+          "dur": 640
+        },
+        {
+          "type": "pass",
+          "from": [
+            14,
+            62
+          ],
+          "to": [
+            9,
+            46
+          ],
+          "actor": "G. Higuaín",
+          "desc": "Higuaín căng ngang loại bỏ thủ môn Weidenfeller cho Ronaldo",
+          "dur": 500
+        },
+        {
+          "type": "shot",
+          "from": [
+            9,
+            46
+          ],
+          "to": [
+            0.8,
+            48
+          ],
+          "actor": "C. Ronaldo",
+          "desc": "Cristiano Ronaldo dễ dàng đệm bóng vào lưới trống gỡ hòa 1–1!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "50'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "50'",
+      "label": "Bàn 3 (50') · Lewandowski 2–1",
+      "summary": "Marco Reus sút chìm vào vòng cấm, Lewandowski khống chế xoay người dứt điểm cực nhanh nâng tỉ số 2–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            76,
+            62
+          ],
+          "to": [
+            90,
+            50
+          ],
+          "actor": "M. Reus",
+          "desc": "Marco Reus tung cú sút chìm đưa bóng đúng tầm di chuyển của Lewandowski",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            50
+          ],
+          "to": [
+            99.2,
+            45.8
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Lewandowski xoay người dứt điểm cực gọn trong vòng 5m50 nâng tỉ số 2–1!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "55'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 1,
+      "tlMin": "55'",
+      "label": "Bàn 4 (55') · Lewandowski 3–1",
+      "summary": "Schmelzer chuyền vào vòng cấm, Lewandowski kéo gầm giày xoay 180 độ loại bỏ Pepe rồi sút cháy nóc lưới hoàn tất hat-trick.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            78,
+            76
+          ],
+          "to": [
+            89,
+            54
+          ],
+          "actor": "M. Schmelzer",
+          "desc": "Schmelzer sút chìm từ biên trái đưa bóng tới chân Lewandowski trong vòng cấm",
+          "dur": 560
+        },
+        {
+          "type": "dribble",
+          "from": [
+            89,
+            54
+          ],
+          "to": [
+            91,
+            48
+          ],
+          "curve": [
+            90,
+            52
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Lewandowski kéo gầm giày xoay 180 độ siêu đẳng loại bỏ hoàn toàn Pepe!",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            91,
+            48
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Cú sút như búa bổ găm tung nóc lưới Diego López! Hat-trick cho Lewandowski! (3–1)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "67'",
+      "scorer": "Robert Lewandowski (Pen)",
+      "side": "home",
+      "scoreH": 4,
+      "scoreA": 1,
+      "tlMin": "67'",
+      "label": "Bàn 5 (67') · Lewandowski 4–1 (Poker)",
+      "summary": "Marco Reus bị Xabi Alonso phạm lỗi trong vòng cấm; Lewandowski sút phạt đền đầy uy lực hoàn tất cú Poker lịch sử.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            76,
+            66
+          ],
+          "to": [
+            88,
+            58
+          ],
+          "actor": "M. Reus",
+          "desc": "Marco Reus tăng tốc đột phá vào vòng cấm bị Xabi Alonso đẩy ngã — Phạt đền!",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            46.8
+          ],
+          "actor": "R. Lewandowski (11m)",
+          "desc": "Lewandowski sút cực căng vào chính giữa nóc lưới hoàn tất cú Poker lịch sử 4–1!",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-aff2018-final2": [
+    {
+      "no": 1,
+      "min": "6'",
+      "scorer": "Nguyễn Anh Đức",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "6'",
+      "label": "Bàn 1 (6') · Anh Đức 1–0",
+      "summary": "Quang Hải đảo chân bên biên trái rồi tạt bóng điểm rơi hoàn hảo để Nguyễn Anh Đức ngả người bắt vô-lê chân trái mở tỉ số.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            68,
+            72
+          ],
+          "to": [
+            82,
+            82
+          ],
+          "actor": "Phan Văn Đức",
+          "desc": "Phan Văn Đức phối hợp chồng biên mở bóng ra cánh trái cho Quang Hải",
+          "dur": 560
+        },
+        {
+          "type": "cross",
+          "from": [
+            82,
+            82
+          ],
+          "to": [
+            91,
+            48
+          ],
+          "curve": [
+            88,
+            66
+          ],
+          "actor": "Nguyễn Quang Hải",
+          "desc": "Quang Hải vung chân trái treo bóng cực xoáy vào giữa vòng cấm Malaysia",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            91,
+            48
+          ],
+          "to": [
+            99.2,
+            45.8
+          ],
+          "actor": "Nguyễn Anh Đức",
+          "desc": "TUYỆT PHẨM! Anh Đức bắt vô-lê chân trái một chạm tung lưới Farizal Marlias! (1–0)",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-asian2007-vn-uae": [
+    {
+      "no": 1,
+      "min": "64'",
+      "scorer": "Huỳnh Quang Thanh",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "64'",
+      "label": "Bàn 1 (64') · Quang Thanh 1–0",
+      "summary": "Đội trưởng Minh Phương treo bóng bổng từ giữa sân để hậu vệ phải Huỳnh Quang Thanh băng lên đỡ ngực rồi sút tung nóc lưới.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            62,
+            46
+          ],
+          "to": [
+            89,
+            32
+          ],
+          "curve": [
+            76,
+            36
+          ],
+          "actor": "Nguyễn Minh Phương",
+          "desc": "Minh Phương phất bóng bổng chuẩn từng centimet ra sau lưng hàng thủ UAE",
+          "dur": 700
+        },
+        {
+          "type": "shot",
+          "from": [
+            89,
+            32
+          ],
+          "to": [
+            99.2,
+            45.5
+          ],
+          "actor": "Huỳnh Quang Thanh",
+          "desc": "Quang Thanh đỡ bóng bước một hoàn hảo rồi sút tung nóc lưới Majed Naser! (1–0)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "73'",
+      "scorer": "Lê Công Vinh",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "73'",
+      "label": "Bàn 2 (73') · Công Vinh 2–0",
+      "summary": "Công Vinh phá bẫy việt vị đón đường chọc khe dài rồi lốp bóng điệu nghệ qua đầu thủ môn Majed Naser ấn định 2–0.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            54,
+            56
+          ],
+          "to": [
+            84,
+            52
+          ],
+          "actor": "Nguyễn Minh Phương",
+          "desc": "Đường chọc khe dài xé toang bẫy việt vị của hàng thủ UAE cho Công Vinh bứt tốc",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            84,
+            52
+          ],
+          "to": [
+            99.2,
+            48
+          ],
+          "curve": [
+            92,
+            43
+          ],
+          "actor": "Lê Công Vinh",
+          "desc": "SIÊU PHẨM LỐP BÓNG! Lê Công Vinh bấm bóng tinh tế qua đầu thủ môn UAE ấn định 2–0!",
+          "dur": 660
+        }
+      ]
+    }
+  ],
+  "cm-wc2022-ned-arg": [
+    {
+      "no": 1,
+      "min": "35'",
+      "scorer": "Nahuel Molina",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "35'",
+      "label": "Bàn 1 (35') · Molina 0–1 (Messi kiến tạo)",
+      "summary": "Messi đi bóng cắt ngang trung lộ rồi tung đường chọc khe không cần nhìn xuyên qua hàng thủ Hà Lan cho Nahuel Molina mở tỉ số.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            36,
+            48
+          ],
+          "to": [
+            26,
+            44
+          ],
+          "curve": [
+            31,
+            45
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi kéo bóng ngoặt qua Nathan Aké hút toàn bộ sự chú ý của hàng thủ Hà Lan",
+          "dur": 660
+        },
+        {
+          "type": "through",
+          "from": [
+            26,
+            44
+          ],
+          "to": [
+            11,
+            56
+          ],
+          "actor": "L. Messi",
+          "desc": "ĐƯỜNG CHỌC KHE KHÔNG CẦN NHÌN! Messi xẻ bóng qua khe hở hẹp cho Molina băng xuống!",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            11,
+            56
+          ],
+          "to": [
+            0.8,
+            53.5
+          ],
+          "actor": "N. Molina",
+          "desc": "Nahuel Molina rướn người chích mũi giày đánh bại Noppert mở tỉ số 1–0!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "73'",
+      "scorer": "Lionel Messi (Pen)",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 2,
+      "tlMin": "73'",
+      "label": "Bàn 2 (73') · Messi 0–2 (Pen)",
+      "summary": "Acuña bị Dumfries phạm lỗi trên vạch 16m50; Messi đá phạt đền lạnh lùng nâng tỉ số lên 2–0.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            22,
+            16
+          ],
+          "to": [
+            15,
+            22
+          ],
+          "actor": "M. Acuña",
+          "desc": "Acuña ngoặt bóng buộc Dumfries phạm lỗi sát mép vòng cấm — Phạt đền!",
+          "dur": 620
+        },
+        {
+          "type": "shot",
+          "from": [
+            11.2,
+            50
+          ],
+          "to": [
+            0.8,
+            45.2
+          ],
+          "actor": "L. Messi (11m)",
+          "desc": "Messi sút căng vào góc phải trong khi Noppert đứng chôn chân! (0–2)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "83'",
+      "scorer": "Wout Weghorst",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "83'",
+      "label": "Bàn 3 (83') · Weghorst 1–2",
+      "summary": "Steven Berghuis tạt bóng sớm cực xoáy từ cánh phải để Wout Weghorst lắc đầu hiểm hóc rút ngắn 1–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            74,
+            18
+          ],
+          "to": [
+            90,
+            50
+          ],
+          "curve": [
+            83,
+            30
+          ],
+          "actor": "S. Berghuis",
+          "desc": "Berghuis tạt bóng chân trái cực xoáy từ hành lang phải vào vòng cấm",
+          "dur": 660
+        },
+        {
+          "type": "header",
+          "from": [
+            90,
+            50
+          ],
+          "to": [
+            99.2,
+            55.2
+          ],
+          "actor": "W. Weghorst",
+          "desc": "Wout Weghorst lắc đầu cực hiểm vào góc xa đánh bại Dibu Martínez! (1–2)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "90+11'",
+      "scorer": "Wout Weghorst",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "90+11'",
+      "label": "Bàn 4 (90+11') · Weghorst 2–2 (Đá phạt)",
+      "summary": "Bài dàn xếp đá phạt lịch sử phút 90+11: Koopmeiners bất ngờ chuyền sệt xuyên hàng rào để Weghorst xoay người gỡ hòa 2–2.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            81,
+            46
+          ],
+          "to": [
+            90,
+            52
+          ],
+          "actor": "T. Koopmeiners",
+          "desc": "BÀI ĐÁ PHẠT THIÊN TÀI! Thay vì sút thẳng, Koopmeiners chuyền sệt lách qua hàng rào!",
+          "dur": 620
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            52
+          ],
+          "to": [
+            99.2,
+            54.6
+          ],
+          "actor": "W. Weghorst",
+          "desc": "Weghorst tì đè Enzo Fernández rồi xoay người sút chân trái gỡ hòa 2–2 ở phút 90+11!",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-wc2010-final": [
+    {
+      "no": 1,
+      "min": "116'",
+      "scorer": "Andrés Iniesta",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "116'",
+      "label": "Bàn 1 (116') · Iniesta 0–1 (Vô địch)",
+      "summary": "Fàbregas chọc khe tinh tế để Andrés Iniesta đỡ một nhịp rồi bắt vô-lê chéo góc phút 116 mang về ngôi sao đầu tiên cho Tây Ban Nha.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            34,
+            62
+          ],
+          "to": [
+            22,
+            48
+          ],
+          "actor": "F. Torres",
+          "desc": "Bóng bật ra trước vòng cấm Hà Lan tới chân Cesc Fàbregas",
+          "dur": 580
+        },
+        {
+          "type": "through",
+          "from": [
+            22,
+            48
+          ],
+          "to": [
+            10,
+            62
+          ],
+          "actor": "C. Fàbregas",
+          "desc": "Fàbregas chọc khe cực kỳ tỉnh táo vào góc phải vòng cấm cho Iniesta",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            10,
+            62
+          ],
+          "to": [
+            0.8,
+            45.6
+          ],
+          "actor": "A. Iniesta",
+          "desc": "VÀOOO! Andrés Iniesta bắt vô-lê chéo góc hạ gục Stekelenburg ở phút 116! (0–1)",
+          "dur": 620
+        }
+      ]
+    }
+  ],
+  "cm-wc2014-final": [
+    {
+      "no": 1,
+      "min": "113'",
+      "scorer": "Mario Götze",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "113'",
+      "label": "Bàn 1 (113') · Götze 1–0 (Vô địch)",
+      "summary": "André Schürrle bứt tốc biên trái tạt vào góc gần để Mario Götze đỡ ngực cực mềm rồi vô-lê chân trái hạ gục Romero.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            66,
+            82
+          ],
+          "to": [
+            86,
+            84
+          ],
+          "curve": [
+            76,
+            86
+          ],
+          "actor": "A. Schürrle",
+          "desc": "André Schürrle bứt tốc vượt qua hai cầu thủ Argentina dọc biên trái",
+          "dur": 700
+        },
+        {
+          "type": "cross",
+          "from": [
+            86,
+            84
+          ],
+          "to": [
+            92,
+            56
+          ],
+          "curve": [
+            90,
+            70
+          ],
+          "actor": "A. Schürrle",
+          "desc": "Schürrle treo bóng điểm rơi hoàn hảo vào vòng 5m50 cho Mario Götze",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            92,
+            56
+          ],
+          "to": [
+            99.2,
+            45.8
+          ],
+          "actor": "M. Götze",
+          "desc": "SIÊU PHẨM! Götze đỡ ngực rồi vung chân trái vô-lê chéo góc tung lưới Romero! (1–0)",
+          "dur": 600
+        }
+      ]
+    }
+  ],
+  "cm-wc2018-fra-arg": [
+    {
+      "no": 1,
+      "min": "13'",
+      "scorer": "Antoine Griezmann (Pen)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "13'",
+      "label": "Bàn 1 (13') · Griezmann 1–0 (Pen)",
+      "summary": "Mbappé bứt tốc 70m từ sân nhà buộc Marcos Rojo phạm lỗi trong vòng cấm; Griezmann lạnh lùng mở tỉ số.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            26,
+            42
+          ],
+          "to": [
+            88,
+            46
+          ],
+          "curve": [
+            58,
+            38
+          ],
+          "actor": "K. Mbappé",
+          "desc": "CÚ NƯỚC RÚT 70M CHẤN ĐỘNG! Mbappé bỏ rơi 4 cầu thủ Argentina buộc Rojo phạm lỗi!",
+          "dur": 860
+        },
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            51
+          ],
+          "actor": "A. Griezmann (11m)",
+          "desc": "Griezmann sút chính giữa khung thành khi Armani đổ người sang phải! (1–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "41'",
+      "scorer": "Ángel Di María",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "41'",
+      "label": "Bàn 2 (41') · Di María 1–1",
+      "summary": "Di María nhận bóng từ Banega rồi tung cú đại bác chân trái 30m găm thẳng góc chữ A gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            36,
+            36
+          ],
+          "to": [
+            28,
+            44
+          ],
+          "actor": "É. Banega",
+          "desc": "Banega chuyền ngang vào trung lộ nơi Di María hoàn toàn không bị kèm",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            28,
+            44
+          ],
+          "to": [
+            0.8,
+            44.5
+          ],
+          "curve": [
+            14,
+            42
+          ],
+          "actor": "Á. Di María",
+          "desc": "SIÊU PHẨM 30M! Di María nã đại bác chân trái găm thẳng góc cao khung thành Lloris! (1–1)",
+          "dur": 660
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "48'",
+      "scorer": "Gabriel Mercado",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "48'",
+      "label": "Bàn 3 (48') · Mercado 1–2",
+      "summary": "Messi xoay người sút chân trái trong vòng cấm, bóng chạm chân Gabriel Mercado đổi hướng làm Lloris bó tay.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            14,
+            64
+          ],
+          "to": [
+            8,
+            52
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi xoay người sút chân trái chéo góc trong vòng cấm",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            8,
+            52
+          ],
+          "to": [
+            0.8,
+            54
+          ],
+          "actor": "G. Mercado",
+          "desc": "Bóng chạm chân Gabriel Mercado đổi hướng hoàn toàn khiến Lloris bó tay! (1–2)",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "57'",
+      "scorer": "Benjamin Pavard",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "57'",
+      "label": "Bàn 4 (57') · Pavard 2–2 (Siêu phẩm)",
+      "summary": "Lucas Hernández tạt bóng sâu từ cánh trái để Benjamin Pavard tung cú vô-lê má ngoài chân phải đẹp nhất World Cup 2018.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            82,
+            86
+          ],
+          "to": [
+            80,
+            32
+          ],
+          "curve": [
+            84,
+            60
+          ],
+          "actor": "L. Hernández",
+          "desc": "Lucas Hernández tạt bóng sâu vượt qua toàn bộ vòng cấm ra biên phải",
+          "dur": 660
+        },
+        {
+          "type": "shot",
+          "from": [
+            80,
+            32
+          ],
+          "to": [
+            99.2,
+            55.6
+          ],
+          "curve": [
+            92,
+            40
+          ],
+          "actor": "B. Pavard",
+          "desc": "TUYỆT PHẨM BÀN THẮNG ĐẸP NHẤT GIẢI! Pavard vung má ngoài vẽ đường cong cháy lưới! (2–2)",
+          "dur": 660
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "64'",
+      "scorer": "Kylian Mbappé",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 2,
+      "tlMin": "64'",
+      "label": "Bàn 5 (64') · Mbappé 3–2",
+      "summary": "Mbappé nhận bóng bật ra trong vòng cấm, đảo chân đẩy sang trái rồi sút chìm cực căng hạ gục Armani.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            86,
+            62
+          ],
+          "to": [
+            91,
+            56
+          ],
+          "actor": "K. Mbappé",
+          "desc": "Mbappé khống chế cực nhanh, đảo chân qua hậu vệ Argentina trong không gian hẹp",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            91,
+            56
+          ],
+          "to": [
+            99.2,
+            54
+          ],
+          "actor": "K. Mbappé",
+          "desc": "Mbappé sút chân trái cực mạnh dưới tay Armani đưa Pháp dẫn 3–2!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "min": "68'",
+      "scorer": "Kylian Mbappé",
+      "side": "home",
+      "scoreH": 4,
+      "scoreA": 2,
+      "tlMin": "68'",
+      "label": "Bàn 6 (68') · Mbappé 4–2 (Cú đúp)",
+      "summary": "Pháp phản công mẫu mực: Matuidi → Giroud chọc khe một chạm để Mbappé bứt tốc sút chéo góc hoàn tất cú đúp.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            54,
+            66
+          ],
+          "to": [
+            72,
+            52
+          ],
+          "actor": "B. Matuidi",
+          "desc": "Pháp chuyển trạng thái cực nhanh từ sân nhà lên cho Olivier Giroud",
+          "dur": 560
+        },
+        {
+          "type": "through",
+          "from": [
+            72,
+            52
+          ],
+          "to": [
+            88,
+            36
+          ],
+          "actor": "O. Giroud",
+          "desc": "Giroud thả bóng một chạm chuẩn xác vào đà chạy của Mbappé",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            36
+          ],
+          "to": [
+            99.2,
+            54.8
+          ],
+          "actor": "K. Mbappé",
+          "desc": "Mbappé đặt lòng chéo góc hoàn hảo nâng tỉ số lên 4–2!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "min": "90+3'",
+      "scorer": "Sergio Agüero",
+      "side": "away",
+      "scoreH": 4,
+      "scoreA": 3,
+      "tlMin": "90+3'",
+      "label": "Bàn 7 (90+3') · Agüero 4–3",
+      "summary": "Messi treo bóng đầy cảm giác từ giữa sân để Sergio Agüero đánh đầu chuẩn xác rút ngắn 3–4 ở phút bù giờ.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            34,
+            58
+          ],
+          "to": [
+            9,
+            48
+          ],
+          "curve": [
+            20,
+            50
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi phất bóng bổng điểm rơi chính xác vào khoảng trống sau hàng thủ Pháp",
+          "dur": 680
+        },
+        {
+          "type": "header",
+          "from": [
+            9,
+            48
+          ],
+          "to": [
+            0.8,
+            46.2
+          ],
+          "actor": "S. Agüero",
+          "desc": "Agüero đánh đầu góc xa rút ngắn tỉ số còn 3–4!",
+          "dur": 560
+        }
+      ]
+    }
+  ],
+  "cm-euro2024-final": [
+    {
+      "no": 1,
+      "min": "47'",
+      "scorer": "Nico Williams",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "47'",
+      "label": "Bàn 1 (47') · Nico Williams 1–0",
+      "summary": "Lamine Yamal đi bóng cắt vào trung lộ rồi chuyền dọn cỗ sang cánh trái để Nico Williams sút chéo góc mở tỉ số.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            68,
+            22
+          ],
+          "to": [
+            78,
+            36
+          ],
+          "curve": [
+            74,
+            28
+          ],
+          "actor": "L. Yamal",
+          "desc": "Lamine Yamal đi bóng cắt từ cánh phải vào trung lộ hút toàn bộ hàng thủ Anh",
+          "dur": 640
+        },
+        {
+          "type": "pass",
+          "from": [
+            78,
+            36
+          ],
+          "to": [
+            87,
+            64
+          ],
+          "actor": "L. Yamal",
+          "desc": "Yamal chuyền sệt xuyên tuyến hoàn hảo cho Nico Williams băng lên bên trái",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            87,
+            64
+          ],
+          "to": [
+            99.2,
+            45.6
+          ],
+          "actor": "N. Williams",
+          "desc": "Nico Williams sút chân trái một chạm chéo góc hạ gục Pickford! (1–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "73'",
+      "scorer": "Cole Palmer",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "73'",
+      "label": "Bàn 2 (73') · Cole Palmer 1–1",
+      "summary": "Saka chuyền vào vòng cấm cho Bellingham nhả lại tuyến hai để Cole Palmer cứa lòng chìm cực hiểm gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            24,
+            78
+          ],
+          "to": [
+            15,
+            56
+          ],
+          "actor": "B. Saka",
+          "desc": "Bukayo Saka căng ngang vào vòng cấm cho Jude Bellingham làm tường",
+          "dur": 560
+        },
+        {
+          "type": "pass",
+          "from": [
+            15,
+            56
+          ],
+          "to": [
+            22,
+            48
+          ],
+          "actor": "J. Bellingham",
+          "desc": "Bellingham nhả bóng một chạm cực vừa tầm cho Cole Palmer băng lên",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            22,
+            48
+          ],
+          "to": [
+            0.8,
+            55.2
+          ],
+          "curve": [
+            11,
+            52
+          ],
+          "actor": "C. Palmer",
+          "desc": "Cole Palmer cứa lòng chìm chân trái găm sát cột dọc đánh bại Unai Simón! (1–1)",
+          "dur": 620
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "86'",
+      "scorer": "Mikel Oyarzabal",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "86'",
+      "label": "Bàn 3 (86') · Oyarzabal 2–1 (Vô địch)",
+      "summary": "Oyarzabal mở bóng ra biên trái rồi tự mình băng vào đệm đường căng ngang chuẩn xác của Marc Cucurella ấn định 2–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            66,
+            56
+          ],
+          "to": [
+            84,
+            84
+          ],
+          "actor": "M. Oyarzabal",
+          "desc": "Oyarzabal đẩy bóng ra biên trái cho Cucurella rồi lao thẳng vào vòng 5m50",
+          "dur": 580
+        },
+        {
+          "type": "pass",
+          "from": [
+            84,
+            84
+          ],
+          "to": [
+            93,
+            50
+          ],
+          "actor": "M. Cucurella",
+          "desc": "Marc Cucurella căng ngang tầm thấp loại bỏ cả Stones và Guéhi",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            93,
+            50
+          ],
+          "to": [
+            99.2,
+            47
+          ],
+          "actor": "M. Oyarzabal",
+          "desc": "Mikel Oyarzabal rướn người đệm bóng tinh tế mang về chiếc cúp EURO thứ 4 cho Tây Ban Nha! (2–1)",
+          "dur": 540
+        }
+      ]
+    }
+  ],
+  "cm-euro2020-final": [
+    {
+      "no": 1,
+      "min": "2'",
+      "scorer": "Luke Shaw",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "2'",
+      "label": "Bàn 1 (2') · Luke Shaw 0–1 (Phút 2)",
+      "summary": "Harry Kane mở bóng sang phải cho Trippier tạt cột xa để Luke Shaw bắt vô-lê chân trái mở tỉ số ngay phút thứ 2.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            44,
+            52
+          ],
+          "to": [
+            20,
+            84
+          ],
+          "actor": "H. Kane",
+          "desc": "Harry Kane lùi sâu chuyền mở biên phải cực thoáng cho Kieran Trippier",
+          "dur": 600
+        },
+        {
+          "type": "cross",
+          "from": [
+            20,
+            84
+          ],
+          "to": [
+            11,
+            24
+          ],
+          "curve": [
+            14,
+            54
+          ],
+          "actor": "K. Trippier",
+          "desc": "Trippier tạt bóng vượt qua toàn bộ hàng thủ Ý ra cột xa cho Luke Shaw",
+          "dur": 660
+        },
+        {
+          "type": "shot",
+          "from": [
+            11,
+            24
+          ],
+          "to": [
+            0.8,
+            45.2
+          ],
+          "actor": "L. Shaw",
+          "desc": "Luke Shaw bắt vô-lê chân trái dội cột dọc bay vào lưới ngay giây 117! (0–1)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "67'",
+      "scorer": "Leonardo Bonucci",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "67'",
+      "label": "Bàn 2 (67') · Bonucci 1–1",
+      "summary": "Từ quả phạt góc, Verratti đánh đầu bị Pickford đẩy dội cột dọc và Leonardo Bonucci ập vào đá bồi gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            98,
+            96.5
+          ],
+          "to": [
+            92,
+            46
+          ],
+          "curve": [
+            95,
+            72
+          ],
+          "actor": "D. Berardi",
+          "desc": "Ý đá phạt góc xoáy vào vòng cấm, Cristante đánh đầu nối cho Verratti",
+          "dur": 620
+        },
+        {
+          "type": "header",
+          "from": [
+            92,
+            46
+          ],
+          "to": [
+            97,
+            52
+          ],
+          "actor": "M. Verratti",
+          "desc": "Verratti đánh đầu bị Pickford đẩy dội cột dọc bật ra sát vạch vôi",
+          "dur": 480
+        },
+        {
+          "type": "shot",
+          "from": [
+            97,
+            52
+          ],
+          "to": [
+            99.2,
+            51.5
+          ],
+          "actor": "L. Bonucci",
+          "desc": "Leonardo Bonucci nhanh chân đá bồi tung lưới tuyển Anh gỡ hòa 1–1!",
+          "dur": 480
+        }
+      ]
+    }
+  ],
+  "cm-euro2004-final": [
+    {
+      "no": 1,
+      "min": "57'",
+      "scorer": "Angelos Charisteas",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "57'",
+      "label": "Bàn 1 (57') · Charisteas 0–1 (Vô địch)",
+      "summary": "Từ quả phạt góc duy nhất của Hy Lạp do Angelos Basinas thực hiện, Angelos Charisteas bật cao đánh đầu ghi bàn quyết định.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            9,
+            50
+          ],
+          "curve": [
+            5,
+            74
+          ],
+          "actor": "A. Basinas",
+          "desc": "Angelos Basinas đá phạt góc cực xoáy từ cánh phải vào giữa vòng 5m50",
+          "dur": 680
+        },
+        {
+          "type": "header",
+          "from": [
+            9,
+            50
+          ],
+          "to": [
+            0.8,
+            47
+          ],
+          "actor": "A. Charisteas",
+          "desc": "Charisteas bật cao vượt qua Costinha và thủ môn Ricardo đánh đầu lịch sử! (0–1)",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-copa2021-final": [
+    {
+      "no": 1,
+      "min": "22'",
+      "scorer": "Ángel Di María",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "22'",
+      "label": "Bàn 1 (22') · Di María 0–1 (Lốp bóng)",
+      "summary": "Rodrigo De Paul phất bóng 50m từ sân nhà, Di María khống chế tinh tế rồi lốp bóng điệu nghệ qua đầu Ederson.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            58,
+            56
+          ],
+          "to": [
+            16,
+            66
+          ],
+          "curve": [
+            38,
+            60
+          ],
+          "actor": "R. De Paul",
+          "desc": "Rodrigo De Paul phất bóng dài 50m chuẩn xác qua đầu Renan Lodi!",
+          "dur": 760
+        },
+        {
+          "type": "shot",
+          "from": [
+            16,
+            66
+          ],
+          "to": [
+            0.8,
+            47.5
+          ],
+          "curve": [
+            8,
+            55
+          ],
+          "actor": "Á. Di María",
+          "desc": "TUYỆT TÁC! Di María đỡ bước một hoàn hảo rồi bấm bóng qua đầu Ederson tại Maracanã! (0–1)",
+          "dur": 660
+        }
+      ]
+    }
+  ],
+  "cm-copa2015-final": [],
+  "cm-copa2024-final": [
+    {
+      "no": 1,
+      "min": "112'",
+      "scorer": "Lautaro Martínez",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "112'",
+      "label": "Bàn 1 (112') · Lautaro 1–0 (Vô địch)",
+      "summary": "Paredes cắt bóng giữa sân, Lo Celso chọc khe một chạm tinh tế để Lautaro Martínez bứt tốc sút căng ấn định 1–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            52,
+            46
+          ],
+          "to": [
+            64,
+            44
+          ],
+          "actor": "L. Paredes",
+          "desc": "Leandro Paredes xoạc bóng chuẩn xác rồi chuyền ngay cho Giovani Lo Celso",
+          "dur": 560
+        },
+        {
+          "type": "through",
+          "from": [
+            64,
+            44
+          ],
+          "to": [
+            87,
+            38
+          ],
+          "actor": "G. Lo Celso",
+          "desc": "Lo Celso chọc khe một chạm xé toang hàng thủ Colombia cho Lautaro Martínez!",
+          "dur": 640
+        },
+        {
+          "type": "shot",
+          "from": [
+            87,
+            38
+          ],
+          "to": [
+            99.2,
+            46.2
+          ],
+          "actor": "L. Martínez",
+          "desc": "Lautaro Martínez sút căng xuyên qua tay Vargas ấn định chức vô địch Copa América thứ 16! (1–0)",
+          "dur": 580
+        }
+      ]
+    }
+  ],
+  "cm-ucl2008-final": [
+    {
+      "no": 1,
+      "min": "26'",
+      "scorer": "Cristiano Ronaldo",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "26'",
+      "label": "Bàn 1 (26') · Ronaldo 1–0",
+      "summary": "Wes Brown ngoặt sang chân trái tạt bóng chuẩn xác để Cristiano Ronaldo bật cao hơn Essien đánh đầu mở tỉ số 1–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            24
+          ],
+          "to": [
+            82,
+            16
+          ],
+          "actor": "P. Scholes",
+          "desc": "Paul Scholes bật tường mở biên phải cho Wes Brown dâng cao",
+          "dur": 540
+        },
+        {
+          "type": "cross",
+          "from": [
+            82,
+            16
+          ],
+          "to": [
+            91,
+            54
+          ],
+          "curve": [
+            88,
+            34
+          ],
+          "actor": "W. Brown",
+          "desc": "Wes Brown ngoặt sang chân trái treo bóng điểm rơi hoàn hảo ra cột xa",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            91,
+            54
+          ],
+          "to": [
+            99.2,
+            54.6
+          ],
+          "actor": "C. Ronaldo",
+          "desc": "Ronaldo bật cao vượt trội đánh đầu cực hiểm hạ gục Petr Čech! (1–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "45'",
+      "scorer": "Frank Lampard",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "45'",
+      "label": "Bàn 2 (45') · Lampard 1–1",
+      "summary": "Cú sút xa của Essien đổi hướng chạm hậu vệ, Frank Lampard băng vào đệm bóng tinh tế khi Van der Sar trượt chân.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            28,
+            42
+          ],
+          "to": [
+            13,
+            46
+          ],
+          "actor": "M. Essien",
+          "desc": "Essien sút xa chạm cả Vidić lẫn Ferdinand đổi hướng đầy bất ngờ",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            13,
+            46
+          ],
+          "to": [
+            0.8,
+            52
+          ],
+          "actor": "F. Lampard",
+          "desc": "Frank Lampard băng vào đệm bóng gọn gàng khi Van der Sar trượt chân! (1–1)",
+          "dur": 540
+        }
+      ]
+    }
+  ],
+  "cm-ucl2020-barca-bayern": [
+    {
+      "no": 1,
+      "min": "4'",
+      "scorer": "Thomas Müller",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "4'",
+      "label": "Bàn 1 (4') · Müller 0–1",
+      "summary": "Perišić tạt vào cho Lewandowski làm tường một chạm để Thomas Müller sút chân trái hiểm hóc mở tỉ số.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            20,
+            16
+          ],
+          "to": [
+            13,
+            48
+          ],
+          "actor": "I. Perišić",
+          "desc": "Perišić căng ngang từ cánh trái vào trung lộ cho Lewandowski",
+          "dur": 540
+        },
+        {
+          "type": "pass",
+          "from": [
+            13,
+            48
+          ],
+          "to": [
+            15,
+            55
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Lewandowski nhả bóng một chạm cực ngọt cho Thomas Müller",
+          "dur": 460
+        },
+        {
+          "type": "shot",
+          "from": [
+            15,
+            55
+          ],
+          "to": [
+            0.8,
+            54.5
+          ],
+          "actor": "T. Müller",
+          "desc": "Müller tung cú vô-lê chân trái hiểm hóc hạ gục Ter Stegen! (0–1)",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "7'",
+      "scorer": "David Alaba (OG)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "7'",
+      "label": "Bàn 2 (7') · Alaba (OG) 1–1",
+      "summary": "Jordi Alba căng ngang mạnh từ biên trái khiến David Alaba phá bóng lỗi bay thẳng vào góc cao lưới nhà.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            82,
+            84
+          ],
+          "to": [
+            90,
+            52
+          ],
+          "actor": "J. Alba",
+          "desc": "Jordi Alba căng ngang cực mạnh từ biên trái hướng tới Luis Suárez",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            52
+          ],
+          "to": [
+            99.2,
+            44.8
+          ],
+          "curve": [
+            94,
+            46
+          ],
+          "actor": "D. Alaba (OG)",
+          "desc": "David Alaba rướn người phá bóng nhưng bóng lại bay cầu vồng vào góc cao lưới nhà! (1–1)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "21'",
+      "scorer": "Ivan Perišić",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "21'",
+      "label": "Bàn 3 (21') · Perišić 1–2",
+      "summary": "Gnabry pressing đoạt bóng rồi chuyền sang cánh trái để Ivan Perišić tung cú sút chéo góc cực căng nâng tỉ số 2–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            30,
+            56
+          ],
+          "to": [
+            15,
+            24
+          ],
+          "actor": "S. Gnabry",
+          "desc": "Gnabry cướp bóng của Sergi Roberto rồi mở bóng thoáng sang cánh trái",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            15,
+            24
+          ],
+          "to": [
+            0.8,
+            54.6
+          ],
+          "actor": "I. Perišić",
+          "desc": "Perišić sút chân trái uy lực xuyên qua tay Ter Stegen! (1–2)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "27'",
+      "scorer": "Serge Gnabry",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 3,
+      "tlMin": "27'",
+      "label": "Bàn 4 (27') · Gnabry 1–3",
+      "summary": "Leon Goretzka bấm bóng một chạm qua đầu hàng thủ Barça để Serge Gnabry băng xuống dứt điểm nâng tỉ số 3–1.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            32,
+            48
+          ],
+          "to": [
+            11,
+            66
+          ],
+          "curve": [
+            22,
+            54
+          ],
+          "actor": "L. Goretzka",
+          "desc": "Goretzka bấm bóng một chạm tinh tế qua đầu Clement Lenglet",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            11,
+            66
+          ],
+          "to": [
+            0.8,
+            46.2
+          ],
+          "actor": "S. Gnabry",
+          "desc": "Serge Gnabry tì đè Lenglet rồi sút chìm góc xa nâng tỉ số 3–1!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "31'",
+      "scorer": "Thomas Müller",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 4,
+      "tlMin": "31'",
+      "label": "Bàn 5 (31') · Müller 1–4",
+      "summary": "Joshua Kimmich tạt bóng sớm từ cánh phải để Thomas Müller băng cắt cột gần đệm bóng hoàn tất cú đúp.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            16,
+            84
+          ],
+          "to": [
+            8,
+            52
+          ],
+          "curve": [
+            11,
+            68
+          ],
+          "actor": "J. Kimmich",
+          "desc": "Kimmich tạt bóng tầm thấp cực nhanh vào cột gần",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            8,
+            52
+          ],
+          "to": [
+            0.8,
+            49
+          ],
+          "actor": "T. Müller",
+          "desc": "Müller băng cắt trước Lenglet đệm bóng cận thành nâng tỉ số 4–1 chỉ sau 31 phút!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "min": "57'",
+      "scorer": "Luis Suárez",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 4,
+      "tlMin": "57'",
+      "label": "Bàn 6 (57') · Suárez 2–4",
+      "summary": "Luis Suárez nhận bóng từ Alba, ngoặt bóng loại bỏ Jérôme Boateng rồi cứa lòng chân trái rút ngắn 2–4.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            80
+          ],
+          "to": [
+            84,
+            54
+          ],
+          "actor": "J. Alba",
+          "desc": "Jordi Alba chuyền cắt vào trung lộ cho Luis Suárez trước vòng cấm",
+          "dur": 540
+        },
+        {
+          "type": "dribble",
+          "from": [
+            84,
+            54
+          ],
+          "to": [
+            88,
+            46
+          ],
+          "actor": "L. Suárez",
+          "desc": "Suárez giả sút ngoặt bóng cực khéo đánh lừa Boateng",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            46
+          ],
+          "to": [
+            99.2,
+            54.4
+          ],
+          "actor": "L. Suárez",
+          "desc": "Suárez đặt lòng chân trái vào góc xa hạ gục Neuer rút ngắn 2–4!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "min": "63'",
+      "scorer": "Joshua Kimmich",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 5,
+      "tlMin": "63'",
+      "label": "Bàn 7 (63') · Kimmich 2–5 (Davies solo)",
+      "summary": "Alphonso Davies solo qua Nelson Semedo dọc biên ngang rồi căng ngang dọn cỗ để Joshua Kimmich đệm bóng nâng tỉ số 5–2.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            26,
+            12
+          ],
+          "to": [
+            6,
+            22
+          ],
+          "curve": [
+            14,
+            10
+          ],
+          "actor": "A. Davies",
+          "desc": "PHA SOLO ĐỂ ĐỜI! Alphonso Davies ngoặt bóng biến Semedo thành khán giả sát biên ngang!",
+          "dur": 780
+        },
+        {
+          "type": "pass",
+          "from": [
+            6,
+            22
+          ],
+          "to": [
+            7,
+            52
+          ],
+          "actor": "A. Davies",
+          "desc": "Davies căng ngang chuẩn xác vào vòng 5m50 cho Kimmich",
+          "dur": 500
+        },
+        {
+          "type": "shot",
+          "from": [
+            7,
+            52
+          ],
+          "to": [
+            0.8,
+            50.5
+          ],
+          "actor": "J. Kimmich",
+          "desc": "Joshua Kimmich dễ dàng đệm bóng cận thành nâng tỉ số 5–2!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "min": "82'",
+      "scorer": "Robert Lewandowski",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 6,
+      "tlMin": "82'",
+      "label": "Bàn 8 (82') · Lewandowski 2–6",
+      "summary": "Philippe Coutinho treo bóng chuẩn xác sang cột xa để Robert Lewandowski dễ dàng đánh đầu cận thành nâng tỉ số 6–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            14,
+            22
+          ],
+          "to": [
+            6,
+            58
+          ],
+          "curve": [
+            9,
+            40
+          ],
+          "actor": "P. Coutinho",
+          "desc": "Coutinho tạt bóng nhẹ nhàng qua đầu hàng thủ Barça ra cột xa",
+          "dur": 600
+        },
+        {
+          "type": "header",
+          "from": [
+            6,
+            58
+          ],
+          "to": [
+            0.8,
+            54
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Lewandowski không bị ai kèm đánh đầu cận thành nâng tỉ số lên 6–2!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "min": "85'",
+      "scorer": "Philippe Coutinho",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 7,
+      "tlMin": "85'",
+      "label": "Bàn 9 (85') · Coutinho 2–7",
+      "summary": "Müller chuyền bóng vào vòng cấm để Philippe Coutinho dứt điểm chân phải gọn gàng vào lưới đội bóng chủ quản.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            22,
+            42
+          ],
+          "to": [
+            12,
+            34
+          ],
+          "actor": "T. Müller",
+          "desc": "Thomas Müller chuyền ngang thoáng vào vòng cấm cho Coutinho",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            12,
+            34
+          ],
+          "to": [
+            0.8,
+            46.5
+          ],
+          "actor": "P. Coutinho",
+          "desc": "Coutinho sút chìm đánh bại Ter Stegen nâng tỉ số lên 7–2!",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "min": "89'",
+      "scorer": "Philippe Coutinho",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 8,
+      "tlMin": "89'",
+      "label": "Bàn 10 (89') · Coutinho 2–8",
+      "summary": "Lucas Hernández đánh đầu chuyền trong vòng cấm để Coutinho sút chân trái ấn định tỷ số kinh hoàng 8–2.",
+      "steps": [
+        {
+          "type": "header",
+          "from": [
+            12,
+            26
+          ],
+          "to": [
+            7,
+            46
+          ],
+          "actor": "L. Hernández",
+          "desc": "Lucas Hernández đánh đầu chuyền ngang vào giữa vòng 5m50",
+          "dur": 500
+        },
+        {
+          "type": "shot",
+          "from": [
+            7,
+            46
+          ],
+          "to": [
+            0.8,
+            47
+          ],
+          "actor": "P. Coutinho",
+          "desc": "Coutinho sút chân trái cận thành ấn định chiến thắng không tưởng 8–2 cho Bayern!",
+          "dur": 500
+        }
+      ]
+    }
+  ],
+  "cm-ucl2023-final": [
+    {
+      "no": 1,
+      "min": "68'",
+      "scorer": "Rodri",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "68'",
+      "label": "Bàn 1 (68') · Rodri 1–0 (Vô địch)",
+      "summary": "Akanji chọc khe cho Bernardo Silva căng ngược từ đáy biên phải để Rodri băng lên đặt lòng tuyến hai hạ gục Onana.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            68,
+            28
+          ],
+          "to": [
+            92,
+            24
+          ],
+          "actor": "M. Akanji",
+          "desc": "Manuel Akanji bất ngờ tung đường chọc khe xé toang nách phải cho Bernardo Silva!",
+          "dur": 620
+        },
+        {
+          "type": "pass",
+          "from": [
+            92,
+            24
+          ],
+          "to": [
+            84,
+            46
+          ],
+          "actor": "B. Silva",
+          "desc": "Bernardo Silva trả ngược bóng chạm nhẹ hậu vệ Inter đúng đà Rodri băng lên",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            84,
+            46
+          ],
+          "to": [
+            99.2,
+            54.8
+          ],
+          "actor": "Rodri",
+          "desc": "VÀOOO! Rodri đặt lòng lòng trong chân phải xuyên qua rừng chân hạ gục Onana! (1–0)",
+          "dur": 600
+        }
+      ]
+    }
+  ],
+  "cm-ucl2013-final": [
+    {
+      "no": 1,
+      "min": "60'",
+      "scorer": "Mario Mandžukić",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "60'",
+      "label": "Bàn 1 (60') · Mandžukić 0–1",
+      "summary": "Ribéry chọc khe cho Robben thoát xuống đáy biên trái căng ngang để Mario Mandžukić đệm bóng vào lưới trống.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            26,
+            28
+          ],
+          "to": [
+            8,
+            24
+          ],
+          "actor": "F. Ribéry",
+          "desc": "Franck Ribéry chọc khe thông minh vào khoảng trống cho Arjen Robben",
+          "dur": 580
+        },
+        {
+          "type": "pass",
+          "from": [
+            8,
+            24
+          ],
+          "to": [
+            7,
+            52
+          ],
+          "actor": "A. Robben",
+          "desc": "Robben vượt qua Weidenfeller rồi căng ngang dọn cỗ vào giữa",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            7,
+            52
+          ],
+          "to": [
+            0.8,
+            51
+          ],
+          "actor": "M. Mandžukić",
+          "desc": "Mario Mandžukić dễ dàng đệm bóng vào lưới trống mở tỉ số 1–0!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "68'",
+      "scorer": "İlkay Gündoğan (Pen)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "68'",
+      "label": "Bàn 2 (68') · Gündoğan 1–1 (Pen)",
+      "summary": "Dante phạm lỗi với Marco Reus trong vòng cấm; İlkay Gündoğan đánh lừa Manuel Neuer gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            78,
+            54
+          ],
+          "to": [
+            88,
+            52
+          ],
+          "actor": "M. Reus",
+          "desc": "Marco Reus xâm nhập vòng cấm bị Dante đá trúng bụng — Phạt đền!",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            54.8
+          ],
+          "actor": "İ. Gündoğan (11m)",
+          "desc": "İlkay Gündoğan lạnh lùng đánh lừa Neuer gỡ hòa 1–1 cho Dortmund!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "89'",
+      "scorer": "Arjen Robben",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "89'",
+      "label": "Bàn 3 (89') · Robben 1–2 (Phút 89)",
+      "summary": "Boateng phất bóng dài, Ribéry đánh gót tinh tế để Arjen Robben lách qua hai hậu vệ vẩy bóng nhẹ nhàng ấn định 2–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            46,
+            56
+          ],
+          "to": [
+            19,
+            46
+          ],
+          "actor": "J. Boateng",
+          "desc": "Jérôme Boateng phất bóng dài chuẩn xác lên cho Franck Ribéry",
+          "dur": 600
+        },
+        {
+          "type": "pass",
+          "from": [
+            19,
+            46
+          ],
+          "to": [
+            14,
+            48
+          ],
+          "actor": "F. Ribéry",
+          "desc": "Ribéry che bóng rồi đánh gót cực kỳ tinh tế cho Arjen Robben băng lên",
+          "dur": 500
+        },
+        {
+          "type": "dribble",
+          "from": [
+            14,
+            48
+          ],
+          "to": [
+            9,
+            50
+          ],
+          "actor": "A. Robben",
+          "desc": "Robben lách cực nhanh qua khe giữa Hummels và Subotić",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            9,
+            50
+          ],
+          "to": [
+            0.8,
+            54.4
+          ],
+          "actor": "A. Robben",
+          "desc": "PHÚT 89 BẤT TỬ! Robben vẩy má trong chân trái tinh tế đánh bại Weidenfeller! (1–2)",
+          "dur": 560
+        }
+      ]
+    }
+  ],
+  "cm-ucl2007-final": [
+    {
+      "no": 1,
+      "min": "45'",
+      "scorer": "Filippo Inzaghi",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "45'",
+      "label": "Bàn 1 (45') · Inzaghi 1–0",
+      "summary": "Andrea Pirlo đá phạt thẳng, Filippo Inzaghi khéo léo đưa vai đổi hướng bóng khiến Pepe Reina bó tay.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            77,
+            56
+          ],
+          "to": [
+            88,
+            52
+          ],
+          "actor": "A. Pirlo",
+          "desc": "Andrea Pirlo tung cú đá phạt cực mạnh từ cự ly 22m xuyên qua hàng rào",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            52
+          ],
+          "to": [
+            99.2,
+            46
+          ],
+          "actor": "F. Inzaghi",
+          "desc": "Bóng chạm vai Inzaghi đổi hướng hoàn toàn đánh lừa Pepe Reina! (1–0)",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "82'",
+      "scorer": "Filippo Inzaghi",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "82'",
+      "label": "Bàn 2 (82') · Inzaghi 2–0 (Kaká kiến tạo)",
+      "summary": "Kaká chọc khe thiên tài để Inzaghi phá bẫy việt vị, lừa qua Reina rồi nhẹ nhàng dứt điểm góc hẹp.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            66,
+            48
+          ],
+          "to": [
+            88,
+            38
+          ],
+          "actor": "Kaká",
+          "desc": "Kaká tung đường chọc khe xé toang hàng thủ Liverpool cho Inzaghi!",
+          "dur": 640
+        },
+        {
+          "type": "dribble",
+          "from": [
+            88,
+            38
+          ],
+          "to": [
+            95,
+            42
+          ],
+          "actor": "F. Inzaghi",
+          "desc": "Inzaghi đẩy bóng tinh tế vượt qua thủ môn Pepe Reina",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            95,
+            42
+          ],
+          "to": [
+            99.2,
+            47.5
+          ],
+          "actor": "F. Inzaghi",
+          "desc": "Inzaghi dứt điểm gọn gàng góc hẹp nhân đôi cách biệt 2–0 cho AC Milan!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "89'",
+      "scorer": "Dirk Kuyt",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "89'",
+      "label": "Bàn 3 (89') · Kuyt 2–1",
+      "summary": "Từ quả phạt góc, Daniel Agger đánh đầu nối để Dirk Kuyt đánh đầu cận thành rút ngắn 1–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            10,
+            42
+          ],
+          "curve": [
+            5,
+            22
+          ],
+          "actor": "J. Pennant",
+          "desc": "Liverpool đá phạt góc từ cánh trái vào cột gần",
+          "dur": 600
+        },
+        {
+          "type": "header",
+          "from": [
+            10,
+            42
+          ],
+          "to": [
+            5,
+            54
+          ],
+          "actor": "D. Agger",
+          "desc": "Agger đánh đầu nối sang cột xa cho Dirk Kuyt",
+          "dur": 460
+        },
+        {
+          "type": "header",
+          "from": [
+            5,
+            54
+          ],
+          "to": [
+            0.8,
+            53
+          ],
+          "actor": "D. Kuyt",
+          "desc": "Dirk Kuyt đánh đầu cận thành rút ngắn 1–2 cho Liverpool!",
+          "dur": 480
+        }
+      ]
+    }
+  ],
+  "cm-elclasico-2017-2-3": [
+    {
+      "no": 1,
+      "min": "28'",
+      "scorer": "Casemiro",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "28'",
+      "label": "Bàn 1 (28') · Casemiro 1–0",
+      "summary": "Sergio Ramos dứt điểm dội cột dọc, Casemiro băng vào đệm bóng vào lưới trống mở tỉ số cho Real Madrid.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            91,
+            46
+          ],
+          "to": [
+            98,
+            43.5
+          ],
+          "actor": "S. Ramos",
+          "desc": "Marcelo tạt bóng để Ramos đệm bóng dội cột dọc bật ra",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            95,
+            54
+          ],
+          "to": [
+            99.2,
+            52
+          ],
+          "actor": "Casemiro",
+          "desc": "Casemiro ập vào đệm bóng vào lưới trống mở tỉ số 1–0!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "33'",
+      "scorer": "Lionel Messi",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "33'",
+      "label": "Bàn 2 (33') · Messi 1–1",
+      "summary": "Rakitić chuyền vào trung lộ, Messi ngoặt bóng loại bỏ Carvajal rồi sút chìm tinh tế gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            26,
+            62
+          ],
+          "to": [
+            16,
+            52
+          ],
+          "actor": "I. Rakitić",
+          "desc": "Rakitić nhả bóng vào trung lộ cho Lionel Messi",
+          "dur": 520
+        },
+        {
+          "type": "dribble",
+          "from": [
+            16,
+            52
+          ],
+          "to": [
+            11,
+            46
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi ngoặt bóng ma thuật loại bỏ Carvajal trong vòng cấm",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            11,
+            46
+          ],
+          "to": [
+            0.8,
+            54.2
+          ],
+          "actor": "L. Messi",
+          "desc": "Messi dứt điểm chìm chân trái hạ gục Keylor Navas gỡ hòa 1–1!",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "73'",
+      "scorer": "Ivan Rakitić",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "73'",
+      "label": "Bàn 3 (73') · Rakitić 1–2",
+      "summary": "Rakitić ngoặt bóng chân trái loại bỏ Toni Kroos rồi tung cú cứa lòng 22m găm góc xa nâng tỉ số 2–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            24,
+            58
+          ],
+          "to": [
+            21,
+            48
+          ],
+          "actor": "I. Rakitić",
+          "desc": "Rakitić đảo chân ngoặt sang chân trái loại bỏ hoàn toàn Toni Kroos",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            21,
+            48
+          ],
+          "to": [
+            0.8,
+            44.6
+          ],
+          "curve": [
+            10,
+            45
+          ],
+          "actor": "I. Rakitić",
+          "desc": "SIÊU PHẨM! Rakitić cứa lòng chân trái găm thẳng góc cao khung thành Navas! (1–2)",
+          "dur": 640
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "85'",
+      "scorer": "James Rodríguez",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "85'",
+      "label": "Bàn 4 (85') · James 2–2",
+      "summary": "Marcelo tạt bóng tầm thấp cực chuẩn từ cánh trái để James Rodríguez băng cắt đệm bóng cột gần gỡ hòa 2–2.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            82,
+            84
+          ],
+          "to": [
+            94,
+            54
+          ],
+          "curve": [
+            89,
+            70
+          ],
+          "actor": "Marcelo",
+          "desc": "Marcelo căng ngang chuẩn từng centimet từ biên trái vào cột gần",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            94,
+            54
+          ],
+          "to": [
+            99.2,
+            46.5
+          ],
+          "actor": "J. Rodríguez",
+          "desc": "James Rodríguez băng cắt dứt điểm cận thành tung nóc lưới gỡ hòa 2–2!",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "90+2'",
+      "scorer": "Lionel Messi",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 3,
+      "tlMin": "90+2'",
+      "label": "Bàn 5 (90+2') · Messi 2–3 (Bàn thứ 500)",
+      "summary": "Sergi Roberto bứt tốc 60m xuyên trung lộ, Jordi Alba trả ngược để Messi đặt lòng một chạm phút 90+2 ấn định 3–2.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            74,
+            56
+          ],
+          "to": [
+            32,
+            46
+          ],
+          "curve": [
+            54,
+            48
+          ],
+          "actor": "S. Roberto",
+          "desc": "CÚ NƯỚC RÚT 60M BẤT TỬ! Sergi Roberto vượt qua Modrić và Marcelo lao thẳng lên sân Real!",
+          "dur": 820
+        },
+        {
+          "type": "pass",
+          "from": [
+            32,
+            46
+          ],
+          "to": [
+            14,
+            18
+          ],
+          "actor": "A. Gomes",
+          "desc": "André Gomes mở bóng thoáng sang hành lang trái cho Jordi Alba",
+          "dur": 540
+        },
+        {
+          "type": "pass",
+          "from": [
+            14,
+            18
+          ],
+          "to": [
+            17,
+            48
+          ],
+          "actor": "J. Alba",
+          "desc": "Jordi Alba trả ngược đúng nhịp băng lên của Lionel Messi!",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            17,
+            48
+          ],
+          "to": [
+            0.8,
+            45.6
+          ],
+          "actor": "L. Messi",
+          "desc": "PHÚT 90+2! Messi cứa lòng một chạm găm góc gần ghi bàn thứ 500 cho Barça (2–3)!",
+          "dur": 600
+        }
+      ]
+    }
+  ],
+  "cm-bayern-wolfsburg-5-1-2015": [
+    {
+      "no": 1,
+      "min": "26'",
+      "scorer": "Daniel Caligiuri",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "26'",
+      "label": "Bàn 1 (26') · Caligiuri 0–1",
+      "summary": "Julian Draxler chuyển cánh sang phải để Daniel Caligiuri khống chế rồi sút cháy góc hẹp mở tỉ số cho Wolfsburg.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            38,
+            42
+          ],
+          "to": [
+            14,
+            72
+          ],
+          "actor": "J. Draxler",
+          "desc": "Draxler mở bóng chuẩn xác sang cánh phải cho Caligiuri",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            14,
+            72
+          ],
+          "to": [
+            0.8,
+            54.2
+          ],
+          "actor": "D. Caligiuri",
+          "desc": "Caligiuri sút cực căng góc hẹp đánh bại Manuel Neuer! (0–1)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "51'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "51'",
+      "label": "Bàn 2 (51') · Lewandowski 1–1 (#1/5)",
+      "summary": "Bàn 1/5 (51'): Bóng bật ra sau pha xâm nhập của Müller, Lewandowski nhanh chân đệm bóng gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            84,
+            44
+          ],
+          "to": [
+            92,
+            50
+          ],
+          "actor": "T. Müller",
+          "desc": "Müller xâm nhập vòng cấm, bóng bật ra đúng vị trí Lewandowski",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            92,
+            50
+          ],
+          "to": [
+            99.2,
+            51
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Bàn 1/5! Lewandowski dễ dàng đệm bóng cận thành gỡ hòa 1–1!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "52'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "52'",
+      "label": "Bàn 3 (52') · Lewandowski 2–1 (#2/5)",
+      "summary": "Bàn 2/5 (52'): Chỉ 60 giây sau, Lewandowski tung cú sút chìm 20m găm sát cột dọc đưa Bayern dẫn 2–1.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            68,
+            62
+          ],
+          "to": [
+            79,
+            54
+          ],
+          "actor": "D. Costa",
+          "desc": "Douglas Costa chuyền vào trung lộ trước vòng cấm cho Lewandowski",
+          "dur": 500
+        },
+        {
+          "type": "shot",
+          "from": [
+            79,
+            54
+          ],
+          "to": [
+            99.2,
+            55.4
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Bàn 2/5! Cú sút chìm hiểm hóc từ 20m chỉ 60 giây sau bàn mở màn! (2–1)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "55'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 1,
+      "tlMin": "55'",
+      "label": "Bàn 4 (55') · Lewandowski 3–1 (#3/5 Hat-trick)",
+      "summary": "Bàn 3/5 (55'): Sau 2 pha dứt điểm trúng cột và trúng Benaglio, Lewandowski sút bồi lần 3 hoàn tất hat-trick trong 3 phút 22 giây!",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            74,
+            44
+          ],
+          "to": [
+            90,
+            48
+          ],
+          "actor": "T. Müller",
+          "desc": "Müller chọc khe để Lewandowski đối mặt: cú sút đầu dội cột, cú thứ hai bật tay Benaglio!",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            93,
+            52
+          ],
+          "to": [
+            99.2,
+            50
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Bàn 3/5! Hat-trick nhanh nhất lịch sử Bundesliga (3 phút 22 giây)! (3–1)",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "57'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 4,
+      "scoreA": 1,
+      "tlMin": "57'",
+      "label": "Bàn 5 (57') · Lewandowski 4–1 (#4/5 Poker)",
+      "summary": "Bàn 4/5 (57'): Douglas Costa bứt tốc biên trái căng ngang để Lewandowski bắt vô-lê gọn gàng nâng tỉ số 4–1.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            74,
+            84
+          ],
+          "to": [
+            88,
+            82
+          ],
+          "actor": "D. Costa",
+          "desc": "Douglas Costa tăng tốc xé toang hành lang trái rồi căng ngang",
+          "dur": 560
+        },
+        {
+          "type": "pass",
+          "from": [
+            88,
+            82
+          ],
+          "to": [
+            90,
+            48
+          ],
+          "actor": "D. Costa",
+          "desc": "Đường căng ngang tầm trung chuẩn xác vào giữa vòng cấm",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            90,
+            48
+          ],
+          "to": [
+            99.2,
+            46.5
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "Bàn 4/5! Lewandowski bắt vô-lê một chạm nâng tỉ số 4–1!",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "min": "60'",
+      "scorer": "Robert Lewandowski",
+      "side": "home",
+      "scoreH": 5,
+      "scoreA": 1,
+      "tlMin": "60'",
+      "label": "Bàn 6 (60') · Lewandowski 5–1 (#5/5 Siêu phẩm)",
+      "summary": "Bàn 5/5 (60'): Mario Götze tạt bóng từ cánh phải để Lewandowski bay người cắt kéo vô-lê không tưởng hoàn tất 5 bàn trong 9 phút!",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            82,
+            16
+          ],
+          "to": [
+            86,
+            48
+          ],
+          "curve": [
+            85,
+            32
+          ],
+          "actor": "M. Götze",
+          "desc": "Mario Götze treo bóng từ hành lang phải vào mép vòng cấm",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            86,
+            48
+          ],
+          "to": [
+            99.2,
+            55.2
+          ],
+          "curve": [
+            93,
+            51
+          ],
+          "actor": "R. Lewandowski",
+          "desc": "BÀN 5/5 TRONG 8 PHÚT 59 GIÂY! Cú bay người vô-lê không tưởng khiến Pep Guardiola ôm đầu! (5–1)",
+          "dur": 640
+        }
+      ]
+    }
+  ],
+  "cm-mancity-leicester-1-3-2016": [
+    {
+      "no": 1,
+      "min": "3'",
+      "scorer": "Robert Huth",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "3'",
+      "label": "Bàn 1 (3') · Huth 0–1",
+      "summary": "Riyad Mahrez đá phạt xoáy từ cánh phải để trung vệ Robert Huth băng cắt đệm bóng mở tỉ số ngay phút thứ 3.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            18,
+            86
+          ],
+          "to": [
+            8,
+            52
+          ],
+          "curve": [
+            12,
+            70
+          ],
+          "actor": "R. Mahrez",
+          "desc": "Mahrez đá phạt treo bóng cực xoáy vào vòng 5m50 Man City",
+          "dur": 600
+        },
+        {
+          "type": "shot",
+          "from": [
+            8,
+            52
+          ],
+          "to": [
+            0.8,
+            52
+          ],
+          "actor": "R. Huth",
+          "desc": "Robert Huth băng cắt đệm bóng cận thành mở tỉ số ngay phút thứ 3! (0–1)",
+          "dur": 500
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "48'",
+      "scorer": "Riyad Mahrez",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 2,
+      "tlMin": "48'",
+      "label": "Bàn 2 (48') · Mahrez 0–2 (Solo)",
+      "summary": "Kanté cướp bóng chuyền lên, Mahrez đảo chân loại bỏ Demichelis rồi sút chân phải cháy nóc lưới Joe Hart.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            36,
+            52
+          ],
+          "to": [
+            20,
+            56
+          ],
+          "actor": "N. Kanté",
+          "desc": "N'Golo Kanté đoạt bóng giữa sân rồi chọc lên cho Riyad Mahrez",
+          "dur": 560
+        },
+        {
+          "type": "dribble",
+          "from": [
+            20,
+            56
+          ],
+          "to": [
+            13,
+            46
+          ],
+          "curve": [
+            17,
+            52
+          ],
+          "actor": "R. Mahrez",
+          "desc": "Mahrez đảo chân ngoặt bóng cực dẻo đánh gục Demichelis ngã sõng soài!",
+          "dur": 660
+        },
+        {
+          "type": "shot",
+          "from": [
+            13,
+            46
+          ],
+          "to": [
+            0.8,
+            44.8
+          ],
+          "actor": "R. Mahrez",
+          "desc": "SIÊU PHẨM! Mahrez sút chân phải găm thẳng góc cao khung thành Joe Hart! (0–2)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "60'",
+      "scorer": "Robert Huth",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 3,
+      "tlMin": "60'",
+      "label": "Bàn 3 (60') · Huth 0–3 (Cú đúp)",
+      "summary": "Christian Fuchs đá phạt góc từ cánh trái để Robert Huth bật cao đánh đầu hiểm hóc vào góc xa nâng tỉ số 3–0.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            11,
+            52
+          ],
+          "curve": [
+            6,
+            26
+          ],
+          "actor": "C. Fuchs",
+          "desc": "Fuchs đá phạt góc cực chuẩn từ cánh trái vào trung lộ",
+          "dur": 620
+        },
+        {
+          "type": "header",
+          "from": [
+            11,
+            52
+          ],
+          "to": [
+            0.8,
+            55.2
+          ],
+          "actor": "R. Huth",
+          "desc": "Robert Huth bật cao đánh đầu cầu vồng vào góc xa lập cú đúp! (0–3)",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "87'",
+      "scorer": "Sergio Agüero",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 3,
+      "tlMin": "87'",
+      "label": "Bàn 4 (87') · Agüero 1–3",
+      "summary": "Bersant Celina tạt bóng từ biên phải để Sergio Agüero đánh đầu rút ngắn 1–3 cho Man City.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            82,
+            18
+          ],
+          "to": [
+            91,
+            48
+          ],
+          "curve": [
+            87,
+            32
+          ],
+          "actor": "D. Silva",
+          "desc": "Man City treo bóng từ biên phải vào vòng cấm Leicester",
+          "dur": 580
+        },
+        {
+          "type": "header",
+          "from": [
+            91,
+            48
+          ],
+          "to": [
+            99.2,
+            53.5
+          ],
+          "actor": "S. Agüero",
+          "desc": "Sergio Agüero đánh đầu góc xa ghi bàn danh dự 1–3!",
+          "dur": 520
+        }
+      ]
+    }
+  ],
+  "cm-leverkusen-bremen-5-0-2024": [
+    {
+      "no": 1,
+      "min": "25'",
+      "scorer": "Victor Boniface (Pen)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "25'",
+      "label": "Bàn 1 (25') · Boniface 1–0 (Pen)",
+      "summary": "Jonas Hofmann bị phạm lỗi trong vòng cấm; Victor Boniface thực hiện thành công quả phạt đền mở tỉ số.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            78,
+            36
+          ],
+          "to": [
+            88,
+            44
+          ],
+          "actor": "J. Hofmann",
+          "desc": "Hofmann xâm nhập vòng cấm bị hậu vệ Bremen đốn ngã — Phạt đền!",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            54.6
+          ],
+          "actor": "V. Boniface (11m)",
+          "desc": "Victor Boniface lạnh lùng sút chìm góc trái mở tỉ số 1–0!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "60'",
+      "scorer": "Granit Xhaka",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 0,
+      "tlMin": "60'",
+      "label": "Bàn 2 (60') · Xhaka 2–0 (Siêu phẩm)",
+      "summary": "Victor Boniface nhả ngược tuyến hai để Granit Xhaka tung cú cứa lòng chân trái 25m găm góc cao nâng tỉ số 2–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            84,
+            52
+          ],
+          "to": [
+            77,
+            48
+          ],
+          "actor": "V. Boniface",
+          "desc": "Boniface xoay người nhả bóng tuyến hai cực vừa tầm cho Granit Xhaka",
+          "dur": 540
+        },
+        {
+          "type": "shot",
+          "from": [
+            77,
+            48
+          ],
+          "to": [
+            99.2,
+            55.5
+          ],
+          "curve": [
+            89,
+            53
+          ],
+          "actor": "G. Xhaka",
+          "desc": "SIÊU PHẨM! Granit Xhaka cứa lòng chân trái 25m găm góc cao! (2–0)",
+          "dur": 640
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "68'",
+      "scorer": "Florian Wirtz",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 0,
+      "tlMin": "68'",
+      "label": "Bàn 3 (68') · Wirtz 3–0",
+      "summary": "Robert Andrich chuyền cho Florian Wirtz tung cú đại bác 25m găm thẳng nóc lưới Zetterer nâng tỉ số 3–0.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            68,
+            44
+          ],
+          "to": [
+            76,
+            52
+          ],
+          "actor": "R. Andrich",
+          "desc": "Andrich đẩy bóng lên trung lộ cho Florian Wirtz lấy đà",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            76,
+            52
+          ],
+          "to": [
+            99.2,
+            45.2
+          ],
+          "curve": [
+            88,
+            48
+          ],
+          "actor": "F. Wirtz",
+          "desc": "Wirtz nã đại bác sấm sét từ 25m găm thẳng nóc lưới! (3–0)",
+          "dur": 620
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "83'",
+      "scorer": "Florian Wirtz",
+      "side": "home",
+      "scoreH": 4,
+      "scoreA": 0,
+      "tlMin": "83'",
+      "label": "Bàn 4 (83') · Wirtz 4–0",
+      "summary": "Exequiel Palacios phất bóng dài từ sân nhà để Florian Wirtz thoát xuống đối mặt lạnh lùng nâng tỉ số 4–0.",
+      "steps": [
+        {
+          "type": "through",
+          "from": [
+            46,
+            52
+          ],
+          "to": [
+            85,
+            48
+          ],
+          "curve": [
+            66,
+            48
+          ],
+          "actor": "E. Palacios",
+          "desc": "Palacios phất bóng dài xé toang hàng thủ Bremen cho Wirtz bứt tốc",
+          "dur": 680
+        },
+        {
+          "type": "shot",
+          "from": [
+            85,
+            48
+          ],
+          "to": [
+            99.2,
+            53.5
+          ],
+          "actor": "F. Wirtz",
+          "desc": "Wirtz đặt lòng gọn gàng đánh bại Zetterer hoàn tất cú đúp! (4–0)",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "90'",
+      "scorer": "Florian Wirtz",
+      "side": "home",
+      "scoreH": 5,
+      "scoreA": 0,
+      "tlMin": "90'",
+      "label": "Bàn 5 (90') · Wirtz 5–0 (Hat-trick)",
+      "summary": "Álex Grimaldo chuyền ngang sang phải để Florian Wirtz sút chìm hoàn tất hat-trick và mở tiệc Đĩa Bạc tại BayArena.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            74,
+            72
+          ],
+          "to": [
+            88,
+            44
+          ],
+          "actor": "Á. Grimaldo",
+          "desc": "Grimaldo mở bóng ngang cực thoáng sang cánh phải cho Wirtz",
+          "dur": 560
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            44
+          ],
+          "to": [
+            99.2,
+            54
+          ],
+          "actor": "F. Wirtz",
+          "desc": "HAT-TRICK WIRTZ! 5–0 — Bayer Leverkusen vô địch Bundesliga lần đầu tiên trong lịch sử!",
+          "dur": 560
+        }
+      ]
+    }
+  ],
+  "cm-u23-2018-final": [
+    {
+      "no": 1,
+      "min": "8'",
+      "scorer": "Rustamjon Ashurmatov",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "8'",
+      "label": "Bàn 1 (8') · Ashurmatov 0–1",
+      "summary": "Khamdamov đá phạt góc giữa trời tuyết để Ashurmatov băng cắt đánh đầu góc gần mở tỉ số cho U23 Uzbekistan.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            8,
+            46
+          ],
+          "curve": [
+            5,
+            24
+          ],
+          "actor": "D. Khamdamov",
+          "desc": "Khamdamov đá phạt góc xoáy từ cánh trái giữa màn tuyết trắng",
+          "dur": 620
+        },
+        {
+          "type": "header",
+          "from": [
+            8,
+            46
+          ],
+          "to": [
+            0.8,
+            46.8
+          ],
+          "actor": "R. Ashurmatov",
+          "desc": "Ashurmatov lao vào đánh đầu cận thành mở tỉ số 1–0 cho Uzbekistan.",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "41'",
+      "scorer": "Nguyễn Quang Hải",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "41'",
+      "label": "Bàn 2 (41') · Quang Hải 1–1 (Cầu vồng trong tuyết)",
+      "summary": "Đồng đội cào tuyết đặt bóng, Nguyễn Quang Hải vẽ đường cong chân trái bất tử găm góc chữ A gỡ hòa 1–1.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            80,
+            44
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "curve": [
+            91,
+            39
+          ],
+          "actor": "Nguyễn Quang Hải",
+          "desc": "CẦU VỒNG TRONG TUYẾT! Quang Hải cứa lòng chân trái qua hàng rào găm thẳng góc cao khung thành Uzbekistan! (1–1)",
+          "dur": 760
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "119'",
+      "scorer": "Andrey Sidorov",
+      "side": "away",
+      "scoreH": 1,
+      "scoreA": 2,
+      "tlMin": "119'",
+      "label": "Bàn 3 (119') · Sidorov 1–2",
+      "summary": "Từ quả phạt góc phút 119, tiền đạo vừa vào sân Andrey Sidorov băng vào đệm bóng cận thành ấn định 2–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            7,
+            48
+          ],
+          "curve": [
+            5,
+            24
+          ],
+          "actor": "D. Khamdamov",
+          "desc": "Quả phạt góc phút áp chót hiệp phụ của U23 Uzbekistan",
+          "dur": 620
+        },
+        {
+          "type": "shot",
+          "from": [
+            7,
+            48
+          ],
+          "to": [
+            0.8,
+            49
+          ],
+          "actor": "A. Sidorov",
+          "desc": "Andrey Sidorov đệm bóng cận thành ấn định 2–1 ngay phút 119.",
+          "dur": 520
+        }
+      ]
+    }
+  ],
+  "cm-u23-2018-iraq": [
+    {
+      "no": 1,
+      "min": "12'",
+      "scorer": "Nguyễn Công Phượng",
+      "side": "away",
+      "scoreH": 0,
+      "scoreA": 1,
+      "tlMin": "12'",
+      "label": "Bàn 1 (12') · Công Phượng 0–1",
+      "summary": "Từ quả phạt góc, Phan Văn Đức tung người móc bóng kiến tạo để Nguyễn Công Phượng đệm cận thành mở tỉ số.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            11,
+            56
+          ],
+          "curve": [
+            6,
+            76
+          ],
+          "actor": "Nguyễn Quang Hải",
+          "desc": "Quang Hải treo bóng từ quả phạt góc vào cột xa",
+          "dur": 600
+        },
+        {
+          "type": "pass",
+          "from": [
+            11,
+            56
+          ],
+          "to": [
+            6,
+            48
+          ],
+          "actor": "Phan Văn Đức",
+          "desc": "Phan Văn Đức ngả người móc bóng chuyền ngược vào trước khung thành",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            6,
+            48
+          ],
+          "to": [
+            0.8,
+            49
+          ],
+          "actor": "Nguyễn Công Phượng",
+          "desc": "Công Phượng nhanh chân đệm bóng mở tỉ số 1–0 cho U23 Việt Nam!",
+          "dur": 480
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "min": "29'",
+      "scorer": "Ayman Hussein (Pen)",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 1,
+      "tlMin": "29'",
+      "label": "Bàn 2 (29') · Ayman Hussein 1–1 (Pen)",
+      "summary": "Ayman Hussein thực hiện thành công quả phạt đền gỡ hòa 1–1 cho U23 Iraq.",
+      "steps": [
+        {
+          "type": "shot",
+          "from": [
+            88.8,
+            50
+          ],
+          "to": [
+            99.2,
+            54.5
+          ],
+          "actor": "A. Hussein (11m)",
+          "desc": "Ayman Hussein sút chìm vào góc trái gỡ hòa 1–1 cho Iraq.",
+          "dur": 580
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "min": "94'",
+      "scorer": "Ayman Hussein",
+      "side": "home",
+      "scoreH": 2,
+      "scoreA": 1,
+      "tlMin": "94'",
+      "label": "Bàn 3 (94') · Ayman Hussein 2–1",
+      "summary": "Từ quả phạt góc đầu hiệp phụ 1, Ayman Hussein bật cao đánh đầu đưa Iraq dẫn ngược 2–1.",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            98,
+            3.5
+          ],
+          "to": [
+            91,
+            50
+          ],
+          "curve": [
+            94,
+            26
+          ],
+          "actor": "B. Resan",
+          "desc": "Iraq treo bóng phạt góc tầm cao vào vòng 5m50",
+          "dur": 600
+        },
+        {
+          "type": "header",
+          "from": [
+            91,
+            50
+          ],
+          "to": [
+            99.2,
+            47
+          ],
+          "actor": "A. Hussein",
+          "desc": "Ayman Hussein bật cao đánh đầu đưa U23 Iraq dẫn 2–1.",
+          "dur": 540
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "min": "108'",
+      "scorer": "Phan Văn Đức",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 2,
+      "tlMin": "108'",
+      "label": "Bàn 4 (108') · Phan Văn Đức 2–2",
+      "summary": "Trong pha bóng lộn xộn sau quả phạt góc, Phan Văn Đức xoay người sút cực nhanh gỡ hòa 2–2!",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            3.5
+          ],
+          "to": [
+            9,
+            52
+          ],
+          "curve": [
+            5,
+            26
+          ],
+          "actor": "Lương Xuân Trường",
+          "desc": "Xuân Trường đá phạt góc khiến thủ môn Iraq đấm bóng thiếu dứt khoát",
+          "dur": 580
+        },
+        {
+          "type": "shot",
+          "from": [
+            9,
+            52
+          ],
+          "to": [
+            0.8,
+            53.5
+          ],
+          "actor": "Phan Văn Đức",
+          "desc": "VÀO! Phan Văn Đức xoay người sút nhanh như chớp gỡ hòa 2–2!",
+          "dur": 520
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "min": "112'",
+      "scorer": "Hà Đức Chinh",
+      "side": "away",
+      "scoreH": 2,
+      "scoreA": 3,
+      "tlMin": "112'",
+      "label": "Bàn 5 (112') · Hà Đức Chinh 2–3",
+      "summary": "Xuân Trường đá phạt góc chuẩn xác để Hà Đức Chinh đánh đầu ngược đưa U23 Việt Nam dẫn ngược 3–2!",
+      "steps": [
+        {
+          "type": "cross",
+          "from": [
+            2,
+            96.5
+          ],
+          "to": [
+            9,
+            50
+          ],
+          "curve": [
+            5,
+            74
+          ],
+          "actor": "Lương Xuân Trường",
+          "desc": "Xuân Trường tiếp tục đá phạt góc điểm rơi cực chuẩn từ cánh phải",
+          "dur": 620
+        },
+        {
+          "type": "header",
+          "from": [
+            9,
+            50
+          ],
+          "to": [
+            0.8,
+            45.8
+          ],
+          "actor": "Hà Đức Chinh",
+          "desc": "VỠ ÒA! Hà Đức Chinh bật cao đánh đầu ngược nâng tỉ số 3–2 cho U23 Việt Nam!",
+          "dur": 560
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "min": "116'",
+      "scorer": "Alaa Mhawi",
+      "side": "home",
+      "scoreH": 3,
+      "scoreA": 3,
+      "tlMin": "116'",
+      "label": "Bàn 6 (116') · Alaa Mhawi 3–3",
+      "summary": "Alaa Mhawi nhận bóng trong vòng cấm rồi tung cú sút chéo góc căng gỡ hòa 3–3 đưa trận đấu vào luân lưu.",
+      "steps": [
+        {
+          "type": "pass",
+          "from": [
+            78,
+            62
+          ],
+          "to": [
+            88,
+            60
+          ],
+          "actor": "B. Resan",
+          "desc": "Iraq dồn toàn lực nhồi bóng vào vòng cấm phút 116",
+          "dur": 520
+        },
+        {
+          "type": "shot",
+          "from": [
+            88,
+            60
+          ],
+          "to": [
+            99.2,
+            46.2
+          ],
+          "actor": "A. Mhawi",
+          "desc": "Alaa Mhawi sút chéo góc cực mạnh gỡ hòa 3–3!",
+          "dur": 560
+        }
+      ]
+    }
+  ],
+  "cm-seagames31-final": [
+    {
+      "no": 1,
+      "min": "83'",
+      "scorer": "Nhâm Mạnh Dũng",
+      "side": "home",
+      "scoreH": 1,
+      "scoreA": 0,
+      "tlMin": "83'",
+      "label": "Bàn 1 (83') · Nhâm Mạnh Dũng 1–0 (HCV)",
+      "summary": "Phan Tuấn Tài tạt bóng như đặt từ cánh trái để Nhâm Mạnh Dũng đánh đầu ngược găm góc chữ A hạ gục Kawin.",
+      "steps": [
+        {
+          "type": "dribble",
+          "from": [
+            68,
+            84
+          ],
+          "to": [
+            82,
+            86
+          ],
+          "actor": "Phan Tuấn Tài",
+          "desc": "Phan Tuấn Tài dâng cao bên hành lang trái lấy đà tạt bóng dưới trời mưa Mỹ Đình",
+          "dur": 600
+        },
+        {
+          "type": "cross",
+          "from": [
+            82,
+            86
+          ],
+          "to": [
+            89,
+            52
+          ],
+          "curve": [
+            86,
+            68
+          ],
+          "actor": "Phan Tuấn Tài",
+          "desc": "Đường tạt chân trái điểm rơi hoàn hảo vào giữa vòng cấm U23 Thái Lan",
+          "dur": 640
+        },
+        {
+          "type": "header",
+          "from": [
+            89,
+            52
+          ],
+          "to": [
+            99.2,
+            44.5
+          ],
+          "curve": [
+            94,
+            46
+          ],
+          "actor": "Nhâm Mạnh Dũng",
+          "desc": "SIÊU PHẨM ĐÁNH ĐẦU NGƯỢC! Nhâm Mạnh Dũng lái bóng găm góc chữ A bảo vệ HCV SEA Games! (1–0)",
+          "dur": 620
+        }
+      ]
+    }
   ]
 };
 
@@ -13576,6 +19717,955 @@
       "targetY": 54.8,
       "keeperDiveY": 45.2,
       "desc": "Lượt 5 Quyết định (Việt Nam): TRUNG VỆ BÙI TIẾN DŨNG ĐÁNH LỪA AMER SHAFI RỒI CHÀO QUÂN ĐỘI — ĐT VIỆT NAM TIẾN VÀO TỨ KẾT ASIAN CUP 2019! (Pen 2–4)"
+    }
+  ],
+  "cm-wc2006-final": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "home",
+      "kicker": "Andrea Pirlo",
+      "num": 21,
+      "keeper": "F. Barthez",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 0,
+      "targetY": 48.5,
+      "keeperDiveY": 54.5,
+      "desc": "Lượt 1 (Ý): Andrea Pirlo sút quyết đoán vào chính giữa nóc lưới khi Barthez đổ người sang trái! (Pen 1–0)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "away",
+      "kicker": "Sylvain Wiltord",
+      "num": 11,
+      "keeper": "G. Buffon",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 1,
+      "targetY": 45.2,
+      "keeperDiveY": 54.5,
+      "desc": "Lượt 1 (Pháp): Sylvain Wiltord đặt lòng chìm gọn gàng vào góc phải đánh lừa Buffon! (Pen 1–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "home",
+      "kicker": "Marco Materazzi",
+      "num": 23,
+      "keeper": "F. Barthez",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 1,
+      "targetY": 54.5,
+      "keeperDiveY": 45,
+      "desc": "Lượt 2 (Ý): Marco Materazzi tung cú sút chân trái cực căng vào góc trái đánh bại Barthez! (Pen 2–1)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "away",
+      "kicker": "David Trezeguet",
+      "num": 20,
+      "keeper": "G. Buffon",
+      "outcome": "post",
+      "style": "power",
+      "penH": 2,
+      "penA": 1,
+      "targetY": 43.2,
+      "keeperDiveY": 54.5,
+      "rebound": [
+        93.5,
+        45.5
+      ],
+      "desc": "Lượt 2 (Pháp): DỘI XÀ NGANG! David Trezeguet sút cực mạnh trúng mép dưới xà ngang nảy ra ngoài vạch vôi! (Pen 2–1)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "home",
+      "kicker": "Daniele De Rossi",
+      "num": 4,
+      "keeper": "F. Barthez",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 1,
+      "targetY": 44.8,
+      "keeperDiveY": 54,
+      "desc": "Lượt 3 (Ý): Daniele De Rossi sút căng găm thẳng góc cao bên phải không cho Barthez cơ hội! (Pen 3–1)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "away",
+      "kicker": "Éric Abidal",
+      "num": 3,
+      "keeper": "G. Buffon",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 3,
+      "penA": 2,
+      "targetY": 54.4,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 3 (Pháp): Éric Abidal lạnh lùng sút chân trái vào góc thấp đánh lừa Buffon! (Pen 3–2)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "home",
+      "kicker": "Alessandro Del Piero",
+      "num": 7,
+      "keeper": "F. Barthez",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 4,
+      "penA": 2,
+      "targetY": 44.6,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 4 (Ý): Alessandro Del Piero sút đẳng cấp găm thẳng góc chữ A bên phải! (Pen 4–2)"
+    },
+    {
+      "no": 8,
+      "round": 4,
+      "side": "away",
+      "kicker": "Willy Sagnol",
+      "num": 19,
+      "keeper": "G. Buffon",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 4,
+      "penA": 3,
+      "targetY": 45,
+      "keeperDiveY": 54,
+      "desc": "Lượt 4 (Pháp): Willy Sagnol giữ lại hy vọng cuối cùng cho Pháp bằng cú sút chính xác vào góc phải! (Pen 4–3)"
+    },
+    {
+      "no": 9,
+      "round": 5,
+      "side": "home",
+      "kicker": "Fabio Grosso",
+      "num": 3,
+      "keeper": "F. Barthez",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 5,
+      "penA": 3,
+      "targetY": 44.4,
+      "keeperDiveY": 54.5,
+      "desc": "Lượt 5 (Ý): VÀOOO! Fabio Grosso sút chân trái hoàn hảo vào góc cao! Ý VÔ ĐỊCH WORLD CUP 2006 (Pen 5–3)!"
+    }
+  ],
+  "cm-wc2022-ned-arg": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "home",
+      "kicker": "Virgil van Dijk (C)",
+      "num": 4,
+      "keeper": "E. Martínez",
+      "outcome": "saved",
+      "style": "power",
+      "penH": 0,
+      "penA": 0,
+      "targetY": 45.2,
+      "keeperDiveY": 45.2,
+      "rebound": [
+        92,
+        40
+      ],
+      "desc": "Lượt 1 (Hà Lan): DIBU MARTÍNEZ CẢN PHÁ! Martínez đổ người đúng hướng đẩy cú sút cực mạnh của Van Dijk! (Pen 0–0)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "away",
+      "kicker": "Lionel Messi (C)",
+      "num": 10,
+      "keeper": "A. Noppert",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 0,
+      "penA": 1,
+      "targetY": 53.5,
+      "keeperDiveY": 50,
+      "desc": "Lượt 1 (Argentina): Lionel Messi thong dong sút nhẹ vào góc trái khi Noppert đứng chôn chân! (Pen 0–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "home",
+      "kicker": "Steven Berghuis",
+      "num": 11,
+      "keeper": "E. Martínez",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 0,
+      "penA": 1,
+      "targetY": 54,
+      "keeperDiveY": 54,
+      "rebound": [
+        92,
+        60
+      ],
+      "desc": "Lượt 2 (Hà Lan): LẠI LÀ DIBU MARTÍNEZ! Cản phá liên tiếp quả thứ hai trước Steven Berghuis! (Pen 0–1)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "away",
+      "kicker": "Leandro Paredes",
+      "num": 5,
+      "keeper": "A. Noppert",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 0,
+      "penA": 2,
+      "targetY": 45,
+      "keeperDiveY": 46.5,
+      "desc": "Lượt 2 (Argentina): Leandro Paredes sút cực căng vào góc phải đánh bại Noppert! (Pen 0–2)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "home",
+      "kicker": "Teun Koopmeiners",
+      "num": 20,
+      "keeper": "E. Martínez",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 2,
+      "targetY": 54.4,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 3 (Hà Lan): Koopmeiners sút chân trái chuẩn xác rút ngắn tỉ số luân lưu! (Pen 1–2)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "away",
+      "kicker": "Gonzalo Montiel",
+      "num": 4,
+      "keeper": "A. Noppert",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 3,
+      "targetY": 54.2,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 3 (Argentina): Gonzalo Montiel lạnh lùng đánh lừa Noppert nâng tỉ số 3–1! (Pen 1–3)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "home",
+      "kicker": "Wout Weghorst",
+      "num": 19,
+      "keeper": "E. Martínez",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 2,
+      "penA": 3,
+      "targetY": 45.2,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 4 (Hà Lan): Weghorst tiếp tục giữ lạnh cái đầu đánh lừa Dibu Martínez! (Pen 2–3)"
+    },
+    {
+      "no": 8,
+      "round": 4,
+      "side": "away",
+      "kicker": "Enzo Fernández",
+      "num": 24,
+      "keeper": "A. Noppert",
+      "outcome": "miss",
+      "style": "power",
+      "penH": 2,
+      "penA": 3,
+      "targetY": 58.2,
+      "keeperDiveY": 46,
+      "desc": "Lượt 4 (Argentina): RA NGOÀI! Enzo Fernández sút chệch cột dọc trái khiến loạt 11m thêm kịch tính! (Pen 2–3)"
+    },
+    {
+      "no": 9,
+      "round": 5,
+      "side": "home",
+      "kicker": "Luuk de Jong",
+      "num": 9,
+      "keeper": "E. Martínez",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 3,
+      "penA": 3,
+      "targetY": 54,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 5 (Hà Lan): Luuk de Jong sút chính xác gỡ hòa 3–3 dồn áp lực lên lượt cuối! (Pen 3–3)"
+    },
+    {
+      "no": 10,
+      "round": 5,
+      "side": "away",
+      "kicker": "Lautaro Martínez",
+      "num": 22,
+      "keeper": "A. Noppert",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 4,
+      "targetY": 54.6,
+      "keeperDiveY": 45.2,
+      "desc": "Lượt 5 (Argentina): VÀOOO! Lautaro Martínez sút căng vào góc trái đưa Argentina vào Bán kết (Pen 3–4)!"
+    }
+  ],
+  "cm-euro2020-final": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "home",
+      "kicker": "Domenico Berardi",
+      "num": 11,
+      "keeper": "J. Pickford",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 0,
+      "targetY": 45.4,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 1 (Ý): Berardi lạnh lùng đánh lừa Pickford mở màn loạt luân lưu! (Pen 1–0)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "away",
+      "kicker": "Harry Kane (C)",
+      "num": 9,
+      "keeper": "G. Donnarumma",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 1,
+      "targetY": 54.8,
+      "keeperDiveY": 54,
+      "desc": "Lượt 1 (Anh): Harry Kane sút sệt cực căng vào góc trái dù Donnarumma đoán đúng hướng! (Pen 1–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "home",
+      "kicker": "Andrea Belotti",
+      "num": 9,
+      "keeper": "J. Pickford",
+      "outcome": "saved",
+      "style": "power",
+      "penH": 1,
+      "penA": 1,
+      "targetY": 54,
+      "keeperDiveY": 54,
+      "rebound": [
+        92,
+        60
+      ],
+      "desc": "Lượt 2 (Ý): PICKFORD CẢN PHÁ! Thủ môn tuyển Anh bay người đẩy cú sút của Belotti! (Pen 1–1)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "away",
+      "kicker": "Harry Maguire",
+      "num": 6,
+      "keeper": "G. Donnarumma",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 2,
+      "targetY": 44.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 2 (Anh): Harry Maguire sút cháy lưới góc chữ A làm vỡ luôn camera khung thành! (Pen 1–2)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "home",
+      "kicker": "Leonardo Bonucci",
+      "num": 19,
+      "keeper": "J. Pickford",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 2,
+      "targetY": 44.8,
+      "keeperDiveY": 54,
+      "desc": "Lượt 3 (Ý): Bonucci sút căng vào góc cao gỡ hòa 2–2! (Pen 2–2)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "away",
+      "kicker": "Marcus Rashford",
+      "num": 11,
+      "keeper": "G. Donnarumma",
+      "outcome": "post",
+      "style": "placed",
+      "penH": 2,
+      "penA": 2,
+      "targetY": 56.8,
+      "keeperDiveY": 45,
+      "rebound": [
+        94,
+        62
+      ],
+      "desc": "Lượt 3 (Anh): DỘI CỘT DỌC! Rashford đánh lừa được Donnarumma nhưng bóng lại trúng mép ngoài cột dọc trái! (Pen 2–2)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "home",
+      "kicker": "Federico Bernardeschi",
+      "num": 20,
+      "keeper": "J. Pickford",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 2,
+      "targetY": 50,
+      "keeperDiveY": 45.2,
+      "desc": "Lượt 4 (Ý): Bernardeschi sút thẳng giữa khung thành đưa Ý vượt lên 3–2! (Pen 3–2)"
+    },
+    {
+      "no": 8,
+      "round": 4,
+      "side": "away",
+      "kicker": "Jadon Sancho",
+      "num": 17,
+      "keeper": "G. Donnarumma",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 3,
+      "penA": 2,
+      "targetY": 45.6,
+      "keeperDiveY": 45.6,
+      "rebound": [
+        92,
+        40
+      ],
+      "desc": "Lượt 4 (Anh): DONNARUMMA CẢN PHÁ! Đổ người xuất sắc đẩy cú sút của Jadon Sancho! (Pen 3–2)"
+    },
+    {
+      "no": 9,
+      "round": 5,
+      "side": "home",
+      "kicker": "Jorginho",
+      "num": 8,
+      "keeper": "J. Pickford",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 3,
+      "penA": 2,
+      "targetY": 54,
+      "keeperDiveY": 54,
+      "rebound": [
+        93,
+        56
+      ],
+      "desc": "Lượt 5 (Ý): PICKFORD CỨU TUYỂN ANH! Pickford đẩy được cú đá nhảy chân sáo của Jorginho dội cột dọc! (Pen 3–2)"
+    },
+    {
+      "no": 10,
+      "round": 5,
+      "side": "away",
+      "kicker": "Bukayo Saka",
+      "num": 25,
+      "keeper": "G. Donnarumma",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 3,
+      "penA": 2,
+      "targetY": 54.2,
+      "keeperDiveY": 54.2,
+      "rebound": [
+        92,
+        60
+      ],
+      "desc": "Lượt 5 (Anh): DONNARUMMA NGƯỜI HÙNG! Cản phá cú sút của Bukayo Saka — Ý VÔ ĐỊCH EURO 2020 (Pen 3–2)!"
+    }
+  ],
+  "cm-copa2015-final": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "home",
+      "kicker": "Matías Fernández",
+      "num": 14,
+      "keeper": "S. Romero",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 0,
+      "targetY": 44.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 1 (Chile): Matías Fernández sút hoàn hảo găm góc chữ A không thể cản phá! (Pen 1–0)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "away",
+      "kicker": "Lionel Messi (C)",
+      "num": 10,
+      "keeper": "C. Bravo",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 1,
+      "targetY": 54.4,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 1 (Argentina): Lionel Messi đánh lừa Bravo gỡ hòa 1–1! (Pen 1–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "home",
+      "kicker": "Arturo Vidal",
+      "num": 8,
+      "keeper": "S. Romero",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 1,
+      "targetY": 54.5,
+      "keeperDiveY": 53.5,
+      "desc": "Lượt 2 (Chile): Arturo Vidal sút cực mạnh xuyên qua đầu ngón tay Romero! (Pen 2–1)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "away",
+      "kicker": "Gonzalo Higuaín",
+      "num": 9,
+      "keeper": "C. Bravo",
+      "outcome": "miss",
+      "style": "power",
+      "penH": 2,
+      "penA": 1,
+      "targetY": 41,
+      "keeperDiveY": 54,
+      "desc": "Lượt 2 (Argentina): VỌT XÀ NGANG! Gonzalo Higuaín sút thẳng lên khán đài! (Pen 2–1)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "home",
+      "kicker": "Charles Aránguiz",
+      "num": 20,
+      "keeper": "S. Romero",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 1,
+      "targetY": 44.5,
+      "keeperDiveY": 54,
+      "desc": "Lượt 3 (Chile): Aránguiz sút căng như búa bổ vào góc cao! (Pen 3–1)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "away",
+      "kicker": "Éver Banega",
+      "num": 19,
+      "keeper": "C. Bravo",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 3,
+      "penA": 1,
+      "targetY": 46,
+      "keeperDiveY": 46,
+      "rebound": [
+        92,
+        41
+      ],
+      "desc": "Lượt 3 (Argentina): CLAUDIO BRAVO CẢN PHÁ! Bravo đổ người chính xác bắt gọn cú đá của Banega! (Pen 3–1)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "home",
+      "kicker": "Alexis Sánchez",
+      "num": 7,
+      "keeper": "S. Romero",
+      "outcome": "goal",
+      "style": "panenka",
+      "penH": 4,
+      "penA": 1,
+      "targetY": 50,
+      "keeperDiveY": 45,
+      "desc": "Lượt 4 (Chile): PANENKA BẤT TỬ! Alexis Sánchez bấm bóng nhẹ nhàng vào giữa khung thành — CHILE VÔ ĐỊCH COPA AMÉRICA 2015 (Pen 4–1)!"
+    }
+  ],
+  "cm-ucl2008-final": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "home",
+      "kicker": "Carlos Tévez",
+      "num": 32,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 0,
+      "targetY": 45.4,
+      "keeperDiveY": 54,
+      "desc": "Lượt 1 (Man Utd): Carlos Tévez lạnh lùng đánh lừa Petr Čech! (Pen 1–0)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "away",
+      "kicker": "Michael Ballack",
+      "num": 13,
+      "keeper": "E. van der Sar",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 1,
+      "targetY": 45,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 1 (Chelsea): Michael Ballack sút căng vào góc phải gỡ hòa 1–1! (Pen 1–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "home",
+      "kicker": "Michael Carrick",
+      "num": 16,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 2,
+      "penA": 1,
+      "targetY": 54.2,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 2 (Man Utd): Michael Carrick dứt điểm chuẩn xác vào góc trái! (Pen 2–1)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "away",
+      "kicker": "Juliano Belletti",
+      "num": 35,
+      "keeper": "E. van der Sar",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 2,
+      "penA": 2,
+      "targetY": 45.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 2 (Chelsea): Juliano Belletti (vừa vào sân phút 120) sút gọn gàng gỡ hòa 2–2! (Pen 2–2)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "home",
+      "kicker": "Cristiano Ronaldo",
+      "num": 7,
+      "keeper": "P. Čech",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 2,
+      "penA": 2,
+      "targetY": 46,
+      "keeperDiveY": 46,
+      "rebound": [
+        92,
+        41
+      ],
+      "desc": "Lượt 3 (Man Utd): PETR ČECH CẢN PHÁ! Ronaldo khựng nhịp rồi sút bị Čech bay người đẩy ra! (Pen 2–2)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "away",
+      "kicker": "Frank Lampard",
+      "num": 8,
+      "keeper": "E. van der Sar",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 3,
+      "targetY": 54.6,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 3 (Chelsea): Frank Lampard sút căng đưa Chelsea dẫn trước 3–2! (Pen 2–3)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "home",
+      "kicker": "Owen Hargreaves",
+      "num": 4,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 3,
+      "targetY": 44.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 4 (Man Utd): Owen Hargreaves sút cháy góc chữ A gỡ hòa 3–3! (Pen 3–3)"
+    },
+    {
+      "no": 8,
+      "round": 4,
+      "side": "away",
+      "kicker": "Ashley Cole",
+      "num": 3,
+      "keeper": "E. van der Sar",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 4,
+      "targetY": 54.4,
+      "keeperDiveY": 53.5,
+      "desc": "Lượt 4 (Chelsea): Ashley Cole sút xuyên qua tay Van der Sar nâng tỉ số 4–3! (Pen 3–4)"
+    },
+    {
+      "no": 9,
+      "round": 5,
+      "side": "home",
+      "kicker": "Nani",
+      "num": 17,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 4,
+      "penA": 4,
+      "targetY": 54.5,
+      "keeperDiveY": 53.5,
+      "desc": "Lượt 5 (Man Utd): Nani sút cực mạnh xuyên qua đầu ngón tay Čech giữ hy vọng 4–4! (Pen 4–4)"
+    },
+    {
+      "no": 10,
+      "round": 5,
+      "side": "away",
+      "kicker": "John Terry (C)",
+      "num": 26,
+      "keeper": "E. van der Sar",
+      "outcome": "post",
+      "style": "power",
+      "penH": 4,
+      "penA": 4,
+      "targetY": 42.8,
+      "keeperDiveY": 54.5,
+      "rebound": [
+        94,
+        38
+      ],
+      "desc": "Lượt 5 (Chelsea): CÚ TRƯỢT CHÂN ĐỊNH MỆNH! John Terry trượt chân trụ trên cỏ ướt, bóng dội cột dọc ra ngoài! (Pen 4–4)"
+    },
+    {
+      "no": 11,
+      "round": 6,
+      "side": "home",
+      "kicker": "Anderson",
+      "num": 8,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 5,
+      "penA": 4,
+      "targetY": 49.5,
+      "keeperDiveY": 45.2,
+      "desc": "Lượt 6 (Man Utd): Anderson sút căng chính giữa nóc lưới! (Pen 5–4)"
+    },
+    {
+      "no": 12,
+      "round": 6,
+      "side": "away",
+      "kicker": "Salomon Kalou",
+      "num": 21,
+      "keeper": "E. van der Sar",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 5,
+      "penA": 5,
+      "targetY": 54.4,
+      "keeperDiveY": 45.2,
+      "desc": "Lượt 6 (Chelsea): Salomon Kalou đánh lừa Van der Sar gỡ hòa 5–5! (Pen 5–5)"
+    },
+    {
+      "no": 13,
+      "round": 7,
+      "side": "home",
+      "kicker": "Ryan Giggs",
+      "num": 11,
+      "keeper": "P. Čech",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 6,
+      "penA": 5,
+      "targetY": 45.2,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 7 (Man Utd): Lão tướng Ryan Giggs bản lĩnh đánh lừa Čech nâng tỉ số 6–5! (Pen 6–5)"
+    },
+    {
+      "no": 14,
+      "round": 7,
+      "side": "away",
+      "kicker": "Nicolas Anelka",
+      "num": 39,
+      "keeper": "E. van der Sar",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 6,
+      "penA": 5,
+      "targetY": 45.6,
+      "keeperDiveY": 45.6,
+      "rebound": [
+        92,
+        40
+      ],
+      "desc": "Lượt 7 (Chelsea): VAN DER SAR NGƯỜI HÙNG! Cản phá cú sút của Anelka — MAN UTD VÔ ĐỊCH C1 2008 (Pen 6–5)!"
+    }
+  ],
+  "cm-u23-2018-iraq": [
+    {
+      "no": 1,
+      "round": 1,
+      "side": "away",
+      "kicker": "Vũ Văn Thanh",
+      "num": 17,
+      "keeper": "A. Basil",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 0,
+      "penA": 1,
+      "targetY": 45.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 1 (U23 Việt Nam): Vũ Văn Thanh sút lạnh lùng mở màn hoàn hảo! (Pen 0–1)"
+    },
+    {
+      "no": 2,
+      "round": 1,
+      "side": "home",
+      "kicker": "Bashar Resan (C)",
+      "num": 14,
+      "keeper": "Bùi Tiến Dũng",
+      "outcome": "saved",
+      "style": "placed",
+      "penH": 0,
+      "penA": 1,
+      "targetY": 54,
+      "keeperDiveY": 54,
+      "rebound": [
+        92,
+        60
+      ],
+      "desc": "Lượt 1 (U23 Iraq): BÙI TIẾN DŨNG CẢN PHÁ! Đổ người chuẩn xác đẩy cú sút của đội trưởng Iraq! (Pen 0–1)"
+    },
+    {
+      "no": 3,
+      "round": 2,
+      "side": "away",
+      "kicker": "Nguyễn Quang Hải",
+      "num": 19,
+      "keeper": "A. Basil",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 0,
+      "penA": 2,
+      "targetY": 54.4,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 2 (U23 Việt Nam): Quang Hải sút chân trái cực hiểm nâng tỉ số 2–0! (Pen 0–2)"
+    },
+    {
+      "no": 4,
+      "round": 2,
+      "side": "home",
+      "kicker": "Ayman Hussein",
+      "num": 18,
+      "keeper": "Bùi Tiến Dũng",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 1,
+      "penA": 2,
+      "targetY": 45,
+      "keeperDiveY": 54,
+      "desc": "Lượt 2 (U23 Iraq): Ayman Hussein rút ngắn 1–2 cho Iraq! (Pen 1–2)"
+    },
+    {
+      "no": 5,
+      "round": 3,
+      "side": "away",
+      "kicker": "Lương Xuân Trường (C)",
+      "num": 6,
+      "keeper": "A. Basil",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 1,
+      "penA": 3,
+      "targetY": 45.4,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 3 (U23 Việt Nam): Đội trưởng Xuân Trường sút cực kỳ tự tin nâng tỉ số 3–1! (Pen 1–3)"
+    },
+    {
+      "no": 6,
+      "round": 3,
+      "side": "home",
+      "kicker": "Alaa Mhawi",
+      "num": 13,
+      "keeper": "Bùi Tiến Dũng",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 3,
+      "targetY": 54.2,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 3 (U23 Iraq): Alaa Mhawi giữ hy vọng 2–3 cho Iraq! (Pen 2–3)"
+    },
+    {
+      "no": 7,
+      "round": 4,
+      "side": "away",
+      "kicker": "Hà Đức Chinh",
+      "num": 13,
+      "keeper": "A. Basil",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 2,
+      "penA": 4,
+      "targetY": 54.6,
+      "keeperDiveY": 45.5,
+      "desc": "Lượt 4 (U23 Việt Nam): Hà Đức Chinh sút căng vào góc trái nâng tỉ số 4–2! (Pen 2–4)"
+    },
+    {
+      "no": 8,
+      "round": 4,
+      "side": "home",
+      "kicker": "Amjad Attwan",
+      "num": 16,
+      "keeper": "Bùi Tiến Dũng",
+      "outcome": "goal",
+      "style": "placed",
+      "penH": 3,
+      "penA": 4,
+      "targetY": 45.2,
+      "keeperDiveY": 54,
+      "desc": "Lượt 4 (U23 Iraq): Iraq rút ngắn 3–4 dồn toàn bộ ánh nhìn vào lượt cuối! (Pen 3–4)"
+    },
+    {
+      "no": 9,
+      "round": 5,
+      "side": "away",
+      "kicker": "Bùi Tiến Dũng (CB)",
+      "num": 4,
+      "keeper": "A. Basil",
+      "outcome": "goal",
+      "style": "power",
+      "penH": 3,
+      "penA": 5,
+      "targetY": 44.8,
+      "keeperDiveY": 54.2,
+      "desc": "Lượt 5 (U23 Việt Nam): VÀOOO! Trung vệ Bùi Tiến Dũng sút cháy lưới — U23 VIỆT NAM VÀO BÁN KẾT CHÂU Á (Pen 3–5)!"
     }
   ]
 };

@@ -4,10 +4,21 @@ const gzip=require('node:util').promisify(require('node:zlib').gzip);
 const {createHash,randomBytes}=require('node:crypto');
 const root=__dirname;
 const local=ip=>['127.0.0.1','::1','::ffff:127.0.0.1'].includes(ip);
+const indexPath=path.join(root,'index.html');
 const publicFiles=new Set(['index.html','ao-can-3d.html','sw.js','manifest.json','favicon.ico']);
-const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
-for(const match of index.matchAll(/(?:src|href)="([\w.-]+\.(?:css|js))(?:\?[^"]*)?"/g))publicFiles.add(match[1]);
+let indexMtime=0;
+function syncPublicFiles(){
+  try{
+    const mt=fs.statSync(indexPath).mtimeMs;
+    if(mt===indexMtime)return;
+    indexMtime=mt;
+    const html=fs.readFileSync(indexPath,'utf8');
+    for(const match of html.matchAll(/(?:src|href)="([\w.-]+\.(?:css|js))(?:\?[^"]*)?"/g))publicFiles.add(match[1]);
+  }catch{}
+}
+syncPublicFiles();
 function publicPath(name){
+  syncPublicFiles();
   if(/^references-dtqg\/[A-Za-z0-9_-]+\.(?:webp|jpe?g|png)$/.test(name))return true;
   if(publicFiles.has(name))return true;
   if(/^historical-teams\/[A-Z]{3}\d{4}\.json$/.test(name))return true;

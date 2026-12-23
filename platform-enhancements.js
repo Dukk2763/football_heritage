@@ -506,7 +506,7 @@
       galSubTabs.querySelectorAll('[data-htab]').forEach((b) => b.classList.toggle('active', b.dataset.htab === tab));
     }
     if (galKitsWrap) galKitsWrap.classList.toggle('hidden', tab !== 'kits');
-    if (galBallsWrap) {
+    if (galBallsWrap && galBallsWrap.id !== 'matchBallsApp') {
       galBallsWrap.classList.toggle('hidden', tab !== 'balls');
       if (tab === 'balls') renderBallsPanel();
     }
@@ -519,11 +519,15 @@
   const matchBallsSection = document.getElementById('view-match-balls');
   let matchBallsRendered = false;
   function ensureMatchBallsRendered() {
-    if (!matchBallsRendered && document.getElementById('matchBallsApp')) {
+    const wrap = document.getElementById('matchBallsApp');
+    if (!wrap) return;
+    wrap.classList.remove('hidden');
+    if (!matchBallsRendered || !wrap.children.length) {
       matchBallsRendered = true;
       renderBallsPanel();
     }
   }
+  window.__renderMatchBallsPage = ensureMatchBallsRendered;
   if (matchBallsSection) {
     if (matchBallsSection.classList.contains('active')) ensureMatchBallsRendered();
     new MutationObserver(() => {
