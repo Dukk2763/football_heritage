@@ -1674,8 +1674,11 @@ if ($('photoReqRefreshBtn')) $('photoReqRefreshBtn').onclick = () => refreshPhot
           tdActor.append(el('div', r.actor || '—'));
           if (r.ip) tdActor.append(el('small', r.ip));
 
-          const tdHttp = el('td', r.status ? `${r.status}${r.duration_ms != null ? ' · ' + r.duration_ms + 'ms' : ''}` : '—');
-          tdHttp.style.whiteSpace = 'nowrap';
+          const tdHttp = el('td');
+          const tone = r.status >= 500 ? 'error' : r.status >= 400 ? 'warn' : '';
+          if (r.status != null) tdHttp.append(el('span', String(r.status), 'logHttp ' + tone));
+          else tdHttp.append('—');
+          if (r.duration_ms != null) tdHttp.append(el('small', r.duration_ms + ' ms'));
 
           tr.append(tdTime, tdLvl, tdCat, tdAct, tdMsg, tdActor, tdHttp);
           body.append(tr);

@@ -191,7 +191,9 @@
     }
     return state.collectionMode === 'clubs' && Array.isArray(window.CLUB_KITS_CLUBS)
       ? window.CLUB_KITS_CLUBS
-      : COUNTRIES_DATA;
+      : [...COUNTRIES_DATA].sort((a, b) =>
+          Number(b.fifaCode === 'VIE' || b.id === 'vietnam') - Number(a.fifaCode === 'VIE' || a.id === 'vietnam') ||
+          a.fifaRank - b.fifaRank);
   }
 
   function findGalleryEntity(id) {
@@ -277,6 +279,10 @@
     document.querySelectorAll('[data-collection]').forEach((b) => {
       b.classList.toggle('active', state.activeView === 'gallery' && b.dataset.collection === next);
     });
+  }
+
+  function kitTypeLabel(kit) {
+    return kit.gender === 'women' ? kit.type + ' · Nữ' : kit.type;
   }
 
   function kitEraLabel(kit) {
@@ -951,12 +957,13 @@
       const k = getKitById(item.id) || item;
       const year = Number(k.year);
       const home = k.type === 'Sân nhà';
-      const slot = year === 2026 && home ? 0 : year === 2026 && k.type === 'Sân khách' ? 1 : 2;
+      const slot = year >= 2026 && home ? 0 : year >= 2026 && k.type === 'Sân khách' ? 1 : 2;
       const label = normalizeVN(k.tournament);
       const medal = /vo dich/.test(label) ? (/world cup/.test(label) ? 102 : 52)
         : /a quan|chung ket/.test(label) ? 35 : /hang ba|ban ket|huy chuong dong/.test(label) ? 25
         : /tu ket/.test(label) ? 15 : 0;
-      const score = k.id === 'kr-2002' ? 110 : year < 2026 ? Math.max(finals.get(k.id) || 0, finals.get(year) || 0, medal) : -1;
+      const score = year >= 2027 && k.type === 'Đặc biệt' ? 120 :
+        k.id === 'kr-2002' ? 110 : year < 2026 ? Math.max(finals.get(k.id) || 0, finals.get(year) || 0, medal) : -1;
       return { item, year, home, slot, score, photo: getEffectiveRealPhoto(k) };
     }).filter(c => c.photo);
     candidates.sort((a, b) => a.slot - b.slot || b.score - a.score ||
@@ -965,7 +972,7 @@
     // Prefer distinct historical campaigns, then fill gaps with other available kits.
     for (const fill of [false, true]) {
       for (const c of candidates) {
-        if (photos.has(c.photo) || (!fill && years.has(c.slot < 2 ? c.slot : c.year))) continue;
+        if (photos.has(c.photo) || (c.slot < 2 ? years.has(c.slot) : !fill && years.has(c.year))) continue;
         chosen.push(c.item);
         photos.add(c.photo);
         years.add(c.slot < 2 ? c.slot : c.year);
@@ -1058,7 +1065,7 @@
                   <span class="kit-year-badge">${kitEraLabel(kit)}</span>
                   <span class="kit-brand-tag">${kit.brandName}</span>
                 </div>
-                <span class="kit-type-pill">${kit.type}</span>
+                <span class="kit-type-pill">${kitTypeLabel(kit)}</span>
               </div>
 
               <div class="kit-visual-box" id="card-svg-${kit.id}">
@@ -1421,7 +1428,7 @@
                 : `<div class="no-photo-placeholder" style="width:96px;height:110px;"><span>📷</span></div>`}
             </div>
             <div class="tl-body">
-              <div class="tl-meta">${kit.countryFlag} <strong>${kit.isClubKit ? `CLB ${kit.countryName}` : kit.countryName}</strong> (${kit.isClubKit ? `${kit.federationCode} · ${kit.fifaCode}` : (kit.fifaCode || kit.federationCode)}) • ${kit.type} • ${kit.brandName} • ${kit.tournament}</div>
+              <div class="tl-meta">${kit.countryFlag} <strong>${kit.isClubKit ? `CLB ${kit.countryName}` : kit.countryName}</strong> (${kit.isClubKit ? `${kit.federationCode} · ${kit.fifaCode}` : (kit.fifaCode || kit.federationCode)}) • ${kitTypeLabel(kit)} • ${kit.brandName} • ${kit.tournament}</div>
               <h3>${kit.title}</h3>
               <p>${kit.story}</p>
             </div>
@@ -1548,7 +1555,7 @@
               <span style="font-size:0.75rem;color:var(--text-muted);">${kit.federationName}</span>
             </div>
           </div>
-          <span class="kit-type-pill">${kitEraLabel(kit)} • ${kit.type}</span>
+          <span class="kit-type-pill">${kitEraLabel(kit)} • ${kitTypeLabel(kit)}</span>
         </div>
 
         <h3 style="margin-bottom:14px;font-size:1.15rem;">${kit.title}</h3>
@@ -1561,7 +1568,7 @@
           }
         </div>
         <div style="display:flex;justify-content:center;margin:-4px 0 12px;">
-          <button type="button" class="btn-ghost btn-sm" data-compare-zoom="${kit.id}">🔍 Soi chi tiết &amp; Phóng to 2.6×</button>
+          <button type="button" class="btn-ghost btn-sm" data-compare-detail="${kit.id}">Xem chi tiết áo</button>
         </div>
 
         <table class="compare-table">
@@ -1692,7 +1699,7 @@
       <div class="quiz-svg-box" id="quizMysterySvg">
         ${targetPhoto ? `<img loading="eager" class="quiz-real-photo" src="${targetPhoto}" alt="Mẫu áo bí ẩn" />` : ''}
       </div>
-      <p class="quiz-hint">Gợi ý: ${target.isVnClubKit ? 'CLB Việt Nam' : target.isClubKit ? 'CLB Quốc tế' : 'Đội tuyển QG'} thuộc <strong>${target.confed}</strong> • Hãng: <strong>${target.brandName}</strong> • Kiểu: <em>${target.type}</em></p>
+      <p class="quiz-hint">Gợi ý: ${target.isVnClubKit ? 'CLB Việt Nam' : target.isClubKit ? 'CLB Quốc tế' : 'Đội tuyển QG'} thuộc <strong>${target.confed}</strong> • Hãng: <strong>${target.brandName}</strong> • Kiểu: <em>${kitTypeLabel(target)}</em></p>
       <div class="quiz-options">
         ${options
           .map(
@@ -1786,7 +1793,7 @@
             <h4>${target.title}</h4>
             <div class="quiz-result-tags">
               <span>${target.tournament || target.confed}</span>
-              <span>${target.brandName} • ${target.type}</span>
+              <span>${target.brandName} • ${kitTypeLabel(target)}</span>
             </div>
           </div>
         </div>
@@ -1883,10 +1890,8 @@
     if (photoUrl) {
       return `
         <div class="modal-photo-solo">
-          <div class="modal-zoom-stage" id="modalZoomStage" title="Di chuột vào áo để phóng to từng chi tiết • Cuộn chuột để tăng/giảm độ phóng">
-            <img loading="lazy" class="modal-real-img" id="modalZoomImg" src="${photoUrl}" alt="Ảnh mẫu đời thực ${kit.title}" draggable="false" />
-            <div class="modal-zoom-lens" id="modalZoomLens" aria-hidden="true"></div>
-            <div class="modal-zoom-badge" id="modalZoomBadge">🔍 Di chuột lên áo để soi chi tiết (2.6×)</div>
+          <div class="modal-zoom-stage">
+            <img loading="lazy" class="modal-real-img" src="${photoUrl}" alt="Ảnh mẫu đời thực ${kit.title}" draggable="false" />
           </div>
           <div class="modal-stage-label">${kit.countryName} • ${kitEraLabel(kit)} (${kit.brandName})</div>
         </div>
@@ -2762,7 +2767,6 @@
     if (!kit || !country) return;
 
     els.modalKitStage.innerHTML = renderModalStageBox(kit);
-    bindModalHoverZoom();
 
     if (els.photoStudioTitle) {
       els.photoStudioTitle.textContent = country.isClub
@@ -2799,7 +2803,7 @@
     els.modalTags.innerHTML = `
       <span class="modal-tag">${kit.tournament}</span>
       <span class="modal-tag">Hãng: ${kit.brandName}</span>
-      <span class="modal-tag">${kit.type}</span>
+      <span class="modal-tag">${kitTypeLabel(kit)}</span>
     `;
 
     function showKitStory(item) {
@@ -2872,8 +2876,8 @@
     if (els.modalNextKitBtn) els.modalNextKitBtn.disabled = totalSibs <= 1;
     if (els.modalEraPager) {
       els.modalEraPager.innerHTML = totalSibs > 1
-        ? `<span>Mốc <strong>${sibIdx + 1} / ${totalSibs}</strong> — ${country.name} (${kitEraLabel(kit)} • ${kit.type})</span><small>Dùng ◀ ▶ hoặc phím ← → để chuyển nhanh</small>`
-        : `<span>${country.name} (${kitEraLabel(kit)} • ${kit.type})</span>`;
+        ? `<span>Mốc <strong>${sibIdx + 1} / ${totalSibs}</strong> — ${country.name} (${kitEraLabel(kit)} • ${kitTypeLabel(kit)})</span><small>Dùng ◀ ▶ hoặc phím ← → để chuyển nhanh</small>`
+        : `<span>${country.name} (${kitEraLabel(kit)} • ${kitTypeLabel(kit)})</span>`;
     }
     const activeSibBtn = els.modalSiblingKits.querySelector('.mini-kit-btn.current');
     if (!modalSequence && activeSibBtn && activeSibBtn.scrollIntoView) {
@@ -3417,8 +3421,8 @@
 
     if (els.compareArena) {
       els.compareArena.addEventListener('click', (e) => {
-        const zoomBtn = e.target.closest('[data-compare-zoom]');
-        if (zoomBtn) openKitModal(zoomBtn.dataset.compareZoom, 'both');
+        const detailBtn = e.target.closest('[data-compare-detail]');
+        if (detailBtn) openKitModal(detailBtn.dataset.compareDetail, 'both');
       });
     }
 

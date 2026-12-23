@@ -550,7 +550,7 @@
         ${renderResultBox(it, true)}
         <p>${esc(it.story || (it.champVi + " · " + t.name + " " + it.season))}</p>
         ${ck ? `
-          <div class="ch-lb-kit-card" data-open-kit="${esc(ck.kit.id)}" title="Bấm để mở chi tiết áo đấu & phóng to">
+          <div class="ch-lb-kit-card" data-open-kit="${esc(ck.kit.id)}" title="Bấm để mở chi tiết áo đấu">
             <div class="ch-lb-kit-vis">
               <img loading="lazy" class="ch-kit-img ${ck.isCut ? 'is-cutout' : ''}" src="${esc(ck.imgSrc)}" alt="${esc(ck.kit.title)}" />
             </div>
@@ -559,7 +559,7 @@
               <strong>${esc(ck.kit.title)}</strong>
               <small class="muted">Hãng sản xuất: ${esc(ck.kit.brandName || 'Đang cập nhật')} • ${ck.kit.season ? 'Mùa ' + esc(ck.kit.season) : 'Năm ' + ck.kit.year}</small>
             </div>
-            <button type="button" class="btn-gold btn-sm ch-kit-open-btn" data-open-kit="${esc(ck.kit.id)}">🔍 Xem &amp; Zoom áo</button>
+            <button type="button" class="btn-gold btn-sm ch-kit-open-btn" data-open-kit="${esc(ck.kit.id)}">Xem chi tiết áo</button>
           </div>` : ''}
       </div>`;
     lb.classList.remove('hidden');

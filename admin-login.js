@@ -75,3 +75,38 @@ form.onsubmit=async event=>{
   }catch{error.textContent='Không kết nối được máy chủ.'}
   finally{button.disabled=false}
 };
+
+for(const input of form.querySelectorAll('input[type=password]')){
+  const caption=input.parentElement;
+  if(caption.hidden)continue;
+  input.id='auth-'+input.name;
+  caption.htmlFor=input.id;
+  const box=document.createElement('div');
+  box.className='secret';
+  caption.after(box);
+  const toggle=document.createElement('button');
+  toggle.type='button';
+  toggle.className='eye';
+  toggle.setAttribute('aria-controls',input.id);
+  toggle.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path d="M4 4L20 20"/></svg>';
+  box.append(input,toggle);
+  function reveal(show){
+    input.type=show?'text':'password';
+    toggle.setAttribute('aria-pressed',String(show));
+    toggle.title=(show?'Ẩn ':'Hiện ')+caption.textContent.toLowerCase();
+    toggle.setAttribute('aria-label',toggle.title);
+  }
+  reveal(false);
+  toggle.onclick=()=>reveal(input.type==='password');
+  form.addEventListener('reset',()=>reveal(false));
+  window.addEventListener('pagehide',()=>reveal(false));
+  if(input.minLength===15){
+    input.removeAttribute('placeholder');
+    const hint=document.createElement('p');
+    hint.id='passwordHint';
+    hint.className='hint';
+    hint.textContent='Dùng ít nhất 15 ký tự.';
+    input.setAttribute('aria-describedby',hint.id);
+    box.after(hint);
+  }
+}

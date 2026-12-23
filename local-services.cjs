@@ -7,19 +7,21 @@ const pgBin=path.join(dir,'node_modules','@embedded-postgres','windows-x64','nat
 const redisBin=path.join(dir,'redis','Redis-8.12.2-Windows-x64-msys2','redis-server.exe');
 const enabled=path.join(dir,'enabled');
 const run=(file,args)=>cp.execFileSync(path.join(pgBin,file+'.exe'),args,{cwd:dir,windowsHide:true,stdio:'inherit'});
-function configure(){
+function configure(localDb=true,localRedis=true){
   const c=JSON.parse(fs.readFileSync(cfg,'utf8'));
-  process.env.FH_DATABASE_URL='postgres://fh_app:'+c.app+'@127.0.0.1:55432/footballheritage';
-  process.env.FH_REDIS_URL='redis://:'+c.cache+'@127.0.0.1:56379/0';
+  if(localDb)process.env.FH_DATABASE_URL='postgres://fh_app:'+c.app+'@127.0.0.1:55432/footballheritage';
+  if(localRedis)process.env.FH_REDIS_URL='redis://:'+c.cache+'@127.0.0.1:56379/0';
   return c;
 }
-function start(){
+function startPostgres(){
   const pidfile=path.join(data,'postmaster.pid');
   let alive=false;
   if(fs.existsSync(pidfile)){
     try{process.kill(Number(fs.readFileSync(pidfile,'utf8').split('\n')[0]),0);alive=true}catch{}
   }
   if(!alive)run('pg_ctl',['start','-D',data,'-l',path.join(dir,'postgres.log'),'-w']);
+}
+function startRedis(){
   const client=require('node:net').connect(56379,'127.0.0.1',()=>client.end());
   client.on('error',()=>{
     const child=cp.spawn(redisBin,['cache.conf'],{cwd:dir,windowsHide:true,detached:true,stdio:'ignore'});
@@ -41,7 +43,8 @@ async function install(){
   }
   fs.writeFileSync(path.join(data,'postgresql.auto.conf'),"listen_addresses = '127.0.0.1'\nport = 55432\n");
   fs.writeFileSync(path.join(dir,'cache.conf'),'bind 127.0.0.1\nprotected-mode yes\nport 56379\nrequirepass '+c.cache+'\nsave ""\nappendonly no\nmaxmemory 96mb\nmaxmemory-policy allkeys-lru\nlogfile redis.log\n',{mode:0o600});
-  start();
+  startPostgres();
+  startRedis();
   const root=new (require('pg').Client)({host:'127.0.0.1',port:55432,user:'fh_owner',password:c.root,database:'postgres'});
   await root.connect();
   try{
@@ -68,8 +71,12 @@ function loadDotEnv(){
 }
 exports.auto=()=>{
   loadDotEnv();
-  if(process.platform!=='win32'||process.env.FH_DATABASE_URL||!fs.existsSync(enabled))return;
-  configure();start();
+  if(process.platform!=='win32'||!fs.existsSync(enabled))return;
+  const localDb=!process.env.FH_DATABASE_URL,localRedis=!process.env.FH_REDIS_URL;
+  if(!localDb&&!localRedis)return;
+  configure(localDb,localRedis);
+  if(localDb)startPostgres();
+  if(localRedis)startRedis();
 };
 exports.configure=configure;
 exports.enabled=enabled;

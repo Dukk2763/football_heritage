@@ -1292,6 +1292,7 @@ async function seedAll({ overwrite = false } = {}) {
       'kits-data.js',
       'world-kits-data.js',
       'champion-kits-data.js',
+      'national-additions.js',
       'club-kits-data.js',
       'vn-club-kits-data.js',
       'champions-data.js',

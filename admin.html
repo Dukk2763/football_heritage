@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Quản trị · FootballHeritage</title>
-  <link rel="stylesheet" href="/admin.css?v=20261216m12">
+  <link rel="stylesheet" href="/admin.css?v=20261222logs2">
   <script defer src="/feedback-types.js?v=20261216m12"></script>
-  <script defer src="/admin.js?v=20261222logs1"></script>
+  <script defer src="/admin.js?v=20261222logs2"></script>
 </head>
 <body>
 <div class="adminLayout">
@@ -533,20 +533,20 @@
             </div>
             <div class="controls">
               <button type="button" id="logsReloadBtn" class="primaryBtn">↻ Tải lại</button>
-              <button type="button" id="logsPruneBtn" class="ghostBtn">🧹 Dọn log cũ (giữ 500)</button>
+              <button type="button" id="logsPruneBtn" class="ghostBtn">Dọn nhật ký cũ · Giữ 500</button>
             </div>
           </div>
 
-          <div class="kpiGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px;">
-            <div class="kpiCard"><small>Tổng log</small><strong id="logKpiTotal">—</strong></div>
-            <div class="kpiCard"><small>Error</small><strong id="logKpiErr" style="color:#f87171">—</strong></div>
-            <div class="kpiCard"><small>Warn</small><strong id="logKpiWrn" style="color:#fbbf24">—</strong></div>
-            <div class="kpiCard"><small>Info</small><strong id="logKpiInf" style="color:#38bdf8">—</strong></div>
-            <div class="kpiCard"><small>Auth</small><strong id="logKpiAuth">—</strong></div>
+          <div class="kpiGrid">
+            <div class="kpiCard"><small>Tổng bản ghi</small><strong id="logKpiTotal">—</strong></div>
+            <div class="kpiCard"><small>Lỗi</small><strong id="logKpiErr">—</strong></div>
+            <div class="kpiCard"><small>Cảnh báo</small><strong id="logKpiWrn">—</strong></div>
+            <div class="kpiCard"><small>Thông tin</small><strong id="logKpiInf">—</strong></div>
+            <div class="kpiCard"><small>Xác thực</small><strong id="logKpiAuth">—</strong></div>
             <div class="kpiCard"><small>API / HTTP</small><strong id="logKpiHttp">—</strong></div>
           </div>
 
-          <div class="controls" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+          <div class="logFilters">
             <select id="logLevelFilter" aria-label="Mức độ log">
               <option value="all">Mọi mức độ</option>
               <option value="info">INFO</option>
@@ -562,19 +562,19 @@
               <option value="db">db</option>
               <option value="system">system</option>
             </select>
-            <input type="search" id="logSearchInput" placeholder="Tìm action, email, message, path, IP..." style="flex:1;min-width:200px;">
+            <input type="search" id="logSearchInput" aria-label="Tìm nhật ký" placeholder="Tìm theo nội dung, đường dẫn, email hoặc IP…">
           </div>
 
-          <div style="overflow-x:auto;">
-            <table class="dataTable" style="width:100%;border-collapse:collapse;font-size:13px;">
+          <div class="logTableWrap">
+            <table class="dataTable" aria-label="Nhật ký hệ thống">
               <thead>
                 <tr>
                   <th>Thời gian</th>
                   <th>Mức</th>
                   <th>Nhóm</th>
-                  <th>Action / Endpoint</th>
+                  <th>Thao tác / Đường dẫn</th>
                   <th>Nội dung</th>
-                  <th>Actor / IP</th>
+                  <th>Tài khoản / IP</th>
                   <th>HTTP</th>
                 </tr>
               </thead>

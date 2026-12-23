@@ -1,0 +1,78 @@
+(() => {
+  const kits = [
+    {
+      id: 'w-bra-2027-women-special', fifaCode: 'BRA', year: 2027, type: 'Đặc biệt', gender: 'women',
+      title: 'Brazil 2027 — Áo đặc biệt tuyển nữ', brandName: 'Nike',
+      tournament: 'Phiên bản đặc biệt trước World Cup nữ 2027',
+      primary: '#F5F5FA', secondary: '#16448A', accent: '#218150',
+      collarLabel: 'Cổ xanh lam, họa tiết đốm chìm trên nền trắng',
+      story: 'Nike và CBF giới thiệu mẫu áo trắng này trước World Cup nữ 2027 tại Brazil. Cách phối trắng và xanh lam gợi lại màu áo của các đội tuyển Brazil trước năm 1950. Trên nền vải dệt đốm chìm, dấu Swoosh và huy hiệu CBF cùng dùng màu xanh lá viền vàng.'
+    },
+    {
+      id: 'w-arg-2027-away', fifaCode: 'ARG', year: 2027, type: 'Sân khách',
+      title: 'Argentina 2027 — Áo sân khách', brandName: 'Adidas',
+      primary: '#152544', secondary: '#315589', accent: '#D9BF81',
+      collarLabel: 'Cổ chữ V viền vàng, sọc dọc xanh đậm xen đường ngang lượn sóng',
+      story: 'Áo sân khách Argentina 2027 có các mảng sọc dọc xanh lam trên nền xanh navy. Những đường ngang nhỏ lượn sóng chạy từ thân sang tay áo. Logo ba lá Adidas và huy hiệu AFA ba sao cùng màu vàng với viền cổ, gấu tay và ba sọc trên vai.'
+    },
+    {
+      id: 'w-wal-2027-home', fifaCode: 'WAL', year: 2027, type: 'Sân nhà',
+      title: 'Xứ Wales 2027 — Áo sân nhà', brandName: 'SUDU',
+      primary: '#C42729', secondary: '#FFFFFF', accent: '#14633A',
+      collarLabel: 'Cổ chữ V trắng, bo tay trắng, họa tiết ô vuông',
+      story: 'Trên áo sân nhà 2027 của Xứ Wales, các cụm hoa nhỏ xen kẽ với ô bốn cánh cùng tông đỏ. Họa tiết chạy từ thân lên cả hai tay. Cổ chữ V và bo tay trắng cùng màu với nền khiên rồng đỏ viền xanh.'
+    },
+    {
+      id: 'w-wal-2027-away', fifaCode: 'WAL', year: 2027, type: 'Sân khách',
+      title: 'Xứ Wales 2027 — Áo sân khách', brandName: 'SUDU',
+      primary: '#F4CC32', secondary: '#181818', accent: '#B52026',
+      collarLabel: 'Cổ bẻ đen sọc vàng, đường viền đen dọc sườn',
+      story: 'Áo sân khách giữ họa tiết ô vuông của mẫu sân nhà nhưng chuyển sang nền vàng. Hai sọc đen ở mỗi cổ tay lặp lại cách phối màu trên cổ bẻ. Logo SUDU màu đen nằm đối diện huy hiệu rồng đỏ.'
+    },
+    {
+      id: 'arg-2026-messi-tribute', fifaCode: 'ARG', year: 2026, type: 'Đặc biệt',
+      title: 'Argentina 2026 — Áo tri ân Lionel Messi', brandName: 'Adidas',
+      tournament: 'Phiên bản tri ân Lionel Messi', legendName: 'Lionel Messi', legendNumber: '10',
+      primary: '#89BADA', secondary: '#FFFFFF', accent: '#C8A75A',
+      collarLabel: 'Cổ tròn đen viền vàng, dải trắng giữa thân và họa tiết tia nắng',
+      story: 'Adidas tri ân Lionel Messi bằng cách đưa biểu tượng cá nhân màu vàng của anh lên ngực phải, đối diện huy hiệu AFA ba sao. Dải trắng giữa hai mảng xanh da trời gợi màu quốc kỳ Argentina. Những đường kẻ mảnh tỏa ra từ giữa áo tạo hình mặt trời.'
+    },
+    {
+      id: 'w-phi-2027-women-home', fifaCode: 'PHI', year: 2027, type: 'Sân nhà',
+      title: 'Philippines 2027 — Áo sân nhà tuyển nữ', brandName: 'Adidas', gender: 'women',
+      primary: '#FFFFFF', secondary: '#2955AB', accent: '#B01E32',
+      collarLabel: 'Cổ chữ V xanh viền đỏ, ba dải sóng xanh trên nền trắng',
+      story: 'Mẫu sân nhà 2027 của tuyển nữ Philippines có ba dải họa tiết xanh chạy ngang ngực, bụng và gấu áo. Các đường đồng tâm nối thành từng cụm sóng, bao quanh logo Adidas và huy hiệu PFF ở ngực. Viền đỏ nhấn ở cổ và mép tay.'
+    },
+    {
+      id: 'w-cze-2027-home', fifaCode: 'CZE', year: 2027, type: 'Sân nhà',
+      title: 'Cộng hòa Séc 2027 — Áo sân nhà', brandName: 'Adidas',
+      primary: '#AF202B', secondary: '#FFFFFF', accent: '#19213C',
+      collarLabel: 'Cổ tròn trắng lót xanh đậm, ba sọc trắng trên vai',
+      story: 'Trên nền đỏ trơn của áo sân nhà Séc 2027, sư tử trắng đội vương miện nằm trong khiên đỏ viền vàng. Logo Adidas ba vạch màu trắng đồng bộ với ba sọc trên vai, cổ tròn và dải trắng sát mép tay.'
+    },
+    {
+      id: 'w-cze-2027-away', fifaCode: 'CZE', year: 2027, type: 'Sân khách',
+      title: 'Cộng hòa Séc 2027 — Áo sân khách', brandName: 'Adidas',
+      primary: '#FFFFFF', secondary: '#192440', accent: '#A41C31',
+      collarLabel: 'Cổ đắp chéo xanh đậm viền đỏ, bo tay hai màu',
+      story: 'Áo sân khách Séc 2027 đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
+    }
+  ];
+  for (const k of kits) {
+    k.realPhoto = 'assets/cutouts/' + k.id + '.webp';
+    k.specId = k.id;
+    k.cut = 'raglan';
+    k.tournament ||= 'Chưa xác định';
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = kits;
+  if (typeof COUNTRIES_DATA === 'undefined') return;
+  for (const k of kits) {
+    const c = COUNTRIES_DATA.find(t => t.fifaCode === k.fifaCode || t.id === (k.fifaCode === 'ARG' ? 'argentina' : 'fifa-' + k.fifaCode.toLowerCase()));
+    if (!c || c.kits.some(item => item.id === k.id)) continue;
+    const at = c.kits.findIndex(item => item.year < k.year);
+    c.kits.splice(at < 0 ? c.kits.length : at, 0, k);
+    ALL_KITS.push({...k, countryId:c.id, countryName:c.name, countryFlag:c.flag, confed:c.confed,
+      federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
+  }
+})();
