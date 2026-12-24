@@ -1034,7 +1034,7 @@
               <span class="swatch"><i class="swatch-dot" style="background:${esc(k.secondary)}"></i>Phối ${esc(k.secondary)}</span>
             </div>
             <div style="margin-top:14px;">
-              <button class="btn-ghost btn-sm" id="evoOpenFullBtn">Xem chi tiết áo</button>
+              <button class="btn-ghost btn-sm" id="evoOpenFullBtn">🔍 Mở chi tiết &amp; Zoom áo này</button>
             </div>
           </div>
         </div>

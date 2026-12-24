@@ -3466,9 +3466,9 @@ textarea {
   justify-content: center;
   overflow: hidden;
   border-radius: 14px;
-  cursor: default;
+  cursor: zoom-in;
   user-select: none;
-  touch-action: auto;
+  touch-action: none;
 }
 .modal-zoom-stage.is-zooming {
   cursor: crosshair;

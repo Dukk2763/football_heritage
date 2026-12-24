@@ -1902,8 +1902,10 @@
     if (photoUrl) {
       return `
         <div class="modal-photo-solo">
-          <div class="modal-zoom-stage">
-            <img loading="lazy" class="modal-real-img" src="${photoUrl}" alt="Ảnh mẫu đời thực ${kit.title}" draggable="false" />
+          <div class="modal-zoom-stage" id="modalZoomStage" title="Di chuột vào áo để phóng to từng chi tiết • Cuộn chuột để tăng/giảm độ phóng">
+            <img loading="lazy" class="modal-real-img" id="modalZoomImg" src="${photoUrl}" alt="Ảnh mẫu đời thực ${kit.title}" draggable="false" />
+            <div class="modal-zoom-lens" id="modalZoomLens" aria-hidden="true"></div>
+            <div class="modal-zoom-badge" id="modalZoomBadge">🔍 Di chuột lên áo để soi chi tiết (2.6×)</div>
           </div>
           <div class="modal-stage-label">${kit.countryName} • ${kitEraLabel(kit)} (${kit.brandName})</div>
         </div>
@@ -2779,6 +2781,7 @@
     if (!kit || !country) return;
 
     els.modalKitStage.innerHTML = renderModalStageBox(kit);
+    bindModalHoverZoom();
 
     if (els.photoStudioTitle) {
       els.photoStudioTitle.textContent = country.isClub
