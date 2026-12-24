@@ -2518,6 +2518,7 @@ window.STUDIO_DARK_MAP = {
   "assets/real-photos/history/NED/1978-away-122.jpg": "assets/cutouts/history/NED/1978-away-122.webp?v=20261224ned2",
   "assets/real-photos/history/NED/1980-home-82886.jpg": "assets/cutouts/history/NED/1980-home-82886.webp?v=20261224ned1",
   "assets/real-photos/history/NED/1997-home-41676.jpg": "assets/cutouts/history/NED/1997-home-41676.webp?v=20261224ned1",
+  "assets/cutouts/history/NED/1996-home-lotto-studio95.webp": "assets/cutouts/history/NED/1996-home-lotto-studio95.webp?v=20261224ned3",
   "assets/real-photos/history/NED/2010-home-17712.jpg": "assets/cutouts/history/NED/2010-home-17712.webp?v=20261224ned1",
   "assets/real-photos/history/NED/2024-away-93057.jpg": "assets/cutouts/history/NED/2024-away-93057.webp?v=20261218nt3d",
   "assets/real-photos/history/NED/2024-home-96912.jpg": "assets/cutouts/history/NED/2024-home-96912.webp?v=20261219ned783b",
