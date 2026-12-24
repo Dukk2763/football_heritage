@@ -299,6 +299,9 @@
 
   function getEffectiveRealPhoto(kit) {
     if (!kit) return null;
+    if (window.STUDIO_DARK_MAP && kit.id && window.STUDIO_DARK_MAP['id:' + kit.id]) {
+      return window.STUDIO_DARK_MAP['id:' + kit.id];
+    }
     if (state.globalCustomPhotos[kit.id]) return state.globalCustomPhotos[kit.id];
     if (kit.customPhoto) return kit.customPhoto;
     const raw = kit.realPhoto || null;
