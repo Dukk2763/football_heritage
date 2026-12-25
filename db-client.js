@@ -57,6 +57,8 @@
     if (full.realPhoto) target.realPhoto = full.realPhoto;
     if (full.customPhoto) target.customPhoto = full.customPhoto;
     target._compact = false;
+    const patch = window.__FH_KIT_TEXT_PATCHES && window.__FH_KIT_TEXT_PATCHES[target.id];
+    if (patch) Object.assign(target, patch);
     // Đồng bộ cả bản sao trong COUNTRIES_DATA[i].kits
     if (Array.isArray(window.COUNTRIES_DATA) && target.countryId) {
       const country = window.COUNTRIES_DATA.find((c) => c.id === target.countryId);
@@ -65,6 +67,7 @@
         if (full.story) nested.story = full.story;
         if (full.material) nested.material = full.material;
         if (full.collarLabel) nested.collarLabel = full.collarLabel;
+        if (patch) Object.assign(nested, patch);
         nested._compact = false;
       }
     }

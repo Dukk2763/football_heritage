@@ -109,8 +109,18 @@
     'rus-2020-home': {
       collarLabel: 'Cổ chữ V trắng • Bo tay trắng, 3 sọc vai trắng & họa tiết vân cọ đỏ loang toàn thân',
       story: 'Mẫu áo đấu sân nhà chính thức của ĐT Nga tại VCK UEFA EURO 2020 (thi đấu năm 2021 tại Saint Petersburg & Copenhagen), nổi bật với sắc đỏ rực phối họa tiết vân cọ loang hiện đại trên thân áo cùng cổ chữ V, 3 sọc vai và bo tay trắng tinh giản (phiên bản chỉnh sửa thay cho bản bo tay sọc cờ gây tranh cãi trước đó).'
+    },
+    'h-ukr-1990-home-9878': {
+      year: 1992,
+      title: 'Ukraina 1992 — Áo Sân nhà (Umbro)',
+      brandName: 'Umbro',
+      tournament: 'Trận đấu lịch sử đầu tiên của ĐT Ukraina (1992)',
+      collarLabel: 'Cổ bẻ Polo xanh lam viền vàng • Tay raglan xanh lam phối mảng đỏ - cam cổ điển (Umbro)',
+      material: 'Polyester thi đấu Umbro giai đoạn 1992',
+      story: 'Mẫu áo đấu sân nhà lịch sử đầu tiên của Đội tuyển Ukraina độc lập năm 1992 (ra mắt trong trận giao hữu gặp Hungary ngày 29/4/1992) do Umbro sản xuất, nổi bật với thân vàng, tay áo raglan xanh lam điểm sọc đỏ - cam và huy hiệu đinh ba УКРАЇНА.'
     }
   };
+  window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
   for (const c of COUNTRIES_DATA) {
     for (const item of (c.kits || [])) {
       if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
