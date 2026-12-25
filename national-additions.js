@@ -181,6 +181,20 @@
     },
     'h-ksa-1997-away-63059': {
       qualityHidden: true
+    },
+    'tour-qat-2007-asian': {
+      qualityHidden: true
+    },
+    'h-qat-2006-away-34474': {
+      year: 2006,
+      type: 'Sân nhà',
+      title: 'Qatar 2006 — Áo Sân nhà (Adidas)',
+      brandName: 'Adidas',
+      primary: '#7A1C32',
+      secondary: '#FFFFFF',
+      collarLabel: 'Cổ tròn phom Adidas Teamgeist • Đường cong trắng vai & sườn kinh điển, logo Adidas giữa ngực',
+      material: 'Polyester ClimaCool thi đấu chính thức Adidas Teamgeist (2006)',
+      story: 'Mẫu áo đấu sân nhà năm 2006 của Đội tuyển Qatar do Adidas sản xuất trên thiết kế Teamgeist trứ danh, nổi bật với sắc đỏ mận truyền thống phối đường cong trắng chạy dọc vai và sườn áo, gắn liền với cột mốc giành Huy chương Vàng bóng đá nam ASIAD 2006 ngay trên sân nhà Doha.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
