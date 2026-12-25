@@ -1303,7 +1303,6 @@
               <span class="eyebrow">📆 NGÀY NÀY NĂM XƯA • ĐÚNG NGÀY ${ddStr} THÁNG ${mmStr}</span>
               <h3>Ký Ức Túc Cầu &amp; Dấu Ấn Lịch Sử Ngày ${ddStr}/${mmStr}</h3>
             </div>
-            <small class="muted">Chỉ hiển thị các sự kiện &amp; sinh nhật diễn ra đúng ngày ${ddStr}/${mmStr} trong lịch sử bóng đá</small>
           </div>
           <div class="otd-grid">
             ${events.map((ev, i) => `
