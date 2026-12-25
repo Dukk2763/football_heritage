@@ -148,6 +148,33 @@
     'h-srb-2006-away-69386': {
       brandName: 'Lotto',
       title: 'Serbia (Serbia & Montenegro) 2006 — Áo Sân khách (Lotto)'
+    },
+    'h-svn-1991-home-87896': {
+      title: 'Slovenia (Nam Tư) 1990 — Áo Đấu FIFA World Cup 1990 (Adidas)',
+      brandName: 'Adidas',
+      tournament: 'FIFA World Cup 1990 (Nam Tư)',
+      collarLabel: 'Cổ chữ V trắng • 3 sọc vai trắng, họa tiết xanh-đỏ-trắng cổ điển (Adidas — Nam Tư 1990)',
+      material: 'Polyester thi đấu chính thức Adidas (1990)',
+      story: 'Năm 1990 Slovenia vẫn thuộc Liên bang Nam Tư (chưa tách độc lập và chưa có trận đấu riêng). Các tuyển thủ Slovenia như Srečko Katanec khoác áo ĐT Nam Tư tranh tài tại FIFA World Cup 1990 trong mẫu áo xanh Adidas kinh điển này.'
+    },
+    'h-mne-2006-home-23918': {
+      title: 'Montenegro (Serbia & Montenegro) 2006 — Áo Đấu FIFA World Cup 2006 (Lotto)',
+      brandName: 'Lotto',
+      tournament: 'FIFA World Cup 2006 (Serbia & Montenegro)',
+      collarLabel: 'Cổ bẻ xanh lam • Phối mảng trắng góc vai & sườn (Lotto — Serbia & Montenegro 2006)',
+      material: 'Polyester thi đấu chính thức Lotto (2006)',
+      story: 'Mùa hè 2006 Montenegro vừa tuyên bố độc lập nhưng vẫn thi đấu chung cùng Serbia tại FIFA World Cup 2006 dưới tên gọi Serbia & Montenegro (ĐT Montenegro chỉ ra mắt trận đầu tiên vào tháng 3/2007).'
+    },
+    'h-kos-2000-home-30724': {
+      title: 'Kosovo (Nam Tư) 2000 — Áo Đấu UEFA EURO 2000 (Adidas)',
+      brandName: 'Adidas',
+      tournament: 'UEFA EURO 2000 (Nam Tư)',
+      collarLabel: 'Cổ bẻ Polo chữ V trắng • 3 sọc vai trắng & mảng sườn trắng (Adidas — Nam Tư 2000)',
+      material: 'Polyester thi đấu chính thức Adidas (2000)',
+      story: 'Năm 2000 Kosovo chưa có trận đấu quốc tế riêng và vẫn thuộc Liên bang Nam Tư (FR Yugoslavia), sử dụng mẫu áo xanh Adidas thi đấu tại VCK UEFA EURO 2000.'
+    },
+    'h-kos-2000-away-66605': {
+      qualityHidden: true
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
