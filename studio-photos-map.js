@@ -2695,6 +2695,7 @@ window.STUDIO_DARK_MAP = {
   "assets/real-photos/history/RUS/rus-2018-home.jpg": "assets/cutouts/history/RUS/rus-2018-home.webp?v=20261225rus1",
   "assets/real-photos/history/RUS/rus-2020-home.jpg": "assets/cutouts/history/RUS/rus-2020-home.webp?v=20261225rus1",
   "assets/real-photos/history/RUS/rus-2024-home.jpg": "assets/cutouts/history/RUS/rus-2024-home.webp?v=20261225rus1",
+  "assets/real-photos/history/RUS/rus-2022-home.jpg": "assets/cutouts/history/RUS/rus-2022-home.webp?v=20261225rus4",
   "assets/cutouts/world/RUS-2026-retro.webp": "assets/cutouts/world/RUS-2026-retro.webp?v=20261225rus1",
   "assets/real-photos/history/RWA/1994-home-26317.jpg": "assets/cutouts/history/RWA/1994-home-26317.webp?v=20261219q82",
   "assets/real-photos/history/RWA/2004-home-21315.jpg": "assets/cutouts/history/RWA/2004-home-21315.webp?v=20261218ntw3",

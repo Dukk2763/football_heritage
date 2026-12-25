@@ -77,6 +77,16 @@
       collarLabel: 'Cổ tròn trắng • Họa tiết lông Chim Lửa (Zhar-Ptitsa) tỏa tâm & quốc huy vàng kim',
       material: 'Polyester thi đấu chính hãng Jögel mùa giải 2024',
       story: 'Mẫu áo đấu sân nhà chính thức đầu tiên của Đội tuyển Nga do thương hiệu nội địa Jögel sản xuất năm 2024. Thiết kế mang tên "Chim Lửa" (Zhar-Ptitsa) lấy cảm hứng từ truyền thuyết dân gian Nga với họa tiết cánh lông tỏa tròn từ chính giữa ngực trên nền đỏ rực, phối cổ tròn và viền tay áo trắng tinh tế.'
+    },
+    {
+      id: 'rus-2022-home', fifaCode: 'RUS', year: 2022, type: 'Sân nhà', cut: 'raglan',
+      title: 'Nga 2022 — Áo Đấu Sân Nhà (Adidas • Không phát hành)', brandName: 'Adidas',
+      tournament: 'Không phát hành (Bị hủy vì lý do chính trị 2022)', legendName: 'GOLOVIN', legendNumber: '17',
+      primary: '#C81D25', secondary: '#FFFFFF', accent: '#D4AF37', shorts: '#FFFFFF',
+      realPhoto: 'assets/real-photos/history/RUS/rus-2022-home.jpg',
+      collarLabel: 'Cổ tròn trắng (phom Adidas 2022) • 3 sọc vai & bo tay trắng, vân dệt caro chìm (Chưa từng phát hành)',
+      material: 'Polyester thi đấu Adidas mẫu 2022 (Bản mẫu không phát hành thương mại)',
+      story: 'Mẫu áo đấu sân nhà dự kiến năm 2022 của Đội tuyển Nga do Adidas thiết kế trên phom chuẩn World Cup 2022 với sắc đỏ truyền thống, vân dệt ô chìm, logo Adidas 3 vạch mới không chữ cùng cổ tròn, bo tay và đường sườn trắng. Tuy nhiên, chiếc áo này không bao giờ được phát hành chính thức hay sử dụng thi đấu do các biến động chính trị năm 2022 khiến FIFA/UEFA đình chỉ ĐT Nga và Adidas chấm dứt hợp đồng tài trợ.'
     }
   ];
   for (const k of kits) {
