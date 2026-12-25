@@ -127,6 +127,14 @@
       collarLabel: 'Cổ bẻ Polo vàng viền chữ V xanh navy • Mảng sườn & dưới tay phối xanh navy - trắng (Nike)',
       material: 'Polyester thi đấu Nike giai đoạn 2002',
       story: 'Mẫu áo đấu sân nhà năm 2002 của Đội tuyển CHDC Congo (biệt danh "Les Léopards") do Nike sản xuất, đồng hành cùng đội tại VCK AFCON 2002 (lọt vào Tứ kết) với sắc vàng chủ đạo phối mảng sườn xanh navy - trắng và huy hiệu FECOFA.'
+    },
+    'h-cmr-1980-home-2949': {
+      type: 'Sân khách',
+      title: 'Cameroon 1980 — Áo Sân khách (Puma)',
+      brandName: 'Puma',
+      collarLabel: 'Cổ chữ V xanh lá viền vàng • Dải vai vàng, bo tay xanh lá & đầu sư tử thêu vàng (Puma)',
+      material: 'Cotton / Polyester cổ điển (Puma 1980)',
+      story: 'Mẫu áo đấu sân khách cổ điển năm 1980 của Đội tuyển Cameroon (biệt danh "Les Lions Indomptables") do Puma sản xuất, nổi bật với sắc đỏ chủ đạo phối dải vai vàng, cổ chữ V và bo tay xanh lá cùng biểu tượng đầu sư tử thêu vàng trước ngực.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
