@@ -105,4 +105,18 @@
     ALL_KITS.push({...k, countryId:c.id, countryName:c.name, countryFlag:c.flag, confed:c.confed,
       federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
   }
+  const kitTextPatches = {
+    'rus-2020-home': {
+      collarLabel: 'Cổ chữ V trắng • Bo tay trắng, 3 sọc vai trắng & họa tiết vân cọ đỏ loang toàn thân',
+      story: 'Mẫu áo đấu sân nhà chính thức của ĐT Nga tại VCK UEFA EURO 2020 (thi đấu năm 2021 tại Saint Petersburg & Copenhagen), nổi bật với sắc đỏ rực phối họa tiết vân cọ loang hiện đại trên thân áo cùng cổ chữ V, 3 sọc vai và bo tay trắng tinh giản (phiên bản chỉnh sửa thay cho bản bo tay sọc cờ gây tranh cãi trước đó).'
+    }
+  };
+  for (const c of COUNTRIES_DATA) {
+    for (const item of (c.kits || [])) {
+      if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
+    }
+  }
+  for (const item of ALL_KITS) {
+    if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
+  }
 })();
