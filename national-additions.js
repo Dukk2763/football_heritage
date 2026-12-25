@@ -135,6 +135,15 @@
       collarLabel: 'Cổ chữ V xanh lá viền vàng • Dải vai vàng, bo tay xanh lá & đầu sư tử thêu vàng (Puma)',
       material: 'Cotton / Polyester cổ điển (Puma 1980)',
       story: 'Mẫu áo đấu sân khách cổ điển năm 1980 của Đội tuyển Cameroon (biệt danh "Les Lions Indomptables") do Puma sản xuất, nổi bật với sắc đỏ chủ đạo phối dải vai vàng, cổ chữ V và bo tay xanh lá cùng biểu tượng đầu sư tử thêu vàng trước ngực.'
+    },
+    'h-mli-1993-away-74136': {
+      year: 1991,
+      type: 'Sân nhà',
+      title: 'Mali 1991 — Áo Sân nhà',
+      brandName: 'Chưa xác định',
+      collarLabel: 'Cổ bẻ Polo chữ V trắng • Dải vai & bo tay trắng trên nền xanh lá cổ điển',
+      material: 'Polyester / Cotton thi đấu giai đoạn 1991',
+      story: 'Mẫu áo đấu sân nhà cổ điển năm 1991 của Đội tuyển Mali (biệt danh "Les Aigles") với sắc xanh lá truyền thống phối cổ bẻ polo chữ V, dải vai và bo tay trắng cùng huy hiệu FEMAFOOT.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
