@@ -57,12 +57,32 @@
       primary: '#FFFFFF', secondary: '#192440', accent: '#A41C31',
       collarLabel: 'Cổ đắp chéo xanh đậm viền đỏ, bo tay hai màu',
       story: 'Áo sân khách Séc 2027 đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
+    },
+    {
+      id: 'w-rus-2026-retro', fifaCode: 'RUS', year: 2026, type: 'Retro', cut: 'boxy',
+      title: 'Nga 2026 — Áo Đấu Retro Tay Dài (Jögel)', brandName: 'Jögel',
+      tournament: 'Phiên bản kỷ niệm Retro 2026', legendName: 'GOLOVIN', legendNumber: '10',
+      primary: '#C81E24', secondary: '#8F1419', accent: '#FFFFFF', shorts: '#FFFFFF',
+      realPhoto: 'assets/cutouts/world/RUS-2026-retro.webp',
+      collarLabel: 'Cổ bẻ Polo chữ V đỏ • Tay dài cổ điển & dòng chữ РОССИЯ trắng trước ngực (Jögel)',
+      material: 'Vải dệt thể thao cổ điển chính hãng Jögel phiên bản Retro 2026',
+      story: 'Phiên bản áo đấu Retro tay dài năm 2026 của Đội tuyển Nga do Jögel thiết kế theo phong cách hoài cổ tri ân những chiếc áo đỏ huyền thoại thời Liên Xô. Nổi bật với sắc đỏ toàn thân, cổ bẻ polo chữ V viền trong in chữ ОСНОВА, logo Jögel và quốc huy đại bàng hai đầu in chìm tông đỏ cùng dòng chữ РОССИЯ trắng cỡ lớn ngang ngực.'
+    },
+    {
+      id: 'rus-2024-home', fifaCode: 'RUS', year: 2024, type: 'Sân nhà', cut: 'raglan',
+      title: 'Nga 2024 — Áo Đấu Sân Nhà (Jögel)', brandName: 'Jögel',
+      tournament: 'Giao hữu quốc tế 2024', legendName: 'GOLOVIN', legendNumber: '17',
+      primary: '#D41E22', secondary: '#FFFFFF', accent: '#D4AF37', shorts: '#FFFFFF',
+      realPhoto: 'assets/real-photos/history/RUS/rus-2024-home.jpg',
+      collarLabel: 'Cổ tròn trắng • Họa tiết lông Chim Lửa (Zhar-Ptitsa) tỏa tâm & quốc huy vàng kim',
+      material: 'Polyester thi đấu chính hãng Jögel mùa giải 2024',
+      story: 'Mẫu áo đấu sân nhà chính thức đầu tiên của Đội tuyển Nga do thương hiệu nội địa Jögel sản xuất năm 2024. Thiết kế mang tên "Chim Lửa" (Zhar-Ptitsa) lấy cảm hứng từ truyền thuyết dân gian Nga với họa tiết cánh lông tỏa tròn từ chính giữa ngực trên nền đỏ rực, phối cổ tròn và viền tay áo trắng tinh tế.'
     }
   ];
   for (const k of kits) {
-    k.realPhoto = 'assets/cutouts/' + k.id + '.webp';
+    k.realPhoto ||= 'assets/cutouts/' + k.id + '.webp';
     k.specId = k.id;
-    k.cut = 'raglan';
+    k.cut ||= 'raglan';
     k.tournament ||= 'Chưa xác định';
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = kits;

@@ -1300,13 +1300,17 @@ textarea {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 22px;
+  align-items: stretch;
 }
 
 .compare-column {
+  display: flex;
+  flex-direction: column;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 22px;
+  min-width: 0;
 }
 
 .compare-fed-head {
@@ -1317,10 +1321,28 @@ textarea {
   margin-bottom: 10px;
 }
 
+.compare-fed-head .kit-type-pill {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.compare-kit-title {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.compare-detail-actions {
+  display: flex;
+  justify-content: center;
+  margin: -4px 0 12px;
+}
+
 .compare-fed-left {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
 }
 
 .compare-fed-left img {
@@ -1330,6 +1352,7 @@ textarea {
   background: rgba(255, 255, 255, 0.94);
   border-radius: 8px;
   padding: 3px;
+  flex-shrink: 0;
 }
 
 .compare-visual-pair {
@@ -1380,6 +1403,7 @@ textarea {
   padding: 9px 6px;
   text-align: left;
   font-size: 0.84rem;
+  vertical-align: middle;
 }
 
 .compare-table th {
@@ -3530,7 +3554,8 @@ textarea {
   border-radius: 14px;
   padding: 16px;
   margin-bottom: 14px;
-  min-height: 260px;
+  height: 312px;
+  min-height: 312px;
 }
 .compare-real-single {
   max-width: 100%;

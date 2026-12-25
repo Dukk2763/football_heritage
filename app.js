@@ -1572,7 +1572,7 @@
           <span class="kit-type-pill">${kitEraLabel(kit)} • ${kitTypeLabel(kit)}</span>
         </div>
 
-        <h3 style="margin-bottom:14px;font-size:1.15rem;">${kit.title}</h3>
+        <h3 class="compare-kit-title">${kit.title}</h3>
 
         <div class="compare-visual-single">
           ${
@@ -1581,7 +1581,7 @@
               : `<div class="no-photo-placeholder" style="height:240px;"><span>📷 Chưa có ảnh áo đấu</span></div>`
           }
         </div>
-        <div style="display:flex;justify-content:center;margin:-4px 0 12px;">
+        <div class="compare-detail-actions">
           <button type="button" class="btn-ghost btn-sm" data-compare-detail="${kit.id}">Xem chi tiết áo</button>
         </div>
 
@@ -1611,6 +1611,48 @@
     `;
   }
 
+  function syncCompareHeights() {
+    if (!els.compareArena) return;
+    const cols = els.compareArena.querySelectorAll('.compare-column');
+    if (cols.length !== 2) return;
+    const [colA, colB] = cols;
+    const resetEl = (el) => { if (el) el.style.minHeight = ''; };
+    const resetRows = (col) => col.querySelectorAll('.compare-table tr').forEach((tr) => { tr.style.height = ''; });
+
+    ['.compare-fed-head', '.compare-kit-title'].forEach((sel) => {
+      resetEl(colA.querySelector(sel));
+      resetEl(colB.querySelector(sel));
+    });
+    resetRows(colA);
+    resetRows(colB);
+
+    if (window.innerWidth <= 940) return;
+
+    ['.compare-fed-head', '.compare-kit-title'].forEach((sel) => {
+      const a = colA.querySelector(sel);
+      const b = colB.querySelector(sel);
+      if (!a || !b) return;
+      const h = Math.max(a.getBoundingClientRect().height, b.getBoundingClientRect().height);
+      a.style.minHeight = h + 'px';
+      b.style.minHeight = h + 'px';
+    });
+
+    const rowsA = colA.querySelectorAll('.compare-table tr');
+    const rowsB = colB.querySelectorAll('.compare-table tr');
+    const len = Math.min(rowsA.length, rowsB.length);
+    for (let i = 0; i < len; i++) {
+      const h = Math.max(rowsA[i].getBoundingClientRect().height, rowsB[i].getBoundingClientRect().height);
+      rowsA[i].style.height = h + 'px';
+      rowsB[i].style.height = h + 'px';
+    }
+  }
+
+  window.addEventListener('resize', () => {
+    if (els.compareArena && els.compareArena.children.length === 2) {
+      requestAnimationFrame(syncCompareHeights);
+    }
+  });
+
   function renderCompareArena() {
     const kitA = getKitById(state.compareA);
     const kitB = getKitById(state.compareB);
@@ -1619,6 +1661,7 @@
     [els.compareSelectA, els.compareSelectB].forEach(window.setupCompareSearch);
     els.compareArena.innerHTML = renderCompareColumn(kitA) + renderCompareColumn(kitB);
     renderCompareToolbar();
+    requestAnimationFrame(syncCompareHeights);
   }
 
   window.__getH2HKitsPair = () => ({ a: state.compareA, b: state.compareB });
