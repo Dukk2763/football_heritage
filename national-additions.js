@@ -175,6 +175,9 @@
     },
     'h-kos-2000-away-66605': {
       qualityHidden: true
+    },
+    'h-cze-1994-home-91455': {
+      qualityHidden: true
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
