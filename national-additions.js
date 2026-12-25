@@ -118,6 +118,15 @@
       collarLabel: 'Cổ bẻ Polo xanh lam viền vàng • Tay raglan xanh lam phối mảng đỏ - cam cổ điển (Umbro)',
       material: 'Polyester thi đấu Umbro giai đoạn 1992',
       story: 'Mẫu áo đấu sân nhà lịch sử đầu tiên của Đội tuyển Ukraina độc lập năm 1992 (ra mắt trong trận giao hữu gặp Hungary ngày 29/4/1992) do Umbro sản xuất, nổi bật với thân vàng, tay áo raglan xanh lam điểm sọc đỏ - cam và huy hiệu đinh ba УКРАЇНА.'
+    },
+    'h-cod-2005-home-73318': {
+      year: 2002,
+      title: 'CHDC Congo 2002 — Áo Sân nhà (Nike)',
+      brandName: 'Nike',
+      tournament: 'CAF / AFCON 2002',
+      collarLabel: 'Cổ bẻ Polo vàng viền chữ V xanh navy • Mảng sườn & dưới tay phối xanh navy - trắng (Nike)',
+      material: 'Polyester thi đấu Nike giai đoạn 2002',
+      story: 'Mẫu áo đấu sân nhà năm 2002 của Đội tuyển CHDC Congo (biệt danh "Les Léopards") do Nike sản xuất, đồng hành cùng đội tại VCK AFCON 2002 (lọt vào Tứ kết) với sắc vàng chủ đạo phối mảng sườn xanh navy - trắng và huy hiệu FECOFA.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
