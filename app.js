@@ -882,7 +882,8 @@
         ...activeList.map((c) => {
           const rk = c.fifaRank ? `#${c.fifaRank} ` : '';
           const sub = c.isVnClub ? c.leagueBadge : c.isClub ? `${c.leagueBadge} · ${c.fifaCode}` : (c.fifaCode || c.federationCode);
-          return `<option value="${c.id}">${rk}${c.name} (${sub}) — ${c.kits.length} mẫu</option>`;
+          const hist = !c.isClub && c.historicalAlias ? ` (${c.historicalAlias})` : '';
+          return `<option value="${c.id}">${rk}${c.name}${hist} (${sub}) — ${c.kits.length} mẫu</option>`;
         })
       ];
       els.nationSelect.innerHTML = opts.join('');
@@ -904,10 +905,11 @@
     quickList.forEach((c) => {
       const isAct = state.selectedCountry === c.id ? 'active' : '';
       const subTag = c.isVnClub ? c.federationCode : (c.isClub ? c.fifaCode : (c.fifaCode || c.federationCode));
+      const hist = !c.isClub && c.historicalAlias ? ` (${c.historicalAlias})` : '';
       html += `
         <button class="nation-pill ${isAct}" data-country="${c.id}">
           <img class="ribbon-crest" src="${c.federationCrest}" alt="${c.federationCode}" loading="lazy" />
-          <span>${c.name} <small style="opacity:0.7">(${subTag})</small></span>
+          <span>${c.name}${hist} <small style="opacity:0.7">(${subTag})</small></span>
         </button>
       `;
     });
@@ -1017,7 +1019,7 @@
       const selected = state.selectedCountry === 'ALL' || country.id === state.selectedCountry;
 
       const countryMatchText = normalizeVN(
-        `${country.name} ${country.nameEn || ''} ${country.fifaCode || ''} ${country.leagueBadge || ''} ${country.nickname} ${country.confed} ${country.federationCode} ${country.federationName}`
+        `${country.name} ${country.nameEn || ''} ${country.historicalAlias || ''} ${country.historicalSearch || ''} ${country.fifaCode || ''} ${country.leagueBadge || ''} ${country.nickname} ${country.confed} ${country.federationCode} ${country.federationName}`
       );
 
       const filteredKits = country.kits.filter((kit) => {
@@ -1110,7 +1112,9 @@
       const flagHtml = country.fifaCode
         ? `<img src="assets/fifa/flags/${country.fifaCode}.png" alt="" style="width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.5);" loading="lazy" />`
         : country.flag;
-      const entityHeading = country.isClub ? `CLB ${country.name}` : `Đội tuyển ${country.name}`;
+      const entityHeading = country.isClub
+        ? `CLB ${country.name}`
+        : `Đội tuyển ${country.name}${country.historicalAlias ? ` <span class="country-era-alias">(${country.historicalAlias})</span>` : ''}`;
       const entityMetaIcon = country.isClub ? '🏟' : '🏛';
 
       return `
@@ -1322,7 +1326,8 @@
           const yrs = c.kits.map((k) => k.year);
           const y0 = yrs.length ? Math.min(...yrs) : 2026;
           const y1 = yrs.length ? Math.max(...yrs) : 2026;
-          return `<option value="${c.id}">${rk}${c.name} (${c.fifaCode || c.federationCode}) — ${c.kits.length} mốc (${y0}–${y1})</option>`;
+          const hist = c.historicalAlias ? ` (${c.historicalAlias})` : '';
+          return `<option value="${c.id}">${rk}${c.name}${hist} (${c.fifaCode || c.federationCode}) — ${c.kits.length} mốc (${y0}–${y1})</option>`;
         })
       ].join('');
     }
@@ -2855,7 +2860,7 @@
       <img loading="lazy" src="${country.federationCrest}" alt="${country.federationCode}" />
       <div class="modal-fed-text">
         <strong>${country.flag} ${country.federationName}</strong>
-        <span>${country.isClub ? `CLB ${country.name} (${country.leagueBadge || country.fifaCode})` : `Đội tuyển ${country.name}`} • Biệt danh: ${country.nickname}</span>
+        <span>${country.isClub ? `CLB ${country.name} (${country.leagueBadge || country.fifaCode})` : `Đội tuyển ${country.name}${country.historicalAlias ? ` (${country.historicalAlias})` : ''}`} • Biệt danh: ${country.nickname}</span>
       </div>
     `;
 

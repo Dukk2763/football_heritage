@@ -144,15 +144,77 @@
       collarLabel: 'Cổ bẻ Polo chữ V trắng • Dải vai & bo tay trắng trên nền xanh lá cổ điển',
       material: 'Polyester / Cotton thi đấu giai đoạn 1991',
       story: 'Mẫu áo đấu sân nhà cổ điển năm 1991 của Đội tuyển Mali (biệt danh "Les Aigles") với sắc xanh lá truyền thống phối cổ bẻ polo chữ V, dải vai và bo tay trắng cùng huy hiệu FEMAFOOT.'
+    },
+    'h-srb-2006-away-69386': {
+      brandName: 'Lotto',
+      title: 'Serbia (Serbia & Montenegro) 2006 — Áo Sân khách (Lotto)'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
+
+  const HISTORICAL_COUNTRY_META = {
+    RUS: { alias: 'Liên Xô', search: 'Liên Xô USSR CCCP Soviet SNG CIS' },
+    SRB: { alias: 'Nam Tư', search: 'Nam Tư Yugoslavia Serbia và Montenegro Serbia & Montenegro' },
+    CZE: { alias: 'Tiệp Khắc', search: 'Tiệp Khắc Czechoslovakia' },
+    GER: { alias: 'Tây Đức', search: 'Tây Đức West Germany FRG' },
+    COD: { alias: 'Zaire', search: 'Zaire Zaïre' },
+    IDN: { alias: 'Đông Ấn Hà Lan', search: 'Đông Ấn Hà Lan Dutch East Indies' },
+    ZIM: { alias: 'Rhodesia', search: 'Rhodesia' },
+    CUW: { alias: 'Antille thuộc Hà Lan', search: 'Antille thuộc Hà Lan Netherlands Antilles' },
+    SWZ: { alias: 'Swaziland', search: 'Swaziland' },
+    MKD: { alias: 'Macedonia', search: 'Macedonia FYR Macedonia' },
+    SAM: { alias: 'Tây Samoa', search: 'Tây Samoa Western Samoa' }
+  };
+
+  function getKitHistoricalName(code, year) {
+    const y = Number(year) || 0;
+    if (!code || !y) return '';
+    if (code === 'RUS') return y <= 1991 ? 'Liên Xô' : (y === 1992 ? 'SNG / CIS' : '');
+    if (code === 'SRB') return y <= 2002 ? 'Nam Tư' : (y <= 2006 ? 'Serbia & Montenegro' : '');
+    if (code === 'CZE') return y <= 1993 ? 'Tiệp Khắc' : '';
+    if (code === 'GER') return (y >= 1950 && y <= 1990) ? 'Tây Đức' : '';
+    if (code === 'COD') return (y >= 1971 && y <= 1997) ? 'Zaire' : '';
+    if (code === 'IDN') return y <= 1945 ? 'Đông Ấn Hà Lan' : '';
+    if (code === 'ZIM') return y <= 1979 ? 'Rhodesia' : '';
+    if (code === 'CUW') return y <= 2010 ? 'Antille thuộc Hà Lan' : '';
+    if (code === 'SWZ') return y <= 2018 ? 'Swaziland' : '';
+    if (code === 'MKD') return y <= 2018 ? 'Macedonia' : '';
+    if (code === 'EGY') return (y >= 1958 && y <= 1971) ? 'CH Ả Rập Thống Nhất' : '';
+    if (code === 'CAM') return (y >= 1970 && y <= 1975) ? 'CH Khmer' : '';
+    if (code === 'SAM') return y <= 1997 ? 'Tây Samoa' : '';
+    return '';
+  }
+
+  function decorateKitTitle(item, code, countryName) {
+    if (!item || !item.title || !code) return;
+    const hist = getKitHistoricalName(code, item.year);
+    if (!hist) return;
+    const t = String(item.title);
+    const low = t.toLowerCase();
+    if (low.includes(hist.toLowerCase())) return;
+    if (code === 'SRB' && hist === 'Serbia & Montenegro' && low.includes('serbia và montenegro')) return;
+    if (countryName && t.startsWith(countryName + ' ')) {
+      item.title = `${countryName} (${hist})` + t.slice(countryName.length);
+    } else if (!low.includes('(' + hist.toLowerCase() + ')')) {
+      item.title = `${t} (${hist})`;
+    }
+  }
+
   for (const c of COUNTRIES_DATA) {
+    const code = c.fifaCode || c.federationCode;
+    const meta = !c.isClub && code ? HISTORICAL_COUNTRY_META[code] : null;
+    if (meta) {
+      c.historicalAlias = meta.alias;
+      c.historicalSearch = meta.search;
+    }
     for (const item of (c.kits || [])) {
       if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
+      if (!c.isClub) decorateKitTitle(item, code, c.name);
     }
   }
   for (const item of ALL_KITS) {
     if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
+    const code = item.fifaCode || item.federationCode;
+    if (!item.isClubKit) decorateKitTitle(item, code, item.countryName);
   }
 })();
