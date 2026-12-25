@@ -178,6 +178,9 @@
     },
     'h-cze-1994-home-91455': {
       qualityHidden: true
+    },
+    'h-ksa-1997-away-63059': {
+      qualityHidden: true
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
