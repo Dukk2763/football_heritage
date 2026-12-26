@@ -234,6 +234,39 @@
       collarLabel: 'Cổ tròn bo trắng cổ điển • Viền tay áo trắng, logo Nike kèm nhà tài trợ Eni',
       material: 'Polyester Dri-FIT thi đấu Nike giai đoạn 2009',
       story: 'Mẫu áo đấu sân nhà năm 2009 của Đội tuyển Libya do Nike sản xuất với tông xanh lục truyền thống thời kỳ trước năm 2011, nổi bật với cổ tròn và bo tay áo màu trắng tương phản cùng dấu ấn đặc trưng của logo Nike và biểu trưng nhà tài trợ Eni trên ngực phải.'
+    },
+    'tour-mtn-2021-afcon': {
+      type: 'Sân khách',
+      title: 'Mauritania 2021 — Áo Sân khách AFCON 2021 (AB Sport)',
+      brandName: 'AB Sport',
+      primary: '#FFFFFF',
+      secondary: '#007A3D',
+      accent: '#D21034',
+      collarLabel: 'Cổ tròn đỏ • Dải vân cọ xanh lá - đỏ dọc chính giữa ngực, bo tay & sườn bất đối xứng in chữ FFRIM (AB Sport)',
+      material: 'Polyester thi đấu chính thức AB Sport (2021)',
+      story: 'Mẫu áo đấu sân khách mùa 2021 của Đội tuyển Mauritania do AB Sport sản xuất, đồng hành cùng đội tại VCK AFCON 2021 (thi đấu tháng 1/2022 tại Cameroon). Thiết kế nổi bật trên nền trắng vân xám với dải họa tiết cọ xanh lá - đỏ chạy dọc chính giữa ngực cùng bo tay và đường sườn bất đối xứng xanh lá - đỏ mang đậm màu cờ Mauritania.'
+    },
+    'w-aze-2026-home': {
+      year: 2026,
+      title: 'Azerbaijan 2026 — Áo Sân nhà (Puma)',
+      brandName: 'Puma',
+      primary: '#165B7A',
+      secondary: '#0E425B',
+      accent: '#FFFFFF',
+      collarLabel: 'Cổ tròn xanh đậm • Họa tiết sọc mảnh dọc chuyển sắc phần ngực trên & cầu vai (Puma)',
+      material: 'Polyester thi đấu chính thức Puma mùa giải 2026',
+      story: 'Mẫu áo đấu sân nhà mùa 2026 của Đội tuyển Azerbaijan do Puma sản xuất với tông xanh lam đậm (teal) đặc trưng, nổi bật với các đường sọc mảnh dọc mờ dần từ ngực xuống thân áo cùng logo Puma trắng và huy hiệu ngọn lửa AFFA.'
+    },
+    'w-aze-2026-away': {
+      year: 2026,
+      title: 'Azerbaijan 2026 — Áo Sân khách (Puma)',
+      brandName: 'Puma',
+      primary: '#FFFFFF',
+      secondary: '#D0D5DC',
+      accent: '#181818',
+      collarLabel: 'Cổ tròn trắng • Họa tiết sọc mảnh dọc xám nhạt chuyển sắc phần ngực trên (Puma)',
+      material: 'Polyester thi đấu chính thức Puma mùa giải 2026',
+      story: 'Mẫu áo đấu sân khách mùa 2026 của Đội tuyển Azerbaijan do Puma sản xuất trên nền trắng tối giản, đồng bộ thiết kế sọc mảnh dọc xám nhạt mờ dần ở nửa thân trên cùng logo Puma đen và huy hiệu AFFA.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
