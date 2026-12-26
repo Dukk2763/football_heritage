@@ -198,6 +198,16 @@
     },
     'h-jam-1975-home-77939': {
       qualityHidden: true
+    },
+    'h-oma-1988-away-22657': {
+      year: 1998,
+      type: 'Sân nhà',
+      title: 'Oman 1998 — Áo Sân nhà (Grand Sport)',
+      brandName: 'Grand Sport',
+      tournament: 'Asian Games 1998 (theo mùa áo)',
+      collarLabel: 'Cổ bẻ Polo phối viền đỏ • Hoa văn truyền thống chạy dọc cầu vai & tay áo',
+      material: 'Polyester thi đấu Grand Sport giai đoạn 1998',
+      story: 'Áo sân nhà màu trắng phối họa tiết hoa văn đỏ chạy dọc cầu vai và cổ bẻ Polo của Đội tuyển Oman mùa 1998 do Grand Sport sản xuất, gắn liền với hành trình thi đấu tại Đại hội Thể thao châu Á (Asian Games 1998) ở Bangkok.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
