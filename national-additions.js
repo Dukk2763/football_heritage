@@ -208,6 +208,32 @@
       collarLabel: 'Cổ bẻ Polo phối viền đỏ • Hoa văn truyền thống chạy dọc cầu vai & tay áo',
       material: 'Polyester thi đấu Grand Sport giai đoạn 1998',
       story: 'Áo sân nhà màu trắng phối họa tiết hoa văn đỏ chạy dọc cầu vai và cổ bẻ Polo của Đội tuyển Oman mùa 1998 do Grand Sport sản xuất, gắn liền với hành trình thi đấu tại Đại hội Thể thao châu Á (Asian Games 1998) ở Bangkok.'
+    },
+    'tour-tri-2013-concacaf': {
+      year: 2014,
+      type: 'Sân khách',
+      title: 'Trinidad và Tobago 2014 — Áo Sân khách (Joma)',
+      brandName: 'Joma',
+      tournament: 'CFU Caribbean Cup 2014',
+      primary: '#FFFFFF',
+      secondary: '#C8102E',
+      accent: '#111111',
+      collarLabel: 'Cổ bẻ Polo khoét V viền đỏ • Sọc mảnh dọc màu đỏ tinh tế và đường viền cầu vai đỏ đặc trưng của Joma',
+      material: 'Polyester thi đấu chính thức Joma (2014)',
+      story: 'Mẫu áo đấu sân khách mùa 2014 của Đội tuyển Trinidad và Tobago do Joma sản xuất, nổi bật với nền trắng chủ đạo điểm xuyết các đường sọc mảnh dọc màu đỏ, cổ bẻ Polo khoét V viền đỏ thanh lịch cùng viền bo tay và cầu vai đỏ đồng bộ. Thiết kế gắn liền với chiến dịch CFU Caribbean Cup 2014, nơi Soca Warriors tiến vào tận trận chung kết và giành ngôi Á quân khu vực Caribe.'
+    },
+    'h-lby-2011-home-25056': {
+      year: 2009,
+      type: 'Sân nhà',
+      title: 'Libya 2009 — Áo Sân nhà (Nike)',
+      brandName: 'Nike',
+      tournament: 'Giao hữu & Vòng loại khu vực (theo mùa áo)',
+      primary: '#1F7A3E',
+      secondary: '#FFFFFF',
+      accent: '#F5D033',
+      collarLabel: 'Cổ tròn bo trắng cổ điển • Viền tay áo trắng, logo Nike kèm nhà tài trợ Eni',
+      material: 'Polyester Dri-FIT thi đấu Nike giai đoạn 2009',
+      story: 'Mẫu áo đấu sân nhà năm 2009 của Đội tuyển Libya do Nike sản xuất với tông xanh lục truyền thống thời kỳ trước năm 2011, nổi bật với cổ tròn và bo tay áo màu trắng tương phản cùng dấu ấn đặc trưng của logo Nike và biểu trưng nhà tài trợ Eni trên ngực phải.'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
