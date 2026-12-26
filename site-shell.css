@@ -67,6 +67,31 @@
  .topbar .nav-tabs{padding-block:4px}
 }
 @media(max-width:355px){.topbar .brand-crest{display:none}}
+@media(min-width:861px){
+ .topbar .topbar-row-main{flex-wrap:nowrap;gap:10px}
+ .topbar .brand{min-width:0;flex:0 1 auto;gap:10px}
+ .topbar .brand-crest{flex-shrink:0}
+ .topbar .brand-text{min-width:0;overflow:hidden}
+ .topbar .brand-title{white-space:nowrap;font-size:clamp(1.08rem,1.35vw,1.35rem)}
+ .topbar .brand-sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:0.68rem}
+ .topbar .topbar-utils{flex-wrap:nowrap;flex-shrink:0;gap:5px}
+ .topbar .topbar-utils .gs-trigger-btn{height:34px;padding:0 11px;font-size:0.77rem;white-space:nowrap}
+ .topbar .topbar-utils .nav-btn.util-btn{padding:6px 10px;font-size:0.77rem;white-space:nowrap}
+ .topbar .topbar-utils .theme-toggle-btn{width:34px;height:34px;min-width:34px;padding:0}
+}
+@media(min-width:861px) and (max-width:1200px){
+ .topbar .brand-sub{display:none}
+ .topbar .topbar-utils .gs-trig-txt{display:none}
+ .topbar .topbar-utils .gs-trig-short{display:inline}
+ .topbar .topbar-utils .nav-btn.util-btn{padding:5px 8px;font-size:0.74rem}
+ .topbar .nav-tabs{overflow:visible;gap:2px;padding:4px 5px}
+ .topbar .nav-tabs .nav-btn{padding:6px 6px;font-size:0.74rem}
+ .topbar .nav-sep{display:none}
+}
+@media(min-width:861px) and (max-height:820px){
+ .hero{padding:18px 0 16px}
+ .feedback-float-btn{padding:7px 12px;font-size:0.75rem;bottom:12px!important;right:14px!important}
+}
 
 
 .heritage-footer{margin-top:48px;background:linear-gradient(110deg,#30519612,transparent 60%),var(--bg-deep);border-top:1px solid var(--border-subtle);font-size:14px;color:var(--text-muted)}
