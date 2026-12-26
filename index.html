@@ -876,7 +876,7 @@
   </template>
   <script src="team-squads-data.js?v=20261216m35"></script>
   <script src="kits-data.js?v=20261224cutouts3"></script>
-  <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261226sn1"></script></template>
+  <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261226desc1"></script></template>
   <script src="champion-kits-data.js?v=20261220q102"></script>
   <script src="club-kits-data.js?v=20261223brandfix2"></script>
   <script src="vn-club-kits-data.js?v=20261216m65"></script>
@@ -888,6 +888,12 @@
   const visible = kit => !kit.qualityHidden || !!kit.customPhoto;
   for (const country of COUNTRIES_DATA) {
     country.kits = country.kits.filter(visible);
+    if (typeof country.desc === 'string' && /^Đang hiển thị \d+ mẫu áo/.test(country.desc) && country.kits.length) {
+      const years = country.kits.map(k => Number(k.year)).filter(Number.isFinite);
+      const maxY = years.length ? Math.max(...years) : '';
+      const minY = years.length ? Math.min(...years) : '';
+      country.desc = `Đang hiển thị ${country.kits.length} mẫu áo • Mùa gần nhất ${maxY} • Mẫu sớm nhất ${minY}.`;
+    }
   }
   ALL_KITS.splice(0, ALL_KITS.length, ...ALL_KITS.filter(visible));
 })();
