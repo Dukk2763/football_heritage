@@ -156,8 +156,11 @@
       story: 'Mẫu áo đấu sân nhà cổ điển năm 1991 của Đội tuyển Mali (biệt danh "Les Aigles") với sắc xanh lá truyền thống phối cổ bẻ polo chữ V, dải vai và bo tay trắng cùng huy hiệu FEMAFOOT.'
     },
     'h-srb-2006-away-69386': {
-      brandName: 'Lotto',
-      title: 'Serbia (Serbia & Montenegro) 2006 — Áo Sân khách (Lotto)'
+      "brandName": "Lotto",
+      "title": "Serbia (Serbia & Montenegro) 2006 — Áo Sân khách (Lotto)",
+      "material": "Polyester thi đấu Lotto giai đoạn 2006",
+      "collarLabel": "Cổ chữ V hiện đại • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Serbia mùa 2006 do Lotto sản xuất. Ngày 16/6/2006, Serbia thua Argentina 0–6 tại World Cup 2006. Tại giải này, đội thua 3 trận."
     },
     'h-svn-1991-home-87896': {
       title: 'Slovenia (Nam Tư) 1990 — Áo Đấu FIFA World Cup 1990 (Adidas)',
@@ -577,6 +580,734 @@
       accent: '#C81D25',
       collarLabel: 'Cổ chữ V viền vàng • Nền trắng tối giản phối bo tay vàng và quốc kỳ Antigua & Barbuda giữa ngực (Joma)',
       material: 'Polyester thi đấu chính hãng Joma giai đoạn 2024–2026'
+    },
+    'tour-bra-1996-concacaf': {
+      "brandName": "Umbro",
+      "title": "Brazil 1996 — Áo Đấu CONCACAF Gold Cup 1996 (Umbro)",
+      "material": "Polyester thi đấu chính thức Umbro (1996)",
+      "collarLabel": "Trang phục thi đấu chính thức tại CONCACAF Gold Cup 1996 (Umbro)",
+      "story": "Mẫu áo đấu chính thức của Đội tuyển Brazil khi góp mặt tranh tài tại vòng chung kết CONCACAF Gold Cup 1996, do Umbro cung cấp với phối màu và họa tiết chuẩn tư liệu thi đấu lịch sử."
+    },
+    'h-sui-1982-home-55315': {
+      "brandName": "Adidas",
+      "title": "Thụy Sĩ 1982 — Áo Sân nhà (Adidas)",
+      "material": "Cotton / Polyester cổ điển",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Thụy Sĩ mùa 1982 do Adidas sản xuất. Ngày 17/11/1982, Thụy Sĩ thắng Scotland 2–0 tại vòng loại EURO. Tính riêng năm 1982 tại vòng loại EURO, đội thắng 1 trận, thua 1 trận."
+    },
+    'tour-aut-2020-euro': {
+      "brandName": "Puma",
+      "title": "Áo 2020 — Áo Đấu UEFA EURO 2020 (Puma)",
+      "material": "Polyester thi đấu chính thức (2020)",
+      "collarLabel": "Trang phục thi đấu chính thức tại UEFA EURO 2020",
+      "story": "Áo sân nhà của Áo mùa 2020 do Puma sản xuất. Ngày 13/6/2021, Áo thắng Bắc Macedonia 3–1 tại UEFA EURO 2020. Trong 4 trận tại giải, đội thắng 2 trận, thua 2 trận."
+    },
+    'tour-irn-2007-asian': {
+      "brandName": "Daei Sport",
+      "title": "Iran 2007 — Áo Đấu AFC Asian Cup 2007 (Daei Sport)",
+      "material": "Polyester thi đấu chính thức Daei Sport (2007)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFC Asian Cup 2007 • WAFF Championship 2007 (Daei Sport)",
+      "story": "Áo sân nhà của Iran mùa 2007 do Daei Sport sản xuất. Ngày 11/7/2007, Iran thắng Uzbekistan 2–1 tại AFC Asian Cup 2007. Trong 4 trận tại giải, đội thắng 2 trận, hòa 2 trận (không tính luân lưu)."
+    },
+    'tour-ecu-2021-copa': {
+      "brandName": "Marathon",
+      "title": "Ecuador 2021 — Áo Đấu Copa América 2021 (Marathon)",
+      "material": "Polyester thi đấu chính thức (2021)",
+      "collarLabel": "Trang phục thi đấu chính thức tại Copa América 2021",
+      "story": "Áo sân nhà của Ecuador mùa 2021 do Marathon sản xuất. Ngày 23/6/2021, Ecuador hòa Peru 2–2 tại Copa América 2021. Trong 5 trận tại giải, đội hòa 3 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'h-civ-1984-away-49088': {
+      "brandName": "Adidas",
+      "title": "Bờ Biển Ngà 1984 — Áo Sân khách (Adidas)",
+      "material": "Cotton / Polyester cổ điển",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Bờ Biển Ngà mùa 1984 do Adidas sản xuất. Ngày 4/3/1984, Bờ Biển Ngà thắng Togo 3–0 tại AFCON. Tính riêng năm 1984 tại AFCON, đội thắng 1 trận, thua 2 trận."
+    },
+    'tour-par-1986-worldcup': {
+      "brandName": "Rainha",
+      "title": "Paraguay 1986 — Áo Đấu FIFA World Cup 1986 (Rainha)",
+      "material": "Polyester thi đấu chính thức (1986)",
+      "collarLabel": "Trang phục thi đấu chính thức tại FIFA World Cup 1986",
+      "story": "Áo sân nhà của Paraguay mùa 1986 do Rainha sản xuất. Ngày 4/6/1986, Paraguay thắng Iraq 1–0 tại FIFA World Cup 1986. Trong 4 trận tại giải, đội thắng 1 trận, hòa 2 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-alg-2014-worldcup': {
+      "brandName": "Puma",
+      "title": "Algeria 2014 — Áo Đấu FIFA World Cup 2014 (Puma)",
+      "material": "Polyester thi đấu chính thức (2014)",
+      "collarLabel": "Trang phục thi đấu chính thức tại FIFA World Cup 2014",
+      "story": "Áo sân nhà của Algeria mùa 2014 do Puma sản xuất. Ngày 26/6/2014, Algeria hòa Nga 1–1 tại FIFA World Cup 2014. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'tour-pol-1986-worldcup': {
+      "brandName": "Adidas",
+      "title": "Ba Lan 1986 — Áo Đấu FIFA World Cup 1986 (Adidas)",
+      "material": "Polyester thi đấu chính thức (1986)",
+      "collarLabel": "Trang phục thi đấu chính thức tại FIFA World Cup 1986",
+      "story": "Áo sân nhà của Ba Lan mùa 1986 do Adidas sản xuất. Ngày 7/6/1986, Ba Lan thắng Bồ Đào Nha 1–0 tại FIFA World Cup 1986. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'h-wal-2004-home-11244': {
+      "brandName": "Kappa",
+      "title": "Wales 2004 — Áo Sân nhà (Kappa)",
+      "material": "Polyester thi đấu giai đoạn 2004",
+      "collarLabel": "Cổ chữ V hiện đại • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Wales mùa 2004 do Kappa sản xuất. Ngày 8/9/2004, Wales hòa Bắc Ireland 2–2 tại vòng loại World Cup. Tính riêng năm 2004 tại vòng loại World Cup, đội hòa 2 trận, thua 2 trận."
+    },
+    'h-cmr-1991-home-1460': {
+      "brandName": "Adidas",
+      "title": "Cameroon 1990 — Áo Sân nhà (Adidas)",
+      "material": "Polyester thi đấu giai đoạn 1990",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Mảng phối ngực trên tương phản",
+      "story": "Áo sân nhà của Cameroon mùa 1990 do Adidas sản xuất. Ngày 14/6/1990, Cameroon thắng Romania 2–1 tại World Cup 1990. Tại giải này, đội thắng 3 trận, thua 2 trận."
+    },
+    'w-mli-2026-home': {
+      "brandName": "WA Team Sport",
+      "title": "Mali 2026 — Áo Đấu Sân Nhà Chính Thức (WA Team Sport)",
+      "material": "Vải thể thao thi đấu chính hãng WA Team Sport mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối ngực trên tương phản",
+      "story": "Áo sân nhà của Mali mùa 2026 do WA Team Sport sản xuất. Ngày 3/1/2026, Mali hòa Tunisia 1–1 tại AFCON. Tính riêng năm 2026 tại AFCON, đội hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'w-mli-2026-away': {
+      "brandName": "WA Team Sport",
+      "title": "Mali 2026 — Áo Đấu Sân Khách (WA Team Sport)",
+      "material": "Vải thể thao thi đấu chính hãng WA Team Sport mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Sọc dọc",
+      "story": "Áo sân khách của Mali mùa 2026 do WA Team Sport sản xuất. Ngày 3/1/2026, Mali hòa Tunisia 1–1 tại AFCON. Tính riêng năm 2026 tại AFCON, đội hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-mli-2017-afcon': {
+      "brandName": "Airness",
+      "title": "Mali 2017 — Áo Đấu AFCON 2017 (Airness)",
+      "material": "Polyester thi đấu chính thức (2017)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2017",
+      "story": "Áo sân nhà của Mali mùa 2017 do Airness sản xuất. Ngày 17/1/2017, Mali hòa Ai Cập 0–0 tại AFCON 2017. Trong 3 trận tại giải, đội hòa 2 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-mli-2015-afcon': {
+      "brandName": "Airness",
+      "title": "Mali 2015 — Áo Đấu AFCON 2015 (Airness)",
+      "material": "Polyester thi đấu chính thức (2015)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2015",
+      "story": "Áo sân nhà của Mali mùa 2015 do Airness sản xuất. Ngày 20/1/2015, Mali hòa Cameroon 1–1 tại AFCON 2015. Trong 3 trận tại giải, đội hòa 3 trận (không tính luân lưu)."
+    },
+    'tour-mli-2012-afcon': {
+      "brandName": "Airness",
+      "title": "Mali 2012 — Áo Đấu AFCON 2012 (Airness)",
+      "material": "Polyester thi đấu chính thức (2012)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2012",
+      "story": "Áo sân nhà của Mali mùa 2012 do Airness sản xuất. Ngày 24/1/2012, Mali thắng Guinea 1–0 tại AFCON 2012. Trong 6 trận tại giải, đội thắng 3 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'tour-svk-2024-euro': {
+      "brandName": "Nike",
+      "title": "Slovakia 2024 — Áo Đấu UEFA EURO 2024 (Nike)",
+      "material": "Polyester thi đấu chính thức Nike (2024)",
+      "collarLabel": "Trang phục thi đấu chính thức tại UEFA EURO 2024 (Nike)",
+      "story": "Áo sân nhà của Slovakia mùa 2024 do Nike sản xuất. Ngày 21/6/2024, Slovakia thua Ukraina 1–2 tại UEFA EURO 2024. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'h-bih-2023-home-91941': {
+      "brandName": "Adidas",
+      "title": "Bosnia và Herzegovina 2022 — Áo Sân nhà (Adidas)",
+      "material": "Polyester thi đấu Adidas giai đoạn 2022",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Bosnia và Herzegovina mùa 2022 do Adidas sản xuất. Ngày 7/6/2022, Bosnia và Herzegovina thắng Romania 1–0 tại UEFA Nations League. Tính riêng năm 2022 tại UEFA Nations League, đội thắng 3 trận, hòa 2 trận, thua 1 trận."
+    },
+    'h-isr-2022-home-90956': {
+      "brandName": "Puma",
+      "title": "Israel 2022 — Áo Sân nhà (Puma)",
+      "material": "Polyester thi đấu Puma giai đoạn 2022",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Israel mùa 2022 do Puma sản xuất. Ngày 24/9/2022, Israel thắng Albania 2–1 tại UEFA Nations League. Tính riêng năm 2022 tại UEFA Nations League, đội thắng 2 trận, hòa 2 trận."
+    },
+    'h-kos-2021-home-86882': {
+      "brandName": "Fourteen",
+      "title": "Kosovo 2020 — Áo Sân nhà (Fourteen)",
+      "material": "Polyester thi đấu Fourteen giai đoạn 2020",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Kosovo mùa 2020 do Fourteen sản xuất. Ngày 8/10/2020, Kosovo thua Bắc Macedonia 1–2 tại vòng loại EURO."
+    },
+    'h-kos-2021-away-90447': {
+      "brandName": "Fourteen",
+      "title": "Kosovo 2020 — Áo Sân khách (Fourteen)",
+      "material": "Polyester thi đấu Fourteen giai đoạn 2020",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Kosovo mùa 2020 do Fourteen sản xuất. Ngày 8/10/2020, Kosovo thua Bắc Macedonia 1–2 tại vòng loại EURO."
+    },
+    'tour-gui-2015-afcon': {
+      "brandName": "Airness",
+      "title": "Guinea 2015 — Áo Đấu AFCON 2015 (Airness)",
+      "material": "Polyester thi đấu chính thức (2015)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2015",
+      "story": "Áo sân nhà của Guinea mùa 2015 do Airness sản xuất. Ngày 28/1/2015, Guinea hòa Mali 1–1 tại AFCON 2015. Trong 4 trận tại giải, đội hòa 3 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-gui-2012-afcon': {
+      "brandName": "Airness",
+      "title": "Guinea 2012 — Áo Đấu AFCON 2012 (Airness)",
+      "material": "Polyester thi đấu chính thức (2012)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2012",
+      "story": "Áo sân nhà của Guinea mùa 2012 do Airness sản xuất. Ngày 28/1/2012, Guinea thắng Botswana 6–1 tại AFCON 2012. Trong 3 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'h-cuw-2025-away-96729': {
+      "brandName": "Adidas",
+      "title": "Curaçao 2025 — Áo Sân khách (Adidas)",
+      "material": "Polyester thi đấu Adidas giai đoạn 2025",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối ngực trên tương phản",
+      "story": "Áo sân khách của Curaçao mùa 2025 do Adidas sản xuất. Ngày 24/6/2025, Curaçao thua Honduras 1–2 tại Gold Cup 2025. Tại giải này, đội hòa 2 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'h-nzl-2001-home-24943': {
+      "brandName": "Adidas",
+      "title": "New Zealand 2000 — Áo Sân nhà (Adidas)",
+      "material": "Polyester thi đấu Adidas giai đoạn 2000",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của New Zealand mùa 2000 do Adidas sản xuất. Ngày 21/6/2000, New Zealand thắng Vanuatu 3–1 tại OFC Nations Cup. Tính riêng năm 2000 tại OFC Nations Cup, đội thắng 3 trận, thua 1 trận."
+    },
+    'w-gab-2026-home': {
+      "brandName": "Puma",
+      "title": "Gabon 2026 — Áo Đấu Sân Nhà Chính Thức (Puma)",
+      "material": "Vải thể thao thi đấu chính hãng Puma mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối ngực trên tương phản",
+      "story": "Áo sân nhà của Gabon mùa 2026 do Puma sản xuất. Ngày 29/9/2026, Gabon thắng Niger 2–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, thua 2 trận."
+    },
+    'w-gab-2026-away': {
+      "brandName": "Puma",
+      "title": "Gabon 2026 — Áo Đấu Sân Khách (Puma)",
+      "material": "Vải thể thao thi đấu chính hãng Puma mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Gabon mùa 2026 do Puma sản xuất. Ngày 25/9/2026, Gabon thua Ma-rốc 0–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, thua 2 trận."
+    },
+    'w-uga-2026-home': {
+      "brandName": "Janzi",
+      "title": "Uganda 2026 — Áo Đấu Sân Nhà Chính Thức (Janzi)",
+      "material": "Vải thể thao thi đấu chính hãng Janzi mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Uganda mùa 2026 do Janzi sản xuất. Ngày 29/9/2026, Uganda thắng Libya 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, hòa 3 trận."
+    },
+    'w-uga-2026-away': {
+      "brandName": "Janzi",
+      "title": "Uganda 2026 — Áo Đấu Sân Khách (Janzi)",
+      "material": "Vải thể thao thi đấu chính hãng Janzi mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Sọc ngang",
+      "story": "Áo sân khách của Uganda mùa 2026 do Janzi sản xuất. Ngày 24/9/2026, Uganda hòa Tunisia 1–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, hòa 3 trận."
+    },
+    'tour-zam-1994-afcon': {
+      "brandName": "Adidas",
+      "title": "Zambia 1994 — Áo Đấu AFCON 1994 (Adidas)",
+      "material": "Polyester thi đấu chính thức (1994)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 1994",
+      "story": "Áo sân nhà của Zambia mùa 1994 do Adidas sản xuất. Ngày 31/3/1994, Zambia thắng Bờ Biển Ngà 1–0 tại AFCON 1994. Trong 5 trận tại giải, đội thắng 3 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'h-ple-2025-home-96701': {
+      "brandName": "Kelme",
+      "title": "Palestine 2025 — Áo Sân nhà (Kelme)",
+      "material": "Polyester thi đấu Kelme giai đoạn 2025",
+      "collarLabel": "Cổ tròn thể thao • Sọc ngang",
+      "story": "Áo sân nhà của Palestine mùa 2025 do Kelme sản xuất. Ngày 25/3/2025, Palestine thắng Iraq 2–1 tại vòng loại World Cup. Tính riêng năm 2025 tại vòng loại World Cup, đội thắng 2 trận, hòa 1 trận, thua 1 trận."
+    },
+    'tour-ple-2023-asian': {
+      "brandName": "Kelme",
+      "title": "Palestine 2023 — Áo Đấu AFC Asian Cup 2023 (Kelme)",
+      "material": "Polyester thi đấu chính thức Kelme (2023)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFC Asian Cup 2023 (Kelme)",
+      "story": "Áo sân nhà của Palestine mùa 2023 do Kelme sản xuất. Ngày 18/1/2024, Palestine hòa Các TVQ Ả Rập Thống nhất 1–1 tại AFC Asian Cup 2023. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'h-slv-1982-away-33034': {
+      "brandName": "Adidas",
+      "title": "El Salvador 1982 — Áo Sân khách (Adidas)",
+      "material": "Cotton / Polyester cổ điển",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của El Salvador mùa 1982 do Adidas sản xuất. Ngày 15/6/1982, El Salvador thua Hungary 1–10 tại World Cup 1982. Tại giải này, đội thua 3 trận."
+    },
+    'h-kgz-2022-home-89532': {
+      "brandName": "Joma",
+      "title": "Kyrgyzstan 2022 — Áo Sân nhà (Joma)",
+      "material": "Polyester thi đấu Joma giai đoạn 2022",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Kyrgyzstan mùa 2022–2023 do Joma sản xuất. Ngày 8/6/2022, Kyrgyzstan thắng Singapore 2–1 tại vòng loại Asian Cup. Tính riêng năm 2022 tại vòng loại Asian Cup, đội thắng 2 trận, hòa 1 trận."
+    },
+    'h-kgz-2022-away-90495': {
+      "brandName": "Joma",
+      "title": "Kyrgyzstan 2022 — Áo Sân khách (Joma)",
+      "material": "Polyester thi đấu Joma giai đoạn 2022",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Kyrgyzstan mùa 2022–2023 do Joma sản xuất. Ngày 8/6/2022, Kyrgyzstan thắng Singapore 2–1 tại vòng loại Asian Cup. Tính riêng năm 2022 tại vòng loại Asian Cup, đội thắng 2 trận, hòa 1 trận."
+    },
+    'w-com-2026-home': {
+      "brandName": "Puma",
+      "title": "Comoros 2026 — Áo Đấu Sân Nhà Chính Thức (Puma)",
+      "material": "Vải thể thao thi đấu chính hãng Puma mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối sườn thân áo",
+      "story": "Áo sân nhà của Comoros mùa 2026 do Puma sản xuất. Ngày 29/9/2026, Comoros thắng Namibia 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 1 trận."
+    },
+    'w-com-2026-away': {
+      "brandName": "Puma",
+      "title": "Comoros 2026 — Áo Đấu Sân Khách (Puma)",
+      "material": "Vải thể thao thi đấu chính hãng Puma mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Comoros mùa 2026 do Puma sản xuất. Ngày 17/11/2026, Comoros thắng Cộng hòa Congo 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 1 trận."
+    },
+    'h-com-2020-home-80524': {
+      "brandName": "Joma",
+      "title": "Comoros 2020 — Áo Sân nhà (Joma)",
+      "material": "Polyester thi đấu Joma giai đoạn 2020",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối sườn thân áo",
+      "story": "Áo sân nhà của Comoros mùa 2020–2021 do Joma sản xuất. Ngày 15/11/2020, Comoros thắng Kenya 2–1 tại vòng loại AFCON. Tính riêng năm 2020 tại vòng loại AFCON, đội thắng 1 trận, hòa 1 trận."
+    },
+    'h-com-2006-home-23951': {
+      "brandName": "Umbro",
+      "title": "Comoros 2006 — Áo Sân nhà (Umbro)",
+      "material": "Polyester thi đấu Hãng nội địa (Cổ điển) giai đoạn 2006",
+      "collarLabel": "Cổ chữ V hiện đại • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Comoros mùa 2006–2007 do Umbro sản xuất. Ngày 17/11/2007, Comoros thua Madagascar 0–4 tại vòng loại World Cup. Tính riêng năm 2007 tại vòng loại World Cup, đội thua 2 trận."
+    },
+    'h-gam-1995-home-78754': {
+      "brandName": "Reebok",
+      "title": "Gambia 1994 — Áo Sân nhà (Reebok)",
+      "material": "Polyester thi đấu Hãng nội địa (Cổ điển) giai đoạn 1994",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Sọc ngang",
+      "story": "Áo sân nhà của Gambia mùa 1994 do Reebok sản xuất. Ngày 7/2/1994, Gambia hòa Senegal 0–0 trong trận giao hữu."
+    },
+    'h-mad-2025-home-96059': {
+      "brandName": "Macron",
+      "title": "Madagascar 2025 — Áo Sân nhà (Macron)",
+      "material": "Polyester thi đấu Macron giai đoạn 2025",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Madagascar mùa 2025 do Macron sản xuất. Ngày 4/9/2025, Madagascar thắng Cộng hòa Trung Phi 2–0 tại vòng loại World Cup. Tính riêng năm 2025 tại vòng loại World Cup, đội thắng 4 trận, thua 2 trận."
+    },
+    'h-mad-2024-away-96058': {
+      "brandName": "Macron",
+      "title": "Madagascar 2024 — Áo Sân khách (Macron)",
+      "material": "Polyester thi đấu Macron giai đoạn 2024",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Madagascar mùa 2024–2025 do Macron sản xuất. Ngày 19/3/2025, Madagascar thắng Cộng hòa Trung Phi 4–1 tại vòng loại World Cup. Tính riêng năm 2025 tại vòng loại World Cup, đội thắng 4 trận, thua 2 trận."
+    },
+    'h-ken-2002-home-82219': {
+      "brandName": "Umbro",
+      "title": "Kenya 2002 — Áo Sân nhà (Umbro)",
+      "material": "Polyester thi đấu Umbro giai đoạn 2002",
+      "collarLabel": "Cổ chữ V hiện đại • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Kenya mùa 2002–2003 do Umbro sản xuất. Ngày 7/9/2002, Kenya thắng Togo 3–0 tại vòng loại AFCON. Tính riêng năm 2002 tại vòng loại AFCON, đội thắng 2 trận."
+    },
+    'tour-idn-2022-asean': {
+      "brandName": "Mills",
+      "title": "Indonesia 2022 — Áo Đấu ASEAN / AFF Cup 2022 (Mills)",
+      "material": "Polyester thi đấu chính thức (2022)",
+      "collarLabel": "Trang phục thi đấu chính thức tại ASEAN / AFF Cup 2022",
+      "story": "Áo sân nhà của Indonesia mùa 2022 do Mills sản xuất. Ngày 23/12/2022, Indonesia thắng Campuchia 2–1 tại ASEAN / AFF Cup 2022. Trong 4 trận tại giải, đội thắng 2 trận, hòa 2 trận (không tính luân lưu)."
+    },
+    'tour-prk-2011-asian': {
+      "brandName": "Legea",
+      "title": "CHDCND Triều Tiên 2011 — Áo Đấu AFC Asian Cup 2011 (Legea)",
+      "material": "Polyester thi đấu chính thức (2011)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFC Asian Cup 2011",
+      "story": "Áo sân nhà của CHDCND Triều Tiên mùa 2011 do Legea sản xuất. Ngày 11/1/2011, CHDCND Triều Tiên hòa Các TVQ Ả Rập Thống nhất 0–0 tại AFC Asian Cup 2011. Trong 3 trận tại giải, đội hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'tour-prk-2010-worldcup': {
+      "brandName": "Legea",
+      "title": "CHDCND Triều Tiên 2010 — Áo Đấu FIFA World Cup 2010 (Legea)",
+      "material": "Polyester thi đấu chính thức (2010)",
+      "collarLabel": "Trang phục thi đấu chính thức tại FIFA World Cup 2010",
+      "story": "Áo sân nhà của CHDCND Triều Tiên mùa 2010 do Legea sản xuất. Ngày 25/6/2010, CHDCND Triều Tiên thua Bờ Biển Ngà 0–3 tại FIFA World Cup 2010. Trong 3 trận tại giải, đội thua 3 trận."
+    },
+    'tour-sdn-2012-afcon': {
+      "brandName": "Puma",
+      "title": "Sudan 2012 — Áo Đấu AFCON 2012 (Puma)",
+      "material": "Polyester thi đấu chính thức (2012)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2012",
+      "story": "Áo sân nhà của Sudan mùa 2012 do Puma sản xuất. Ngày 30/1/2012, Sudan thắng Burkina Faso 2–1 tại AFCON 2012. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'w-zim-2026-home': {
+      "brandName": "Warrior Pride",
+      "title": "Zimbabwe 2025 — Sân nhà (Warrior Pride)",
+      "material": "Polyester thi đấu chính hãng Warrior Pride giai đoạn 2025",
+      "collarLabel": "Warrior Pride",
+      "story": "Áo sân nhà của Zimbabwe mùa 2025 do Warrior Pride sản xuất. Ngày 29/12/2025, Zimbabwe thua Nam Phi 2–3 tại AFCON 2025. Tại giải này, đội hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'w-nam-2026-home': {
+      "brandName": "90mins+",
+      "title": "Namibia 2026 — Sân nhà (90mins+)",
+      "material": "Vải thể thao thi đấu chính hãng 90mins+ mùa giải 2026",
+      "collarLabel": "90mins+",
+      "story": "Áo sân nhà của Namibia mùa 2026 do 90mins+ sản xuất. Ngày 24/9/2026, Namibia thắng Cộng hòa Congo 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 3 trận."
+    },
+    'w-nam-2026-away': {
+      "brandName": "90mins+",
+      "title": "Namibia 2026 — Sân khách (90mins+)",
+      "material": "Vải thể thao thi đấu chính hãng 90mins+ mùa giải 2026",
+      "collarLabel": "90mins+",
+      "story": "Áo sân khách của Namibia mùa 2026 do 90mins+ sản xuất. Ngày 29/9/2026, Namibia thua Comoros 0–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 3 trận."
+    },
+    'tour-nam-2023-afcon': {
+      "brandName": "Vecchio",
+      "title": "Namibia 2023 — Áo Đấu AFCON 2023 (Vecchio)",
+      "material": "Polyester thi đấu chính thức Vecchio (2023)",
+      "collarLabel": "Trang phục thi đấu chính thức tại AFCON 2023 (Vecchio)",
+      "story": "Áo sân nhà của Namibia mùa 2023 do Vecchio sản xuất. Ngày 24/1/2024, Namibia hòa Mali 0–0 tại AFCON 2023. Trong 4 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 2 trận (không tính luân lưu)."
+    },
+    'w-mwi-2026-home': {
+      "brandName": "Admiral",
+      "title": "Malawi 2026 — Sân nhà (Admiral)",
+      "material": "Vải thể thao thi đấu chính hãng Admiral mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Malawi mùa 2026 do Admiral sản xuất. Ngày 25/9/2026, Malawi thắng Nam Sudan 2–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, hòa 1 trận, thua 2 trận."
+    },
+    'w-mwi-2026-away': {
+      "brandName": "Admiral",
+      "title": "Malawi 2026 — Sân khách (Admiral)",
+      "material": "Vải thể thao thi đấu chính hãng Admiral mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Malawi mùa 2026 do Admiral sản xuất. Ngày 6/10/2026, Malawi thua Angola 1–3 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, hòa 1 trận, thua 2 trận."
+    },
+    'fka-544275': {
+      "brandName": "Admiral",
+      "title": "Malawi 1975 — Sân nhà (Admiral)",
+      "material": "Polyester thi đấu chính hãng Admiral giai đoạn 1975",
+      "collarLabel": "Admiral",
+      "story": "Áo sân nhà của Malawi mùa 1975 do Admiral sản xuất. Ngày 30/3/1975, Malawi thua Zambia 1–6 tại vòng loại AFCON. Tính riêng năm 1975 tại vòng loại AFCON, đội hòa 1 trận, thua 1 trận."
+    },
+    'tour-mas-2018-asean': {
+      "brandName": "Nike",
+      "title": "Malaysia 2018 — Áo Đấu ASEAN / AFF Cup 2018 (Nike)",
+      "material": "Polyester thi đấu chính thức (2018)",
+      "collarLabel": "Trang phục thi đấu chính thức tại ASEAN / AFF Cup 2018",
+      "story": "Áo sân nhà của Malaysia mùa 2018 do Nike sản xuất. Ngày 12/11/2018, Malaysia thắng Lào 3–1 tại ASEAN / AFF Cup 2018. Malaysia giành ngôi á quân, xếp sau Việt Nam."
+    },
+    'w-kuw-2026-home': {
+      "brandName": "Adidas",
+      "title": "Kuwait 2026 — Sân nhà (Adidas)",
+      "material": "Vải thể thao thi đấu chính hãng Adidas mùa giải 2026",
+      "collarLabel": "Cổ tròn",
+      "story": "Áo sân nhà của Kuwait mùa 2026 do Adidas sản xuất. Ngày 26/9/2026, Kuwait thua Iraq 2–3 tại Gulf Cup. Tính riêng năm 2026 tại Gulf Cup, đội thua 3 trận."
+    },
+    'tour-cgo-1972-afcon': {
+      "brandName": "Chưa xác định",
+      "title": "Cộng hòa Congo 1972 — Áo Đấu AFCON 1972",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Cộng hòa Congo mùa 1972. Ngày 29/2/1972, Cộng hòa Congo thắng Sudan 4–2 tại AFCON 1972. Trong 5 trận tại giải, đội thắng 3 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-cgo-1968-afcon': {
+      "brandName": "Chưa xác định",
+      "title": "Cộng hòa Congo 1968 — Áo Đấu AFCON 1968",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Cộng hòa Congo mùa 1968. Ngày 12/1/1968, Cộng hòa Congo thua CHDC Congo 0–3 tại AFCON 1968. Trong 3 trận tại giải, đội thua 3 trận (không tính luân lưu)."
+    },
+    'w-bdi-2026-home': {
+      "brandName": "Wanam",
+      "title": "Burundi 2026 — Áo Đấu Sân Nhà Chính Thức (Wanam)",
+      "material": "Vải thể thao thi đấu chính hãng Wanam mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Chuyển sắc dọc thân áo",
+      "story": "Áo sân nhà của Burundi mùa 2026 do Wanam sản xuất. Ngày 31/3/2026, Burundi thắng Chad 4–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 3 trận, thua 1 trận."
+    },
+    'w-bdi-2026-away': {
+      "brandName": "Wanam",
+      "title": "Burundi 2026 — Áo Đấu Sân Khách (Wanam)",
+      "material": "Vải thể thao thi đấu chính hãng Wanam mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Burundi mùa 2026 do Wanam sản xuất. Ngày 27/3/2026, Burundi thắng Chad 4–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 3 trận, thua 1 trận."
+    },
+    'w-guy-2026-home': {
+      "brandName": "Meyba",
+      "title": "Guyana 2026 — Sân nhà (Meyba) · Ảnh dựng 3D",
+      "material": "Ảnh dựng 3D theo tư liệu năm 2026",
+      "collarLabel": "Cổ chữ V",
+      "story": "Áo sân nhà của Guyana mùa 2026 do Meyba sản xuất. Ngày 27/3/2026, Guyana thắng Dominica 2–0 tại CONCACAF Series. Tính riêng năm 2026 tại CONCACAF Series, đội thắng 2 trận."
+    },
+    'w-guy-2026-away': {
+      "brandName": "Meyba",
+      "title": "Guyana 2026 — Sân khách (Meyba)",
+      "material": "Vải thể thao thi đấu chính hãng Meyba mùa giải 2026",
+      "collarLabel": "Meyba",
+      "story": "Áo sân khách của Guyana mùa 2026 do Meyba sản xuất. Ngày 24/9/2026, Guyana thắng Puerto Rico 1–0 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thắng 6 trận."
+    },
+    'tour-ind-2015-saff': {
+      "brandName": "Nike",
+      "title": "Ấn Độ 2015 — Áo Đấu SAFF Championship 2015 (Nike)",
+      "material": "Polyester thi đấu chính thức (2015)",
+      "collarLabel": "Trang phục thi đấu chính thức tại SAFF Championship 2015",
+      "story": "Áo sân nhà của Ấn Độ mùa 2015 do Nike sản xuất. Ngày 25/12/2015, Ấn Độ thắng Sri Lanka 2–0 tại SAFF Championship 2015. Ấn Độ vô địch giải đấu, còn Afghanistan giành ngôi á quân."
+    },
+    'w-ltu-2026-home': {
+      "brandName": "Hummel",
+      "title": "Litva 2026 — Sân nhà (Hummel)",
+      "material": "Vải thể thao thi đấu chính hãng Hummel mùa giải 2026",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Litva mùa 2026 do Hummel sản xuất. Ngày 16/11/2026, Litva thắng Liechtenstein 2–1 tại UEFA Nations League. Tính riêng năm 2026 tại UEFA Nations League, đội thắng 2 trận, hòa 1 trận, thua 1 trận."
+    },
+    'w-ltu-2026-away': {
+      "brandName": "Hummel",
+      "title": "Litva 2026 — Sân khách (Hummel)",
+      "material": "Vải thể thao thi đấu chính hãng Hummel mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Litva mùa 2026 do Hummel sản xuất. Ngày 24/9/2026, Litva thắng Liechtenstein 2–0 tại UEFA Nations League. Tính riêng năm 2026 tại UEFA Nations League, đội thắng 2 trận, hòa 1 trận, thua 1 trận."
+    },
+    'tour-sgp-2024-asean': {
+      "brandName": "Nike",
+      "title": "Singapore 2024 — Áo Đấu ASEAN / AFF Cup 2024 (Nike)",
+      "material": "Polyester thi đấu chính thức (2024)",
+      "collarLabel": "Trang phục thi đấu chính thức tại ASEAN / AFF Cup 2024",
+      "story": "Áo sân nhà của Singapore mùa 2024 do Nike sản xuất. Ngày 11/12/2024, Singapore thắng Campuchia 2–1 tại ASEAN / AFF Cup 2024. Trong 6 trận tại giải, đội thắng 2 trận, hòa 1 trận, thua 3 trận (không tính luân lưu)."
+    },
+    'tour-sgp-2018-asean': {
+      "brandName": "Nike",
+      "title": "Singapore 2018 — Áo Đấu ASEAN / AFF Cup 2018 (Nike)",
+      "material": "Polyester thi đấu chính thức (2018)",
+      "collarLabel": "Trang phục thi đấu chính thức tại ASEAN / AFF Cup 2018",
+      "story": "Áo sân nhà của Singapore mùa 2018 do Nike sản xuất. Ngày 9/11/2018, Singapore thắng Indonesia 1–0 tại ASEAN / AFF Cup 2018. Trong 4 trận tại giải, đội thắng 2 trận, thua 2 trận."
+    },
+    'tour-mya-2016-asean': {
+      "brandName": "FBT",
+      "title": "Myanmar 2016 — Áo Đấu ASEAN / AFF Cup 2016 (FBT)",
+      "material": "Polyester thi đấu chính thức (2016)",
+      "collarLabel": "Trang phục thi đấu chính thức tại ASEAN / AFF Cup 2016",
+      "story": "Áo sân nhà của Myanmar mùa 2016 do FBT sản xuất. Ngày 23/11/2016, Myanmar thắng Campuchia 3–1 tại ASEAN / AFF Cup 2016. Trong 5 trận tại giải, đội thắng 2 trận, thua 3 trận."
+    },
+    'w-swz-2026-home': {
+      "brandName": "Umbro",
+      "title": "Eswatini 2026 — Sân nhà (Umbro)",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Eswatini mùa 2026 do Umbro sản xuất. Ngày 31/3/2026, Eswatini thua Eritrea 1–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'w-swz-2026-away': {
+      "brandName": "Umbro",
+      "title": "Eswatini 2026 — Sân khách (Umbro)",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân khách của Eswatini mùa 2026 do Umbro sản xuất. Ngày 25/3/2026, Eswatini thua Eritrea 0–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'tour-png-2024-ofc': {
+      "brandName": "Veto",
+      "title": "Papua New Guinea 2024 — Áo Đấu OFC Nations Cup 2024 (Veto)",
+      "material": "Polyester thi đấu chính thức (2024)",
+      "collarLabel": "Trang phục thi đấu chính thức tại OFC Nations Cup 2024",
+      "story": "Áo sân nhà của Papua New Guinea mùa 2024 do Veto sản xuất. Ngày 19/6/2024, Papua New Guinea hòa Tahiti 1–1 tại OFC Nations Cup 2024. Trong 3 trận tại giải, đội thắng 1 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'tour-afg-2011-saff': {
+      "brandName": "Hummel",
+      "title": "Afghanistan 2011 — Áo Đấu SAFF Championship 2011 (Hummel)",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác minh",
+      "story": "Áo sân nhà của Afghanistan mùa 2011 do Hummel sản xuất. Ngày 9/12/2011, Afghanistan thắng Nepal 1–0 tại SAFF Championship 2011. Afghanistan giành ngôi á quân, xếp sau Ấn Độ."
+    },
+    'w-ssd-2026-home': {
+      "brandName": "AB Sport",
+      "title": "Nam Sudan 2026 — Sân nhà (AB Sport)",
+      "material": "Vải thể thao thi đấu chính hãng AB Sport mùa giải 2026",
+      "collarLabel": "AB Sport",
+      "story": "Áo sân nhà của Nam Sudan mùa 2026 do AB Sport sản xuất. Ngày 26/3/2026, Nam Sudan thắng Djibouti 4–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 5 trận."
+    },
+    'w-ssd-2026-away': {
+      "brandName": "AB Sport",
+      "title": "Nam Sudan 2026 — Áo Đấu Sân Khách (AB Sport)",
+      "material": "Vải thể thao thi đấu chính hãng AB Sport mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Nam Sudan mùa 2026 do AB Sport sản xuất. Ngày 25/9/2026, Nam Sudan thua Malawi 1–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 5 trận."
+    },
+    'w-ber-2026-home': {
+      "brandName": "Score",
+      "title": "Bermuda 2026 — Sân nhà (Score)",
+      "material": "Vải thể thao thi đấu chính hãng Score mùa giải 2026",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Bermuda mùa 2026 do Score sản xuất. Ngày 25/9/2026, Bermuda thua Guadeloupe 1–2 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thua 6 trận."
+    },
+    'tour-mdv-2018-saff': {
+      "brandName": "Joma",
+      "title": "Maldives 2018 — Áo Đấu SAFF Championship 2018 (Joma)",
+      "material": "Polyester thi đấu chính thức (2018)",
+      "collarLabel": "Trang phục thi đấu chính thức tại SAFF Championship 2018",
+      "story": "Áo sân nhà của Maldives mùa 2018 do Joma sản xuất. Ngày 15/9/2018, Maldives thắng Ấn Độ 2–1 tại SAFF Championship 2018. Maldives vô địch giải đấu, còn Ấn Độ giành ngôi á quân."
+    },
+    'fka-348518': {
+      "brandName": "Umbro",
+      "title": "Maldives 1997 — Sân khách (Umbro)",
+      "material": "Polyester thi đấu chính hãng Umbro giai đoạn 1997",
+      "collarLabel": "Umbro",
+      "story": "Áo sân khách của Maldives mùa 1997 do Umbro sản xuất. Ngày 4/6/1997, Maldives thua Syria 0–12 tại vòng loại World Cup. Tính riêng năm 1997 tại vòng loại World Cup, đội thua 6 trận."
+    },
+    'w-mri-2026-home': {
+      "brandName": "Nivia",
+      "title": "Mauritius 2026 — Áo Đấu Sân Nhà Chính Thức (Nivia)",
+      "material": "Vải thể thao thi đấu chính hãng Nivia mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối ngực trên tương phản",
+      "story": "Áo sân nhà của Mauritius mùa 2026 do Nivia sản xuất. Ngày 31/3/2026, Mauritius hòa Somalia 0–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 2 trận."
+    },
+    'w-mri-2026-away': {
+      "brandName": "Nivia",
+      "title": "Mauritius 2026 — Sân khách (Nivia)",
+      "material": "Vải thể thao thi đấu chính hãng Nivia mùa giải 2026",
+      "collarLabel": "Nivia",
+      "story": "Áo sân khách của Mauritius mùa 2026 do Nivia sản xuất. Ngày 27/3/2026, Mauritius hòa Somalia 0–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 2 trận."
+    },
+    'w-cha-2026-home': {
+      "brandName": "YP",
+      "title": "Chad 2026 — Áo Đấu Sân Nhà Chính Thức (YP)",
+      "material": "Vải thể thao thi đấu chính hãng YP mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Chad mùa 2026 do YP sản xuất. Ngày 27/3/2026, Chad thua Burundi 0–4 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'w-cha-2026-away': {
+      "brandName": "YP",
+      "title": "Chad 2026 — Sân khách (YP)",
+      "material": "Vải thể thao thi đấu chính hãng YP mùa giải 2026",
+      "collarLabel": "YP",
+      "story": "Áo sân khách của Chad mùa 2026 do YP sản xuất. Ngày 31/3/2026, Chad thua Burundi 0–4 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'w-blz-2026-home': {
+      "brandName": "Chưa xác định",
+      "title": "Belize 2026 — Sân nhà",
+      "material": "Chưa xác minh",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Belize mùa 2026. Ngày 26/9/2026, Belize thắng Sint Maarten 1–0 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thắng 1 trận, thua 5 trận."
+    },
+    'w-sri-2026-home': {
+      "brandName": "Nexxus",
+      "title": "Sri Lanka 2026 — Sân nhà (Nexxus)",
+      "material": "Vải thể thao thi đấu chính hãng Nexxus mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Sri Lanka mùa 2026 do Nexxus sản xuất. Ngày 8/11/2026, Sri Lanka hòa Bhutan 2–2 tại SAFF Championship 2026. Tại giải này, đội hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'w-sri-2026-away': {
+      "brandName": "Nexxus",
+      "title": "Sri Lanka 2026 — Sân khách (Nexxus)",
+      "material": "Vải thể thao thi đấu chính hãng Nexxus mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Sri Lanka mùa 2026 do Nexxus sản xuất. Ngày 11/11/2026, Sri Lanka thua Bangladesh 0–4 tại SAFF Championship 2026. Tại giải này, đội hòa 1 trận, thua 1 trận (không tính luân lưu)."
+    },
+    'w-eri-2026-home': {
+      "brandName": "AMS",
+      "title": "Eritrea 2026 — Sân nhà (AMS)",
+      "material": "Vải thể thao thi đấu chính hãng AMS mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Eritrea mùa 2026 do AMS sản xuất. Ngày 25/3/2026, Eritrea thắng Eswatini 2–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 3 trận."
+    },
+    'w-eri-2026-away': {
+      "brandName": "Chưa xác định",
+      "title": "Eritrea 2026 — Sân khách",
+      "material": "Vải thể thao thi đấu chính hãng mùa giải 2026",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân khách của Eritrea mùa 2026. Ngày 31/3/2026, Eritrea thắng Eswatini 2–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 3 trận."
+    },
+    'w-cok-2026-home': {
+      "brandName": "Lotto",
+      "title": "Quần đảo Cook 2026 — Sân nhà (Lotto)",
+      "material": "Vải thể thao thi đấu chính hãng Lotto mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Quần đảo Cook mùa 2026 do Lotto sản xuất. Ngày 1/10/2026, Quần đảo Cook thắng Tahiti 3–2 trong trận giao hữu."
+    },
+    'h-cok-2015-home-54842': {
+      "brandName": "Lotto",
+      "title": "Quần đảo Cook 2014 — Áo Sân nhà (Lotto)",
+      "material": "Polyester thi đấu Lotto giai đoạn 2014",
+      "collarLabel": "Cổ tròn thể thao • Sọc ngang",
+      "story": "Áo sân nhà của Quần đảo Cook mùa 2014 do Lotto sản xuất. Chưa có đủ tư liệu để xác nhận trận đấu cụ thể mà đội mặc mẫu này."
+    },
+    'h-sam-1997-home-22848': {
+      "brandName": "Puma",
+      "title": "Samoa 1996 — Áo Sân nhà (Puma)",
+      "material": "Polyester thi đấu Puma giai đoạn 1996",
+      "collarLabel": "Cổ bẻ Polo truyền thống • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Samoa mùa 1996 do Puma sản xuất. Ngày 13/11/1996, Samoa thắng Quần đảo Cook 2–1 tại vòng loại World Cup. Tính riêng năm 1996 tại vòng loại World Cup, đội thắng 1 trận, thua 1 trận."
+    },
+    'w-mng-2026-home': {
+      "brandName": "Kelme",
+      "title": "Mông Cổ 2026 — Áo Đấu Sân Nhà Chính Thức (Kelme)",
+      "material": "Vải thể thao thi đấu chính hãng Kelme mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Mông Cổ mùa 2026 do Kelme sản xuất. Ngày 31/5/2026, Mông Cổ thua Singapore 0–4 trong trận giao hữu."
+    },
+    'w-mng-2026-away': {
+      "brandName": "Kelme",
+      "title": "Mông Cổ 2026 — Áo Đấu Sân Khách (Kelme)",
+      "material": "Vải thể thao thi đấu chính hãng Kelme mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Sọc ngang",
+      "story": "Áo sân khách của Mông Cổ mùa 2026 do Kelme sản xuất. Ngày 31/5/2026, Mông Cổ thua Singapore 0–4 trong trận giao hữu."
+    },
+    'w-mac-2026-home': {
+      "brandName": "Adidas",
+      "title": "Ma Cao (TQ) 2026 — Sân nhà (Adidas)",
+      "material": "Vải thể thao thi đấu chính hãng Adidas mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Mảng phối ngực trên tương phản",
+      "story": "Áo sân nhà của Ma Cao (TQ) mùa 2026 do Adidas sản xuất. Ngày 29/3/2026, Ma Cao (TQ) thua Tanzania 0–6 tại FIFA Series. Tính riêng năm 2026 tại FIFA Series, đội thua 2 trận."
+    },
+    'w-stp-2026-home': {
+      "brandName": "G7",
+      "title": "São Tomé và Príncipe 2026 — Sân nhà (G7)",
+      "material": "Vải thể thao thi đấu chính hãng mùa giải 2026",
+      "collarLabel": "G7",
+      "story": "Áo sân nhà của São Tomé và Príncipe mùa 2026 do G7 sản xuất. Ngày 27/3/2026, São Tomé và Príncipe thua Ethiopia 0–3 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'w-stp-2026-away': {
+      "brandName": "G7",
+      "title": "São Tomé và Príncipe 2026 — Sân khách (G7)",
+      "material": "Vải thể thao thi đấu chính hãng G7 mùa giải 2026",
+      "collarLabel": "G7",
+      "story": "Áo sân khách của São Tomé và Príncipe mùa 2026 do G7 sản xuất. Ngày 31/3/2026, São Tomé và Príncipe thua Ethiopia 0–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
+    },
+    'w-dji-2026-home': {
+      "brandName": "AB Sport",
+      "title": "Djibouti 2026 — Sân nhà (AB Sport)",
+      "material": "Vải thể thao thi đấu chính hãng AB Sport mùa giải 2026",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân nhà của Djibouti mùa 2026 do AB Sport sản xuất. Ngày 29/3/2026, Djibouti thắng Nam Sudan 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 1 trận."
+    },
+    'w-dji-2026-away': {
+      "brandName": "AB Sport",
+      "title": "Djibouti 2026 — Sân khách (AB Sport)",
+      "material": "Vải thể thao thi đấu chính hãng AB Sport mùa giải 2026",
+      "collarLabel": "Chưa xác định",
+      "story": "Áo sân khách của Djibouti mùa 2026 do AB Sport sản xuất. Ngày 29/3/2026, Djibouti thắng Nam Sudan 1–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 1 trận, thua 1 trận."
+    },
+    'w-som-2026-home': {
+      "brandName": "A2Z Sports",
+      "title": "Somalia 2026 — Sân nhà (A2Z Sports)",
+      "material": "Vải thể thao thi đấu chính hãng A2Z Sports mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Sọc dọc",
+      "story": "Áo sân nhà của Somalia mùa 2026 do A2Z Sports sản xuất. Ngày 27/3/2026, Somalia hòa Mauritius 0–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 2 trận, thua 4 trận."
+    },
+    'w-som-2026-away': {
+      "brandName": "A2Z Sports",
+      "title": "Somalia 2026 — Sân khách (A2Z Sports)",
+      "material": "Vải thể thao thi đấu chính hãng A2Z Sports mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Somalia mùa 2026 do A2Z Sports sản xuất. Ngày 31/3/2026, Somalia hòa Mauritius 0–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 2 trận, thua 4 trận."
+    },
+    'w-gum-2026-home': {
+      "brandName": "Macron",
+      "title": "Guam 2026 — Sân nhà (Macron)",
+      "material": "Vải thể thao thi đấu chính hãng Macron mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Guam mùa 2026 do Macron sản xuất. Ngày 28/3/2026, Guam thắng Samoa thuộc Mỹ 6–0 tại FIFA Series. Tính riêng năm 2026 tại FIFA Series, đội thắng 1 trận, thua 1 trận."
+    },
+    'w-tca-2026-home': {
+      "brandName": "BOL",
+      "title": "Quần đảo Turks và Caicos 2026 — Sân nhà (BOL)",
+      "material": "Vải thể thao thi đấu chính hãng BOL mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Quần đảo Turks và Caicos mùa 2026 do BOL sản xuất. Ngày 29/9/2026, Quần đảo Turks và Caicos thắng Quần đảo Virgin (Anh) 3–0 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thắng 2 trận, thua 2 trận."
+    },
+    'w-tca-2026-away': {
+      "brandName": "BOL",
+      "title": "Quần đảo Turks và Caicos 2026 — Sân khách (BOL)",
+      "material": "Vải thể thao thi đấu chính hãng BOL mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Quần đảo Turks và Caicos mùa 2026 do BOL sản xuất. Ngày 29/9/2026, Quần đảo Turks và Caicos thắng Quần đảo Virgin (Anh) 3–0 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thắng 2 trận, thua 2 trận."
+    },
+    'w-sey-2026-home': {
+      "brandName": "Adidas",
+      "title": "Seychelles 2026 — Sân nhà (Adidas)",
+      "material": "Vải thể thao thi đấu chính hãng Adidas mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân nhà của Seychelles mùa 2026 do Adidas sản xuất. Ngày 26/3/2026, Seychelles hòa Lesotho 0–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 1 trận, thua 1 trận."
+    },
+    'w-sey-2026-away': {
+      "brandName": "Adidas",
+      "title": "Seychelles 2026 — Sân khách (Adidas)",
+      "material": "Vải thể thao thi đấu chính hãng Adidas mùa giải 2026",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế nguyên khối chuẩn màu thực tế",
+      "story": "Áo sân khách của Seychelles mùa 2026 do Adidas sản xuất. Ngày 29/3/2026, Seychelles thua Lesotho 1–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội hòa 1 trận, thua 1 trận."
+    },
+    'champ-asian-1996': {
+      "brandName": "Shammel",
+      "title": "Ả Rập Xê Út 1996 — Áo Vô Địch AFC Asian Cup (Shammel)",
+      "material": "Trang phục thi đấu chính thức đội tuyển Ả Rập Xê Út năm 1996 (Shammel)",
+      "collarLabel": "Áo đấu vô địch AFC Asian Cup 1996 • Shammel",
+      "story": "Chiếc áo đấu lịch sử đồng hành cùng Đội tuyển Ả Rập Xê Út lên ngôi vô địch AFC Asian Cup 1996 (danh hiệu thứ 3) tại UAE, sau chiến thắng 0–0 (4–2 pen) trước UAE ở trận chung kết. Ả Rập Xê Út đánh bại chủ nhà UAE trên chấm luân lưu để lần thứ 3 đăng quang châu Á."
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
