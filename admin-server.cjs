@@ -673,3 +673,8 @@ module.exports = function admin(port, opts = {}) {
     notifyPhotoRequest: (entry) => broadcast({ type: 'photo-request', id: entry?.id || '', kitTitle: entry?.kitTitle || '' })
   };
 };
+
+if (require.main === module) {
+  const port = Number(process.env.FH_ADMIN_PORT || 8091);
+  module.exports(port);
+}

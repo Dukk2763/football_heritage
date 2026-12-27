@@ -69,8 +69,23 @@ function loadDotEnv(){
     }
   }catch{}
 }
-exports.auto=()=>{
+exports.auto=(opts={})=>{
   loadDotEnv();
+  const forceLocal=Boolean(opts&&opts.forceLocal||process.argv.includes('--local')||process.env.FH_USE_LOCAL==='1');
+  if(forceLocal){
+    if(process.env.FH_LOCAL_DATABASE_URL){
+      process.env.FH_DATABASE_URL=process.env.FH_LOCAL_DATABASE_URL;
+      if(process.env.FH_LOCAL_REDIS_URL)process.env.FH_REDIS_URL=process.env.FH_LOCAL_REDIS_URL;
+      else if(process.platform==='win32'&&fs.existsSync(cfg)){configure(false,true);startRedis();}
+      return;
+    }
+    if(process.platform==='win32'&&fs.existsSync(cfg)){
+      configure(true,true);
+      startPostgres();
+      startRedis();
+      return;
+    }
+  }
   if(process.platform!=='win32'||!fs.existsSync(enabled))return;
   const localDb=!process.env.FH_DATABASE_URL,localRedis=!process.env.FH_REDIS_URL;
   if(!localDb&&!localRedis)return;

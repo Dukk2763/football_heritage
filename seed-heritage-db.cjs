@@ -1387,14 +1387,20 @@ async function seedStep5(client, ctx, overwrite = false) {
 
 let seedingPromise = null;
 
-async function seedAll({ overwrite = false } = {}) {
-  services.auto();
+async function seedAll({ overwrite = false, forceLocal = false, verbose = false } = {}) {
+  services.auto({ forceLocal });
   if (!db.isConfigured()) throw new Error('Chưa cấu hình kết nối PostgreSQL (FH_DATABASE_URL)');
   if (seedingPromise) return seedingPromise;
 
+  const log = (...args) => { if (verbose) console.log('[db:sync]', ...args); };
   seedingPromise = (async () => {
     const t0 = Date.now();
+    try {
+      const u = new URL(process.env.FH_DATABASE_URL);
+      log(`Kết nối PostgreSQL: ${u.hostname}:${u.port || 5432}${u.pathname} (overwrite=${overwrite})`);
+    } catch {}
     await db.ensureReady();
+    log('Đang đọc dữ liệu web...');
     const ctx = createSandbox();
     loadJsFiles(ctx, [
       'fifa-meta.js',
@@ -1454,10 +1460,15 @@ async function seedAll({ overwrite = false } = {}) {
     let summary;
     try {
       await client.query('BEGIN');
+      log('1/5 Đồng bộ góp ý, đánh giá cộng đồng & lượt truy cập...');
       const s1 = await seedStep1(client, overwrite);
+      log('2/5 Đồng bộ 211 ĐTQG, CLB, cầu thủ, đội hình & H2H...');
       const s2 = await seedStep2(client, ctx, overwrite);
+      log('3/5 Đồng bộ áo đấu (status + studio_photo), studio_photo_map, kit_sponsors, SVĐ & bóng...');
       const s3 = await seedStep3(client, ctx, overwrite);
+      log('4/5 Đồng bộ giải đấu, BXH, lịch sử vô địch & giải thưởng...');
       const s4 = await seedStep4(client, ctx, overwrite);
+      log('5/5 Đồng bộ HLV, định giá, kỷ lục, scandal, chuyển nhượng, OTD & 22 ĐTQG giải thể...');
       const s5 = await seedStep5(client, ctx, overwrite);
       await client.query('COMMIT');
       summary = { step1: s1, step2: s2, step3: s3, step4: s4, step5: s5 };
@@ -1468,10 +1479,12 @@ async function seedAll({ overwrite = false } = {}) {
       client.release();
     }
 
+    log('Đang làm mới Redis cache...');
     if (overwrite) {
       await require('./redis-cache.cjs').delPrefix('');
     }
     const cacheResult = await db.warmRedisCache(3600);
+    log(`Hoàn tất sau ${((Date.now() - t0) / 1000).toFixed(1)}s!`);
     return {
       ok: true,
       elapsedMs: Date.now() - t0,
@@ -1514,7 +1527,8 @@ module.exports = { seedAll, ensureSeeded };
 
 if (require.main === module) {
   const overwrite = process.argv.includes('--force');
-  seedAll({ overwrite })
+  const forceLocal = process.argv.includes('--local');
+  seedAll({ overwrite, forceLocal, verbose: true })
     .then(async (res) => {
       console.log(JSON.stringify(res, null, 2));
       await require('./redis-cache.cjs').close();
