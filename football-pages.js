@@ -426,49 +426,33 @@
       align();
       scale(+b.dataset.zoom);
     }));
+    function clientToSvg(clientX, clientY) {
+      const ctm = svg.getScreenCTM();
+      if (!ctm) return null;
+      return new DOMPoint(clientX, clientY).matrixTransform(ctm.inverse());
+    }
     svg.addEventListener(
       'wheel',
       (e) => {
-        if (worldMap && k === 1 && e.deltaY > 0 && svg.getBoundingClientRect().bottom <= innerHeight) return;
+        if (!e.ctrlKey && worldMap && k === 1 && e.deltaY > 0 && svg.getBoundingClientRect().bottom <= innerHeight) return;
         e.preventDefault();
         align();
-        const ctm = svg.getScreenCTM();
-        if (!ctm) return;
-        const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(ctm.inverse());
+        const p = clientToSvg(e.clientX, e.clientY);
+        if (!p) return;
         const delta = e.deltaY * (e.deltaMode ? 32 : 1);
-        scale(worldMap ? Math.exp(-Math.max(-100, Math.min(100, delta)) * 0.0025) : delta < 0 ? 1.25 : 0.8, p.x, p.y);
+        const sens = e.ctrlKey ? 0.01 : 0.0028;
+        scale(Math.exp(-Math.max(-120, Math.min(120, delta)) * sens), p.x, p.y);
       },
       { passive: false }
     );
-    const touches = new Map();
-    const distance = () => {
-      const [a, b] = touches.values();
-      return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-    };
+    let suppressClickUntil = 0;
     svg.onpointerdown = (e) => {
-      touches.set(e.pointerId, e);
-      if (touches.size > 1) {
-        drag = null;
-        moved = true;
-        return;
-      }
+      if (e.pointerType === 'touch') return;
       moved = false;
       drag = [e.clientX, e.clientY, x, y];
     };
     svg.onpointermove = (e) => {
-      if (touches.size === 2 && touches.has(e.pointerId)) {
-        const before = distance();
-        touches.set(e.pointerId, e);
-        const [a, b] = touches.values();
-        const ctm = svg.getScreenCTM();
-        if (ctm && before > 0) {
-          const pt = new DOMPoint((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2).matrixTransform(ctm.inverse());
-          scale(distance() / before, pt.x, pt.y);
-        }
-        return;
-      }
-      if (touches.has(e.pointerId)) touches.set(e.pointerId, e);
-      if (!drag) return;
+      if (e.pointerType === 'touch' || !drag) return;
       const dx = e.clientX - drag[0],
         dy = e.clientY - drag[1];
       if (!moved && Math.hypot(dx, dy) < 4) return;
@@ -481,16 +465,128 @@
       paint();
     };
     svg.onpointerup = svg.onpointercancel = (e) => {
-      touches.delete(e.pointerId);
+      if (e.pointerType === 'touch') return;
       drag = null;
     };
-    svg.onpointerleave = (e) => {
-      try { if (!svg.hasPointerCapture(e.pointerId)) touches.delete(e.pointerId); } catch {}
+    let touchDrag = null;
+    let pinchState = null;
+    let lastTapTime = 0;
+    let lastTapX = 0;
+    let lastTapY = 0;
+    svg.addEventListener('gesturestart', (e) => e.preventDefault(), { passive: false });
+    svg.addEventListener('gesturechange', (e) => e.preventDefault(), { passive: false });
+    svg.addEventListener(
+      'touchstart',
+      (e) => {
+        if (e.touches.length === 2) {
+          e.preventDefault();
+          const t0 = e.touches[0],
+            t1 = e.touches[1];
+          touchDrag = null;
+          moved = true;
+          lastTapTime = 0;
+          pinchState = {
+            dist: Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY),
+            midX: (t0.clientX + t1.clientX) / 2,
+            midY: (t0.clientY + t1.clientY) / 2
+          };
+          suppressClickUntil = Date.now() + 300;
+          return;
+        }
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          pinchState = null;
+          moved = false;
+          touchDrag = { startX: t.clientX, startY: t.clientY, startMapX: x, startMapY: y };
+        }
+      },
+      { passive: false }
+    );
+    svg.addEventListener(
+      'touchmove',
+      (e) => {
+        if (e.touches.length === 2) {
+          e.preventDefault();
+          const t0 = e.touches[0],
+            t1 = e.touches[1];
+          const dist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
+          const midX = (t0.clientX + t1.clientX) / 2;
+          const midY = (t0.clientY + t1.clientY) / 2;
+          if (!pinchState) {
+            pinchState = { dist, midX, midY };
+            return;
+          }
+          const prevMid = clientToSvg(pinchState.midX, pinchState.midY);
+          if (prevMid && pinchState.dist > 4 && dist > 4) {
+            scale(dist / pinchState.dist, prevMid.x, prevMid.y);
+            const currMid = clientToSvg(midX, midY);
+            if (currMid) {
+              x -= currMid.x - prevMid.x;
+              y -= currMid.y - prevMid.y;
+              paint();
+            }
+          }
+          pinchState = { dist, midX, midY };
+          moved = true;
+          suppressClickUntil = Date.now() + 300;
+          return;
+        }
+        if (e.touches.length === 1 && touchDrag) {
+          const t = e.touches[0];
+          const dx = t.clientX - touchDrag.startX;
+          const dy = t.clientY - touchDrag.startY;
+          if (!moved && Math.hypot(dx, dy) < 6) return;
+          e.preventDefault();
+          moved = true;
+          target = null;
+          const s = svg.getScreenCTM()?.a || 1;
+          x = touchDrag.startMapX - dx / s;
+          y = touchDrag.startMapY - dy / s;
+          paint();
+          suppressClickUntil = Date.now() + 260;
+        }
+      },
+      { passive: false }
+    );
+    const onTouchEnd = (e) => {
+      if (e.touches.length === 1) {
+        const t = e.touches[0];
+        pinchState = null;
+        touchDrag = { startX: t.clientX, startY: t.clientY, startMapX: x, startMapY: y };
+        moved = true;
+        suppressClickUntil = Date.now() + 260;
+        return;
+      }
+      if (e.touches.length === 0) {
+        if (e.type === 'touchend' && !moved && !pinchState && e.changedTouches.length === 1) {
+          const t = e.changedTouches[0];
+          const now = Date.now();
+          if (now - lastTapTime < 320 && Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY) < 28) {
+            e.preventDefault();
+            const pt = clientToSvg(t.clientX, t.clientY);
+            if (pt) scale(1.85, pt.x, pt.y);
+            lastTapTime = 0;
+            suppressClickUntil = now + 320;
+          } else {
+            lastTapTime = now;
+            lastTapX = t.clientX;
+            lastTapY = t.clientY;
+          }
+        }
+        pinchState = null;
+        touchDrag = null;
+      }
     };
+    svg.addEventListener('touchend', onTouchEnd, { passive: false });
+    svg.addEventListener('touchcancel', onTouchEnd, { passive: false });
     svg.addEventListener(
       'click',
       (e) => {
-        if (moved) e.stopImmediatePropagation();
+        if (moved || Date.now() < suppressClickUntil) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+          moved = false;
+        }
       },
       true
     );

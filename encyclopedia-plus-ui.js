@@ -761,8 +761,35 @@
       let startY = 0;
       let startVb = null;
       let dragScale = 1;
+      let suppressClickUntil = 0;
+
+      function zoomAtClientPoint(clientX, clientY, scaleFactor, panDx = 0, panDy = 0) {
+        const r = stage.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        mapDom.w = r.width;
+        mapDom.h = r.height;
+        const vb = state.vb;
+        const oldScale = Math.min(r.width / vb.w, r.height / vb.h);
+        const oldOffX = (r.width - vb.w * oldScale) * 0.5;
+        const oldOffY = (r.height - vb.h * oldScale) * 0.5;
+        const anchorX = vb.x + (clientX - panDx - r.left - oldOffX) / oldScale;
+        const anchorY = vb.y + (clientY - panDy - r.top - oldOffY) / oldScale;
+        const nextW = Math.max(1.4, Math.min(364, vb.w / scaleFactor));
+        const nextH = nextW * (148 / 364);
+        const nextScale = Math.min(r.width / nextW, r.height / nextH);
+        const nextOffX = (r.width - nextW * nextScale) * 0.5;
+        const nextOffY = (r.height - nextH * nextScale) * 0.5;
+        state.vb = clampVb({
+          x: anchorX - (clientX - r.left - nextOffX) / nextScale,
+          y: anchorY - (clientY - r.top - nextOffY) / nextScale,
+          w: nextW,
+          h: nextH
+        });
+        scheduleMapViewport();
+      }
 
       stage.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'touch') return;
         if (e.target.closest('.std-map-pin') || e.target.closest('.std-map-ctrl-bar') || e.target.closest('.std-map-hover-card')) return;
         measureStageBox();
         dragging = true;
@@ -775,7 +802,7 @@
       });
 
       stage.addEventListener('pointermove', (e) => {
-        if (!dragging || !startVb) return;
+        if (e.pointerType === 'touch' || !dragging || !startVb) return;
         const dx = e.clientX - startX;
         const dy = e.clientY - startY;
         state.vb = clampVb({
@@ -787,7 +814,8 @@
         scheduleMapViewport();
       });
 
-      const endDrag = () => {
+      const endDrag = (e) => {
+        if (e && e.pointerType === 'touch') return;
         if (!dragging) return;
         dragging = false;
         startVb = null;
@@ -797,28 +825,140 @@
       stage.addEventListener('pointerup', endDrag);
       stage.addEventListener('pointercancel', endDrag);
 
+      let touchDrag = null;
+      let touchMoved = false;
+      let pinchState = null;
+      let lastTapTime = 0;
+      let lastTapX = 0;
+      let lastTapY = 0;
+
+      stage.addEventListener('gesturestart', (e) => e.preventDefault(), { passive: false });
+      stage.addEventListener('gesturechange', (e) => e.preventDefault(), { passive: false });
+
+      stage.addEventListener('touchstart', (e) => {
+        if (e.target.closest('.std-map-ctrl-bar') || e.target.closest('.std-map-hover-card')) return;
+        measureStageBox();
+        if (e.touches.length === 2) {
+          e.preventDefault();
+          const t0 = e.touches[0];
+          const t1 = e.touches[1];
+          touchDrag = null;
+          touchMoved = true;
+          lastTapTime = 0;
+          dragging = true;
+          stage.classList.add('is-dragging');
+          pinchState = {
+            dist: Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY),
+            midX: (t0.clientX + t1.clientX) / 2,
+            midY: (t0.clientY + t1.clientY) / 2
+          };
+          suppressClickUntil = Date.now() + 300;
+          return;
+        }
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          pinchState = null;
+          touchMoved = false;
+          const vbSnap = { ...state.vb };
+          touchDrag = {
+            startX: t.clientX,
+            startY: t.clientY,
+            startVb: vbSnap,
+            scale: Math.min((mapDom.w || 1) / vbSnap.w, (mapDom.h || 1) / vbSnap.h) || 1
+          };
+        }
+      }, { passive: false });
+
+      stage.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2) {
+          e.preventDefault();
+          const t0 = e.touches[0];
+          const t1 = e.touches[1];
+          const dist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
+          const midX = (t0.clientX + t1.clientX) / 2;
+          const midY = (t0.clientY + t1.clientY) / 2;
+          if (!pinchState) {
+            pinchState = { dist, midX, midY };
+            return;
+          }
+          if (pinchState.dist > 4 && dist > 4) {
+            zoomAtClientPoint(midX, midY, dist / pinchState.dist, midX - pinchState.midX, midY - pinchState.midY);
+          }
+          pinchState = { dist, midX, midY };
+          touchMoved = true;
+          dragging = true;
+          stage.classList.add('is-dragging');
+          suppressClickUntil = Date.now() + 300;
+          return;
+        }
+        if (e.touches.length === 1 && touchDrag) {
+          const t = e.touches[0];
+          const dx = t.clientX - touchDrag.startX;
+          const dy = t.clientY - touchDrag.startY;
+          if (!touchMoved && Math.hypot(dx, dy) < 6) return;
+          e.preventDefault();
+          touchMoved = true;
+          dragging = true;
+          stage.classList.add('is-dragging');
+          state.vb = clampVb({
+            x: touchDrag.startVb.x - dx / touchDrag.scale,
+            y: touchDrag.startVb.y - dy / touchDrag.scale,
+            w: touchDrag.startVb.w,
+            h: touchDrag.startVb.h
+          });
+          scheduleMapViewport();
+          suppressClickUntil = Date.now() + 260;
+        }
+      }, { passive: false });
+
+      const onTouchEnd = (e) => {
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          measureStageBox();
+          pinchState = null;
+          const vbSnap = { ...state.vb };
+          touchDrag = {
+            startX: t.clientX,
+            startY: t.clientY,
+            startVb: vbSnap,
+            scale: Math.min((mapDom.w || 1) / vbSnap.w, (mapDom.h || 1) / vbSnap.h) || 1
+          };
+          touchMoved = true;
+          suppressClickUntil = Date.now() + 260;
+          return;
+        }
+        if (e.touches.length === 0) {
+          if (e.type === 'touchend' && !touchMoved && !pinchState && e.changedTouches.length === 1 && !e.target.closest('.std-map-pin')) {
+            const t = e.changedTouches[0];
+            const now = Date.now();
+            if (now - lastTapTime < 320 && Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY) < 28) {
+              e.preventDefault();
+              zoomAtClientPoint(t.clientX, t.clientY, 1.75);
+              lastTapTime = 0;
+              suppressClickUntil = now + 320;
+            } else {
+              lastTapTime = now;
+              lastTapX = t.clientX;
+              lastTapY = t.clientY;
+            }
+          }
+          pinchState = null;
+          touchDrag = null;
+          if (dragging) {
+            dragging = false;
+            stage.classList.remove('is-dragging');
+            scheduleMapViewport();
+          }
+        }
+      };
+      stage.addEventListener('touchend', onTouchEnd, { passive: false });
+      stage.addEventListener('touchcancel', onTouchEnd, { passive: false });
+
       stage.addEventListener('wheel', (e) => {
         e.preventDefault();
-        const r = stage.getBoundingClientRect();
-        if (!r.width || !r.height) return;
-        mapDom.w = r.width;
-        mapDom.h = r.height;
-        const vb = state.vb;
-        const scale = Math.min(r.width / vb.w, r.height / vb.h);
-        const offX = (r.width - vb.w * scale) * 0.5;
-        const offY = (r.height - vb.h * scale) * 0.5;
-        const mx = vb.x + (e.clientX - r.left - offX) / scale;
-        const my = vb.y + (e.clientY - r.top - offY) / scale;
-        const factor = e.deltaY < 0 ? 0.8 : 1.25;
-        const nextW = Math.max(1.4, Math.min(364, vb.w * factor));
-        const ratio = nextW / vb.w;
-        state.vb = clampVb({
-          x: mx - (mx - vb.x) * ratio,
-          y: my - (my - vb.y) * ratio,
-          w: nextW,
-          h: nextW * (148 / 364)
-        });
-        scheduleMapViewport();
+        const delta = e.deltaY * (e.deltaMode ? 32 : 1);
+        const sens = e.ctrlKey ? 0.01 : 0.0028;
+        zoomAtClientPoint(e.clientX, e.clientY, Math.exp(-Math.max(-120, Math.min(120, delta)) * sens));
       }, { passive: false });
 
       root.querySelector('#stdZoomInBtn')?.addEventListener('click', () => {
@@ -871,6 +1011,7 @@
         }
       });
       pinsLayer.addEventListener('click', (e) => {
+        if (Date.now() < suppressClickUntil) return;
         const pinEl = e.target.closest('.std-map-pin');
         if (!pinEl) return;
         e.stopPropagation();
@@ -952,7 +1093,7 @@
           <div class="std-atlas-head">
             <div>
               <strong>Bản Đồ Tương Tác Vị Trí ${list.length}/${items.length} Thánh Địa Sân Vận Động</strong>
-              <small class="muted">Kéo để di chuyển, cuộn chuột để thu phóng · Ấn trực tiếp vào vị trí SVĐ trên bản đồ hoặc danh sách bên phải để mở hồ sơ chi tiết</small>
+              <small class="muted">Kéo để di chuyển, chụm 2 ngón tay hoặc cuộn chuột để thu phóng · Ấn trực tiếp vào vị trí SVĐ trên bản đồ hoặc danh sách bên phải để mở hồ sơ chi tiết</small>
             </div>
             <div class="std-atlas-legend">
               ${[

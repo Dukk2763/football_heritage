@@ -237,6 +237,9 @@
   display: grid;
   place-items: center;
   overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
 }
 .fh-map svg {
   display: block;
@@ -870,6 +873,7 @@
   background: #101f32;
   color: #ffda75;
   padding: 7px 12px;
+  touch-action: manipulation;
 }
 @media (min-width: 760px) {
   .fh-atlas {
@@ -6386,6 +6390,7 @@ button.mv-line-card.is-clickable.active small {
   width: 100%;
   height: 100%;
   display: block;
+  touch-action: none;
   --std-u: 0.42;
 }
 .std-graticule line {
@@ -6442,6 +6447,7 @@ button.mv-line-card.is-clickable.active small {
   font-size: 0.84rem;
   font-weight: 800;
   cursor: pointer;
+  touch-action: manipulation;
   transition: border-color 0.14s, color 0.14s;
 }
 .std-map-ctrl-bar button:hover {
@@ -6452,6 +6458,7 @@ button.mv-line-card.is-clickable.active small {
   position: absolute;
   inset: 0;
   pointer-events: none;
+  touch-action: none;
   z-index: 4;
 }
 .std-map-pin {
@@ -6461,6 +6468,7 @@ button.mv-line-card.is-clickable.active small {
   transform: translate3d(0, 0, 0) translate(-50%, -50%);
   will-change: transform;
   pointer-events: auto;
+  touch-action: none;
   appearance: none;
   background: none;
   border: none;
@@ -8883,10 +8891,7 @@ button.mv-line-card.is-clickable.active small {
   overflow-y: auto;
 }
 
-/* Widen Bracket & Archive container + Group Tables so 1 team is ALWAYS strictly on 1 single line */
-main.container:has(> #view-wc-archive.active) {
-  width: min(1440px, calc(100% - 28px));
-}
+/* Bracket & Archive Group Tables (uses standard main.container width matching Lịch Sử Vô Địch) */
 #view-wc-archive .wca-groups-grid-v2,
 #view-wc-archive .wca-groups-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
