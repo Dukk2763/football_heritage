@@ -631,6 +631,7 @@ async function seedStep3(client, ctx, overwrite = false) {
         real_photo: rawPhoto,
         studio_photo: resolvedStudio,
         custom_photo: String(customPhotos[id] || ''),
+        status: k.qualityHidden ? 'hidden' : 'active',
         is_champion: Boolean(isChampionKit),
         champion_edition_id: String(championEditionId || ''),
         story: String(story || ''),
@@ -646,7 +647,7 @@ async function seedStep3(client, ctx, overwrite = false) {
       'id', 'country_id', 'fifa_code', 'country_name', 'confed', 'year', 'title',
       'kit_type', 'tournament', 'brand_name', 'primary_color', 'secondary_color',
       'accent_color', 'shorts_color', 'legend_name', 'legend_number', 'real_photo',
-      'studio_photo', 'custom_photo', 'is_champion', 'champion_edition_id', 'story', 'sort_order', 'data'
+      'studio_photo', 'custom_photo', 'status', 'is_champion', 'champion_edition_id', 'story', 'sort_order', 'data'
     ],
     kitRows,
     new Set(['data']),
@@ -655,9 +656,9 @@ async function seedStep3(client, ctx, overwrite = false) {
   if (overwrite && kitRows.length > 2199) {
     await client.query(`DELETE FROM kits WHERE NOT (id = ANY($1::text[]))`, [kitRows.map((r) => r.id)]);
   }
-  // Preserve any admin-approved global_kit_photos into kits.custom_photo
+  // Preserve any admin-approved global_kit_photos into kits.custom_photo and mark active
   await client.query(
-    `UPDATE kits k SET custom_photo = g.photo_url FROM global_kit_photos g WHERE k.id = g.kit_id AND k.custom_photo = '' AND g.photo_url <> ''`
+    `UPDATE kits k SET custom_photo = g.photo_url, status = 'active' FROM global_kit_photos g WHERE k.id = g.kit_id AND k.custom_photo = '' AND g.photo_url <> ''`
   );
 
   const studioMapRows = Object.entries(studioMap)
@@ -758,8 +759,11 @@ async function seedStep3(client, ctx, overwrite = false) {
     overwrite
   );
 
+  const hiddenKits = kitRows.filter((r) => r.status === 'hidden').length;
   return {
     kits: kitRows.length,
+    activeKits: kitRows.length - hiddenKits,
+    hiddenKits,
     studioPhotos: studioMapRows.length,
     kitSponsors: sponsorRows.length,
     stadiums: stadiumRows.length,

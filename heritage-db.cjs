@@ -225,6 +225,7 @@ CREATE TABLE IF NOT EXISTS kits (
   real_photo TEXT NOT NULL DEFAULT '',
   studio_photo TEXT NOT NULL DEFAULT '',
   custom_photo TEXT NOT NULL DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'active',
   is_champion BOOLEAN NOT NULL DEFAULT FALSE,
   champion_edition_id TEXT NOT NULL DEFAULT '',
   story TEXT NOT NULL DEFAULT '',
@@ -233,10 +234,13 @@ CREATE TABLE IF NOT EXISTS kits (
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 ALTER TABLE kits ADD COLUMN IF NOT EXISTS studio_photo TEXT NOT NULL DEFAULT '';
+ALTER TABLE kits ADD COLUMN IF NOT EXISTS status TEXT NOT NULL DEFAULT 'active';
+UPDATE kits SET status = 'hidden' WHERE status = 'active' AND data->>'qualityHidden' = 'true' AND custom_photo = '';
 CREATE INDEX IF NOT EXISTS idx_kits_country ON kits(country_id, year DESC);
 CREATE INDEX IF NOT EXISTS idx_kits_fifa ON kits(fifa_code, year DESC);
 CREATE INDEX IF NOT EXISTS idx_kits_confed ON kits(confed, year DESC);
 CREATE INDEX IF NOT EXISTS idx_kits_year ON kits(year DESC);
+CREATE INDEX IF NOT EXISTS idx_kits_status ON kits(status);
 
 CREATE TABLE IF NOT EXISTS stadiums (
   id TEXT PRIMARY KEY,
@@ -644,13 +648,14 @@ const TABLE_SPECS = {
     group: '3. Áo đấu, SVĐ & Bóng',
     cachePrefixes: ['kits:', 'bootstrap:'],
     publicInvalidate: '/api/db/',
-    listColumns: ['id', 'country_name', 'fifa_code', 'year', 'kit_type', 'brand_name', 'title'],
-    searchColumns: ['id', 'title', 'country_name', 'fifa_code', 'brand_name', 'tournament', 'legend_name'],
-    filterColumn: 'confed',
-    filterOptions: ['UEFA', 'CONMEBOL', 'AFC', 'CAF', 'CONCACAF', 'OFC'],
+    listColumns: ['id', 'status', 'country_name', 'fifa_code', 'year', 'kit_type', 'brand_name', 'title'],
+    searchColumns: ['id', 'status', 'title', 'country_name', 'fifa_code', 'brand_name', 'tournament', 'legend_name'],
+    filterColumn: 'status',
+    filterOptions: ['active', 'hidden'],
     orderBy: 'year DESC, fifa_code ASC, id ASC',
     fields: [
       { key: 'id', label: 'Mã mẫu áo (ID)', type: 'text', required: true },
+      { key: 'status', label: 'Trạng thái hiển thị (active / hidden)', type: 'select', options: ['active', 'hidden'] },
       { key: 'country_id', label: 'Mã quốc gia (country_id, vd: vietnam, fifa-mar)', type: 'text', required: true },
       { key: 'fifa_code', label: 'Mã FIFA (3 ký tự, vd: VIE, ESP)', type: 'text', required: true },
       { key: 'country_name', label: 'Tên đội tuyển', type: 'text', required: true },
@@ -1703,7 +1708,7 @@ async function getPaginatedKits({ page = 1, limit = 24, country = '', confed = '
     if (!list.length) return { total: 0, items: [] };
     const cacheKey = 'kits:ids:' + list.sort().join(',');
     return redisCache.remember(cacheKey, 1800, async () => {
-      const { rows } = await query(`SELECT * FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '') AND id = ANY($1::text[])`, [list]);
+      const { rows } = await query(`SELECT * FROM kits WHERE (status <> 'hidden' OR custom_photo <> '') AND id = ANY($1::text[])`, [list]);
       return { total: rows.length, items: rows.map((r) => formatKitRow(r, false)) };
     });
   }
@@ -1712,7 +1717,7 @@ async function getPaginatedKits({ page = 1, limit = 24, country = '', confed = '
   const offset = (p - 1) * l;
   const key = `kits:page:${p}:${l}:${country}:${confed}:${era}:${q.trim().toLowerCase()}`;
   return redisCache.remember(key, 1800, async () => {
-    const conds = ["(data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '')"];
+    const conds = ["(status <> 'hidden' OR custom_photo <> '')"];
     const args = [];
     if (country && country !== 'ALL') {
       args.push(country, country.toUpperCase());
@@ -1749,9 +1754,11 @@ async function getPaginatedKits({ page = 1, limit = 24, country = '', confed = '
 
 function formatKitRow(r, compact = false) {
   const extra = r.data || {};
+  const kitStatus = r.status || (extra.qualityHidden ? 'hidden' : 'active');
   const base = {
     ...extra,
     id: r.id,
+    status: kitStatus,
     countryId: r.country_id,
     fifaCode: r.fifa_code,
     countryName: r.country_name,
@@ -1773,6 +1780,8 @@ function formatKitRow(r, compact = false) {
     isChampionKit: r.is_champion || undefined,
     championEditionId: r.champion_edition_id || undefined
   };
+  if (kitStatus === 'hidden') base.qualityHidden = true;
+  else delete base.qualityHidden;
   if (compact) {
     // Keep concise 140-char snippet in compact catalog; full story loads via /api/db/kits
     base.story = r.story && r.story.length > 145 ? r.story.slice(0, 142) + '…' : (r.story || '');
@@ -1785,7 +1794,7 @@ function formatKitRow(r, compact = false) {
 
 async function getKitById(id) {
   return redisCache.remember(`kits:item:${id}`, 3600, async () => {
-    const { rows } = await query(`SELECT * FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '') AND id = $1`, [id]);
+    const { rows } = await query(`SELECT * FROM kits WHERE (status <> 'hidden' OR custom_photo <> '') AND id = $1`, [id]);
     return rows[0] ? formatKitRow(rows[0], false) : null;
   });
 }
@@ -1807,7 +1816,10 @@ async function getCustomPhotosMap() {
 async function setKitCustomPhoto(kitId, photoUrl, meta = {}) {
   await ensureReady();
   const cleanUrl = String(photoUrl || '').trim();
-  await query(`UPDATE kits SET custom_photo = $2, updated_at = NOW() WHERE id = $1`, [kitId, cleanUrl]);
+  await query(
+    `UPDATE kits SET custom_photo = $2, status = CASE WHEN $2 <> '' THEN 'active' ELSE status END, updated_at = NOW() WHERE id = $1`,
+    [kitId, cleanUrl]
+  );
   if (cleanUrl) {
     await query(
       `INSERT INTO global_kit_photos (kit_id, photo_url, collection_type, request_id, updated_at)
@@ -2318,7 +2330,7 @@ async function buildLiveKitsCatalogJs() {
   return redisCache.remember('kits:live_catalog_js', 3600, async () => {
     const [nationsRes, kitsRes] = await Promise.all([
       query(`SELECT id, fifa_code, name, name_en, flag, confed, fifa_rank, federation_code, federation_name, federation_crest, nickname, honors, brand_2026, featured, description, sort_order FROM nations ORDER BY sort_order ASC, fifa_rank ASC, fifa_code ASC`),
-      query(`SELECT * FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '') AND country_id NOT LIKE 'club-%' AND country_id NOT LIKE 'vn-club-%' ORDER BY year DESC, sort_order ASC, id ASC`)
+      query(`SELECT * FROM kits WHERE (status <> 'hidden' OR custom_photo <> '') AND country_id NOT LIKE 'club-%' AND country_id NOT LIKE 'vn-club-%' ORDER BY year DESC, sort_order ASC, id ASC`)
     ]);
     if (!nationsRes.rows.length || !kitsRes.rows.length) return null;
     const kitsByCountry = new Map();
@@ -2464,12 +2476,12 @@ async function warmRedisCache(ttlSeconds = 3600) {
   const warmedKeys = [];
   const tasks = [
     ['kits:summary', ttlSeconds, async () => {
-      const { rows } = await query(`SELECT COUNT(*)::int AS total_kits, COUNT(DISTINCT country_id)::int AS total_nations, MIN(year)::int AS min_year, MAX(year)::int AS max_year FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '')`);
+      const { rows } = await query(`SELECT COUNT(*)::int AS total_kits, COUNT(DISTINCT country_id)::int AS total_nations, MIN(year)::int AS min_year, MAX(year)::int AS max_year FROM kits WHERE (status <> 'hidden' OR custom_photo <> '')`);
       return { ...rows[0], warmedAt: new Date().toISOString() };
     }],
     ['kits:page:1:24::::', Math.min(ttlSeconds, 1800), async () => {
-      const { rows } = await query(`SELECT * FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '') ORDER BY year DESC, fifa_code ASC, id ASC LIMIT 24`);
-      const c = await query(`SELECT COUNT(*)::int AS total FROM kits WHERE (data->>'qualityHidden' IS DISTINCT FROM 'true' OR custom_photo <> '')`);
+      const { rows } = await query(`SELECT * FROM kits WHERE (status <> 'hidden' OR custom_photo <> '') ORDER BY year DESC, fifa_code ASC, id ASC LIMIT 24`);
+      const c = await query(`SELECT COUNT(*)::int AS total FROM kits WHERE (status <> 'hidden' OR custom_photo <> '')`);
       return { page: 1, limit: 24, total: c.rows[0].total, items: rows.map((r) => formatKitRow(r, false)) };
     }],
     ['nations:all_summary', ttlSeconds, async () => {
@@ -2638,7 +2650,7 @@ function coerceFieldValue(field, raw) {
     return raw === true || raw === 'true' || raw === 1 || raw === '1';
   }
   if (field.type === 'json') {
-    const arrayKeys = new Set(['players', 'tournament_players', 'matches', 'owned', 'wishlist', 'finals', 'finals_detail', 'trophies', 'groups', 'results', 'fixtures', 'major_honors', 'teams', 'stats', 'sections', 'highlights', 'chronicle']);
+    const arrayKeys = new Set(['players', 'tournament_players', 'matches', 'owned', 'wishlist', 'finals', 'finals_detail', 'trophies', 'groups', 'results', 'fixtures', 'major_honors', 'teams', 'stats', 'sections', 'highlights', 'chronicle', 'aliases', 'milestones', 'legends', 'kits', 'successors']);
     if (raw === undefined || raw === null || raw === '') return arrayKeys.has(field.key) ? [] : {};
     if (typeof raw === 'string') return JSON.parse(raw);
     return raw;
@@ -2662,6 +2674,19 @@ async function adminUpsertRow(tableId, payload) {
     }
   }
   // Auto-compute derived fields for specific tables
+  if (tableId === 'kits') {
+    if (record.status === 'hidden') {
+      record.data = { ...(record.data && typeof record.data === 'object' ? record.data : {}), qualityHidden: true };
+    } else if (record.status === 'active') {
+      if (record.data && typeof record.data === 'object') {
+        const nextData = { ...record.data };
+        delete nextData.qualityHidden;
+        record.data = nextData;
+      }
+    } else if (record.data && typeof record.data === 'object' && record.data.qualityHidden) {
+      record.status = 'hidden';
+    }
+  }
   if (tableId === 'club_squads' && Array.isArray(record.players)) {
     record.player_count = record.players.length || (Array.isArray(record.tournament_players) ? record.tournament_players.length : 0);
   }
