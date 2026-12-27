@@ -4255,8 +4255,8 @@ window.STUDIO_DARK_MAP = {
   "assets/real-photos/world/ASA-away.webp": "assets/cutouts/world/ASA-away.webp?v=20261227cla1",
   "assets/real-photos/world/ASA-home.jpg": "assets/cutouts/world/ASA-home-studio91.webp?v=20261227cla1",
   "assets/real-photos/world/ASA-home.webp": "assets/cutouts/world/ASA-home.webp?v=20261227cla1",
-  "assets/real-photos/world/ATG-away.jpg": "assets/cutouts/world/ATG-away-studio87.webp",
-  "assets/real-photos/world/ATG-home.jpg": "assets/cutouts/world/ATG-home-studio87.webp",
+  "assets/real-photos/world/ATG-away.jpg": "assets/cutouts/world/ATG-away-studio87.webp?v=20261227atg1",
+  "assets/real-photos/world/ATG-home.jpg": "assets/cutouts/world/ATG-home-studio87.webp?v=20261227atg1",
   "assets/real-photos/world/AUS-away.jpg": "assets/cutouts/world/AUS-away.webp?v=20261225aus1",
   "assets/real-photos/world/AUS-away.webp": "assets/cutouts/world/AUS-away.webp?v=20261225aus1",
   "assets/real-photos/world/AUS-home.jpg": "assets/cutouts/world/AUS-home.webp?v=20261225aus1",
@@ -5527,4 +5527,7 @@ window.STUDIO_DARK_MAP = {
   "assets/cutouts/gemini143/h-smr-2004-home-15920.webp": "assets/cutouts/gemini143/h-smr-2004-home-15920.webp?v=20261227cla1",
   "assets/cutouts/gemini143/h-smr-1994-home-30635.webp": "assets/cutouts/gemini143/h-smr-1994-home-30635.webp?v=20261227cla1",
   "assets/cutouts/gemini143/h-smr-1990-home-87109.webp": "assets/cutouts/gemini143/h-smr-1990-home-87109.webp?v=20261227cla1",
+  "assets/cutouts/gemini143/w-atg-2026-home.webp": "assets/cutouts/gemini143/w-atg-2026-home.webp?v=20261227atg1",
+  "assets/cutouts/gemini143/w-atg-2026-away.webp": "assets/cutouts/gemini143/w-atg-2026-away.webp?v=20261227atg1",
+  "assets/cutouts/gemini143/fka-79158.webp": "assets/cutouts/gemini143/fka-79158.webp?v=20261227atg1",
 };

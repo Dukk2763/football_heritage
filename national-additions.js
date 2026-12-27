@@ -556,6 +556,27 @@
       collarLabel: 'Cổ chữ V viền cam • Nền trắng hiện đại phối họa tiết tam giác đa sắc cam – xanh ngọc ở thân dưới (Stimulus)',
       material: 'Polyester thi đấu chính hãng Stimulus mùa giải 2025–2026',
       story: 'Áo sân khách của Anguilla mùa 2026 do Stimulus sản xuất. Ngày 26/3/2026, Anguilla thắng Bahamas 3–1 tại CONCACAF Series. Tính riêng năm 2026 tại CONCACAF Series, đội thắng 1 trận, thua 1 trận.'
+    },
+    'w-atg-2026-home': {
+      year: 2026,
+      title: 'Antigua và Barbuda 2026 — Sân nhà (Joma)',
+      brandName: 'Joma',
+      primary: '#F2D63D',
+      secondary: '#1E1E1E',
+      accent: '#4E6B2D',
+      collarLabel: 'Cổ chữ V viền đen • Thân áo vàng rực phối tay họa tiết lá cọ đen – vàng nổi bật (Joma)',
+      material: 'Polyester thi đấu chính hãng Joma giai đoạn 2024–2026',
+      story: 'Áo sân nhà của Antigua và Barbuda giai đoạn 2024–2026 do Joma sản xuất. Ngày 5/6/2024, Antigua và Barbuda hòa Bermuda 1–1 tại vòng loại World Cup. Tính riêng năm 2024 tại vòng loại World Cup, đội hòa 1 trận, thua 1 trận.'
+    },
+    'w-atg-2026-away': {
+      year: 2026,
+      title: 'Antigua và Barbuda 2026 — Sân khách (Joma)',
+      brandName: 'Joma',
+      primary: '#F7F8FA',
+      secondary: '#F2C94C',
+      accent: '#C81D25',
+      collarLabel: 'Cổ chữ V viền vàng • Nền trắng tối giản phối bo tay vàng và quốc kỳ Antigua & Barbuda giữa ngực (Joma)',
+      material: 'Polyester thi đấu chính hãng Joma giai đoạn 2024–2026'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
