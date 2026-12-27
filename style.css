@@ -802,13 +802,21 @@ textarea {
 .country-title-row {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .country-title-row h3 {
   font-size: 1.38rem;
   font-weight: 800;
+}
+
+.country-meta-badges {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 5px;
 }
 
 .fed-code-pill {
@@ -10507,36 +10515,19 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
   .country-extra-actions > button { flex: 0 0 auto; white-space: nowrap; }
 
   .kits-grid {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    gap: 10px;
-    padding: 2px 2px 8px;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(245, 196, 81, 0.35) transparent;
-  }
-  .kits-grid .kit-card {
-    flex: 0 0 174px;
-    min-width: 174px;
-    max-width: 186px;
-    padding: 10px;
-    scroll-snap-align: start;
-  }
-  /* Khi mở rộng trọn bộ (>= 9 áo): chuyển sang lưới 2 cột gọn */
-  .kits-grid:has(.kit-card:nth-child(9)) {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     overflow-x: visible;
     scroll-snap-type: none;
     gap: 10px;
-    padding-bottom: 0;
+    padding: 2px 0 0;
   }
-  .kits-grid:has(.kit-card:nth-child(9)) .kit-card {
+  .kits-grid .kit-card {
     flex: none;
     min-width: 0;
     max-width: none;
+    padding: 10px;
+    scroll-snap-align: none;
   }
 
   .kit-card-top { gap: 4px; min-height: 22px; margin-bottom: 4px; }

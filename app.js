@@ -420,12 +420,13 @@
   }
 
   function showPhotoStatus(msg, isWarn) {
+    if (!els.photoStatusMsg) return;
     els.photoStatusMsg.textContent = msg;
     els.photoStatusMsg.classList.toggle('is-warn', Boolean(isWarn));
     els.photoStatusMsg.classList.remove('hidden');
     clearTimeout(showPhotoStatus._t);
     showPhotoStatus._t = setTimeout(() => {
-      els.photoStatusMsg.classList.add('hidden');
+      if (els.photoStatusMsg) els.photoStatusMsg.classList.add('hidden');
     }, 6500);
   }
 
@@ -1179,9 +1180,12 @@
                 <div class="country-title-row">
                   <h3>${entityHeading}</h3>
                   <span class="fed-code-pill">${country.federationCode}</span>
+                </div>
+                ${(rankBadge || country.nickname) ? `
+                <div class="country-meta-badges">
                   ${rankBadge}
                   ${country.nickname ? `<span class="nickname-tag">${country.nickname}</span>` : ''}
-                </div>
+                </div>` : ''}
                 <div class="fed-fullname">${entityMetaIcon} ${country.federationName}</div>
                 <p class="country-desc">${country.desc}</p>
               </div>
@@ -1972,8 +1976,8 @@
     state.modalBack = false;
     state.modalShorts = true;
     state.modalTab = preferredTab || 'both';
-    els.realPhotoUrlInput.value = '';
-    els.photoStatusMsg.classList.add('hidden');
+    if (els.realPhotoUrlInput) els.realPhotoUrlInput.value = '';
+    if (els.photoStatusMsg) els.photoStatusMsg.classList.add('hidden');
 
     renderModalContent();
     if (modalSequence) {
@@ -2017,7 +2021,7 @@
       <div class="modal-empty-photo">
         <div style="font-size:1.8rem;margin-bottom:6px;">📷</div>
         <strong style="color:var(--gold);display:block;margin-bottom:4px;">Chưa gắn ảnh thực tế cho mẫu ${kitEraLabel(kit)}</strong>
-        <span>Bạn có thể đề xuất ảnh bằng cách dán đường dẫn bên dưới.</span>
+        <span>Dữ liệu ảnh thực tế đang được cập nhật.</span>
       </div>
     `;
   }
@@ -2901,11 +2905,14 @@
       }
     }
 
-    els.modalSwatches.innerHTML = `
-      <span class="swatch"><i class="swatch-dot" style="background:${kit.primary}"></i>Chính ${kit.primary}</span>
-      <span class="swatch"><i class="swatch-dot" style="background:${kit.secondary}"></i>Phối ${kit.secondary}</span>
-      <span class="swatch"><i class="swatch-dot" style="background:${kit.shorts}"></i>Quần ${kit.shorts}</span>
-    `;
+    const shirtSwatches = [];
+    if (kit.primary) {
+      shirtSwatches.push(`<span class="swatch"><i class="swatch-dot" style="background:${kit.primary}"></i>Chính ${kit.primary}</span>`);
+    }
+    if (kit.secondary && String(kit.secondary).toUpperCase() !== String(kit.primary || '').toUpperCase()) {
+      shirtSwatches.push(`<span class="swatch"><i class="swatch-dot" style="background:${kit.secondary}"></i>Phối ${kit.secondary}</span>`);
+    }
+    els.modalSwatches.innerHTML = shirtSwatches.join('');
 
     els.modalFedBanner.innerHTML = `
       <img loading="lazy" src="${country.federationCrest}" alt="${country.federationCode}" />
@@ -3615,16 +3622,18 @@
       pushKitToCompare(id);
     });
 
-    els.photoProposalForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const kitId = state.modalKitId;
-      if (!kitId || els.proposeGlobalPhotoBtn.disabled) return;
-      const url = els.realPhotoUrlInput.value.trim();
-      const ok = await proposeGlobalPhoto(kitId, url);
-      if (ok && state.modalKitId === kitId && els.realPhotoUrlInput.value.trim() === url) {
-        els.realPhotoUrlInput.value = '';
-      }
-    });
+    if (els.photoProposalForm) {
+      els.photoProposalForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const kitId = state.modalKitId;
+        if (!kitId || !els.proposeGlobalPhotoBtn || els.proposeGlobalPhotoBtn.disabled) return;
+        const url = els.realPhotoUrlInput ? els.realPhotoUrlInput.value.trim() : '';
+        const ok = await proposeGlobalPhoto(kitId, url);
+        if (ok && state.modalKitId === kitId && els.realPhotoUrlInput && els.realPhotoUrlInput.value.trim() === url) {
+          els.realPhotoUrlInput.value = '';
+        }
+      });
+    }
 
     window.addEventListener('fh:photo-reviewed', async (ev) => {
       const detail = ev.detail || {};

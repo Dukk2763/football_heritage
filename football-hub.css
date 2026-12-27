@@ -9213,14 +9213,154 @@ main.container:has(> #view-wc-archive.active) {
   letter-spacing: 0.03em;
 }
 .fh-otd-cat { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
-.fh-home-otd-nav { display: flex; align-items: center; gap: 6px; }
+.fh-home-otd-nav { display: flex; align-items: center; gap: 8px; }
+.fh-otd-pager { display: inline-flex; align-items: center; gap: 6px; }
 .fh-otd-counter { font-size: 0.75rem; color: var(--text-muted); font-variant-numeric: tabular-nums; min-width: 30px; text-align: center; }
-.fh-home-otd-body { display: flex; align-items: flex-start; gap: 12px; }
-.fh-otd-thumb { width: 40px; height: 40px; object-fit: contain; background: rgba(255,255,255,0.95); border-radius: 8px; padding: 3px; flex: none; }
-.fh-otd-flag { width: 34px; height: 24px; object-fit: cover; border-radius: 4px; margin-top: 2px; flex: none; }
-.fh-home-otd-copy h4 { margin: 0 0 4px; font-size: 0.95rem; color: var(--text-main); line-height: 1.35; }
-.fh-home-otd-copy p { margin: 0; font-size: 0.82rem; color: var(--text-soft); line-height: 1.45; }
-.fh-otd-score { display: inline-block; margin-top: 6px; padding: 2px 9px; border-radius: 999px; background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--text-main); font-size: 0.76rem; }
+.fh-home-otd-body { display: block; }
+.fh-home-otd-copy { min-width: 0; }
+.fh-home-otd-title-row { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.fh-otd-thumb { width: 32px; height: 32px; object-fit: contain; background: rgba(255,255,255,0.95); border-radius: 7px; padding: 2px; flex: none; }
+.fh-otd-flag { width: 30px; height: 21px; object-fit: cover; border-radius: 4px; flex: none; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); }
+.fh-home-otd-copy h4 { margin: 0; font-size: 0.96rem; color: var(--text-main); line-height: 1.35; }
+.fh-home-otd-copy p { margin: 0; font-size: 0.83rem; color: var(--text-soft); line-height: 1.5; }
+.fh-otd-score { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--text-main); font-size: 0.76rem; }
+
+@media (max-width: 760px) {
+  /* Trang chủ — Thẻ Hôm nay trong lịch sử */
+  .fh-home-otd-card {
+    padding: 13px 14px;
+    gap: 9px;
+    border-radius: 14px;
+  }
+  .fh-home-otd-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .fh-home-otd-eyebrow {
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .fh-otd-pill {
+    font-size: 0.68rem;
+    padding: 3px 9px;
+  }
+  .fh-otd-cat {
+    font-size: 0.74rem;
+  }
+  .fh-home-otd-nav {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 2px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+  }
+  .fh-home-otd-title-row {
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .fh-home-otd-title-row .fh-otd-flag {
+    margin-top: 2px;
+    width: 26px;
+    height: 18px;
+  }
+  .fh-home-otd-title-row .fh-otd-thumb {
+    width: 28px;
+    height: 28px;
+  }
+  .fh-home-otd-copy h4 {
+    font-size: 0.94rem;
+    line-height: 1.35;
+  }
+  .fh-home-otd-copy p {
+    font-size: 0.81rem;
+    line-height: 1.48;
+  }
+
+  /* Ngày này năm xưa — Biên Niên Sử trên điện thoại */
+  .otd-cal-shell {
+    padding: 12px;
+    margin-bottom: 14px;
+  }
+  .otd-months-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .otd-months-row::-webkit-scrollbar { display: none; }
+  .otd-months-row > button { flex: 0 0 auto; white-space: nowrap; }
+  .otd-days-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .otd-day-cell {
+    padding: 5px 2px;
+    border-radius: 8px;
+  }
+  .otd-day-cell strong { font-size: 0.8rem; }
+  .otd-day-cell small { font-size: 0.58rem; }
+
+  .otd-ev-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 13px 13px 13px 14px;
+    border-radius: 13px;
+  }
+  .otd-ev-year {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 7px;
+    width: fit-content;
+    padding: 4px 11px;
+    border-radius: 999px;
+    text-align: left;
+  }
+  .otd-ev-year strong {
+    font-size: 0.96rem;
+    line-height: 1;
+  }
+  .otd-ev-year small {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-soft);
+  }
+  .otd-ev-meta {
+    gap: 6px;
+    margin-bottom: 6px;
+    font-size: 0.73rem;
+  }
+  .otd-ev-more {
+    position: absolute;
+    top: 16px;
+    right: 13px;
+    margin-left: 0;
+    font-size: 0.74rem;
+    white-space: nowrap;
+  }
+  .otd-ev-body h4 {
+    font-size: 0.96rem;
+    line-height: 1.36;
+    margin-bottom: 5px;
+  }
+  .otd-ev-body p {
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+  .otd-card-matchbar {
+    padding: 8px 10px;
+    gap: 5px 8px;
+    font-size: 0.75rem;
+  }
+  .otd-cm-score {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
 
 /* Bookmarks */
 .fh-bm-count {

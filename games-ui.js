@@ -302,6 +302,12 @@
       box.prepend(host);
     }
 
+    const thumbHtml = ev.clubLogo
+      ? `<img class="fh-otd-thumb" src="${esc(ev.clubLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
+      : ev.countryCode
+        ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />`
+        : '';
+
     host.innerHTML = `
       <div class="fh-home-otd-top">
         <div class="fh-home-otd-eyebrow">
@@ -309,16 +315,20 @@
           <span class="fh-otd-cat">${catBadge} · Năm ${esc(ev.year)}</span>
         </div>
         <div class="fh-home-otd-nav">
-          <button type="button" class="btn-ghost btn-xs" id="fhOtdPrev" aria-label="Sự kiện trước">‹</button>
-          <span class="fh-otd-counter">${safeIdx + 1}/${events.length}</span>
-          <button type="button" class="btn-ghost btn-xs" id="fhOtdNext" aria-label="Sự kiện tiếp">›</button>
+          <div class="fh-otd-pager">
+            <button type="button" class="btn-ghost btn-xs" id="fhOtdPrev" aria-label="Sự kiện trước">‹</button>
+            <span class="fh-otd-counter">${safeIdx + 1}/${events.length}</span>
+            <button type="button" class="btn-ghost btn-xs" id="fhOtdNext" aria-label="Sự kiện tiếp">›</button>
+          </div>
           <button type="button" class="btn-gold btn-xs" id="fhOtdOpenAll">Khám phá 366 ngày →</button>
         </div>
       </div>
       <div class="fh-home-otd-body">
-        ${ev.clubLogo ? `<img class="fh-otd-thumb" src="${esc(ev.clubLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ev.countryCode ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
         <div class="fh-home-otd-copy">
-          <h4>${esc(ev.title)}</h4>
+          <div class="fh-home-otd-title-row">
+            ${thumbHtml}
+            <h4>${esc(ev.title)}</h4>
+          </div>
           <p>${esc(ev.desc)}</p>
           ${scorePill}
         </div>
