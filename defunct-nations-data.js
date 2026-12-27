@@ -351,7 +351,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1992,
         "label": "Vòng loại EURO 1992 (Áo cuối cùng SFRY)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/yug-1992-home.webp",
+        "photo": "assets/defunct-kits/yug-1992-home.webp?v=20261227def6",
         "primary": "#1E3A8A",
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Adidas 1991–92 thực tế cuối cùng của Nam Tư cũ — đội dẫn đầu vòng loại EURO 1992 trước khi bị loại vì chiến tranh Nam Tư."
@@ -515,7 +515,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1993,
         "label": "Vòng loại WC 1994 (Áo cuối cùng RČS 1993)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/tch-1993-home.webp",
+        "photo": "assets/defunct-kits/tch-1993-home.webp?v=20261227def6",
         "primary": "#C81E2B",
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Adidas thực tế gắn huy hiệu RČS (Liên hợp Séc & Slovakia) mặc trong năm chia tay 1993 sau Cuộc ly hôn Nhung."
@@ -738,7 +738,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1972,
         "label": "Giai đoạn 1968–1972 (HCĐ Olympic Munich 1972)",
         "brand": "Cổ điển",
-        "photo": "assets/defunct-kits/ddr-1968-home.webp",
+        "photo": "assets/defunct-kits/ddr-1968-home.webp?v=20261227def6",
         "primary": "#F4F5F7",
         "secondary": "#1D4ED8",
         "desc": "Áo trắng thực tế giai đoạn 1968–1972 gắn quốc huy DDR lớn giữa ngực — cột mốc đoạt HCĐ Olympic Munich 1972."
@@ -771,7 +771,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1988,
         "label": "Vòng loại World Cup 1990 (1988–89 Sân nhà)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/ddr-1988-home.webp",
+        "photo": "assets/defunct-kits/ddr-1988-home.webp?v=20261227def6",
         "primary": "#2062C8",
         "secondary": "#FFFFFF",
         "desc": "Áo xanh Adidas thực tế giai đoạn 1988–1989 của Đông Đức trong chiến dịch vòng loại World Cup 1990 cuối cùng."
@@ -858,7 +858,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 2000,
         "label": "EURO 2000 (Sân khách)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/scg-2000-away.webp",
+        "photo": "assets/defunct-kits/scg-2000-away.webp?v=20261227def6",
         "primary": "#F8FAFC",
         "secondary": "#1D4ED8",
         "desc": "Áo sân khách trắng phối xanh Adidas thực tế của thế hệ Stojković & Mijatović tại EURO 2000."
@@ -867,7 +867,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 2002,
         "label": "2002–03 (Áo cuối mang tên CHLB Nam Tư)",
         "brand": "Lotto",
-        "photo": "assets/defunct-kits/scg-2002-home.webp",
+        "photo": "assets/defunct-kits/scg-2002-home.webp?v=20261227def6",
         "primary": "#1E40AF",
         "secondary": "#DC2626",
         "desc": "Áo xanh Lotto thực tế cuối cùng thi đấu dưới danh nghĩa CHLB Nam Tư (FR Yugoslavia) trước khi đổi quốc hiệu năm 2003."
@@ -876,7 +876,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 2003,
         "label": "2003–04 (Áo đầu tiên tên Serbia & Montenegro)",
         "brand": "Lotto",
-        "photo": "assets/defunct-kits/scg-2003-home.webp",
+        "photo": "assets/defunct-kits/scg-2003-home.webp?v=20261227def6",
         "primary": "#1E40AF",
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Lotto thực tế đầu tiên mang huy hiệu mới FSSCG tại vòng loại EURO 2004 và khởi đầu chiến dịch bất bại vòng loại WC 2006."
@@ -961,7 +961,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1992,
         "label": "EURO 1992 (Độc bản lịch sử)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/cis-1992-home.webp",
+        "photo": "assets/cutouts/history/RUS/rus-1992-home.webp?v=20261218ntw1",
         "primary": "#D62828",
         "secondary": "#FFFFFF",
         "desc": "Áo đỏ Adidas 3 sọc vai thực tế không quốc huy, chỉ in chữ CIS — cầm hòa cả ĐKVĐ thế giới Đức (1–1) và ĐKVĐ châu Âu Hà Lan (0–0) tại EURO 1992."
@@ -1201,7 +1201,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "year": 1985,
         "label": "Áo sân nhà 1985 (Tay dài Adidas)",
         "brand": "Adidas",
-        "photo": "assets/defunct-kits/zaire-1985-home.webp",
+        "photo": "assets/defunct-kits/zaire-1985-home.webp?v=20261227def6",
         "primary": "#0E8A44",
         "secondary": "#FFFFFF",
         "desc": "Áo xanh lá tay dài 3 sọc trắng Adidas thực tế in chữ ZAIRE đỏ trước ngực giai đoạn giữa thập niên 1980."
