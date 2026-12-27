@@ -1179,13 +1179,12 @@
               <div>
                 <div class="country-title-row">
                   <h3>${entityHeading}</h3>
-                  <span class="fed-code-pill">${country.federationCode}</span>
                 </div>
-                ${(rankBadge || country.nickname) ? `
                 <div class="country-meta-badges">
+                  <span class="fed-code-pill">${country.federationCode}</span>
                   ${rankBadge}
                   ${country.nickname ? `<span class="nickname-tag">${country.nickname}</span>` : ''}
-                </div>` : ''}
+                </div>
                 <div class="fed-fullname">${entityMetaIcon} ${country.federationName}</div>
                 <p class="country-desc">${country.desc}</p>
               </div>
