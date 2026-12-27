@@ -1014,23 +1014,25 @@
   // ---------------- ĐỒNG HỒ THỜI GIAN THỰC CHẠY THEO PHÚT CHO TRẬN ĐANG ĐÁ ----------------
   function computeLiveClockLabel(m) {
     if (!m || m.state !== 'in') return m ? (m.statusText || '') : '';
-    const rawText = String(m.statusText || m.clock || '').trim();
-    if (/^(ht|half|nghỉ)/i.test(rawText)) return 'HT • Nghỉ giữa hiệp';
-    if (/^(ft|full|pen|et|aet|kết)/i.test(rawText)) return rawText;
+    const rawStatus = String(m.statusText || '').trim();
+    const rawClock = String(m.clock || '').trim();
+    const rawText = rawStatus || rawClock;
+    if (/^(ht|half|nghỉ)/i.test(rawStatus) || /^(ht|half|nghỉ)/i.test(rawClock)) return 'HT • Nghỉ giữa hiệp';
+    if (/^(ft|full|pen|et|aet|kết)/i.test(rawStatus) || /^(ft|full|pen|et|aet|kết)/i.test(rawClock)) return rawText;
 
     const refIso = m.clockAt || (state.data && state.data.syncedAt) || '';
     const syncedMs = refIso ? new Date(refIso).getTime() : Date.now();
     const extraMins = Math.max(0, Math.floor((Date.now() - syncedMs) / 60000));
 
     // Nếu có dạng 45+2' hoặc 90+1'
-    const plusM = (m.clock || rawText).match(/(\d+)\s*\+\s*(\d+)/);
+    const plusM = (rawClock || rawText).match(/(\d+)\s*\+\s*(\d+)/);
     if (plusM) {
       const base = parseInt(plusM[1], 10);
       const add = Math.min(12, parseInt(plusM[2], 10) + extraMins);
       return `${base}+${add}`;
     }
     // Nếu có dạng phút thường (vd 37', 64:12)
-    const minM = (m.clock || rawText).match(/(\d{1,3})/);
+    const minM = (rawClock || rawText).match(/(\d{1,3})/);
     if (minM) {
       let cur = parseInt(minM[1], 10) + extraMins;
       const per = Number(m.period || 0);
@@ -1067,7 +1069,7 @@
       : `<span class="tm-live-dot"></span><span>${esc(val)}</span>`;
     const liveAt = m.clockAt || (state.data && state.data.syncedAt) || '';
     const mid = m.id || m.eventId || '';
-    const attrs = `data-live-clock="${esc(mid)}" data-live-base="${esc(m.clock || m.statusText || '')}" data-live-period="${esc(m.period || 0)}" data-live-date="${esc(m.date || '')}" data-live-at="${esc(liveAt)}"`;
+    const attrs = `data-live-clock="${esc(mid)}" data-live-status="${esc(m.statusText || '')}" data-live-base="${esc(m.clock || '')}" data-live-period="${esc(m.period || 0)}" data-live-date="${esc(m.date || '')}" data-live-at="${esc(liveAt)}"`;
     return isModal
       ? `<span class="mc-status-badge live tm-live-clock" ${attrs}>${inner}</span>`
       : `<div class="tm-mstatus live tm-live-clock" ${attrs}>${inner}</div>`;
@@ -1079,8 +1081,8 @@
     for (const el of els) {
       const m = {
         state: 'in',
+        statusText: el.dataset.liveStatus || '',
         clock: el.dataset.liveBase || '',
-        statusText: el.dataset.liveBase || '',
         period: Number(el.dataset.livePeriod || 0),
         date: el.dataset.liveDate || '',
         clockAt: el.dataset.liveAt || ''
@@ -3162,7 +3164,11 @@
     }
   }
   function refreshActive(){
-    if(document.hidden||!document.getElementById('view-tournaments')?.classList.contains('active'))return;
+    if(document.hidden)return;
+    if(!document.getElementById('view-tournaments')?.classList.contains('active')){
+      if(hasActiveFollowedMatches())pollLiveScores();
+      return;
+    }
     if(!hasRenderedOnce)render();
     if(needsRefresh){
       needsRefresh=false;
@@ -3261,7 +3267,19 @@
   };
 
   if (location.protocol.startsWith('http')) {
-    setTimeout(refreshActive,400);
+    setTimeout(() => {
+      const viewEl = document.getElementById('view-tournaments');
+      if (!document.hidden && viewEl && viewEl.classList.contains('active')) {
+        refreshActive();
+      } else if (hasActiveFollowedMatches()) {
+        if (needsRefresh) {
+          needsRefresh = false;
+          loadFromServer(false, true).then(pollLiveScores);
+        } else {
+          pollLiveScores();
+        }
+      }
+    }, 400);
     setInterval(() => {
       const viewEl = document.getElementById('view-tournaments');
       const tourVisible = document.visibilityState === 'visible' && viewEl && viewEl.classList.contains('active');

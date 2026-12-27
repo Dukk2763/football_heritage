@@ -455,6 +455,8 @@ function mapEvent(ev, leagueMeta) {
   const state = st.state || 'pre';
   const rawClock = (comp.status && comp.status.displayClock) || (ev.status && ev.status.displayClock) || '';
   const period = (comp.status && comp.status.period) || (ev.status && ev.status.period) || 0;
+  const rawStatusText = st.shortDetail || st.description || '';
+  const isHalfTime = state === 'in' && (st.name === 'STATUS_HALFTIME' || /^(ht|half|halftime)/i.test(rawStatusText));
   const goals = (state === 'post' || state === 'in')
     ? extractGoalsFromDetails(comp.details, homeId, awayId)
     : undefined;
@@ -462,8 +464,8 @@ function mapEvent(ev, leagueMeta) {
     id: ev.id,
     date: ev.date,
     state, // 'pre' | 'in' | 'post'
-    statusText: st.shortDetail || st.description || '',
-    clock: rawClock,
+    statusText: isHalfTime ? 'HT' : rawStatusText,
+    clock: isHalfTime ? '' : rawClock,
     period,
     ...(state === 'in' ? { clockAt: new Date().toISOString() } : {}),
     venue: (comp.venue && comp.venue.fullName) || '',
@@ -1346,14 +1348,16 @@ async function fetchMatchDetail(leagueId, eventId) {
   const nowIso = new Date().toISOString();
   const rawClock = (comp.status && comp.status.displayClock) || '';
   const period = (comp.status && comp.status.period) || 0;
+  const rawStatusText = st.shortDetail || st.description || '';
+  const isHalfTime = state === 'in' && (st.name === 'STATUS_HALFTIME' || /^(ht|half|halftime)/i.test(rawStatusText));
   const payload = {
     leagueId: safeLg,
     leagueName: meta.name || safeLg,
     eventId: safeEv,
     date: comp.date || '',
     state,
-    statusText: st.shortDetail || st.description || '',
-    clock: rawClock,
+    statusText: isHalfTime ? 'HT' : rawStatusText,
+    clock: isHalfTime ? '' : rawClock,
     period,
     clockAt: nowIso,
     venue: (sum.gameInfo && sum.gameInfo.venue && sum.gameInfo.venue.fullName) || '',

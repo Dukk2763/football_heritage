@@ -10251,10 +10251,11 @@ main.container:has(> #view-wc-archive.active) {
   max-height: 175px;
 }
 .dn-modal-kit-info {
-  padding: 10px 12px;
+  padding: 10px 12px 12px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  flex: 1;
+  gap: 6px;
 }
 .dn-modal-kit-top {
   display: flex;
@@ -10271,12 +10272,22 @@ main.container:has(> #view-wc-archive.active) {
 .dn-modal-kit-info strong {
   font-size: 0.85rem;
   color: #f8fafc;
+  line-height: 1.35;
+  min-height: calc(1.35em * 2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .dn-modal-kit-info p {
   margin: 0;
   font-size: 0.78rem;
   color: #cbd5e1;
   line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .dn-succ-grid {

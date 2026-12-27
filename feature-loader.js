@@ -74,6 +74,32 @@
     bindLazyView('view-tournaments', 'tournamentsLazyData');
     bindLazyView('view-wc-archive', 'wcArchiveLazyData');
     bindLazyView('view-champions', 'wcArchiveLazyData');
+
+    // Tự động nạp ngầm bộ đồng bộ Lịch & Tỉ số trực tiếp nếu người dùng đang theo dõi trận hoặc có vé cược mở,
+    // để nhận thông báo bàn thắng realtime ngay cả khi đang xem các tab khác!
+    let bgStarted = false;
+    const maybePreloadLiveTracker = () => {
+      if (bgStarted || !location.protocol.startsWith('http')) return;
+      let hasFollowed = false;
+      try {
+        const raw = JSON.parse(localStorage.getItem('fh_followed_matches_v1') || '{}');
+        hasFollowed = raw && typeof raw === 'object' && Object.values(raw).some((r) => r && r.lastState !== 'post');
+      } catch (_) {}
+      let hasOpenBet = false;
+      try {
+        const w = window.FHPoints && typeof window.FHPoints.getState === 'function' ? window.FHPoints.getState() : null;
+        if (w) {
+          hasOpenBet = (Array.isArray(w.predictions) && w.predictions.some((p) => p && !p.settled)) ||
+            (Array.isArray(w.parlays) && w.parlays.some((p) => p && !p.settled));
+        }
+      } catch (_) {}
+      if (hasFollowed || hasOpenBet) {
+        bgStarted = true;
+        window.loadFeature('tournamentsLazyData').catch(() => { bgStarted = false; });
+      }
+    };
+    setTimeout(maybePreloadLiveTracker, 1200);
+    window.addEventListener('wallet-change', maybePreloadLiveTracker);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initLazyViews);
   else initLazyViews();
