@@ -1391,16 +1391,16 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     "kits": [
       {
-        "year": 1959,
-        "label": "VNCH 1959 (HCV SEAP Games đầu tiên)",
+        "year": 1966,
+        "label": "VNCH 1966 (Vô địch Merdeka Cup 1966)",
         "brand": "Cổ điển",
-        "photo": "assets/defunct-kits/south-vietnam-1959-home.webp",
+        "photo": "assets/defunct-kits/south-vietnam-1966-home.webp?v=20261227def7",
         "primary": "#F2C529",
         "secondary": "#C81E24",
         "shorts": "#FFFFFF",
-        "collarLabel": "Cổ tim viền đỏ · 3 sọc đỏ ngang ngực & khiên Việt Nam",
-        "material": "Cotton thể thao cổ điển thập niên 1950",
-        "desc": "Áo vàng phối viền đỏ truyền thống của ĐT miền Nam thời vô địch SEAP Games 1959 và Merdeka 1966."
+        "collarLabel": "Cổ tròn vàng trơn · Phù hiệu quốc kỳ VNCH ngực trái",
+        "material": "Cotton thể thao cổ điển thập niên 1960",
+        "desc": "Áo vàng cổ tròn gắn phù hiệu cờ vàng ba sọc đỏ trước ngực — mẫu áo gắn với chức vô địch Merdeka Cup 1966 tại Malaysia."
       }
     ],
     "successors": [
@@ -1456,15 +1456,15 @@ window.DEFUNCT_NATIONS_DATA = [
     "kits": [
       {
         "year": 1966,
-        "label": "VNDCCH 1966 (GANEFO châu Á · Áo đỏ sao vàng)",
+        "label": "VNDCCH 1966 (GANEFO châu Á · VIET NAM DCCH)",
         "brand": "Cổ điển",
-        "photo": "assets/defunct-kits/north-vietnam-1966-home.webp",
+        "photo": "assets/defunct-kits/north-vietnam-1966-home.webp?v=20261227def7",
         "primary": "#C81D25",
-        "secondary": "#F5CE27",
+        "secondary": "#FFFFFF",
         "shorts": "#FFFFFF",
-        "collarLabel": "Cổ tròn đỏ viền vàng · Sao vàng 5 cánh ngực trái",
+        "collarLabel": "Cổ bẻ polo trắng · Bo tay trắng · Chữ VIET NAM DCCH trước ngực",
         "material": "Cotton thể thao cổ điển thập niên 1960",
-        "desc": "Áo đỏ sao vàng của ĐT miền Bắc thi đấu các giải quốc tế GANEFO 1963 & 1966 cùng Trung Quốc, Triều Tiên, Cuba, Indonesia."
+        "desc": "Áo đỏ cổ polo trắng in dòng chữ VIET NAM DCCH nổi bật trước ngực — mẫu áo lịch sử của ĐT miền Bắc tại GANEFO châu Á 1966."
       }
     ],
     "successors": [
