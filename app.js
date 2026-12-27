@@ -994,10 +994,12 @@
         ${prev ? '←' : ''}<span>${label}</span>${prev ? '' : '→'}
       </button>`;
     };
+    const prevTeam = teams[(index - 1 + teams.length) % teams.length];
+    const nextTeam = teams[(index + 1) % teams.length];
     return `<nav class="kit-country-pager" aria-label="${clubs ? 'Chuyển CLB' : 'Chuyển đội tuyển'}">
-      ${link(teams[index - 1], true)}
+      ${link(prevTeam, true)}
       <strong>${index + 1} / ${teams.length}</strong>
-      ${link(teams[index + 1], false)}
+      ${link(nextTeam, false)}
     </nav>`;
   }
 
