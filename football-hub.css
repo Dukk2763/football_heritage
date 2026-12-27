@@ -10303,6 +10303,40 @@ main.container:has(> #view-wc-archive.active) {
     padding-left: 16px;
     padding-right: 16px;
   }
+  .dn-modal-kits-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 12px;
+    padding: 2px 2px 10px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  .dn-modal-kits-grid::-webkit-scrollbar {
+    height: 5px;
+  }
+  .dn-modal-kits-grid::-webkit-scrollbar-thumb {
+    background: rgba(243, 198, 79, 0.35);
+    border-radius: 999px;
+  }
+  .dn-modal-kit-card {
+    flex: 0 0 76%;
+    min-width: 215px;
+    max-width: 265px;
+    scroll-snap-align: start;
+  }
+  .dn-modal-kit-card:only-child {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .dn-modal-kit-stage {
+    height: 185px;
+  }
+  .dn-modal-kit-info {
+    flex: 1;
+  }
 }
 
 /* Historical crests for Defunct National Teams */

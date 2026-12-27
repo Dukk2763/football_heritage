@@ -72,7 +72,9 @@
 
   function renderKitVisual(kit, extraClass) {
     if (kit && kit.photo) {
-      return `<img class="dn-kit-img ${extraClass || ''}" src="${esc(resolvePhoto(kit.photo))}" alt="${esc(kit.label)}" loading="lazy" />`;
+      const isModal = String(extraClass || '').includes('dn-modal-kit-img');
+      const loadAttr = isModal ? 'loading="eager" decoding="async"' : 'loading="lazy" decoding="async"';
+      return `<img class="dn-kit-img ${extraClass || ''}" src="${esc(resolvePhoto(kit.photo))}" alt="${esc(kit.label)}" ${loadAttr} />`;
     }
     if (kit && kit.svgKit) {
       return renderRetroJerseySvg(kit.svgKit, kit.label || 'Retro Kit');
