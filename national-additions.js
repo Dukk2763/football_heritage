@@ -1387,6 +1387,15 @@
     }
   }
 
+  function kitOrderRank(k) {
+    const g = k && k.gender === 'women' ? 10 : 0;
+    const t = String((k && k.type) || '').toLowerCase();
+    if (t.includes('nhà') || t.includes('home')) return g + 0;
+    if (t.includes('khách') || t.includes('away')) return g + 1;
+    if (t.includes('thứ 3') || t.includes('thứ ba') || t.includes('third')) return g + 2;
+    return g + 3;
+  }
+
   for (const c of COUNTRIES_DATA) {
     const code = c.fifaCode || c.federationCode;
     const meta = !c.isClub && code ? HISTORICAL_COUNTRY_META[code] : null;
@@ -1398,6 +1407,12 @@
       if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
       if (CURATED_HIDDEN_110_211.has(item.id)) item.qualityHidden = true;
       if (!c.isClub) decorateKitTitle(item, code, c.name);
+    }
+    if (!c.isClub && Array.isArray(c.kits) && c.kits.length > 1) {
+      c.kits = c.kits
+        .map((k, idx) => ({ k, idx }))
+        .sort((a, b) => (Number(b.k.year) || 0) - (Number(a.k.year) || 0) || kitOrderRank(a.k) - kitOrderRank(b.k) || a.idx - b.idx)
+        .map(x => x.k);
     }
   }
   for (const item of ALL_KITS) {

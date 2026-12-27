@@ -1,0 +1,452 @@
+// ============================================================================
+// GIAO DIỆN CHUYÊN TRANG: CÁC ĐỘI TUYỂN QUỐC GIA ĐÃ GIẢI THỂ / TỪNG TỒN TẠI
+// (#defunctNationsApp · ?view=defunct-nations)
+// Hiển thị thống kê thành tích, phòng trưng bày áo đấu lịch sử & danh sách
+// các quốc gia kế thừa (có nút nhảy thẳng sang bộ sưu tập ĐTQG tương ứng)
+// ============================================================================
+(function () {
+  'use strict';
+
+  function esc(s) {
+    return String(s ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function norm(s) {
+    return String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .toLowerCase()
+      .trim();
+  }
+
+  function resolvePhoto(path) {
+    if (!path) return '';
+    const map = window.STUDIO_DARK_MAP || {};
+    const base = path.split('?')[0];
+    return map[path] || map[base] || path;
+  }
+
+  function flagImg(code, cls) {
+    if (!code) return '';
+    return `<img class="${cls || 'dn-flag'}" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
+  }
+
+  function renderRetroJerseySvg(spec, title) {
+    const p = esc(spec.primary || '#1E5CC6');
+    const s = esc(spec.secondary || '#FFFFFF');
+    const col = esc(spec.collar || s);
+    const cuf = esc(spec.cuff || s);
+    const txt = esc(spec.text || '');
+    const tc = esc(spec.textColor || s);
+    const stripes = spec.stripe
+      ? `<g opacity="0.22"><rect x="76" y="34" width="10" height="176" fill="${s}"/><rect x="98" y="34" width="10" height="176" fill="${s}"/><rect x="120" y="34" width="10" height="176" fill="${s}"/><rect x="142" y="34" width="10" height="176" fill="${s}"/></g>`
+      : '';
+    const fontSize = txt.length > 4 ? 14 : txt.length === 1 ? 26 : 19;
+    return `
+      <svg class="dn-svg-jersey" viewBox="0 0 228 240" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="dnShade_${txt.replace(/[^a-zA-Z0-9]/g, '')}_${p.replace('#','')}" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+            <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
+          </linearGradient>
+        </defs>
+        <path d="M74 26 L44 38 L16 86 L46 104 L62 80 L62 214 Q114 222 166 214 L166 80 L182 104 L212 86 L184 38 L154 26 Q114 48 74 26 Z"
+              fill="${p}" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+        ${stripes}
+        <path d="M74 26 L44 38 L16 86 L46 104 L62 80 L62 214 Q114 222 166 214 L166 80 L182 104 L212 86 L184 38 L154 26 Q114 48 74 26 Z"
+              fill="url(#dnShade_${txt.replace(/[^a-zA-Z0-9]/g, '')}_${p.replace('#','')})"/>
+        <path d="M18 82 L47 99 L42 107 L13 90 Z" fill="${cuf}"/>
+        <path d="M210 82 L181 99 L186 107 L215 90 Z" fill="${cuf}"/>
+        <path d="M72 25 Q114 54 156 25 L148 19 Q114 42 80 19 Z" fill="${col}"/>
+        <path d="M84 22 Q114 36 144 22 Q114 42 84 22 Z" fill="rgba(0,0,0,0.38)"/>
+        ${txt ? `<text x="114" y="114" text-anchor="middle" fill="${tc}" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="${fontSize}" letter-spacing="1.6">${txt}</text>` : ''}
+      </svg>`;
+  }
+
+  function renderKitVisual(kit, extraClass) {
+    if (kit && kit.photo) {
+      return `<img class="dn-kit-img ${extraClass || ''}" src="${esc(resolvePhoto(kit.photo))}" alt="${esc(kit.label)}" loading="lazy" />`;
+    }
+    if (kit && kit.svgKit) {
+      return renderRetroJerseySvg(kit.svgKit, kit.label || 'Retro Kit');
+    }
+    return `<div class="dn-kit-empty">👕</div>`;
+  }
+
+  function jumpToSuccessorNation(fifaCode) {
+    if (!fifaCode || typeof COUNTRIES_DATA === 'undefined') return false;
+    const target = COUNTRIES_DATA.find((c) => !c.isClub && (c.fifaCode === fifaCode || c.federationCode === fifaCode));
+    if (!target) return false;
+    const modal = document.getElementById('defunctNationsModal');
+    if (modal) {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    const nationsBtn = document.querySelector('.nav-btn[data-view="gallery"][data-collection="nations"]');
+    if (nationsBtn) nationsBtn.click();
+    setTimeout(() => {
+      const confedAll = document.querySelector('#confedFilters [data-confed="ALL"]');
+      if (confedAll && !confedAll.classList.contains('active')) confedAll.click();
+      const sel = document.getElementById('nationSelect');
+      if (sel) {
+        sel.value = target.id;
+        sel.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 60);
+    return true;
+  }
+
+  function initDefunctNations() {
+    const root = document.getElementById('defunctNationsApp');
+    const items = window.DEFUNCT_NATIONS_DATA;
+    const cats = window.DEFUNCT_NATIONS_CATEGORIES || [];
+    if (!root || !Array.isArray(items) || !items.length) return;
+
+    const byId = new Map(items.map((x) => [x.id, x]));
+    const state = {
+      cat: 'ALL',
+      q: '',
+      activeId: ''
+    };
+
+    // Unique successor countries count
+    const uniqueSucc = new Set();
+    let totalKits = 0;
+    items.forEach((n) => {
+      (n.successors || []).forEach((s) => uniqueSucc.add(s.code));
+      totalKits += (n.kits || []).length;
+    });
+
+    // Modal
+    let modal = document.getElementById('defunctNationsModal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.className = 'modal-backdrop hidden';
+      modal.id = 'defunctNationsModal';
+      modal.innerHTML = `<div class="modal-panel lg-modal hc-modal dn-modal"><div id="defunctNationsModalBody"></div></div>`;
+      document.body.appendChild(modal);
+    }
+    const modalBody = modal.querySelector('#defunctNationsModalBody');
+
+    function resetScroll() {
+      const panel = modal.querySelector('.modal-panel');
+      modal.scrollTop = 0;
+      if (panel) panel.scrollTop = 0;
+    }
+
+    function syncUrl() {
+      if (window.__kitRouter) {
+        window.__kitRouter.setParams('defunct-nations', {
+          cat: state.cat !== 'ALL' ? state.cat : '',
+          q: state.q || '',
+          team: state.activeId || ''
+        }, true);
+      }
+    }
+
+    function getFiltered() {
+      const qn = norm(state.q);
+      return items.filter((it) => {
+        if (state.cat !== 'ALL' && it.category !== state.cat) return false;
+        if (!qn) return true;
+        const hay = norm([
+          it.name, it.nameEn, it.code, it.years, it.region, it.categoryLabel,
+          it.dissolutionCause, it.story,
+          ...(it.legends || []),
+          ...(it.highlights || []),
+          ...(it.successors || []).map((s) => `${s.name} ${s.code} ${s.note || ''}`),
+          ...(it.kits || []).map((k) => `${k.year} ${k.label} ${k.brand}`)
+        ].join(' '));
+        return hay.includes(qn);
+      });
+    }
+
+    function closeModal() {
+      state.activeId = '';
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+      syncUrl();
+    }
+
+    function openDetail(id) {
+      const it = byId.get(id);
+      if (!it) return;
+      state.activeId = id;
+      const list = getFiltered();
+      const idx = list.findIndex((x) => x.id === id);
+      const prev = idx > 0 ? list[idx - 1] : null;
+      const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+
+      const kitsHtml = (it.kits || []).map((k) => `
+        <div class="dn-modal-kit-card">
+          <div class="dn-modal-kit-stage">
+            ${renderKitVisual(k, 'dn-modal-kit-img')}
+          </div>
+          <div class="dn-modal-kit-info">
+            <div class="dn-modal-kit-top">
+              <span class="dn-kit-year">${esc(k.year)}</span>
+              <span class="dn-kit-brand">${esc(k.brand || 'Cổ điển')}</span>
+            </div>
+            <strong>${esc(k.label)}</strong>
+            <p>${esc(k.desc || '')}</p>
+          </div>
+        </div>
+      `).join('');
+
+      const succHtml = (it.successors || []).map((s) => {
+        const existsInApp = typeof COUNTRIES_DATA !== 'undefined' &&
+          COUNTRIES_DATA.some((c) => !c.isClub && (c.fifaCode === s.code || c.federationCode === s.code));
+        return `
+          <div class="dn-succ-card ${existsInApp ? 'is-clickable' : ''}" ${existsInApp ? `data-jump-code="${esc(s.code)}" role="button" tabindex="0"` : ''}>
+            <div class="dn-succ-head">
+              ${flagImg(s.code, 'dn-succ-flag')}
+              <div>
+                <strong>${esc(s.name)}</strong>
+                <span class="dn-succ-code">${esc(s.code)}</span>
+              </div>
+            </div>
+            ${s.note ? `<div class="dn-succ-note">${esc(s.note)}</div>` : ''}
+            ${existsInApp ? `<span class="dn-succ-cta">Xem tủ áo →</span>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      modalBody.innerHTML = `
+        <div class="dn-modal-head" style="--dn-accent:${esc(it.accentColor || '#d4af37')}">
+          <div class="dn-modal-head-top">
+            <div class="dn-modal-badges">
+              <span class="dn-pill dn-pill-code">${esc(it.code)}</span>
+              <span class="dn-pill dn-pill-era">${esc(it.years)}</span>
+              <span class="dn-pill dn-pill-cat">${esc(it.categoryLabel)}</span>
+              <span class="dn-pill">${esc(it.region)}</span>
+            </div>
+            <button type="button" class="modal-close" id="dnModalClose" aria-label="Đóng">✕</button>
+          </div>
+          <h2>${esc(it.name)}</h2>
+          <p class="dn-modal-sub">${esc(it.nameEn)} · Mốc giải thể: <strong>${esc(it.dissolutionDate)}</strong></p>
+        </div>
+
+        <div class="dn-modal-body">
+          <div class="dn-cause-box">
+            <strong>Bối cảnh chính trị &amp; nguyên nhân giải thể:</strong>
+            <p>${esc(it.dissolutionCause)}</p>
+          </div>
+
+          <section class="dn-section">
+            <h3>📊 Thống kê thành tích lịch sử</h3>
+            <div class="dn-stats-grid">
+              <div class="dn-stat-item"><span>Số trận &amp; thành tích</span><strong>${esc(it.stats.matches)}</strong><small>${esc(it.stats.record)}</small></div>
+              <div class="dn-stat-item"><span>FIFA World Cup</span><strong>${esc(it.stats.worldCups)}</strong></div>
+              <div class="dn-stat-item"><span>Giải vô địch châu lục</span><strong>${esc(it.stats.continental)}</strong></div>
+              <div class="dn-stat-item"><span>Olympic &amp; khu vực</span><strong>${esc(it.stats.olympics)}</strong></div>
+              <div class="dn-stat-item"><span>Chân sút vĩ đại</span><strong>${esc(it.stats.topScorer)}</strong></div>
+              <div class="dn-stat-item"><span>Khoác áo nhiều nhất</span><strong>${esc(it.stats.mostCapped)}</strong></div>
+            </div>
+          </section>
+
+          <section class="dn-section">
+            <h3>👕 Bộ sưu tập áo đấu tiêu biểu (${(it.kits || []).length} mẫu)</h3>
+            <div class="dn-modal-kits-grid">${kitsHtml}</div>
+          </section>
+
+          <section class="dn-section">
+            <h3>🗺️ Tách / Hợp nhất thành các Đội tuyển Quốc gia (${(it.successors || []).length} quốc gia)</h3>
+            <p class="dn-section-hint">Ấn vào từng đội tuyển kế thừa để mở thẳng bộ sưu tập áo đấu của đội tuyển đó trên FootballHeritage.</p>
+            <div class="dn-succ-grid">${succHtml}</div>
+          </section>
+
+          <section class="dn-section">
+            <h3>📜 Hồ sơ lịch sử &amp; Dấu ấn bất tử</h3>
+            <p class="dn-story">${esc(it.story)}</p>
+            <ul class="dn-highlights">
+              ${(it.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('')}
+            </ul>
+            ${(it.legends || []).length ? `
+              <div class="dn-legends">
+                <span>Huyền thoại tiêu biểu:</span>
+                ${it.legends.map((l) => `<span class="dn-legend-chip">${esc(l)}</span>`).join('')}
+              </div>
+            ` : ''}
+          </section>
+        </div>
+
+        <div class="dn-modal-nav">
+          <button type="button" class="btn-ghost btn-sm" id="dnPrevBtn" ${prev ? `data-id="${esc(prev.id)}"` : 'disabled'}>← ${prev ? esc(prev.name) : 'Đầu danh sách'}</button>
+          <button type="button" class="btn-ghost btn-sm" id="dnNextBtn" ${next ? `data-id="${esc(next.id)}"` : 'disabled'}>${next ? esc(next.name) : 'Cuối danh sách'} →</button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      resetScroll();
+      syncUrl();
+
+      modalBody.querySelector('#dnModalClose')?.addEventListener('click', closeModal);
+      modalBody.querySelector('#dnPrevBtn')?.addEventListener('click', (e) => {
+        const nid = e.currentTarget.dataset.id;
+        if (nid) openDetail(nid);
+      });
+      modalBody.querySelector('#dnNextBtn')?.addEventListener('click', (e) => {
+        const nid = e.currentTarget.dataset.id;
+        if (nid) openDetail(nid);
+      });
+      modalBody.querySelectorAll('[data-jump-code]').forEach((el) => {
+        el.addEventListener('click', () => jumpToSuccessorNation(el.dataset.jumpCode));
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            jumpToSuccessorNation(el.dataset.jumpCode);
+          }
+        });
+      });
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (modal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeModal();
+      else if (e.key === 'ArrowLeft') modalBody.querySelector('#dnPrevBtn:not(:disabled)')?.click();
+      else if (e.key === 'ArrowRight') modalBody.querySelector('#dnNextBtn:not(:disabled)')?.click();
+    });
+
+    function render() {
+      const list = getFiltered();
+      const gridHtml = list.length ? list.map((it) => {
+        const heroKit = (it.kits || [])[0];
+        const succs = it.successors || [];
+        const shownSuccs = succs.slice(0, 6);
+        const moreCount = succs.length - shownSuccs.length;
+        return `
+          <article class="dn-card" data-dn-id="${esc(it.id)}" style="--dn-accent:${esc(it.accentColor || '#d4af37')}">
+            <div class="dn-card-head">
+              <div class="dn-card-meta">
+                <span class="dn-pill dn-pill-code">${esc(it.code)}</span>
+                <span class="dn-pill dn-pill-era">${esc(it.years)}</span>
+              </div>
+              <span class="dn-pill dn-pill-cat">${esc(it.categoryLabel)}</span>
+            </div>
+
+            <div class="dn-kit-stage">
+              ${renderKitVisual(heroKit, 'dn-card-kit-img')}
+              <span class="dn-kit-count">${(it.kits || []).length} mẫu áo</span>
+            </div>
+
+            <div class="dn-card-body">
+              <h3>${esc(it.name)}</h3>
+              <div class="dn-card-en">${esc(it.nameEn)} · ${esc(it.region)}</div>
+
+              <div class="dn-ach-box">
+                <div><span>🏆 World Cup:</span> ${esc(it.stats.worldCups)}</div>
+                <div><span>🌍 Châu lục:</span> ${esc(it.stats.continental)}</div>
+              </div>
+
+              <div class="dn-succ-strip">
+                <div class="dn-succ-label">Tách / hợp nhất thành (${succs.length}):</div>
+                <div class="dn-succ-chips">
+                  ${shownSuccs.map((s) => `
+                    <button type="button" class="dn-mini-chip" data-jump-code="${esc(s.code)}" title="Xem áo đấu ${esc(s.name)}">
+                      ${flagImg(s.code, 'dn-mini-flag')}<span>${esc(s.name)}</span>
+                    </button>
+                  `).join('')}
+                  ${moreCount > 0 ? `<span class="dn-mini-more">+${moreCount} ĐTQG</span>` : ''}
+                </div>
+              </div>
+            </div>
+
+            <div class="dn-card-foot">
+              <span>Giải thể: <strong>${esc(it.dissolutionDate.split('(')[0].trim())}</strong></span>
+              <span class="dn-open-cta">Xem hồ sơ &amp; áo đấu →</span>
+            </div>
+          </article>
+        `;
+      }).join('') : `<div class="dn-empty">Không tìm thấy đội tuyển đã giải thể nào phù hợp với từ khóa "${esc(state.q)}".</div>`;
+
+      root.innerHTML = `
+        <div class="dn-summary-bar">
+          <div class="dn-sum-card"><strong>${items.length}</strong><span>ĐTQG đã giải thể</span></div>
+          <div class="dn-sum-card"><strong>${uniqueSucc.size}+</strong><span>Quốc gia kế thừa</span></div>
+          <div class="dn-sum-card"><strong>${totalKits}</strong><span>Mẫu áo đấu lịch sử</span></div>
+          <div class="dn-sum-card"><strong>1882 – 2010</strong><span>Giai đoạn biến động</span></div>
+        </div>
+
+        <div class="dn-toolbar">
+          <div class="dn-filter-pills" role="tablist">
+            ${cats.map((c) => `
+              <button type="button" class="dn-filter-btn ${state.cat === c.id ? 'active' : ''}" data-dn-cat="${esc(c.id)}">${esc(c.label)}</button>
+            `).join('')}
+          </div>
+          <div class="dn-search-wrap">
+            <input type="search" id="dnSearchInput" class="dn-search-input" placeholder="Tìm Liên Xô, Nam Tư, Tiệp Khắc, Đông Đức, Croatia, Panenka..." value="${esc(state.q)}" />
+          </div>
+        </div>
+
+        <div class="dn-grid">${gridHtml}</div>
+      `;
+
+      root.querySelectorAll('[data-dn-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.cat = btn.dataset.dnCat || 'ALL';
+          render();
+          syncUrl();
+        });
+      });
+
+      const inp = root.querySelector('#dnSearchInput');
+      if (inp) {
+        inp.addEventListener('input', (e) => {
+          state.q = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const nextInp = root.querySelector('#dnSearchInput');
+          if (nextInp) {
+            nextInp.focus();
+            try { nextInp.setSelectionRange(pos, pos); } catch (_) {}
+          }
+          syncUrl();
+        });
+      }
+
+      root.querySelectorAll('.dn-mini-chip[data-jump-code]').forEach((chip) => {
+        chip.addEventListener('click', (e) => {
+          e.stopPropagation();
+          jumpToSuccessorNation(chip.dataset.jumpCode);
+        });
+      });
+
+      root.querySelectorAll('.dn-card[data-dn-id]').forEach((card) => {
+        card.addEventListener('click', () => openDetail(card.dataset.dnId));
+      });
+    }
+
+    window.__applyDefunctNationsUrl = function (sp) {
+      if (!sp) return;
+      const cat = sp.get('cat');
+      const q = sp.get('q');
+      const team = sp.get('team');
+      if (cat && cats.some((c) => c.id === cat)) state.cat = cat;
+      if (q !== null) state.q = q;
+      render();
+      if (team && byId.has(team)) openDetail(team);
+    };
+
+    window.__renderDefunctNationsPage = render;
+    render();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initDefunctNations);
+  } else {
+    initDefunctNations();
+  }
+})();

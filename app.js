@@ -433,7 +433,7 @@
   const heritageViews = [];
   let heritageTab = 'kits';
   const gameViews=['guesser','career','squad','simulator','classic','album'];
-  const VALID_VIEWS = new Set(['about', 'gallery', 'match-balls', 'sponsors', 'timeline', 'champions', 'wc-archive', 'legends', 'managers', 'market-value', 'superlatives', 'scandals', 'kit-studio', 'transfers', 'stadiums', 'classic-matches', 'on-this-day', 'ballondor', 'puskas', 'golden-shoe', 'yashin', 'golden-boy', 'stats', 'tournaments', 'fifa', 'compare', 'quiz', 'community', 'club-map', 'fc-awards']);
+  const VALID_VIEWS = new Set(['about', 'gallery', 'match-balls', 'sponsors', 'timeline', 'champions', 'wc-archive', 'legends', 'managers', 'market-value', 'superlatives', 'scandals', 'defunct-nations', 'kit-studio', 'transfers', 'stadiums', 'classic-matches', 'on-this-day', 'ballondor', 'puskas', 'golden-shoe', 'yashin', 'golden-boy', 'stats', 'tournaments', 'fifa', 'compare', 'quiz', 'community', 'club-map', 'fc-awards']);
   const IS_HTTP_ORIGIN = window.location.protocol === 'http:' || window.location.protocol === 'https:';
   let routerSubParams = {};
   let isApplyingFromUrl = false;
@@ -576,6 +576,8 @@
         window.__applySuperlativesUrl(sp);
       } else if (view === 'scandals' && typeof window.__applyScandalsUrl === 'function') {
         window.__applyScandalsUrl(sp);
+      } else if (view === 'defunct-nations' && typeof window.__applyDefunctNationsUrl === 'function') {
+        window.__applyDefunctNationsUrl(sp);
       } else if (view === 'transfers' && typeof window.__applyTransfersUrl === 'function') {
         window.__applyTransfersUrl(sp);
       } else if (view === 'stadiums' && typeof window.__applyStadiumsUrl === 'function') {
@@ -632,6 +634,7 @@
       else if (viewName === 'market-value' && typeof window.__applyMarketValueUrl === 'function') window.__applyMarketValueUrl(sp);
       else if (viewName === 'superlatives' && typeof window.__applySuperlativesUrl === 'function') window.__applySuperlativesUrl(sp);
       else if (viewName === 'scandals' && typeof window.__applyScandalsUrl === 'function') window.__applyScandalsUrl(sp);
+      else if (viewName === 'defunct-nations' && typeof window.__applyDefunctNationsUrl === 'function') window.__applyDefunctNationsUrl(sp);
       else if (viewName === 'transfers' && typeof window.__applyTransfersUrl === 'function') window.__applyTransfersUrl(sp);
       else if (viewName === 'stadiums' && typeof window.__applyStadiumsUrl === 'function') window.__applyStadiumsUrl(sp);
       else if (viewName === 'classic-matches' && typeof window.__applyClassicMatchesUrl === 'function') window.__applyClassicMatchesUrl(sp);
@@ -810,6 +813,7 @@
     els.views.forEach((sec) => sec.classList.toggle('active', sec.id === `view-${viewName}`));
     if (viewName === 'match-balls') window.__renderMatchBallsPage?.();
     if (viewName === 'sponsors') window.__renderSponsorsPage?.();
+    if (viewName === 'defunct-nations') window.__renderDefunctNationsPage?.();
     // Ẩn banner Hero lớn khi chuyển sang các tab chuyên mục hoặc Bộ sưu tập CLB để người dùng thấy ngay nội dung chính
     if (els.heroSection) {
       els.heroSection.classList.toggle('hidden', viewName !== 'gallery' || state.collectionMode === 'clubs' || state.collectionMode === 'vn-clubs');
