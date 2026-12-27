@@ -54,9 +54,28 @@
     {
       id: 'w-cze-2027-away', fifaCode: 'CZE', year: 2027, type: 'Sân khách',
       title: 'Cộng hòa Séc 2027 — Áo sân khách', brandName: 'Adidas',
+      tournament: 'UEFA Nations League 2026/27 (gặp Croatia)',
       primary: '#FFFFFF', secondary: '#192440', accent: '#A41C31',
       collarLabel: 'Cổ đắp chéo xanh đậm viền đỏ, bo tay hai màu',
-      story: 'Áo sân khách Séc 2027 đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
+      story: 'Áo sân khách Séc 2027 (sử dụng tại UEFA Nations League 2026/27 gặp Croatia) đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
+    },
+    {
+      id: 'w-den-2026-alis', fifaCode: 'DEN', year: 2026, type: 'Đặc biệt',
+      title: 'Đan Mạch 2026 — Áo đặc biệt Hummel x ALIS "Echoes of Denmark"', brandName: 'Hummel',
+      tournament: 'Trận gặp Na Uy (17/11/2026)',
+      primary: '#18181B', secondary: '#8E1624', accent: '#FFFFFF',
+      collarLabel: 'Cổ tròn đen lót đỏ, chuyển sắc đen sang đỏ thẫm & đường viền đỏ dọc vai',
+      material: 'Polyester thi đấu phiên bản giới hạn Hummel x ALIS năm 2026',
+      story: 'Phiên bản áo đấu đặc biệt "Echoes of Denmark" năm 2026 là màn hợp tác giữa Hummel và thương hiệu streetwear Đan Mạch ALIS, được Đội tuyển Đan Mạch sử dụng trong trận gặp Na Uy ngày 17/11/2026. Thiết kế phá cách với phần thân trên đen chuyển sắc dần sang đỏ thẫm về phía gấu áo, phối đường chỉ đỏ mảnh quanh vai, viền tay và lót cổ cùng logo Hummel và huy hiệu DBU đơn sắc trắng đen.'
+    },
+    {
+      id: 'w-nor-2027-women-home', fifaCode: 'NOR', year: 2027, type: 'Sân nhà', gender: 'women',
+      title: 'Na Uy 2027 — Áo sân nhà tuyển nữ', brandName: 'Nike',
+      tournament: 'FIFA Women\'s World Cup 2027',
+      primary: '#B81C24', secondary: '#16233E', accent: '#F2E7C9',
+      collarLabel: 'Cổ chữ V xanh navy viền trắng, mảng sườn xanh đậm & họa tiết hình học đỏ chìm',
+      material: 'Polyester thi đấu chính hãng Nike mùa giải 2027 (FIFA Women\'s World Cup 2027)',
+      story: 'Mẫu áo đấu sân nhà của Đội tuyển nữ Na Uy hướng tới VCK FIFA Women\'s World Cup 2027 do Nike thiết kế. Thân áo đỏ rực phủ họa tiết khối hình học in chìm tông đậm nhạt, kết hợp cổ chữ V xanh navy viền trắng mảnh, mảng phối xanh đậm dưới tay và dọc hai bên sườn, nổi bật cùng dấu Swoosh vàng kem và huy hiệu NFF.'
     },
     {
       id: 'w-rus-2026-retro', fifaCode: 'RUS', year: 2026, type: 'Retro', cut: 'boxy',
@@ -116,6 +135,10 @@
       federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
   }
   const kitTextPatches = {
+    'w-cze-2027-away': {
+      tournament: 'UEFA Nations League 2026/27 (gặp Croatia)',
+      story: 'Áo sân khách Séc 2027 (sử dụng tại UEFA Nations League 2026/27 gặp Croatia) đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
+    },
     'rus-2020-home': {
       collarLabel: 'Cổ chữ V trắng • Bo tay trắng, 3 sọc vai trắng & họa tiết vân cọ đỏ loang toàn thân',
       story: 'Mẫu áo đấu sân nhà chính thức của ĐT Nga tại VCK UEFA EURO 2020 (thi đấu năm 2021 tại Saint Petersburg & Copenhagen), nổi bật với sắc đỏ rực phối họa tiết vân cọ loang hiện đại trên thân áo cùng cổ chữ V, 3 sọc vai và bo tay trắng tinh giản (phiên bản chỉnh sửa thay cho bản bo tay sọc cờ gây tranh cãi trước đó).'
