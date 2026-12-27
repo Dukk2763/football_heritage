@@ -200,10 +200,11 @@
       const it = byId.get(id);
       if (!it) return;
       state.activeId = id;
-      const list = getFiltered();
-      const idx = list.findIndex((x) => x.id === id);
-      const prev = idx > 0 ? list[idx - 1] : null;
-      const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+      const filtered = getFiltered();
+      const navList = filtered.some((x) => x.id === id) ? filtered : items;
+      const navIdx = Math.max(0, navList.findIndex((x) => x.id === id));
+      const prev = navList.length > 1 ? navList[(navIdx - 1 + navList.length) % navList.length] : null;
+      const next = navList.length > 1 ? navList[(navIdx + 1) % navList.length] : null;
 
       const kitsHtml = (it.kits || []).map((k) => `
         <div class="dn-modal-kit-card">
@@ -312,6 +313,18 @@
 
       modal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
+      if (typeof window.updatePlayerNav === 'function') {
+        window.updatePlayerNav(
+          modal,
+          navList.map((x) => x.name),
+          navIdx,
+          (delta) => {
+            const nextIdx = (navIdx + delta + navList.length) % navList.length;
+            openDetail(navList[nextIdx].id);
+          },
+          'ĐTQG'
+        );
+      }
       resetScroll();
       syncUrl();
     }
@@ -352,8 +365,11 @@
     document.addEventListener('keydown', (e) => {
       if (modal.classList.contains('hidden')) return;
       if (e.key === 'Escape') closeModal();
-      else if (e.key === 'ArrowLeft') modalBody.querySelector('#dnPrevBtn:not(:disabled)')?.click();
-      else if (e.key === 'ArrowRight') modalBody.querySelector('#dnNextBtn:not(:disabled)')?.click();
+      else if (e.key === 'ArrowLeft') {
+        (modal.querySelector('.player-nav [data-step="-1"]') || modalBody.querySelector('#dnPrevBtn:not(:disabled)'))?.click();
+      } else if (e.key === 'ArrowRight') {
+        (modal.querySelector('.player-nav [data-step="1"]') || modalBody.querySelector('#dnNextBtn:not(:disabled)'))?.click();
+      }
     });
 
     function render() {

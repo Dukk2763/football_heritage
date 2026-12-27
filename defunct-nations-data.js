@@ -15,6 +15,7 @@ window.DEFUNCT_NATIONS_CATEGORIES = [
 window.DEFUNCT_NATIONS_DATA = [
   {
     id: 'ussr',
+    crest: 'assets/defunct-crests/ussr.webp',
     name: 'Liên Xô (CCCP)',
     nameEn: 'Soviet Union (USSR)',
     code: 'URS',
@@ -71,6 +72,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'yugoslavia',
+    crest: 'assets/defunct-crests/yugoslavia.webp',
     name: 'Nam Tư (SFR Yugoslavia)',
     nameEn: 'SFR Yugoslavia',
     code: 'YUG',
@@ -118,6 +120,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'czechoslovakia',
+    crest: 'assets/defunct-crests/czechoslovakia.webp',
     name: 'Tiệp Khắc (Czechoslovakia)',
     nameEn: 'Czechoslovakia',
     code: 'TCH',
@@ -160,6 +163,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'west-germany',
+    crest: 'assets/defunct-crests/west-germany.webp',
     name: 'Tây Đức (CHLB Đức · FRG)',
     nameEn: 'West Germany (FRG)',
     code: 'FRG',
@@ -201,6 +205,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'east-germany',
+    crest: 'assets/defunct-crests/east-germany.webp',
     name: 'Đông Đức (CHDC Đức · DDR)',
     nameEn: 'East Germany (GDR / DDR)',
     code: 'GDR',
@@ -241,6 +246,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'serbia-montenegro',
+    crest: 'assets/defunct-crests/serbia-montenegro.webp',
     name: 'Serbia & Montenegro (FR Yugoslavia)',
     nameEn: 'Serbia and Montenegro / FR Yugoslavia',
     code: 'SCG',
@@ -284,6 +290,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'cis',
+    crest: 'assets/defunct-crests/cis.webp',
     name: 'SNG / CIS (Cộng đồng các Quốc gia Độc lập)',
     nameEn: 'CIS (Commonwealth of Independent States)',
     code: 'CIS',
@@ -333,6 +340,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'saarland',
+    crest: 'assets/defunct-crests/saarland.webp',
     name: 'Saarland (Vùng Bảo Hộ Saar)',
     nameEn: 'Saarland',
     code: 'SAA',
@@ -371,6 +379,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'dutch-east-indies',
+    crest: 'assets/defunct-crests/dutch-east-indies.webp',
     name: 'Đông Ấn Hà Lan',
     nameEn: 'Dutch East Indies',
     code: 'DEI',
@@ -409,6 +418,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'zaire',
+    crest: 'assets/defunct-crests/zaire.webp',
     name: 'Zaire (Cộng hòa Zaire)',
     nameEn: 'Zaire',
     code: 'ZAI',
@@ -448,6 +458,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'netherlands-antilles',
+    crest: 'assets/defunct-crests/netherlands-antilles.webp',
     name: 'Antille thuộc Hà Lan',
     nameEn: 'Netherlands Antilles',
     code: 'ANT',
@@ -488,6 +499,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'united-arab-republic',
+    crest: 'assets/defunct-crests/united-arab-republic.webp',
     name: 'Cộng hòa Ả Rập Thống Nhất (UAR)',
     nameEn: 'United Arab Republic (Egypt & Syria)',
     code: 'UAR',
@@ -527,6 +539,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'south-north-vietnam',
+    crest: 'assets/defunct-crests/south-north-vietnam.webp',
     name: 'Việt Nam Cộng Hòa & VNDC Cộng Hòa',
     nameEn: 'South Vietnam (1949–1975) & North Vietnam (1956–1975)',
     code: 'VSO',
@@ -566,6 +579,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'north-south-yemen',
+    crest: 'assets/defunct-crests/north-south-yemen.svg',
     name: 'Bắc Yemen & Nam Yemen',
     nameEn: 'North Yemen (YAR) & South Yemen (PDRY)',
     code: 'YMD',
@@ -605,6 +619,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'ireland-ifa',
+    crest: 'assets/defunct-crests/ireland-ifa.svg',
     name: 'Ireland Thống Nhất (IFA)',
     nameEn: 'Ireland (All-Ireland IFA Team)',
     code: 'EIR',
@@ -645,6 +660,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'rhodesia',
+    crest: 'assets/defunct-crests/rhodesia.svg',
     name: 'Rhodesia',
     nameEn: 'Rhodesia',
     code: 'RHO',
@@ -683,6 +699,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'khmer-republic',
+    crest: 'assets/defunct-crests/khmer-republic.svg',
     name: 'Cộng Hòa Khmer (Khmer Republic)',
     nameEn: 'Khmer Republic',
     code: 'KHM',
@@ -721,6 +738,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'bohemia',
+    crest: 'assets/defunct-crests/bohemia.svg',
     name: 'Bohemia (Đế quốc Áo-Hung)',
     nameEn: 'Bohemia (Kingdom of Bohemia)',
     code: 'BOH',
@@ -760,6 +778,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'mandatory-palestine',
+    crest: 'assets/defunct-crests/mandatory-palestine.webp',
     name: 'Palestine Ủy Trị (Eretz Israel)',
     nameEn: 'Mandatory Palestine',
     code: 'PAL',
@@ -799,6 +818,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     id: 'malaya',
+    crest: 'assets/defunct-crests/malaya.svg',
     name: 'Liên Bang Mã Lai (Malaya)',
     nameEn: 'Federation of Malaya',
     code: 'MAL',

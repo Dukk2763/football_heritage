@@ -5079,25 +5079,33 @@ button.mv-line-card.is-clickable.active small {
   cursor: pointer;
 }
 
-/* Chronicles Modal (Superlatives & Scandals) Side Navigation Consistency */
+/* Chronicles & Defunct Nations Modal Side Navigation Consistency */
 #superlativesModal.player-profile .modal-panel,
-#scandalsModal.player-profile .modal-panel {
-  width: min(880px, calc(100% - 370px));
-  max-width: 880px;
+#scandalsModal.player-profile .modal-panel,
+#defunctNationsModal.player-profile .modal-panel {
+  width: min(880px, calc(100% - 370px)) !important;
+  max-width: 880px !important;
 }
 #superlativesModal .player-nav,
 #scandalsModal .player-nav {
   margin-bottom: 16px;
 }
+#defunctNationsModal .player-nav {
+  top: 0;
+  margin: 12px 18px;
+  border-radius: 12px;
+}
 #superlativesModal .fm-nav-btn,
-#scandalsModal .fm-nav-btn {
+#scandalsModal .fm-nav-btn,
+#defunctNationsModal .fm-nav-btn {
   max-width: 240px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 #superlativesModal .fifa-side-nav .fsn-label,
-#scandalsModal .fifa-side-nav .fsn-label {
+#scandalsModal .fifa-side-nav .fsn-label,
+#defunctNationsModal .fifa-side-nav .fsn-label {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -5105,14 +5113,16 @@ button.mv-line-card.is-clickable.active small {
 }
 @media (max-width: 1120px) {
   #superlativesModal.player-profile .modal-panel,
-  #scandalsModal.player-profile .modal-panel {
-    width: min(860px, calc(100% - 110px));
+  #scandalsModal.player-profile .modal-panel,
+  #defunctNationsModal.player-profile .modal-panel {
+    width: min(860px, calc(100% - 110px)) !important;
   }
 }
 @media (max-width: 640px) {
   #superlativesModal.player-profile .modal-panel,
-  #scandalsModal.player-profile .modal-panel {
-    width: calc(100% - 16px);
+  #scandalsModal.player-profile .modal-panel,
+  #defunctNationsModal.player-profile .modal-panel {
+    width: calc(100% - 16px) !important;
   }
 }
 
