@@ -1396,6 +1396,14 @@
     return g + 3;
   }
 
+  function kitSectionTier(k) {
+    const y = Number((k && k.year) || 0);
+    const isWomen = Boolean(k && k.gender === 'women');
+    if (!isWomen && y >= 2026) return 0; // Áo nam chu kỳ hiện tại (2026+) luôn lên đầu
+    if (isWomen) return 1;               // Áo tuyển nữ đứng sau áo nam hiện tại
+    return 2;                            // Áo nam lịch sử (< 2026)
+  }
+
   for (const c of COUNTRIES_DATA) {
     const code = c.fifaCode || c.federationCode;
     const meta = !c.isClub && code ? HISTORICAL_COUNTRY_META[code] : null;
@@ -1411,7 +1419,12 @@
     if (!c.isClub && Array.isArray(c.kits) && c.kits.length > 1) {
       c.kits = c.kits
         .map((k, idx) => ({ k, idx }))
-        .sort((a, b) => (Number(b.k.year) || 0) - (Number(a.k.year) || 0) || kitOrderRank(a.k) - kitOrderRank(b.k) || a.idx - b.idx)
+        .sort((a, b) =>
+          kitSectionTier(a.k) - kitSectionTier(b.k) ||
+          (Number(b.k.year) || 0) - (Number(a.k.year) || 0) ||
+          kitOrderRank(a.k) - kitOrderRank(b.k) ||
+          a.idx - b.idx
+        )
         .map(x => x.k);
     }
   }

@@ -228,7 +228,7 @@
               <span class="dn-pill dn-pill-cat">${esc(it.categoryLabel)}</span>
               <span class="dn-pill">${esc(it.region)}</span>
             </div>
-            <button type="button" class="modal-close" id="dnModalClose" aria-label="Đóng">✕</button>
+            <button type="button" class="dn-close-btn" id="dnModalClose" aria-label="Đóng" title="Đóng (Esc)">✕</button>
           </div>
           <h2>${esc(it.name)}</h2>
           <p class="dn-modal-sub">${esc(it.nameEn)} · Mốc giải thể: <strong>${esc(it.dissolutionDate)}</strong></p>
@@ -280,6 +280,7 @@
 
         <div class="dn-modal-nav">
           <button type="button" class="btn-ghost btn-sm" id="dnPrevBtn" ${prev ? `data-id="${esc(prev.id)}"` : 'disabled'}>← ${prev ? esc(prev.name) : 'Đầu danh sách'}</button>
+          <button type="button" class="btn-ghost btn-sm" id="dnModalCloseBottom">Đóng hồ sơ</button>
           <button type="button" class="btn-ghost btn-sm" id="dnNextBtn" ${next ? `data-id="${esc(next.id)}"` : 'disabled'}>${next ? esc(next.name) : 'Cuối danh sách'} →</button>
         </div>
       `;
@@ -290,6 +291,7 @@
       syncUrl();
 
       modalBody.querySelector('#dnModalClose')?.addEventListener('click', closeModal);
+      modalBody.querySelector('#dnModalCloseBottom')?.addEventListener('click', closeModal);
       modalBody.querySelector('#dnPrevBtn')?.addEventListener('click', (e) => {
         const nid = e.currentTarget.dataset.id;
         if (nid) openDetail(nid);

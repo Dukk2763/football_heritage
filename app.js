@@ -973,7 +973,12 @@
       if (exact && won) finals.set(exact, Math.max(finals.get(exact) || 0, score + 3));
       finals.set(year, Math.max(finals.get(year) || 0, score));
     }
-    const candidates = kits.map(item => {
+    const menOnly = kits.filter(item => {
+      const k = getKitById(item.id) || item;
+      return k.gender !== 'women';
+    });
+    const previewPool = menOnly.length ? menOnly : kits;
+    const candidates = previewPool.map(item => {
       const k = getKitById(item.id) || item;
       const year = Number(k.year);
       const home = k.type === 'Sân nhà';
