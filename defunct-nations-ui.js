@@ -80,26 +80,46 @@
     return `<div class="dn-kit-empty">👕</div>`;
   }
 
+  function crestImg(it, cls) {
+    const src = (it && it.crest) ? it.crest : `assets/defunct-crests/${it && it.id ? it.id : 'ussr'}.svg`;
+    return `<img class="${cls || 'dn-crest'}" src="${esc(src)}" alt="Logo ${esc(it && it.name || '')}" loading="lazy" onerror="this.style.display='none'" />`;
+  }
+
   function jumpToSuccessorNation(fifaCode) {
-    if (!fifaCode || typeof COUNTRIES_DATA === 'undefined') return false;
-    const target = COUNTRIES_DATA.find((c) => !c.isClub && (c.fifaCode === fifaCode || c.federationCode === fifaCode));
-    if (!target) return false;
+    if (!fifaCode) return false;
     const modal = document.getElementById('defunctNationsModal');
     if (modal) {
       modal.classList.add('hidden');
       document.body.style.overflow = '';
     }
+    if (typeof window.__openNationalTeam === 'function') {
+      return window.__openNationalTeam(fifaCode);
+    }
+    if (typeof COUNTRIES_DATA === 'undefined') return false;
+    const codeUpper = String(fifaCode).trim().toUpperCase();
+    const target = COUNTRIES_DATA.find((c) => !c.isClub && (
+      String(c.fifaCode || '').toUpperCase() === codeUpper ||
+      String(c.federationCode || '').toUpperCase() === codeUpper
+    ));
+    if (!target) return false;
     const nationsBtn = document.querySelector('.nav-btn[data-view="gallery"][data-collection="nations"]');
     if (nationsBtn) nationsBtn.click();
     setTimeout(() => {
-      const confedAll = document.querySelector('#confedFilters [data-confed="ALL"]');
+      const confedAll = document.querySelector('#continentFilters [data-confed="ALL"]');
       if (confedAll && !confedAll.classList.contains('active')) confedAll.click();
       const sel = document.getElementById('nationSelect');
       if (sel) {
         sel.value = target.id;
         sel.dispatchEvent(new Event('change', { bubbles: true }));
       }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => {
+        const closet = document.querySelector('#countriesContainer .country-section')
+          || document.getElementById('countriesContainer');
+        if (closet) {
+          const top = closet.getBoundingClientRect().top + window.scrollY - 82;
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        }
+      }, 60);
     }, 60);
     return true;
   }
@@ -117,7 +137,6 @@
       activeId: ''
     };
 
-    // Unique successor countries count
     const uniqueSucc = new Set();
     let totalKits = 0;
     items.forEach((n) => {
@@ -125,7 +144,6 @@
       totalKits += (n.kits || []).length;
     });
 
-    // Modal
     let modal = document.getElementById('defunctNationsModal');
     if (!modal) {
       modal = document.createElement('div');
@@ -143,13 +161,15 @@
     }
 
     function syncUrl() {
-      if (window.__kitRouter) {
-        window.__kitRouter.setParams('defunct-nations', {
-          cat: state.cat !== 'ALL' ? state.cat : '',
-          q: state.q || '',
-          team: state.activeId || ''
-        }, true);
-      }
+      try {
+        if (window.__kitRouter && typeof window.__kitRouter.setSubParams === 'function') {
+          window.__kitRouter.setSubParams('defunct-nations', {
+            cat: state.cat !== 'ALL' ? state.cat : '',
+            q: state.q || '',
+            team: state.activeId || ''
+          }, true);
+        }
+      } catch (_) {}
     }
 
     function getFiltered() {
@@ -228,10 +248,15 @@
               <span class="dn-pill dn-pill-cat">${esc(it.categoryLabel)}</span>
               <span class="dn-pill">${esc(it.region)}</span>
             </div>
-            <button type="button" class="dn-close-btn" id="dnModalClose" aria-label="Đóng" title="Đóng (Esc)">✕</button>
+            <button type="button" class="dn-close-btn" id="dnModalClose" data-dn-close="1" aria-label="Đóng" title="Đóng (Esc)">✕</button>
           </div>
-          <h2>${esc(it.name)}</h2>
-          <p class="dn-modal-sub">${esc(it.nameEn)} · Mốc giải thể: <strong>${esc(it.dissolutionDate)}</strong></p>
+          <div class="dn-modal-title-row">
+            ${crestImg(it, 'dn-modal-crest')}
+            <div>
+              <h2>${esc(it.name)}</h2>
+              <p class="dn-modal-sub">${esc(it.nameEn)} · Mốc giải thể: <strong>${esc(it.dissolutionDate)}</strong></p>
+            </div>
+          </div>
         </div>
 
         <div class="dn-modal-body">
@@ -279,9 +304,9 @@
         </div>
 
         <div class="dn-modal-nav">
-          <button type="button" class="btn-ghost btn-sm" id="dnPrevBtn" ${prev ? `data-id="${esc(prev.id)}"` : 'disabled'}>← ${prev ? esc(prev.name) : 'Đầu danh sách'}</button>
-          <button type="button" class="btn-ghost btn-sm" id="dnModalCloseBottom">Đóng hồ sơ</button>
-          <button type="button" class="btn-ghost btn-sm" id="dnNextBtn" ${next ? `data-id="${esc(next.id)}"` : 'disabled'}>${next ? esc(next.name) : 'Cuối danh sách'} →</button>
+          <button type="button" class="btn-ghost btn-sm" id="dnPrevBtn" data-dn-nav="${prev ? esc(prev.id) : ''}" ${prev ? '' : 'disabled'}>← ${prev ? esc(prev.name) : 'Đầu danh sách'}</button>
+          <button type="button" class="btn-ghost btn-sm" id="dnModalCloseBottom" data-dn-close="1">Đóng hồ sơ</button>
+          <button type="button" class="btn-ghost btn-sm" id="dnNextBtn" data-dn-nav="${next ? esc(next.id) : ''}" ${next ? '' : 'disabled'}>${next ? esc(next.name) : 'Cuối danh sách'} →</button>
         </div>
       `;
 
@@ -289,27 +314,36 @@
       document.body.style.overflow = 'hidden';
       resetScroll();
       syncUrl();
-
-      modalBody.querySelector('#dnModalClose')?.addEventListener('click', closeModal);
-      modalBody.querySelector('#dnModalCloseBottom')?.addEventListener('click', closeModal);
-      modalBody.querySelector('#dnPrevBtn')?.addEventListener('click', (e) => {
-        const nid = e.currentTarget.dataset.id;
-        if (nid) openDetail(nid);
-      });
-      modalBody.querySelector('#dnNextBtn')?.addEventListener('click', (e) => {
-        const nid = e.currentTarget.dataset.id;
-        if (nid) openDetail(nid);
-      });
-      modalBody.querySelectorAll('[data-jump-code]').forEach((el) => {
-        el.addEventListener('click', () => jumpToSuccessorNation(el.dataset.jumpCode));
-        el.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            jumpToSuccessorNation(el.dataset.jumpCode);
-          }
-        });
-      });
     }
+
+    // Event delegation attached once to modalBody — never fails or drops listeners!
+    modalBody.addEventListener('click', (e) => {
+      if (e.target.closest('[data-dn-close]')) {
+        e.stopPropagation();
+        closeModal();
+        return;
+      }
+      const navBtn = e.target.closest('[data-dn-nav]');
+      if (navBtn && !navBtn.disabled && navBtn.dataset.dnNav) {
+        e.stopPropagation();
+        openDetail(navBtn.dataset.dnNav);
+        return;
+      }
+      const jumpEl = e.target.closest('[data-jump-code]');
+      if (jumpEl && jumpEl.dataset.jumpCode) {
+        e.stopPropagation();
+        jumpToSuccessorNation(jumpEl.dataset.jumpCode);
+      }
+    });
+
+    modalBody.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const jumpEl = e.target.closest('[data-jump-code]');
+      if (jumpEl && jumpEl.dataset.jumpCode) {
+        e.preventDefault();
+        jumpToSuccessorNation(jumpEl.dataset.jumpCode);
+      }
+    });
 
     modal.addEventListener('click', (e) => {
       if (e.target === modal) closeModal();
@@ -340,13 +374,19 @@
             </div>
 
             <div class="dn-kit-stage">
+              ${crestImg(it, 'dn-stage-crest')}
               ${renderKitVisual(heroKit, 'dn-card-kit-img')}
               <span class="dn-kit-count">${(it.kits || []).length} mẫu áo</span>
             </div>
 
             <div class="dn-card-body">
-              <h3>${esc(it.name)}</h3>
-              <div class="dn-card-en">${esc(it.nameEn)} · ${esc(it.region)}</div>
+              <div class="dn-card-title-row">
+                ${crestImg(it, 'dn-card-crest')}
+                <div>
+                  <h3>${esc(it.name)}</h3>
+                  <div class="dn-card-en">${esc(it.nameEn)} · ${esc(it.region)}</div>
+                </div>
+              </div>
 
               <div class="dn-ach-box">
                 <div><span>🏆 World Cup:</span> ${esc(it.stats.worldCups)}</div>
@@ -357,7 +397,7 @@
                 <div class="dn-succ-label">Tách / hợp nhất thành (${succs.length}):</div>
                 <div class="dn-succ-chips">
                   ${shownSuccs.map((s) => `
-                    <button type="button" class="dn-mini-chip" data-jump-code="${esc(s.code)}" title="Xem áo đấu ${esc(s.name)}">
+                    <button type="button" class="dn-mini-chip" data-jump-code="${esc(s.code)}" title="Xem tủ áo ${esc(s.name)}">
                       ${flagImg(s.code, 'dn-mini-flag')}<span>${esc(s.name)}</span>
                     </button>
                   `).join('')}

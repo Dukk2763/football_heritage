@@ -792,6 +792,44 @@
   }
   window.__closeAllModals = closeAllModals;
 
+  window.__openNationalTeam = function (fifaCode) {
+    if (!fifaCode || !Array.isArray(COUNTRIES_DATA)) return false;
+    const codeUpper = String(fifaCode).trim().toUpperCase();
+    const target = COUNTRIES_DATA.find((c) => !c.isClub && (
+      String(c.fifaCode || '').toUpperCase() === codeUpper ||
+      String(c.federationCode || '').toUpperCase() === codeUpper
+    ));
+    if (!target) return false;
+    closeAllModals();
+    setCollectionMode('nations', false);
+    state.confed = 'ALL';
+    state.era = 'ALL';
+    state.searchQuery = '';
+    if (els.searchInput) els.searchInput.value = '';
+    if (els.continentFilters) {
+      els.continentFilters.querySelectorAll('.chip').forEach((c) => c.classList.toggle('active', c.dataset.confed === 'ALL'));
+    }
+    state.selectedCountry = target.id;
+    state.page = 1;
+    renderNationRibbon();
+    renderGallery();
+    switchView('gallery', true, false);
+    syncRouteUrl(false);
+    // Tự động cuộn thẳng xuống khu vực tủ áo của đội tuyển
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        const closet = document.querySelector('#countriesContainer .country-section')
+          || document.getElementById('countriesContainer')
+          || document.querySelector('#view-gallery .controls-bar');
+        if (closet) {
+          const top = closet.getBoundingClientRect().top + window.scrollY - 82;
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        }
+      }, 40);
+    });
+    return true;
+  };
+
   function switchView(viewName, skipScroll, fromUrl) {
     closeAllModals();
     closeQuizResultPopup();
