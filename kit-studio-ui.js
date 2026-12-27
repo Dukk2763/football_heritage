@@ -164,7 +164,7 @@
   // 6. HUY HIỆU / LOGO CLB THẬT TOÀN CẦU (7.358 CLB · 211 QUỐC GIA) / QUỐC KỲ NGỰC TRÁI
   const CRESTS = [
     { id: 'none', label: 'Không huy hiệu' },
-    { id: 'club_crest', label: 'Logo CLB Thế giới (7.358 CLB)' },
+    { id: 'club_crest', label: 'Logo CLB Thế giới (7.414 CLB)' },
     { id: 'fed_crest', label: 'Logo Liên đoàn ĐTQG' },
     { id: 'flag', label: 'Quốc kỳ ĐTQG thật' },
     { id: 'shield', label: 'Khiên Hoàng Gia' },
@@ -175,7 +175,7 @@
   ];
 
   // 7. 98 LOGO NHÀ TÀI TRỢ NGỰC ÁO CHÍNH THỨC (VIỆT NAM & THẾ GIỚI — ĐÚNG BIỂU TƯỢNG ĐỜI THỰC)
-  const SPONSOR_ASSET_VER = '20261216m30';
+  const SPONSOR_ASSET_VER = '20261227u21';
   const SPONSORS = [
     { id: 'none', label: 'Không nhà tài trợ' },
     // Nhà tài trợ tiêu biểu V.League & CLB Việt Nam + CLB Hàng đầu Thế giới (12 mẫu ghim đầu)
@@ -606,7 +606,10 @@
     worldClubsPromise = fetch(`/api/kit-studio/world-clubs?v=${SPONSOR_ASSET_VER}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (!data || !Array.isArray(data.clubs) || !data.clubs.length) return cachedClubCatalog;
+        if (!data || !Array.isArray(data.clubs) || !data.clubs.length) {
+          worldClubsPromise = null;
+          return cachedClubCatalog;
+        }
         const cMap = new Map();
         const countries = (data.countries || []).map(([cc, nameVi, nameEn, confed, count]) => {
           const item = { cc, nameVi, nameEn, confed, count };
@@ -665,7 +668,7 @@
         if (typeof onWorldClubsReadyUiRefresh === 'function') onWorldClubsReadyUiRefresh();
         return cachedClubCatalog;
       })
-      .catch(() => cachedClubCatalog || []);
+      .catch(() => { worldClubsPromise = null; return cachedClubCatalog || []; });
     return worldClubsPromise;
   }
 
