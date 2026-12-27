@@ -55,7 +55,7 @@
     { id: 'none', label: 'Không logo CLB (Puma 21/22)' }
   ];
 
-  // 1. 22 HỌA TIẾT DỆT THÂN ÁO
+  // 1. 30 HỌA TIẾT DỆT THÂN ÁO (ĐỒNG BỘ TỪ 211 ĐTQG FIFA & CLB THẾ GIỚI)
   const PATTERNS = [
     { id: 'solid', label: 'Trơn Studio tối giản' },
     { id: 'jacquard', label: 'Dệt chìm núi sóng 3D' },
@@ -73,29 +73,39 @@
     { id: 'quarters', label: 'Chia 4 ô đối xứng' },
     { id: 'chevron', label: 'Chữ V đôi trước ngực' },
     { id: 'chest_band', label: 'Băng ngang giữa ngực' },
+    { id: 'tricolor_band', label: 'Dải tam tài quốc kỳ' },
+    { id: 'nordic_cross', label: 'Chữ thập Bắc Âu / Thụy Sĩ' },
     { id: 'yoke', label: 'Phối mảng ngực trên' },
     { id: 'diamonds', label: 'Thoi kim cương Retro 90s' },
+    { id: 'zigzag', label: 'Sóng răng cưa / Sét Retro' },
+    { id: 'waves', label: 'Sóng biển & Đại dương' },
+    { id: 'tribal', label: 'Thổ cẩm / Aztec / Châu Phi' },
+    { id: 'tiger_stripes', label: 'Vằn Hổ / Ngựa vằn' },
+    { id: 'honeycomb', label: 'Lưới tổ ong lục giác' },
+    { id: 'brush_strokes', label: 'Nét cọ sơn nghệ thuật' },
     { id: 'sunburst', label: 'Tia sáng tỏa tâm ngực' },
     { id: 'side_panels', label: 'Viền lườn eo thể thao' },
     { id: 'gradient', label: 'Chuyển sắc Ombré dọc' },
     { id: 'diag_gradient', label: 'Chuyển sắc chéo hiện đại' }
   ];
 
-  // 2. 10 KIỂU CỔ ÁO 3D
+  // 2. 12 KIỂU CỔ ÁO 3D
   const COLLARS = [
     { id: 'vneck', label: 'Cổ tim 3D (V-Neck)' },
     { id: 'overlap_v', label: 'Cổ tim vạt đắp chéo' },
     { id: 'crew', label: 'Cổ tròn thể thao' },
     { id: 'double_crew', label: 'Cổ tròn viền kép 2 lớp' },
     { id: 'polo', label: 'Cổ bẻ Polo cổ điển' },
+    { id: 'striped_polo', label: 'Cổ Polo kẻ sọc ĐTQG' },
     { id: 'polo_v', label: 'Cổ Polo khoét chữ V' },
+    { id: 'square_neck', label: 'Cổ vuông Retro' },
     { id: 'henley', label: 'Cổ trụ cài 2 khuy' },
     { id: 'mandarin', label: 'Cổ lãnh tụ đứng' },
     { id: 'yneck', label: 'Cổ chữ Y hiện đại' },
     { id: 'laced', label: 'Cổ buộc dây Retro' }
   ];
 
-  // 3. 11 KIỂU CẦU VAI & TAY ÁO (CÓ CẦU VAI VÒM & DẢI BĂNG RIÊNG CHUẨN ÁO NIKE, ADIDAS, JOGARBOLA)
+  // 3. 14 KIỂU CẦU VAI & TAY ÁO (NIKE, ADIDAS, HUMMEL, KAPPA, PUMA, JOGARBOLA)
   const SHOULDERS = [
     { id: 'none', label: 'Vai trơn liền mạch' },
     { id: 'nike_vapor', label: 'Cầu vai vòm Nike Vapor' },
@@ -104,18 +114,22 @@
     { id: 't90_arc', label: 'Vòm ngực & vai Nike T90' },
     { id: 'stripes3', label: '3 sọc chạy hết vai (Adidas)' },
     { id: 'short_stripes3', label: '3 sọc cầu vai ngắn (Adidas)' },
+    { id: 'hummel_chevrons', label: 'Mũi tên cầu vai (Hummel)' },
+    { id: 'kappa_banda', label: 'Dải băng vai tay (Kappa)' },
+    { id: 'shoulder_blocks', label: 'Mảng phối cầu vai (Puma)' },
     { id: 'flash', label: 'Cầu vai vát sắc (Jogarbola)' },
     { id: 'raglan', label: 'Tay Raglan phối màu' },
     { id: 'piping', label: 'Viền chỉ gân Raglan' },
     { id: 'epaulette', label: 'Đai cầu vai bản rộng' }
   ];
 
-  // 4. 6 KIỂU BO GẤU TAY ÁO
+  // 4. 7 KIỂU BO GẤU TAY ÁO
   const CUFF_STYLES = [
     { id: 'none', label: 'Ống tay trơn đồng màu' },
     { id: 'band', label: 'Bo gấu tay bản dày' },
     { id: 'double_ring', label: 'Bo gấu tay 2 sọc kép' },
     { id: 'tri_band', label: 'Bo gấu tay 3 dải màu' },
+    { id: 'checkered_cuff', label: 'Bo gấu tay Caro / Răng cưa' },
     { id: 'piping', label: 'Viền mép mảnh tinh tế' },
     { id: 'split_notch', label: 'Bo xẻ chữ V thể thao' }
   ];
@@ -903,9 +917,18 @@
   function buildSponsorFallbackSvg(sponsorId, colorHex) {
     const spec = getSponsorStyleSpec(sponsorId);
     const col = sanitizeHex(colorHex, '#FFFFFF');
-    const escXml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    const fontFam = spec.serif ? 'Georgia, serif' : '"Oswald", "Be Vietnam Pro", Arial, sans-serif';
+    const escXml = (s) => String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&apos;');
+    const fontFam = spec.serif ? 'Georgia, serif' : "'Oswald', 'Be Vietnam Pro', Arial, sans-serif";
     const fontStyle = spec.italic ? 'italic' : 'normal';
+    const fitSz = (txt, maxW, maxSz, minSz) => {
+      const len = Math.max(1, String(txt || '').length);
+      return Math.max(minSz, Math.min(maxSz, Math.round(maxW / (len * 0.64))));
+    };
 
     if (spec.icon === 'spotify_only') {
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
@@ -921,7 +944,7 @@
         <path d="M30 41 Q48 34 66 42" fill="none" stroke="${col}" stroke-width="5.5" stroke-linecap="round"/>
         <path d="M33 52 Q48 46 63 53" fill="none" stroke="${col}" stroke-width="4.6" stroke-linecap="round"/>
         <path d="M37 62 Q48 58 59 63" fill="none" stroke="${col}" stroke-width="3.8" stroke-linecap="round"/>
-        <text x="98" y="64" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="54" letter-spacing="-0.5">Spotify</text>
+        <text x="98" y="64" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="52" letter-spacing="-0.5">Spotify</text>
       </svg>`;
     }
     if (spec.icon === 'telekom') {
@@ -934,30 +957,34 @@
       </svg>`;
     }
     if (spec.icon === 'flame') {
+      const sz = fitSz(spec.main, 300, 38, 24);
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
         <path d="M170 10 C186 24 192 42 180 56 C172 64 158 60 156 49 C154 40 163 32 170 25 C160 32 148 42 150 56 C152 69 166 76 179 71 C196 65 202 44 192 26 C187 18 179 13 170 10 Z" fill="${col}"/>
-        <text x="170" y="106" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="36" letter-spacing="3">${escXml(spec.main)}</text>
+        <text x="170" y="106" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="${sz}" letter-spacing="2">${escXml(spec.main)}</text>
       </svg>`;
     }
     if (spec.icon === 'crown') {
+      const sz = fitSz(spec.main, 304, 40, 24);
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 116" width="340" height="116">
         <polygon points="134,54 144,20 170,40 196,20 206,54" fill="${col}"/>
         <rect x="134" y="58" width="72" height="6" rx="2" fill="${col}"/>
-        <text x="170" y="102" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="40" letter-spacing="2">${escXml(spec.main)}</text>
+        <text x="170" y="102" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="${sz}" letter-spacing="1.5">${escXml(spec.main)}</text>
       </svg>`;
     }
     if (spec.icon === 'star') {
+      const mSz = fitSz(spec.main, 304, 38, 24);
+      const sSz = fitSz(spec.sub, 300, 22, 16);
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 126" width="340" height="126">
         <polygon points="170,8 178,30 202,30 183,44 190,66 170,52 150,66 157,44 138,30 162,30" fill="${col}"/>
-        <text x="170" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="38" letter-spacing="2">${escXml(spec.main)}</text>
-        ${spec.sub ? `<text x="170" y="120" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="22" letter-spacing="3">${escXml(spec.sub)}</text>` : ''}
+        <text x="170" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="${mSz}" letter-spacing="1.5">${escXml(spec.main)}</text>
+        ${spec.sub ? `<text x="170" y="120" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="${sSz}" letter-spacing="2.5">${escXml(spec.sub)}</text>` : ''}
       </svg>`;
     }
     if (spec.icon === 'ribbon') {
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 108" width="340" height="108">
         <path d="M36 28 C52 10 74 14 70 36 C66 56 38 66 52 84 C64 96 84 88 86 68" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round"/>
-        <text x="108" y="48" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="38">${escXml(spec.main)}</text>
-        <text x="108" y="88" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="38">${escXml(spec.sub)}</text>
+        <text x="106" y="48" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="36">${escXml(spec.main)}</text>
+        <text x="106" y="88" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="36">${escXml(spec.sub)}</text>
       </svg>`;
     }
     if (spec.icon === 'mountain') {
@@ -978,23 +1005,23 @@
       </svg>`;
     }
     if (spec.boxed) {
-      const sz = spec.main.length > 6 ? 44 : 52;
+      const sz = fitSz(spec.main, 260, 52, 28);
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96">
         <rect x="14" y="12" width="292" height="72" rx="6" fill="none" stroke="${col}" stroke-width="6"/>
-        <text x="160" y="65" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-size="${sz}" letter-spacing="4">${escXml(spec.main)}</text>
+        <text x="160" y="65" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-size="${sz}" letter-spacing="3">${escXml(spec.main)}</text>
       </svg>`;
     }
     if (spec.sub) {
-      const mSz = spec.main.length > 10 ? 40 : 50;
-      const sSz = spec.sub.length > 14 ? 20 : 26;
+      const mSz = fitSz(spec.main, 304, 48, 26);
+      const sSz = fitSz(spec.sub, 296, 26, 16);
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
-        <text x="170" y="58" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${mSz}" letter-spacing="1.5">${escXml(spec.main)}</text>
-        <text x="170" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="${sSz}" letter-spacing="4">${escXml(spec.sub)}</text>
+        <text x="170" y="56" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${mSz}" letter-spacing="1.2">${escXml(spec.main)}</text>
+        <text x="170" y="94" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="${sSz}" letter-spacing="3">${escXml(spec.sub)}</text>
       </svg>`;
     }
-    const sz = spec.main.length > 12 ? 36 : spec.main.length > 8 ? 46 : 56;
+    const sz = fitSz(spec.main, 304, 56, 26);
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 90" width="340" height="90">
-      <text x="170" y="62" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${sz}" letter-spacing="2">${escXml(spec.main)}</text>
+      <text x="170" y="62" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${sz}" letter-spacing="1.5">${escXml(spec.main)}</text>
     </svg>`;
   }
 
@@ -1386,6 +1413,190 @@
       grad.addColorStop(1, darkenHex(s, 0.76));
       ctx.fillStyle = grad;
       ctx.fillRect(40, 45, 640, 735);
+    } else if (cfg.pattern === 'tricolor_band') {
+      // Dải tam tài quốc kỳ kiểu Đức 1990 / Colombia / Bolivia / Ecuador
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.fillStyle = s;
+      ctx.fillRect(165, 294, 390, 32);
+      ctx.fillStyle = cfg.trim;
+      ctx.fillRect(165, 326, 390, 32);
+      ctx.fillStyle = darkenHex(s, 0.55);
+      ctx.fillRect(165, 358, 390, 32);
+      ctx.restore();
+    } else if (cfg.pattern === 'nordic_cross') {
+      // Chữ thập Bắc Âu / Thụy Sĩ (Na Uy, Thụy Điển, Đan Mạch, Iceland, Thụy Sĩ)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      const crossX = isFront ? 434 : 360;
+      const crossY = 236;
+      ctx.fillStyle = cfg.trim;
+      ctx.fillRect(crossX - 30, 40, 60, 745);
+      ctx.fillRect(165, crossY - 30, 390, 60);
+      ctx.fillStyle = s;
+      ctx.fillRect(crossX - 20, 40, 40, 745);
+      ctx.fillRect(165, crossY - 20, 390, 40);
+      ctx.restore();
+    } else if (cfg.pattern === 'zigzag') {
+      // Sóng răng cưa / Sét Retro kiểu Nigeria 2018 / Đức 1994 / Jamaica
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.fillStyle = s;
+      ctx.globalAlpha = 0.62;
+      const stepX = 48;
+      for (let row = 0; row < 9; row++) {
+        const y0 = 126 + row * 72;
+        ctx.beginPath();
+        ctx.moveTo(160, y0);
+        for (let x = 160, k = 0; x <= 570; x += stepX, k++) {
+          ctx.lineTo(x, y0 + (k % 2 === 0 ? 0 : 28));
+        }
+        for (let x = 570, k = Math.floor((570 - 160) / stepX); x >= 160; x -= stepX, k--) {
+          ctx.lineTo(x, y0 + 24 + (k % 2 === 0 ? 0 : 28));
+        }
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+    } else if (cfg.pattern === 'waves') {
+      // Sóng biển & Đại dương (Nhật Bản, Bồ Đào Nha, Maldives, Fiji, Tahiti, Samoa)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.strokeStyle = s;
+      ctx.globalAlpha = 0.6;
+      ctx.lineWidth = 10;
+      ctx.lineCap = 'round';
+      for (let row = 0; row < 14; row++) {
+        const y0 = 110 + row * 48;
+        ctx.beginPath();
+        for (let x = 160; x <= 560; x += 12) {
+          const wy = y0 + Math.sin((x - 160) * 0.032 + row * 0.65) * 16;
+          if (x === 160) ctx.moveTo(x, wy);
+          else ctx.lineTo(x, wy);
+        }
+        ctx.stroke();
+      }
+      ctx.restore();
+    } else if (cfg.pattern === 'tribal') {
+      // Họa tiết Thổ cẩm / Aztec / Châu Phi (Mexico, Nigeria, Senegal, Ghana, Peru, PNG)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.strokeStyle = s;
+      ctx.fillStyle = s;
+      ctx.globalAlpha = 0.45;
+      ctx.lineWidth = 4;
+      for (let row = 0; row < 8; row++) {
+        const y0 = 128 + row * 82;
+        ctx.beginPath();
+        ctx.moveTo(168, y0); ctx.lineTo(552, y0);
+        ctx.moveTo(168, y0 + 46); ctx.lineTo(552, y0 + 46);
+        ctx.stroke();
+        for (let col = 0; col < 7; col++) {
+          const cx = 192 + col * 56;
+          ctx.beginPath();
+          ctx.moveTo(cx, y0 + 4);
+          ctx.lineTo(cx + 22, y0 + 23);
+          ctx.lineTo(cx, y0 + 42);
+          ctx.lineTo(cx - 22, y0 + 23);
+          ctx.closePath();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(cx, y0 + 13);
+          ctx.lineTo(cx + 10, y0 + 23);
+          ctx.lineTo(cx, y0 + 33);
+          ctx.lineTo(cx - 10, y0 + 23);
+          ctx.closePath();
+          ctx.fill();
+        }
+      }
+      ctx.restore();
+    } else if (cfg.pattern === 'tiger_stripes') {
+      // Vằn Hổ / Ngựa vằn Hoang dã (Hàn Quốc, Malaysia, Botswana, Cameroon)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.fillStyle = s;
+      ctx.globalAlpha = 0.62;
+      const stripes = [
+        [165, 165, 310, 195, 295, 215, 165, 192],
+        [555, 175, 405, 208, 418, 226, 555, 202],
+        [165, 268, 342, 304, 326, 324, 165, 296],
+        [555, 286, 376, 324, 392, 344, 555, 314],
+        [165, 384, 355, 422, 338, 444, 165, 414],
+        [555, 404, 368, 444, 385, 465, 555, 434],
+        [165, 502, 348, 540, 330, 562, 165, 532],
+        [555, 522, 372, 562, 388, 582, 555, 552],
+        [165, 622, 340, 660, 322, 682, 165, 650],
+        [555, 642, 378, 680, 394, 700, 555, 672]
+      ];
+      for (const [x1, y1, x2, y2, x3, y3, x4, y4] of stripes) {
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.quadraticCurveTo((x1 + x2) / 2, y1 - 12, x2, y2);
+        ctx.lineTo(x3, y3);
+        ctx.quadraticCurveTo((x3 + x4) / 2, y4 - 10, x4, y4);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+    } else if (cfg.pattern === 'honeycomb') {
+      // Lưới Tổ ong lục giác công nghệ hiện đại (Việt Nam, Tây Ban Nha, Bỉ, Thổ Nhĩ Kỳ)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.strokeStyle = s;
+      ctx.globalAlpha = 0.42;
+      ctx.lineWidth = 2.6;
+      const r = 22;
+      const dx = r * 1.5;
+      const dy = r * Math.sqrt(3);
+      for (let col = 0; col < 13; col++) {
+        for (let row = 0; row < 20; row++) {
+          const cx = 172 + col * dx;
+          const cy = 62 + row * dy + (col % 2 ? dy / 2 : 0);
+          ctx.beginPath();
+          for (let i = 0; i < 6; i++) {
+            const a = (Math.PI / 3) * i;
+            const px = cx + Math.cos(a) * (r - 1.5);
+            const py = cy + Math.sin(a) * (r - 1.5);
+            if (i === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+          }
+          ctx.closePath();
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
+    } else if (cfg.pattern === 'brush_strokes') {
+      // Nét cọ sơn / Loang nghệ thuật hiện đại (Bỉ, Argentina away, Nhật Bản, Chile)
+      ctx.save();
+      clipTorsoOnly(ctx, isFront);
+      ctx.fillStyle = s;
+      ctx.globalAlpha = 0.48;
+      const strokes = [
+        [170, 140, 290, 62, -14], [340, 190, 250, 52, 12],
+        [190, 290, 320, 68, -10], [240, 410, 310, 62, 15],
+        [175, 525, 295, 64, -12], [310, 620, 260, 58, 10]
+      ];
+      for (const [bx, by, bw, bh, deg] of strokes) {
+        ctx.save();
+        ctx.translate(bx + bw / 2, by + bh / 2);
+        ctx.rotate((deg * Math.PI) / 180);
+        ctx.beginPath();
+        ctx.roundRect(-bw / 2, -bh / 2, bw, bh, 22);
+        ctx.fill();
+        ctx.restore();
+      }
+      ctx.fillStyle = cfg.trim;
+      ctx.globalAlpha = 0.22;
+      for (const [bx, by, bw, bh, deg] of [[210, 240, 260, 34, -12], [280, 480, 250, 32, 14]]) {
+        ctx.save();
+        ctx.translate(bx + bw / 2, by + bh / 2);
+        ctx.rotate((deg * Math.PI) / 180);
+        ctx.beginPath();
+        ctx.roundRect(-bw / 2, -bh / 2, bw, bh, 16);
+        ctx.fill();
+        ctx.restore();
+      }
+      ctx.restore();
     }
 
     ctx.restore();
@@ -1535,9 +1746,91 @@
       }
       ctx.stroke();
       ctx.restore();
+    } else if (cfg.shoulder === 'hummel_chevrons') {
+      // 4 mũi tên cầu vai Hummel đặc trưng (Đan Mạch, Litva, Sierra Leone)
+      ctx.save();
+      ctx.fillStyle = cfg.trim;
+      for (let i = 0; i < 4; i++) {
+        const t = i / 3;
+        const lx = 238 - t * 92;
+        const ly = 64 + t * 54;
+        ctx.save();
+        ctx.translate(lx, ly);
+        ctx.rotate(-0.54);
+        ctx.beginPath();
+        ctx.moveTo(10, -14); ctx.lineTo(-8, 0); ctx.lineTo(10, 14);
+        ctx.lineTo(2, 14); ctx.lineTo(-16, 0); ctx.lineTo(2, -14);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        const rx = 720 - lx;
+        ctx.save();
+        ctx.translate(rx, ly);
+        ctx.rotate(0.54);
+        ctx.beginPath();
+        ctx.moveTo(-10, -14); ctx.lineTo(8, 0); ctx.lineTo(-10, 14);
+        ctx.lineTo(-2, 14); ctx.lineTo(16, 0); ctx.lineTo(-2, -14);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+      ctx.restore();
+    } else if (cfg.shoulder === 'kappa_banda') {
+      // Dải băng vai & tay Kappa / Umbro (Ý 2000, Tunisia, Gabon, Fiji, Anh)
+      ctx.save();
+      ctx.fillStyle = cfg.trim;
+      ctx.beginPath();
+      ctx.moveTo(260, 44); ctx.lineTo(86, 178); ctx.lineTo(104, 200); ctx.lineTo(270, 70);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(460, 44); ctx.lineTo(634, 178); ctx.lineTo(616, 200); ctx.lineTo(450, 70);
+      ctx.closePath();
+      ctx.fill();
+      // Ô nhịp đặc trưng dọc dải băng
+      ctx.fillStyle = cfg.primary;
+      for (let i = 0; i < 6; i++) {
+        const t = (i + 0.5) / 6;
+        const lx = 256 - t * 158;
+        const ly = 60 + t * 124;
+        ctx.save();
+        ctx.translate(lx, ly);
+        ctx.rotate(-0.66);
+        ctx.fillRect(-5, -5, 10, 10);
+        ctx.restore();
+
+        ctx.save();
+        ctx.translate(720 - lx, ly);
+        ctx.rotate(0.66);
+        ctx.fillRect(-5, -5, 10, 10);
+        ctx.restore();
+      }
+      ctx.restore();
+    } else if (cfg.shoulder === 'shoulder_blocks') {
+      // Mảng phối cầu vai 2 màu (Puma / Macron / Joma: Thụy Sĩ, Áo, Séc, Senegal, Ai Cập)
+      ctx.save();
+      ctx.fillStyle = cfg.secondary;
+      ctx.beginPath();
+      ctx.moveTo(266, 40); ctx.lineTo(105, 118); ctx.lineTo(148, 224);
+      ctx.quadraticCurveTo(212, 160, 272, 92);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.moveTo(454, 40); ctx.lineTo(615, 118); ctx.lineTo(572, 224);
+      ctx.quadraticCurveTo(508, 160, 448, 92);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.strokeStyle = cfg.trim;
+      ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(148, 224); ctx.quadraticCurveTo(212, 160, 272, 92); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(572, 224); ctx.quadraticCurveTo(508, 160, 448, 92); ctx.stroke();
+      ctx.restore();
     }
 
-    // 2. 6 Kiểu Bo Gấu Tay Áo
+    // 2. 7 Kiểu Bo Gấu Tay Áo
     const cs = cfg.cuffStyle;
     if (cs === 'band') {
       ctx.fillStyle = cfg.trim;
@@ -1570,6 +1863,40 @@
         ctx.closePath();
         ctx.fill();
       }
+    } else if (cs === 'checkered_cuff') {
+      // Bo tay caro / răng cưa (Croatia, Nigeria, Mexico, Jamaica, Scotland)
+      ctx.save();
+      ctx.fillStyle = cfg.trim;
+      ctx.beginPath(); ctx.moveTo(46, 343); ctx.lineTo(173, 384); ctx.lineTo(180, 360); ctx.lineTo(53, 319); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(674, 343); ctx.lineTo(547, 384); ctx.lineTo(540, 360); ctx.lineTo(667, 319); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = cfg.secondary;
+      for (let i = 0; i < 8; i++) {
+        const t0 = i / 8;
+        const t1 = (i + 1) / 8;
+        const off = i % 2 === 0 ? 0 : 12;
+        const d0 = off;
+        const d1 = off + 12;
+        const lx0 = 46 + t0 * 127, ly0 = 343 + t0 * 41;
+        const lx1 = 46 + t1 * 127, ly1 = 343 + t1 * 41;
+        ctx.beginPath();
+        ctx.moveTo(lx0 + d0 * 0.3, ly0 - d0 * 0.95);
+        ctx.lineTo(lx1 + d0 * 0.3, ly1 - d0 * 0.95);
+        ctx.lineTo(lx1 + d1 * 0.3, ly1 - d1 * 0.95);
+        ctx.lineTo(lx0 + d1 * 0.3, ly0 - d1 * 0.95);
+        ctx.closePath();
+        ctx.fill();
+
+        const rx0 = 674 - t0 * 127, ry0 = 343 + t0 * 41;
+        const rx1 = 674 - t1 * 127, ry1 = 343 + t1 * 41;
+        ctx.beginPath();
+        ctx.moveTo(rx0 - d0 * 0.3, ry0 - d0 * 0.95);
+        ctx.lineTo(rx1 - d0 * 0.3, ry1 - d0 * 0.95);
+        ctx.lineTo(rx1 - d1 * 0.3, ry1 - d1 * 0.95);
+        ctx.lineTo(rx0 - d1 * 0.3, ry0 - d1 * 0.95);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
     } else if (cs === 'piping') {
       ctx.fillStyle = cfg.trim;
       ctx.beginPath(); ctx.moveTo(46, 343); ctx.lineTo(173, 384); ctx.lineTo(175.5, 376); ctx.lineTo(48.5, 335); ctx.closePath(); ctx.fill();
@@ -1652,7 +1979,7 @@
       ctx.quadraticCurveTo(360, 66, 266, 58);
       ctx.closePath();
       ctx.fill();
-      if (cfg.collar === 'double_crew' || cfg.collar === 'overlap_v' || cfg.collar === 'mandarin') {
+      if (cfg.collar === 'double_crew' || cfg.collar === 'overlap_v' || cfg.collar === 'mandarin' || cfg.collar === 'striped_polo' || cfg.collar === 'square_neck') {
         ctx.strokeStyle = accentLine;
         ctx.lineWidth = 2.8;
         ctx.beginPath();
@@ -1825,18 +2152,19 @@
       ctx.lineCap = 'round';
       ctx.stroke(new Path2D('M283,32 C281,45 286,58 299,67 C311,76 327,80 347,81 C351,81 353,83 354,88'));
       ctx.stroke(new Path2D('M437,32 C439,45 434,58 421,67 C409,76 393,80 373,81 C369,81 367,83 366,88'));
-    } else if (cfg.collar === 'polo' || cfg.collar === 'polo_v') {
+    } else if (cfg.collar === 'polo' || cfg.collar === 'polo_v' || cfg.collar === 'striped_polo') {
       const innerD = 'M283,28 L437,28 C439,46 434,63 421,75 L360,112 L299,75 C286,63 281,46 283,28 Z';
       paintInnerNeckCavity(ctx, cfg, colFill, innerD, 116);
 
-      if (cfg.collar === 'polo') {
+      if (cfg.collar === 'polo' || cfg.collar === 'striped_polo') {
         ctx.fillStyle = colFill;
         ctx.fillRect(348, 106, 24, 52);
         ctx.strokeStyle = darkStitch;
         ctx.lineWidth = 1.2;
         ctx.strokeRect(348, 106, 24, 52);
         const btnCol = colFill === cfg.primary ? accentLine : cfg.primary;
-        draw3DButton(ctx, 360, 134, btnCol);
+        draw3DButton(ctx, 360, 126, btnCol);
+        if (cfg.collar === 'striped_polo') draw3DButton(ctx, 360, 146, btnCol);
       } else {
         ctx.fillStyle = accentLine;
         ctx.fill(new Path2D('M336,104 L360,156 L384,104 L371,104 L360,132 L349,104 Z'));
@@ -1853,9 +2181,33 @@
       ctx.fill(new Path2D('M443,29 C455,41 461,59 459,77 C454,98 438,118 417,136 L367,113 L424,68 C435,57 439,43 436,29 Z'));
 
       ctx.strokeStyle = accentLine;
-      ctx.lineWidth = 2.2;
+      ctx.lineWidth = cfg.collar === 'striped_polo' ? 3.2 : 2.2;
       ctx.stroke(new Path2D('M267,76 C272,94 286,112 304,128 L346,109'));
       ctx.stroke(new Path2D('M453,76 C448,94 434,112 416,128 L374,109'));
+      if (cfg.collar === 'striped_polo') {
+        ctx.strokeStyle = cfg.primary === colFill ? cfg.trim : cfg.primary;
+        ctx.lineWidth = 2.4;
+        ctx.stroke(new Path2D('M272,68 C277,85 290,103 307,118 L342,102'));
+        ctx.stroke(new Path2D('M448,68 C443,85 430,103 413,118 L378,102'));
+      }
+    } else if (cfg.collar === 'square_neck') {
+      // Cổ vuông Retro (Ý, Anh, Brazil, Uruguay, Bồ Đào Nha thập niên 70–90)
+      const innerD = 'M283,28 L437,28 L432,74 C430,85 422,92 410,92 L310,92 C298,92 290,85 288,74 Z';
+      paintInnerNeckCavity(ctx, cfg, colFill, innerD, 96);
+
+      ctx.strokeStyle = 'rgba(0,0,0,0.22)';
+      ctx.lineWidth = 4;
+      ctx.stroke(new Path2D('M262,72 L274,106 C278,116 287,120 300,120 L420,120 C433,120 442,116 446,106 L458,72'));
+
+      ctx.fillStyle = colFill;
+      ctx.fill(new Path2D('M284,28 C269,34 261,48 261,68 L274,104 C278,114 287,118 300,118 L420,118 C433,118 442,114 446,104 L459,68 C459,48 451,34 436,28 L436,46 L430,76 C428,86 420,92 409,92 L311,92 C300,92 292,86 290,76 L284,46 Z'));
+
+      ctx.strokeStyle = accentLine;
+      ctx.lineWidth = 2.6;
+      ctx.stroke(new Path2D('M272,69 L282,99 C286,106 293,109 304,109 L416,109 C427,109 434,106 438,99 L448,69'));
+      ctx.strokeStyle = lightHi;
+      ctx.lineWidth = 1.2;
+      ctx.stroke(new Path2D('M284,46 L290,76 C292,86 300,92 311,92 L409,92 C420,92 428,86 430,76 L436,46'));
     } else if (cfg.collar === 'laced') {
       const innerD = 'M283,28 L437,28 C439,46 434,63 421,75 L368,108 L352,108 L299,75 C286,63 281,46 283,28 Z';
       paintInnerNeckCavity(ctx, cfg, colFill, innerD, 113);
@@ -3490,6 +3842,7 @@
               <input type="text" id="ksCreatorInput" value="${esc(state.creatorName)}" maxlength="30" placeholder="Tên nhà thiết kế..." />
             </div>
             <div class="ks-pub-btns">
+              <button type="button" class="btn-ghost btn-sm ks-reset-btn" id="ksResetDesignBtn" title="Xóa thiết kế đang làm và đặt lại hoàn toàn về phôi trống ban đầu">↺ Reset thiết kế</button>
               <button type="button" class="btn-ghost btn-sm" id="ksSaveClosetBtn">Lưu vào Tủ Áo Của Tôi (${myDesigns.length})</button>
               <button type="button" class="btn-ghost btn-sm" id="ksExportPngBtn">Xuất Ảnh PNG 3D Full-HD</button>
               <button type="button" class="btn-gold btn-sm" id="ksPublishCommBtn">Đăng Lên Bình Chọn Tuần</button>
@@ -3507,7 +3860,7 @@
           <div class="ks-controls-scroll" id="ksControlsScroll">
             ${renderSectionShell('pattern', `1. Họa tiết dệt thân áo (${PATTERNS.length})`, patLabel, sec1Html)}
             ${renderSectionShell('collar', `2. Kiểu cổ áo 3D (${COLLARS.length})`, colLabel, sec2Html)}
-            ${renderSectionShell('shoulderCuff', '3. Cầu vai & Bo tay áo', `${shLabel} · ${cfLabel}`, sec3Html)}
+            ${renderSectionShell('shoulderCuff', `3. Cầu vai (${SHOULDERS.length}) & Bo tay (${CUFF_STYLES.length})`, `${shLabel} · ${cfLabel}`, sec3Html)}
             ${renderSectionShell('brand', `4. Logo hãng thể thao (${BRANDS.length - 1} hãng)`, brandLabel, sec4Html)}
             ${renderSectionShell('crest', '5. Huy hiệu / Logo CLB Thế giới (211 QG)', crestLabel, sec5Html)}
             ${renderSectionShell('sponsor', `6. Nhà tài trợ ngực áo (${SPONSORS.length - 2} hãng thật)`, sponsorSummary, secSponsorHtml)}
@@ -3558,10 +3911,24 @@
   }
 
   function bindStudioEvents() {
+    const doFullResetDesign = () => {
+      state.cfg = normalizeConfig(DEFAULT_BLANK_CFG);
+      state.designTitle = '';
+      state.clubCountryFilter = '';
+      state.clubSearchQuery = '';
+      state.sponsorSearchQuery = '';
+      state.previewMode = 'front';
+      state.statusMsg = 'Đã xóa thiết kế hiện tại và đặt lại hoàn toàn về phôi áo trống ban đầu.';
+      state.statusErr = false;
+      renderStudio();
+    };
+
+    root.querySelector('#ksResetDesignBtn')?.addEventListener('click', doFullResetDesign);
+
     root.querySelector('#ksResetBlankBtn')?.addEventListener('click', () => {
       state.cfg = normalizeConfig({ ...DEFAULT_BLANK_CFG, primary: state.cfg.primary, secondary: state.cfg.secondary, trim: state.cfg.trim });
       state.designTitle = '';
-      state.statusMsg = 'Đã đưa áo về phôi 3D trống (không tên, không số, không logo hãng, không huy hiệu).';
+      state.statusMsg = 'Đã đưa áo về phôi 3D trống (giữ màu hiện tại, xóa tên, số, logo hãng & huy hiệu).';
       state.statusErr = false;
       renderStudio();
     });

@@ -5316,6 +5316,15 @@ button.mv-line-card.is-clickable.active small {
   white-space: nowrap;
   flex-shrink: 0;
 }
+.ks-reset-btn {
+  color: #fca5a5;
+  border-color: rgba(248, 113, 113, 0.36);
+}
+.ks-reset-btn:hover {
+  color: #fecaca;
+  border-color: rgba(248, 113, 113, 0.72);
+  background: rgba(239, 68, 68, 0.14);
+}
 .ks-live-stage {
   background: radial-gradient(ellipse at 50% 38%, #16243d 0%, #0d1628 52%, #070d18 100%);
   border: 1px solid rgba(255, 255, 255, 0.1);
