@@ -13,6 +13,38 @@
   const BASE_W = 720;
   const BASE_H = 800;
 
+  // QUY CHUẨN TỈ LỆ & VỊ TRÍ ĐẶT LOGO TRÊN ÁO ĐẤU (SIZE M–L, trên phôi 720×800)
+  // - Trục giữa thân áo (Center Front - CF): x = 360 (đối xứng 50% | 50%)
+  // - Trục ngang ngực (~30% chiều dài áo / 18–21 cm từ đỉnh vai): y = 236
+  // - Tâm đối tâm (17–20 cm, 8.5–10 cm mỗi bên CF): dx = 74 => Brand x=286, Crest x=434
+  // - Khoảng cách từ mép ngoài logo đến nách áo >= 5–6 cm (nách tại x=186 / x=534)
+  // - Brand logo: ~13% chiều ngang ngực (ngang 6.5–7.5 cm, cao ~4.5 cm => khung 50×34px)
+  // - Team crest: ~14% chiều ngang ngực (ngang 7.0–7.5 cm, cao 8.0–8.5 cm => khung 52×58px)
+  // - Nhà tài trợ giữa ngực / dải màu: cách mép dưới logo CLB 3.5–5 cm (top >= 301px), căn giữa CF=360
+  const LOGO_SPEC = {
+    CF: 360,
+    CHEST_Y: 236,
+    OFFSET_X: 74,
+    BRAND_CX: 360 - 74,
+    CREST_CX: 360 + 74,
+    ARMPIT_L: 186,
+    ARMPIT_R: 534,
+    BRAND_MAX_W: 50,
+    BRAND_MAX_H: 34,
+    CREST_MAX_W: 52,
+    CREST_MAX_H: 58,
+    FLAG_W: 50,
+    FLAG_H: 33,
+    SPONSOR_MIN_TOP: 301,
+    SPONSOR_BASE_CY: 354,
+    SPONSOR_WIDE_W: 208,
+    SPONSOR_WIDE_H: 86,
+    SPONSOR_MED_W: 192,
+    SPONSOR_MED_H: 94,
+    SPONSOR_SQ_W: 146,
+    SPONSOR_SQ_H: 102
+  };
+
   // 1. 22 HỌA TIẾT DỆT THÂN ÁO
   const PATTERNS = [
     { id: 'solid', label: 'Trơn Studio tối giản' },
@@ -1058,10 +1090,10 @@
       ctx.save();
       clipTorsoOnly(ctx, isFront);
       ctx.fillStyle = s;
-      ctx.fillRect(165, 272, 390, 114);
+      ctx.fillRect(165, 304, 390, 110);
       ctx.fillStyle = cfg.trim;
-      ctx.fillRect(165, 260, 390, 8);
-      ctx.fillRect(165, 390, 390, 8);
+      ctx.fillRect(165, 294, 390, 7);
+      ctx.fillRect(165, 417, 390, 7);
       ctx.restore();
     } else if (cfg.pattern === 'yoke') {
       ctx.fillStyle = s;
@@ -1642,13 +1674,72 @@
     ctx.restore();
   }
 
+  const trimmedBoundsCache = new WeakMap();
+  let trimScanCv = null;
+  let trimScanCtx = null;
+
+  function getTrimmedBounds(source) {
+    const nw = source?.naturalWidth || source?.width || 0;
+    const nh = source?.naturalHeight || source?.height || 0;
+    const full = { sx: 0, sy: 0, sw: Math.max(1, nw), sh: Math.max(1, nh) };
+    if (!source || nw <= 2 || nh <= 2) return full;
+    const cached = trimmedBoundsCache.get(source);
+    if (cached) return cached;
+    try {
+      const maxDim = 160;
+      const scale = Math.min(1, maxDim / Math.max(nw, nh));
+      const tw = Math.max(1, Math.round(nw * scale));
+      const th = Math.max(1, Math.round(nh * scale));
+      if (!trimScanCv) {
+        trimScanCv = document.createElement('canvas');
+        trimScanCtx = trimScanCv.getContext('2d', { willReadFrequently: true });
+      }
+      trimScanCv.width = tw;
+      trimScanCv.height = th;
+      trimScanCtx.clearRect(0, 0, tw, th);
+      trimScanCtx.drawImage(source, 0, 0, tw, th);
+      const data = trimScanCtx.getImageData(0, 0, tw, th).data;
+      let minX = tw, minY = th, maxX = -1, maxY = -1;
+      for (let y = 0; y < th; y++) {
+        const rowOff = y * tw * 4;
+        for (let x = 0; x < tw; x++) {
+          if (data[rowOff + x * 4 + 3] > 16) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+      if (maxX >= minX && maxY >= minY) {
+        const pad = 1;
+        const sx = Math.max(0, Math.floor((minX - pad) / scale));
+        const sy = Math.max(0, Math.floor((minY - pad) / scale));
+        const ex = Math.min(nw, Math.ceil((maxX + 1 + pad) / scale));
+        const ey = Math.min(nh, Math.ceil((maxY + 1 + pad) / scale));
+        const bounds = { sx, sy, sw: Math.max(1, ex - sx), sh: Math.max(1, ey - sy) };
+        trimmedBoundsCache.set(source, bounds);
+        return bounds;
+      }
+    } catch (_) {}
+    trimmedBoundsCache.set(source, full);
+    return full;
+  }
+
+  function drawFittedImage(ctx, source, cx, cy, maxW, maxH) {
+    const { sx, sy, sw, sh } = getTrimmedBounds(source);
+    const ratio = Math.min(maxW / sw, maxH / sh);
+    const dw = sw * ratio;
+    const dh = sh * ratio;
+    ctx.drawImage(source, sx, sy, sw, sh, cx - dw / 2, cy - dh / 2, dw, dh);
+    return { dw, dh };
+  }
+
   function drawBrandLogo(ctx, cfg) {
     if (!cfg.brand || cfg.brand === 'none') return;
     const img = getBrandVectorImage(cfg.brand, cfg.brandColor);
     if (!img) return;
-    const w = 64;
-    const h = 48;
-    ctx.drawImage(img, 275 - w / 2, 206 - h / 2, w, h);
+    drawFittedImage(ctx, img, LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.BRAND_MAX_W, LOGO_SPEC.BRAND_MAX_H);
   }
 
   function drawStarShape(ctx, cx, cy, outerR, innerR) {
@@ -1666,32 +1757,17 @@
 
   function drawCrestOrFlag(ctx, cfg) {
     if (!cfg.crest || cfg.crest === 'none') return;
-    const cx = 445;
-    const cy = 205;
+    const cx = LOGO_SPEC.CREST_CX;
+    const cy = LOGO_SPEC.CHEST_Y;
+    let drawnH = LOGO_SPEC.CREST_MAX_H;
     ctx.save();
-
-    if (cfg.stars > 0) {
-      ctx.fillStyle = cfg.trim;
-      const gap = 14;
-      const startX = cx - ((cfg.stars - 1) * gap) / 2;
-      const starY = cfg.crest === 'flag' ? cy - 28 : cy - 38;
-      for (let i = 0; i < cfg.stars; i++) {
-        drawStarShape(ctx, startX + i * gap, starY, 6.2, 2.6);
-        ctx.fill();
-      }
-    }
 
     if (cfg.crest === 'club_crest') {
       const clubEntry = findClubCrestEntry(cfg.clubId);
       const clubImg = clubEntry?.crestUrl ? getExternalImage(clubEntry.crestUrl) : null;
       if (clubImg) {
-        const maxS = 60;
-        const nw = clubImg.naturalWidth || clubImg.width || 60;
-        const nh = clubImg.naturalHeight || clubImg.height || 60;
-        const ratio = Math.min(maxS / nw, maxS / nh);
-        const dw = nw * ratio;
-        const dh = nh * ratio;
-        ctx.drawImage(clubImg, cx - dw / 2, cy - dh / 2, dw, dh);
+        const fitted = drawFittedImage(ctx, clubImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        drawnH = fitted.dh;
       } else {
         // Huy hiệu khiên viết tắt tên CLB chuẩn quy tắc Bản đồ CLB Thế giới cho các CLB hạng dưới chưa có logo ảnh
         const tierPal = {
@@ -1701,30 +1777,32 @@
           4: ['#5b21b6', '#c4b5fd']
         };
         const [bgHex, fgHex] = tierPal[clubEntry?.tier || 1] || tierPal[1];
+        drawnH = 54;
         ctx.beginPath();
-        ctx.moveTo(cx, cy - 27);
-        ctx.lineTo(cx + 22, cy - 19);
-        ctx.lineTo(cx + 22, cy - 1);
-        ctx.quadraticCurveTo(cx + 22, cy + 19, cx, cy + 28);
-        ctx.quadraticCurveTo(cx - 22, cy + 19, cx - 22, cy - 1);
-        ctx.lineTo(cx - 22, cy - 19);
+        ctx.moveTo(cx, cy - 26);
+        ctx.lineTo(cx + 21, cy - 18);
+        ctx.lineTo(cx + 21, cy - 1);
+        ctx.quadraticCurveTo(cx + 21, cy + 18, cx, cy + 27);
+        ctx.quadraticCurveTo(cx - 21, cy + 18, cx - 21, cy - 1);
+        ctx.lineTo(cx - 21, cy - 18);
         ctx.closePath();
         ctx.fillStyle = bgHex;
         ctx.fill();
-        ctx.lineWidth = 2.8;
+        ctx.lineWidth = 2.6;
         ctx.strokeStyle = fgHex;
         ctx.stroke();
 
         const initials = computeClubInitials(clubEntry?.name || 'FC');
         ctx.fillStyle = '#FFFFFF';
-        ctx.font = `800 ${initials.length >= 3 ? 13 : 16}px "Oswald", "Be Vietnam Pro", sans-serif`;
+        ctx.font = `800 ${initials.length >= 3 ? 12.5 : 15}px "Oswald", "Be Vietnam Pro", sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(initials, cx, cy + 1);
       }
     } else if (cfg.crest === 'flag') {
-      const fw = 58;
-      const fh = 38;
+      const fw = LOGO_SPEC.FLAG_W;
+      const fh = LOGO_SPEC.FLAG_H;
+      drawnH = fh;
       const fx = cx - fw / 2;
       const fy = cy - fh / 2;
       const flagUrl = `assets/fifa/flags/${cfg.flagCode || 'VIE'}.png`;
@@ -1736,41 +1814,37 @@
         ctx.fillStyle = '#DA251D';
         ctx.fillRect(fx, fy, fw, fh);
         ctx.fillStyle = '#FFFF00';
-        drawStarShape(ctx, cx, cy, 11.5, 4.5);
+        drawStarShape(ctx, cx, cy, 10, 4);
         ctx.fill();
       } else {
         ctx.fillStyle = '#1E293B';
         ctx.fillRect(fx, fy, fw, fh);
         ctx.fillStyle = cfg.trim;
-        ctx.font = '800 14px "Oswald", sans-serif';
+        ctx.font = '800 13px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(cfg.flagCode || 'FIFA', cx, cy);
       }
       ctx.strokeStyle = cfg.trim;
-      ctx.lineWidth = 2.6;
+      ctx.lineWidth = 2.2;
       ctx.strokeRect(fx, fy, fw, fh);
     } else if (cfg.crest === 'fed_crest') {
       const crestUrl = findFederationCrestUrl(cfg.flagCode || 'VIE');
       const crestImg = crestUrl ? getExternalImage(crestUrl) : null;
       if (crestImg) {
-        const maxS = 60;
-        const nw = crestImg.naturalWidth || crestImg.width || 60;
-        const nh = crestImg.naturalHeight || crestImg.height || 60;
-        const ratio = Math.min(maxS / nw, maxS / nh);
-        const dw = nw * ratio;
-        const dh = nh * ratio;
-        ctx.drawImage(crestImg, cx - dw / 2, cy - dh / 2, dw, dh);
+        const fitted = drawFittedImage(ctx, crestImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        drawnH = fitted.dh;
       } else {
+        drawnH = 48;
         ctx.beginPath();
-        ctx.arc(cx, cy, 25, 0, Math.PI * 2);
+        ctx.arc(cx, cy, 23, 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(12,18,32,0.85)';
         ctx.fill();
-        ctx.lineWidth = 2.8;
+        ctx.lineWidth = 2.6;
         ctx.strokeStyle = cfg.trim;
         ctx.stroke();
         ctx.fillStyle = cfg.trim;
-        ctx.font = '800 13px "Oswald", sans-serif';
+        ctx.font = '800 12.5px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(cfg.flagCode || 'FA', cx, cy);
@@ -1778,63 +1852,26 @@
     } else if (cfg.crest === 'custom' && cfg.customCrest) {
       const customImg = getExternalImage(cfg.customCrest);
       if (customImg) {
-        const maxS = 60;
-        const nw = customImg.naturalWidth || customImg.width || 60;
-        const nh = customImg.naturalHeight || customImg.height || 60;
-        const ratio = Math.min(maxS / nw, maxS / nh);
-        const dw = nw * ratio;
-        const dh = nh * ratio;
-        ctx.drawImage(customImg, cx - dw / 2, cy - dh / 2, dw, dh);
+        const fitted = drawFittedImage(ctx, customImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        drawnH = fitted.dh;
       }
     } else if (cfg.crest === 'shield') {
+      drawnH = 54;
       ctx.beginPath();
-      ctx.moveTo(cx - 24, cy - 26); ctx.lineTo(cx + 24, cy - 26); ctx.lineTo(cx + 24, cy + 3);
-      ctx.quadraticCurveTo(cx + 24, cy + 23, cx, cy + 32);
-      ctx.quadraticCurveTo(cx - 24, cy + 23, cx - 24, cy + 3);
+      ctx.moveTo(cx - 22, cy - 25); ctx.lineTo(cx + 22, cy - 25); ctx.lineTo(cx + 22, cy + 2);
+      ctx.quadraticCurveTo(cx + 22, cy + 20, cx, cy + 29);
+      ctx.quadraticCurveTo(cx - 22, cy + 20, cx - 22, cy + 2);
       ctx.closePath();
       ctx.fillStyle = 'rgba(12, 18, 32, 0.88)';
       ctx.fill();
-      ctx.lineWidth = 3.5;
+      ctx.lineWidth = 3.2;
       ctx.strokeStyle = cfg.trim;
       ctx.stroke();
 
       const initials = cfg.teamName ? cfg.teamName.split(/\s+/).map((w) => w[0] || '').join('').slice(0, 3).toUpperCase() : '';
       if (initials) {
         ctx.fillStyle = cfg.trim;
-        ctx.font = '800 16px "Oswald", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(initials, cx, cy + 1);
-      } else {
-        drawStarShape(ctx, cx, cy, 10, 4.2);
-        ctx.fillStyle = cfg.trim;
-        ctx.fill();
-      }
-    } else if (cfg.crest === 'circle') {
-      ctx.beginPath(); ctx.arc(cx, cy, 26, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(12, 18, 32, 0.88)';
-      ctx.fill();
-      ctx.lineWidth = 3.5; ctx.strokeStyle = cfg.trim; ctx.stroke();
-
-      ctx.beginPath(); ctx.arc(cx, cy, 19, 0, Math.PI * 2);
-      ctx.lineWidth = 1.4; ctx.stroke();
-
-      drawStarShape(ctx, cx, cy, 11, 4.5);
-      ctx.fillStyle = cfg.trim;
-      ctx.fill();
-    } else if (cfg.crest === 'laurel') {
-      ctx.beginPath(); ctx.arc(cx, cy, 21, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(12, 18, 32, 0.84)';
-      ctx.fill();
-      ctx.lineWidth = 2.8; ctx.strokeStyle = cfg.trim; ctx.stroke();
-
-      ctx.beginPath(); ctx.arc(cx, cy + 2, 27, Math.PI * 0.18, Math.PI * 0.82); ctx.stroke();
-      ctx.beginPath(); ctx.arc(cx, cy + 2, 27, Math.PI * 1.18, Math.PI * 1.82); ctx.stroke();
-
-      const initials = cfg.teamName ? cfg.teamName.split(/\s+/).map((w) => w[0] || '').join('').slice(0, 3).toUpperCase() : '';
-      if (initials) {
-        ctx.fillStyle = cfg.trim;
-        ctx.font = '800 14px "Oswald", sans-serif';
+        ctx.font = '800 15px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(initials, cx, cy + 1);
@@ -1843,13 +1880,60 @@
         ctx.fillStyle = cfg.trim;
         ctx.fill();
       }
-    } else if (cfg.crest === 'star') {
-      drawStarShape(ctx, cx, cy, 25, 10);
+    } else if (cfg.crest === 'circle') {
+      drawnH = 48;
+      ctx.beginPath(); ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(12, 18, 32, 0.88)';
+      ctx.fill();
+      ctx.lineWidth = 3.2; ctx.strokeStyle = cfg.trim; ctx.stroke();
+
+      ctx.beginPath(); ctx.arc(cx, cy, 17.5, 0, Math.PI * 2);
+      ctx.lineWidth = 1.3; ctx.stroke();
+
+      drawStarShape(ctx, cx, cy, 10, 4.2);
       ctx.fillStyle = cfg.trim;
       ctx.fill();
-      ctx.lineWidth = 2;
+    } else if (cfg.crest === 'laurel') {
+      drawnH = 50;
+      ctx.beginPath(); ctx.arc(cx, cy, 19.5, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(12, 18, 32, 0.84)';
+      ctx.fill();
+      ctx.lineWidth = 2.6; ctx.strokeStyle = cfg.trim; ctx.stroke();
+
+      ctx.beginPath(); ctx.arc(cx, cy + 2, 25, Math.PI * 0.18, Math.PI * 0.82); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy + 2, 25, Math.PI * 1.18, Math.PI * 1.82); ctx.stroke();
+
+      const initials = cfg.teamName ? cfg.teamName.split(/\s+/).map((w) => w[0] || '').join('').slice(0, 3).toUpperCase() : '';
+      if (initials) {
+        ctx.fillStyle = cfg.trim;
+        ctx.font = '800 13px "Oswald", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(initials, cx, cy + 1);
+      } else {
+        drawStarShape(ctx, cx, cy, 9, 3.8);
+        ctx.fillStyle = cfg.trim;
+        ctx.fill();
+      }
+    } else if (cfg.crest === 'star') {
+      drawnH = 46;
+      drawStarShape(ctx, cx, cy, 23, 9.2);
+      ctx.fillStyle = cfg.trim;
+      ctx.fill();
+      ctx.lineWidth = 1.8;
       ctx.strokeStyle = 'rgba(0,0,0,0.3)';
       ctx.stroke();
+    }
+
+    if (cfg.stars > 0) {
+      ctx.fillStyle = cfg.trim;
+      const gap = 12;
+      const startX = cx - ((cfg.stars - 1) * gap) / 2;
+      const starY = cy - drawnH / 2 - 9;
+      for (let i = 0; i < cfg.stars; i++) {
+        drawStarShape(ctx, startX + i * gap, starY, 5.2, 2.2);
+        ctx.fill();
+      }
     }
 
     ctx.restore();
@@ -1887,9 +1971,9 @@
     const hasAnySponsor = Boolean(hasLogoSponsor || cfg.sponsor);
 
     if (cfg.frontNumber && cfg.number) {
-      const numX = hasAnySponsor ? 275 : 360;
-      const numY = hasAnySponsor ? 284 : 318;
-      const numSz = hasAnySponsor ? 54 : 74;
+      const numX = LOGO_SPEC.CF;
+      const numY = hasAnySponsor ? 250 : 352;
+      const numSz = hasAnySponsor ? 40 : 72;
       drawProKitNumber(ctx, cfg.number, numX, numY, numSz, cfg.print, cfg.primary);
     }
 
@@ -1909,29 +1993,28 @@
       }
 
       if (drawSource) {
-        const nw = drawSource.naturalWidth || drawSource.width || 220;
-        const nh = drawSource.naturalHeight || drawSource.height || 90;
-        const aspect = nw / Math.max(1, nh);
-        let maxW = 224;
-        let maxH = 104;
+        const { sx, sy, sw, sh } = getTrimmedBounds(drawSource);
+        const aspect = sw / Math.max(1, sh);
+        let maxW = LOGO_SPEC.SPONSOR_WIDE_W;
+        let maxH = LOGO_SPEC.SPONSOR_WIDE_H;
         if (aspect < 1.35) {
-          maxW = 166;
-          maxH = 120;
+          maxW = LOGO_SPEC.SPONSOR_SQ_W;
+          maxH = LOGO_SPEC.SPONSOR_SQ_H;
         } else if (aspect < 2.15) {
-          maxW = 208;
-          maxH = 112;
+          maxW = LOGO_SPEC.SPONSOR_MED_W;
+          maxH = LOGO_SPEC.SPONSOR_MED_H;
         }
-        const ratio = Math.min(maxW / nw, maxH / nh);
-        const dw = nw * ratio;
-        const dh = nh * ratio;
-        const cx = 360;
-        const cy = aspect < 1.35 ? 344 : 340;
+        const ratio = Math.min(maxW / sw, maxH / sh);
+        const dw = sw * ratio;
+        const dh = sh * ratio;
+        const cx = LOGO_SPEC.CF;
+        const cy = Math.max(LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_MIN_TOP + dh / 2);
 
         ctx.save();
         ctx.shadowColor = colorLuminance(cfg.print) > 0.5 ? 'rgba(0,0,0,0.32)' : 'rgba(255,255,255,0.28)';
         ctx.shadowBlur = 3.5;
         ctx.shadowOffsetY = 1;
-        ctx.drawImage(drawSource, cx - dw / 2, cy - dh / 2, dw, dh);
+        ctx.drawImage(drawSource, sx, sy, sw, sh, cx - dw / 2, cy - dh / 2, dw, dh);
         ctx.restore();
       }
       return;
@@ -1940,17 +2023,88 @@
     if (cfg.sponsor) {
       ctx.save();
       const sp = cfg.sponsor.toUpperCase();
-      const fSize = sp.length > 13 ? 32 : sp.length > 9 ? 38 : 44;
+      const fSize = sp.length > 13 ? 30 : sp.length > 9 ? 36 : 42;
       ctx.font = `800 ${fSize}px "Oswald", "Be Vietnam Pro", sans-serif`;
       ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
       ctx.lineJoin = 'round';
-      ctx.lineWidth = 3.2;
+      ctx.lineWidth = 3.0;
       ctx.strokeStyle = colorLuminance(cfg.print) > 0.5 ? 'rgba(0,0,0,0.38)' : 'rgba(255,255,255,0.4)';
-      ctx.strokeText(sp, 360, 352);
+      ctx.strokeText(sp, LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_WIDE_W);
       ctx.fillStyle = cfg.print;
-      ctx.fillText(sp, 360, 352);
+      ctx.fillText(sp, LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_WIDE_W);
       ctx.restore();
     }
+  }
+
+  function drawLogoSpecGuides(ctx) {
+    ctx.save();
+    // 1. Trục giữa thân áo (CF 50% | 50%)
+    ctx.setLineDash([8, 6]);
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = 'rgba(239, 68, 68, 0.85)';
+    ctx.beginPath();
+    ctx.moveTo(LOGO_SPEC.CF, 36);
+    ctx.lineTo(LOGO_SPEC.CF, 760);
+    ctx.stroke();
+
+    // 2. Đường trục ngang ngực (~30% dài áo / 18–21 cm)
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.88)';
+    ctx.beginPath();
+    ctx.moveTo(LOGO_SPEC.ARMPIT_L - 12, LOGO_SPEC.CHEST_Y);
+    ctx.lineTo(LOGO_SPEC.ARMPIT_R + 12, LOGO_SPEC.CHEST_Y);
+    ctx.stroke();
+
+    // 3. Giới hạn nách áo (>= 5–6 cm clearance)
+    ctx.setLineDash([4, 5]);
+    ctx.strokeStyle = 'rgba(244, 114, 182, 0.65)';
+    ctx.beginPath();
+    ctx.moveTo(LOGO_SPEC.ARMPIT_L, 175);
+    ctx.lineTo(LOGO_SPEC.ARMPIT_L, 385);
+    ctx.moveTo(LOGO_SPEC.ARMPIT_R, 175);
+    ctx.lineTo(LOGO_SPEC.ARMPIT_R, 385);
+    ctx.stroke();
+
+    // 4. Khung quy chuẩn Brand (~13%), Team Crest (~14%) & Vùng Sponsor (cách 3.5–5 cm)
+    ctx.setLineDash([5, 4]);
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = 'rgba(34, 197, 94, 0.9)';
+    ctx.strokeRect(
+      LOGO_SPEC.BRAND_CX - LOGO_SPEC.BRAND_MAX_W / 2,
+      LOGO_SPEC.CHEST_Y - LOGO_SPEC.BRAND_MAX_H / 2,
+      LOGO_SPEC.BRAND_MAX_W,
+      LOGO_SPEC.BRAND_MAX_H
+    );
+    ctx.strokeRect(
+      LOGO_SPEC.CREST_CX - LOGO_SPEC.CREST_MAX_W / 2,
+      LOGO_SPEC.CHEST_Y - LOGO_SPEC.CREST_MAX_H / 2,
+      LOGO_SPEC.CREST_MAX_W,
+      LOGO_SPEC.CREST_MAX_H
+    );
+    ctx.strokeStyle = 'rgba(250, 204, 21, 0.88)';
+    ctx.strokeRect(
+      LOGO_SPEC.CF - LOGO_SPEC.SPONSOR_WIDE_W / 2,
+      LOGO_SPEC.SPONSOR_MIN_TOP,
+      LOGO_SPEC.SPONSOR_WIDE_W,
+      LOGO_SPEC.SPONSOR_WIDE_H + 14
+    );
+
+    // 5. Nhãn thông số gọn
+    ctx.setLineDash([]);
+    ctx.font = '700 11px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    const drawTag = (txt, x, y, bg) => {
+      const m = ctx.measureText(txt).width + 10;
+      ctx.fillStyle = bg;
+      ctx.fillRect(x - m / 2, y - 9, m, 16);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillText(txt, x, y + 3);
+    };
+    drawTag('Hãng ~13%', LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.BRAND_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
+    drawTag('CLB ~14%', LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.CREST_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
+    drawTag('Nhà tài trợ · cách 3.5–5cm', LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_MIN_TOP + LOGO_SPEC.SPONSOR_WIDE_H + 28, 'rgba(15, 23, 42, 0.82)');
+    drawTag('CF 50% | 50%', LOGO_SPEC.CF, 455, 'rgba(185, 28, 28, 0.85)');
+    ctx.restore();
   }
 
   function drawBackPrints(ctx, cfg) {
@@ -2015,7 +2169,7 @@
   workCv.height = BASE_H;
   const workCtx = workCv.getContext('2d');
 
-  function paintJerseyToCanvas(targetCanvas, rawCfg, side) {
+  function paintJerseyToCanvas(targetCanvas, rawCfg, side, opts = {}) {
     const cfg = normalizeConfig(rawCfg);
     const isFront = side !== 'back';
     const tpl = isFront ? templates.front : templates.back;
@@ -2071,6 +2225,13 @@
     outCtx.imageSmoothingEnabled = true;
     outCtx.imageSmoothingQuality = 'high';
     outCtx.drawImage(workCv, 0, 0, outW, outH);
+
+    if (isFront && opts.showGuides) {
+      outCtx.save();
+      outCtx.scale(outW / BASE_W, outH / BASE_H);
+      drawLogoSpecGuides(outCtx);
+      outCtx.restore();
+    }
   }
 
   function renderKitSvg(rawCfg, opts = {}) {
@@ -2373,7 +2534,8 @@
       shoulder: false,
       brand: false,
       sponsor: false
-    }
+    },
+    showSpecGuides: false
   };
 
   const CLUB_BATCH_SIZE = 120;
@@ -2616,7 +2778,7 @@
     if (!stageEl) return;
     const fCv = stageEl.querySelector('canvas[data-live-side="front"]');
     const bCv = stageEl.querySelector('canvas[data-live-side="back"]');
-    if (fCv) paintJerseyToCanvas(fCv, state.cfg, 'front');
+    if (fCv) paintJerseyToCanvas(fCv, state.cfg, 'front', { showGuides: state.showSpecGuides });
     if (bCv) paintJerseyToCanvas(bCv, state.cfg, 'back');
     const backTag = stageEl.querySelector('#ksBackTagLabel');
     if (backTag) backTag.textContent = fmtBackSubtitle(state.cfg);
@@ -2893,7 +3055,10 @@
               <button type="button" class="seg-btn ${state.previewMode === 'both' ? 'active' : ''}" data-ks-pvm="both">Cả trước &amp; sau</button>
               <button type="button" class="seg-btn ${state.previewMode === 'back' ? 'active' : ''}" data-ks-pvm="back">Mặt sau 3D</button>
             </div>
-            <span class="hc-pill is-gold">Phôi Vải 3D Studio Thực Tế</span>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn-ghost btn-xs ${state.showSpecGuides ? 'active' : ''}" id="ksSpecGuidesBtn" title="Hiển thị đường trục & khung tỉ lệ quy chuẩn đặt logo trên áo đấu Size M–L">📐 Lưới quy chuẩn${state.showSpecGuides ? ' (Bật)' : ''}</button>
+              <span class="hc-pill is-gold">Phôi Vải 3D Studio Thực Tế</span>
+            </div>
           </div>
 
           <div class="ks-live-stage is-3d-studio" id="ksLiveStage"></div>
@@ -3041,6 +3206,16 @@
         state.previewMode = b.dataset.ksPvm;
         renderStudio();
       });
+    });
+
+    root.querySelector('#ksSpecGuidesBtn')?.addEventListener('click', () => {
+      state.showSpecGuides = !state.showSpecGuides;
+      const btn = root.querySelector('#ksSpecGuidesBtn');
+      if (btn) {
+        btn.classList.toggle('active', state.showSpecGuides);
+        btn.textContent = `📐 Lưới quy chuẩn${state.showSpecGuides ? ' (Bật)' : ''}`;
+      }
+      redrawLiveStageCanvases();
     });
 
     root.querySelectorAll('[data-ks-pat]').forEach((b) => {
