@@ -5288,8 +5288,33 @@ button.mv-line-card.is-clickable.active small {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   margin-bottom: 14px;
+}
+.ks-stage-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+.ks-spec-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  outline: none;
+}
+.ks-spec-btn:focus,
+.ks-spec-btn:focus-visible {
+  outline: none;
+}
+.ks-spec-btn.active {
+  color: var(--gold-bright);
+  border-color: rgba(245, 196, 81, 0.78);
+  background: rgba(245, 196, 81, 0.16);
+}
+.ks-stage-meta .hc-pill {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .ks-live-stage {
   background: radial-gradient(ellipse at 50% 38%, #16243d 0%, #0d1628 52%, #070d18 100%);

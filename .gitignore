@@ -19,6 +19,9 @@ fka-source/
 assets/kit-studio/*
 !assets/kit-studio/jersey-front-base.webp
 !assets/kit-studio/jersey-back-base.webp
+!assets/kit-studio/sponsors/
+!assets/kit-studio/sponsors/**
+!assets/kit-studio/world-clubs-catalog.json
 assets/clubs/cache/
 assets/cutouts/fka-studio/
 assets/cutouts/banana-v2/

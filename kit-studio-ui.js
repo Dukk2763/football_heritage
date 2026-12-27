@@ -45,6 +45,16 @@
     SPONSOR_SQ_H: 102
   };
 
+  // CÁC KIỂU BỐ TRÍ LOGO TRÊN MẶT TRƯỚC ÁO ĐẤU (6 QUY CHUẨN THỰC TẾ)
+  const LOGO_LAYOUTS = [
+    { id: 'classic', label: 'Chuẩn truyền thống' },
+    { id: 'center', label: 'Trung tâm (Giữa ngực)' },
+    { id: 'right', label: 'Ngực phải (Đảo vị trí)' },
+    { id: 'dual_sym', label: '2 Logo đối xứng (ĐTQG + Cờ)' },
+    { id: 'giant', label: 'Logo khổng lồ (Pumas)' },
+    { id: 'none', label: 'Không logo CLB (Puma 21/22)' }
+  ];
+
   // 1. 22 HỌA TIẾT DỆT THÂN ÁO
   const PATTERNS = [
     { id: 'solid', label: 'Trơn Studio tối giản' },
@@ -337,6 +347,7 @@
     pattern: 'solid',
     collar: 'vneck',
     crest: 'none',
+    logoLayout: 'classic',
     flagCode: 'VIE',
     clubId: 'club-real-madrid',
     customCrest: '',
@@ -442,6 +453,7 @@
       cuffStyle,
       brand: brandValid ? r.brand : 'none',
       crest: CRESTS.some((c) => c.id === r.crest) ? r.crest : 'none',
+      logoLayout: LOGO_LAYOUTS.some((l) => l.id === r.logoLayout) ? r.logoLayout : 'classic',
       flagCode: String(r.flagCode || 'VIE').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3) || 'VIE',
       clubId: String(r.clubId || 'club-real-madrid').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) || 'club-real-madrid',
       customCrest: String(r.customCrest || '').startsWith('data:image/') ? String(r.customCrest) : '',
@@ -805,15 +817,206 @@
     const hit = externalImgCache.get(src);
     if (hit) return hit.ready ? hit.img : null;
     const img = new Image();
-    const entry = { img, ready: false };
+    const entry = { img, ready: false, failed: false };
     externalImgCache.set(src, entry);
     img.onload = () => {
       entry.ready = true;
       redrawLiveStageCanvases();
       scheduleHydrateCanvases();
     };
-    img.onerror = () => { entry.failed = true; };
+    img.onerror = () => {
+      entry.failed = true;
+      redrawLiveStageCanvases();
+      scheduleHydrateCanvases();
+    };
     img.src = src;
+    return null;
+  }
+
+  function isExternalImageFailed(src) {
+    if (!src) return true;
+    return Boolean(externalImgCache.get(src)?.failed);
+  }
+
+  const SPONSOR_BRAND_STYLES = {
+    emirates: { main: 'Emirates', sub: 'FLY BETTER', serif: true, italic: true, orig: '#D71921' },
+    spotify: { main: 'Spotify', icon: 'spotify', orig: '#1ED760' },
+    spotify_icon: { main: '', icon: 'spotify_only', orig: '#1ED760' },
+    snapdragon: { main: 'SNAPDRAGON', icon: 'flame', orig: '#E11D48' },
+    standard_chartered: { main: 'standard', sub: 'chartered', icon: 'ribbon', orig: '#0473EA' },
+    etihad: { main: 'ETIHAD', sub: 'AIRWAYS', orig: '#C8A24A' },
+    qatar_airways: { main: 'QATAR', sub: 'AIRWAYS', orig: '#5C0632' },
+    telekom: { main: 'T', icon: 'telekom', orig: '#E20074' },
+    tt_homes: { main: 'T&T HOMES', icon: 'crown', orig: '#F59E0B' },
+    the_cong_viettel: { main: 'THỂ CÔNG', sub: 'VIETTEL', icon: 'star', orig: '#EE0033' },
+    xuan_thien: { main: 'THÉP XANH', sub: 'XUÂN THIỆN', orig: '#16A34A' },
+    lpbank: { main: 'LPBank', orig: '#F59E0B' },
+    shb: { main: 'SHB', sub: 'BANK', orig: '#F97316' },
+    carabao: { main: 'Carabao', icon: 'horns', orig: '#22C55E' },
+    becamex: { main: 'BECAMEX', orig: '#0284C7' },
+    cahn: { main: 'CAHN', sub: 'CÔNG AN HÀ NỘI', icon: 'star', orig: '#FACC15' },
+    viettel: { main: 'viettel', orig: '#EE0033' },
+    vinamilk: { main: 'Vinamilk', orig: '#2563EB' },
+    fpt: { main: 'FPT', orig: '#F97316' },
+    pirelli: { main: 'PIRELLI', boxed: true, orig: '#FACC15' },
+    jeep: { main: 'Jeep', orig: '#FFFFFF' },
+    aia: { main: 'AIA', icon: 'mountain', orig: '#D31145' },
+    three: { main: '3', giant: true, orig: '#FFFFFF' },
+    o2: { main: 'O₂', giant: true, orig: '#0284C7' },
+    sharp: { main: 'SHARP', orig: '#E11D48' },
+    aig: { main: 'AIG', boxed: true, orig: '#0EA5E9' },
+    aon: { main: 'AON', orig: '#EF4444' },
+    carlsberg: { main: 'Carlsberg', serif: true, italic: true, orig: '#16A34A' },
+    samsung: { main: 'SAMSUNG', orig: '#2563EB' },
+    rakuten: { main: 'Rakuten', orig: '#BF0000' },
+    unicef: { main: 'unicef', orig: '#1CABE2' },
+    bwin: { main: 'bwin', boxed: true, orig: '#FACC15' },
+    vodafone: { main: 'vodafone', orig: '#E60000' },
+    red_bull: { main: 'Red Bull', orig: '#DB0A40' },
+    riyadh_air: { main: 'RIYADH AIR', orig: '#7C3AED' },
+    betsson: { main: 'betsson.sport', orig: '#F97316' },
+    all_accor: { main: 'ALL', sub: 'ACCOR LIVE LIMITLESS', orig: '#FFFFFF' },
+    royal_caribbean: { main: 'RoyalCaribbean', icon: 'crown', orig: '#0284C7' },
+    kafd: { main: 'KAFD', orig: '#FFFFFF' },
+    petronas: { main: 'PETRONAS', orig: '#00A19B' },
+    toyota: { main: 'TOYOTA', orig: '#EB0A1E' }
+  };
+
+  function getSponsorStyleSpec(sponsorId) {
+    if (SPONSOR_BRAND_STYLES[sponsorId]) return SPONSOR_BRAND_STYLES[sponsorId];
+    const sp = SPONSORS.find((x) => x.id === sponsorId);
+    const clean = String(sp?.label || sponsorId || '')
+      .replace(/\s*\([^)]*\)\s*/g, '')
+      .trim()
+      .toUpperCase();
+    const words = clean.split(/\s+/).filter(Boolean);
+    if (words.length >= 2 && clean.length > 11) {
+      const mid = Math.ceil(words.length / 2);
+      return { main: words.slice(0, mid).join(' '), sub: words.slice(mid).join(' '), orig: '#FFFFFF' };
+    }
+    return { main: clean || String(sponsorId || '').toUpperCase(), orig: '#FFFFFF' };
+  }
+
+  function buildSponsorFallbackSvg(sponsorId, colorHex) {
+    const spec = getSponsorStyleSpec(sponsorId);
+    const col = sanitizeHex(colorHex, '#FFFFFF');
+    const escXml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const fontFam = spec.serif ? 'Georgia, serif' : '"Oswald", "Be Vietnam Pro", Arial, sans-serif';
+    const fontStyle = spec.italic ? 'italic' : 'normal';
+
+    if (spec.icon === 'spotify_only') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="${col}" stroke-width="9"/>
+        <path d="M34 49 Q60 39 87 51" fill="none" stroke="${col}" stroke-width="8.5" stroke-linecap="round"/>
+        <path d="M39 65 Q60 57 82 67" fill="none" stroke="${col}" stroke-width="7.2" stroke-linecap="round"/>
+        <path d="M44 80 Q60 74 76 81" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round"/>
+      </svg>`;
+    }
+    if (spec.icon === 'spotify') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96">
+        <circle cx="48" cy="48" r="34" fill="none" stroke="${col}" stroke-width="6.5"/>
+        <path d="M30 41 Q48 34 66 42" fill="none" stroke="${col}" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M33 52 Q48 46 63 53" fill="none" stroke="${col}" stroke-width="4.6" stroke-linecap="round"/>
+        <path d="M37 62 Q48 58 59 63" fill="none" stroke="${col}" stroke-width="3.8" stroke-linecap="round"/>
+        <text x="98" y="64" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="54" letter-spacing="-0.5">Spotify</text>
+      </svg>`;
+    }
+    if (spec.icon === 'telekom') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+        <rect x="24" y="44" width="18" height="18" fill="${col}"/>
+        <text x="96" y="79" text-anchor="middle" fill="${col}" font-family="Georgia, serif" font-weight="900" font-size="84">T</text>
+        <rect x="150" y="44" width="18" height="18" fill="${col}"/>
+        <rect x="196" y="44" width="18" height="18" fill="${col}"/>
+        <rect x="242" y="44" width="18" height="18" fill="${col}"/>
+      </svg>`;
+    }
+    if (spec.icon === 'flame') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
+        <path d="M170 10 C186 24 192 42 180 56 C172 64 158 60 156 49 C154 40 163 32 170 25 C160 32 148 42 150 56 C152 69 166 76 179 71 C196 65 202 44 192 26 C187 18 179 13 170 10 Z" fill="${col}"/>
+        <text x="170" y="106" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="36" letter-spacing="3">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.icon === 'crown') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 116" width="340" height="116">
+        <polygon points="134,54 144,20 170,40 196,20 206,54" fill="${col}"/>
+        <rect x="134" y="58" width="72" height="6" rx="2" fill="${col}"/>
+        <text x="170" y="102" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="40" letter-spacing="2">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.icon === 'star') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 126" width="340" height="126">
+        <polygon points="170,8 178,30 202,30 183,44 190,66 170,52 150,66 157,44 138,30 162,30" fill="${col}"/>
+        <text x="170" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="38" letter-spacing="2">${escXml(spec.main)}</text>
+        ${spec.sub ? `<text x="170" y="120" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="22" letter-spacing="3">${escXml(spec.sub)}</text>` : ''}
+      </svg>`;
+    }
+    if (spec.icon === 'ribbon') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 108" width="340" height="108">
+        <path d="M36 28 C52 10 74 14 70 36 C66 56 38 66 52 84 C64 96 84 88 86 68" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round"/>
+        <text x="108" y="48" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="38">${escXml(spec.main)}</text>
+        <text x="108" y="88" fill="${col}" font-family="${fontFam}" font-weight="800" font-size="38">${escXml(spec.sub)}</text>
+      </svg>`;
+    }
+    if (spec.icon === 'mountain') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 112" width="260" height="112">
+        <polygon points="130,8 164,54 96,54" fill="none" stroke="${col}" stroke-width="6"/>
+        <text x="130" y="102" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-size="56" letter-spacing="6">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.icon === 'horns') {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 116" width="300" height="116">
+        <path d="M104 22 C110 44 128 54 150 54 C172 54 190 44 196 22 C182 36 168 40 150 40 C132 40 118 36 104 22 Z" fill="${col}"/>
+        <text x="150" y="98" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-style="italic" font-size="48">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.giant) {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" width="140" height="120">
+        <text x="70" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-size="96">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.boxed) {
+      const sz = spec.main.length > 6 ? 44 : 52;
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96">
+        <rect x="14" y="12" width="292" height="72" rx="6" fill="none" stroke="${col}" stroke-width="6"/>
+        <text x="160" y="65" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="900" font-size="${sz}" letter-spacing="4">${escXml(spec.main)}</text>
+      </svg>`;
+    }
+    if (spec.sub) {
+      const mSz = spec.main.length > 10 ? 40 : 50;
+      const sSz = spec.sub.length > 14 ? 20 : 26;
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
+        <text x="170" y="58" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${mSz}" letter-spacing="1.5">${escXml(spec.main)}</text>
+        <text x="170" y="96" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="700" font-size="${sSz}" letter-spacing="4">${escXml(spec.sub)}</text>
+      </svg>`;
+    }
+    const sz = spec.main.length > 12 ? 36 : spec.main.length > 8 ? 46 : 56;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 90" width="340" height="90">
+      <text x="170" y="62" text-anchor="middle" fill="${col}" font-family="${fontFam}" font-weight="800" font-style="${fontStyle}" font-size="${sz}" letter-spacing="2">${escXml(spec.main)}</text>
+    </svg>`;
+  }
+
+  const sponsorFallbackImgCache = new Map();
+  function getSponsorFallbackPreviewUrl(sponsorId) {
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(buildSponsorFallbackSvg(sponsorId, '#FFFFFF'));
+  }
+  window.__ksSponsorFallbackUrl = getSponsorFallbackPreviewUrl;
+
+  function getSponsorFallbackImage(sponsorId, hexColor, useOrig) {
+    const spec = getSponsorStyleSpec(sponsorId);
+    const col = useOrig && spec.orig ? spec.orig : sanitizeHex(hexColor, '#FFFFFF');
+    const key = `spfb|${sponsorId}|${col}`;
+    const hit = sponsorFallbackImgCache.get(key);
+    if (hit) return hit.ready ? hit.img : null;
+    const dataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(buildSponsorFallbackSvg(sponsorId, col));
+    const img = new Image();
+    const entry = { img, ready: false };
+    sponsorFallbackImgCache.set(key, entry);
+    img.onload = () => {
+      entry.ready = true;
+      redrawLiveStageCanvases();
+      scheduleHydrateCanvases();
+    };
+    img.src = dataUrl;
     return null;
   }
 
@@ -844,7 +1047,9 @@
     if (!sponsorId || sponsorId === 'none' || sponsorId === 'custom') return null;
     const url = getSponsorAssetUrl(sponsorId, 'print');
     const srcImg = getExternalImage(url);
-    if (!srcImg) return null;
+    if (!srcImg) {
+      return isExternalImageFailed(url) ? getSponsorFallbackImage(sponsorId, hexColor, false) : null;
+    }
     const col = sanitizeHex(hexColor, '#FFFFFF');
     const key = `${sponsorId}|${col}`;
     const hit = sponsorTintCache.get(key);
@@ -1735,11 +1940,51 @@
     return { dw, dh };
   }
 
+  function hasActiveSponsor(cfg) {
+    if (!cfg) return false;
+    const hasLogo = Boolean(cfg.sponsorLogo && cfg.sponsorLogo !== 'none' && (cfg.sponsorLogo !== 'custom' || Boolean(cfg.customSponsor)));
+    return Boolean(hasLogo || (cfg.sponsor && String(cfg.sponsor).trim()));
+  }
+
   function drawBrandLogo(ctx, cfg) {
     if (!cfg.brand || cfg.brand === 'none') return;
     const img = getBrandVectorImage(cfg.brand, cfg.brandColor);
     if (!img) return;
-    drawFittedImage(ctx, img, LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.BRAND_MAX_W, LOGO_SPEC.BRAND_MAX_H);
+    const layout = cfg.logoLayout || 'classic';
+    let bx = LOGO_SPEC.BRAND_CX;
+    let by = LOGO_SPEC.CHEST_Y;
+    let bw = LOGO_SPEC.BRAND_MAX_W;
+    let bh = LOGO_SPEC.BRAND_MAX_H;
+    if (layout === 'center') {
+      // Trung tâm (Nhật Bản / Ajax / Barca): hãng căn giữa CF ngay dưới cổ áo
+      bx = LOGO_SPEC.CF;
+      by = 186;
+      bw = 48;
+      bh = 30;
+    } else if (layout === 'right') {
+      // Ngực phải (Napoli EA7): đảo logo hãng sang ngực trái cầu thủ (phải ảnh)
+      bx = LOGO_SPEC.CREST_CX;
+      by = LOGO_SPEC.CHEST_Y;
+    } else if (layout === 'dual_sym') {
+      // 2 Logo đối xứng (Thụy Sĩ Puma): Hãng ở chính giữa CF, CÙNG HÀNG NGANG ngực (y=236) với Logo ĐTQG & Quốc kỳ
+      bx = LOGO_SPEC.CF;
+      by = LOGO_SPEC.CHEST_Y;
+      bw = 46;
+      bh = 32;
+    } else if (layout === 'giant') {
+      // Logo khổng lồ (Pumas UNAM): Hãng căn giữa trên cùng ngay dưới cổ áo
+      bx = LOGO_SPEC.CF;
+      by = 178;
+      bw = 44;
+      bh = 28;
+    } else if (layout === 'none') {
+      // Không logo CLB (Puma 21/22 BVB / Man City): giữ logo hãng căn giữa trục CF
+      bx = LOGO_SPEC.CF;
+      by = 198;
+      bw = 48;
+      bh = 32;
+    }
+    drawFittedImage(ctx, img, bx, by, bw, bh);
   }
 
   function drawStarShape(ctx, cx, cy, outerR, innerR) {
@@ -1755,21 +2000,16 @@
     ctx.closePath();
   }
 
-  function drawCrestOrFlag(ctx, cfg) {
-    if (!cfg.crest || cfg.crest === 'none') return;
-    const cx = LOGO_SPEC.CREST_CX;
-    const cy = LOGO_SPEC.CHEST_Y;
-    let drawnH = LOGO_SPEC.CREST_MAX_H;
-    ctx.save();
-
-    if (cfg.crest === 'club_crest') {
+  function drawSingleCrestType(ctx, cfg, crestType, cx, cy, maxW, maxH) {
+    const scale = maxH / LOGO_SPEC.CREST_MAX_H;
+    let drawnH = maxH;
+    if (crestType === 'club_crest') {
       const clubEntry = findClubCrestEntry(cfg.clubId);
       const clubImg = clubEntry?.crestUrl ? getExternalImage(clubEntry.crestUrl) : null;
       if (clubImg) {
-        const fitted = drawFittedImage(ctx, clubImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        const fitted = drawFittedImage(ctx, clubImg, cx, cy, maxW, maxH);
         drawnH = fitted.dh;
       } else {
-        // Huy hiệu khiên viết tắt tên CLB chuẩn quy tắc Bản đồ CLB Thế giới cho các CLB hạng dưới chưa có logo ảnh
         const tierPal = {
           1: ['#9a3412', '#f5c451'],
           2: ['#0f766e', '#5eead4'],
@@ -1777,14 +2017,17 @@
           4: ['#5b21b6', '#c4b5fd']
         };
         const [bgHex, fgHex] = tierPal[clubEntry?.tier || 1] || tierPal[1];
-        drawnH = 54;
+        drawnH = 54 * scale;
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.scale(scale, scale);
         ctx.beginPath();
-        ctx.moveTo(cx, cy - 26);
-        ctx.lineTo(cx + 21, cy - 18);
-        ctx.lineTo(cx + 21, cy - 1);
-        ctx.quadraticCurveTo(cx + 21, cy + 18, cx, cy + 27);
-        ctx.quadraticCurveTo(cx - 21, cy + 18, cx - 21, cy - 1);
-        ctx.lineTo(cx - 21, cy - 18);
+        ctx.moveTo(0, -26);
+        ctx.lineTo(21, -18);
+        ctx.lineTo(21, -1);
+        ctx.quadraticCurveTo(21, 18, 0, 27);
+        ctx.quadraticCurveTo(-21, 18, -21, -1);
+        ctx.lineTo(-21, -18);
         ctx.closePath();
         ctx.fillStyle = bgHex;
         ctx.fill();
@@ -1797,11 +2040,12 @@
         ctx.font = `800 ${initials.length >= 3 ? 12.5 : 15}px "Oswald", "Be Vietnam Pro", sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(initials, cx, cy + 1);
+        ctx.fillText(initials, 0, 1);
+        ctx.restore();
       }
-    } else if (cfg.crest === 'flag') {
-      const fw = LOGO_SPEC.FLAG_W;
-      const fh = LOGO_SPEC.FLAG_H;
+    } else if (crestType === 'flag') {
+      const fw = LOGO_SPEC.FLAG_W * scale;
+      const fh = LOGO_SPEC.FLAG_H * scale;
       drawnH = fh;
       const fx = cx - fw / 2;
       const fy = cy - fh / 2;
@@ -1814,30 +2058,33 @@
         ctx.fillStyle = '#DA251D';
         ctx.fillRect(fx, fy, fw, fh);
         ctx.fillStyle = '#FFFF00';
-        drawStarShape(ctx, cx, cy, 10, 4);
+        drawStarShape(ctx, cx, cy, 10 * scale, 4 * scale);
         ctx.fill();
       } else {
         ctx.fillStyle = '#1E293B';
         ctx.fillRect(fx, fy, fw, fh);
         ctx.fillStyle = cfg.trim;
-        ctx.font = '800 13px "Oswald", sans-serif';
+        ctx.font = `800 ${Math.round(13 * scale)}px "Oswald", sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(cfg.flagCode || 'FIFA', cx, cy);
       }
       ctx.strokeStyle = cfg.trim;
-      ctx.lineWidth = 2.2;
+      ctx.lineWidth = Math.max(2, 2.2 * Math.min(scale, 1.8));
       ctx.strokeRect(fx, fy, fw, fh);
-    } else if (cfg.crest === 'fed_crest') {
+    } else if (crestType === 'fed_crest') {
       const crestUrl = findFederationCrestUrl(cfg.flagCode || 'VIE');
       const crestImg = crestUrl ? getExternalImage(crestUrl) : null;
       if (crestImg) {
-        const fitted = drawFittedImage(ctx, crestImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        const fitted = drawFittedImage(ctx, crestImg, cx, cy, maxW, maxH);
         drawnH = fitted.dh;
       } else {
-        drawnH = 48;
+        drawnH = 48 * scale;
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.scale(scale, scale);
         ctx.beginPath();
-        ctx.arc(cx, cy, 23, 0, Math.PI * 2);
+        ctx.arc(0, 0, 23, 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(12,18,32,0.85)';
         ctx.fill();
         ctx.lineWidth = 2.6;
@@ -1847,20 +2094,24 @@
         ctx.font = '800 12.5px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(cfg.flagCode || 'FA', cx, cy);
+        ctx.fillText(cfg.flagCode || 'FA', 0, 0);
+        ctx.restore();
       }
-    } else if (cfg.crest === 'custom' && cfg.customCrest) {
+    } else if (crestType === 'custom' && cfg.customCrest) {
       const customImg = getExternalImage(cfg.customCrest);
       if (customImg) {
-        const fitted = drawFittedImage(ctx, customImg, cx, cy, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+        const fitted = drawFittedImage(ctx, customImg, cx, cy, maxW, maxH);
         drawnH = fitted.dh;
       }
-    } else if (cfg.crest === 'shield') {
-      drawnH = 54;
+    } else if (crestType === 'shield') {
+      drawnH = 54 * scale;
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
       ctx.beginPath();
-      ctx.moveTo(cx - 22, cy - 25); ctx.lineTo(cx + 22, cy - 25); ctx.lineTo(cx + 22, cy + 2);
-      ctx.quadraticCurveTo(cx + 22, cy + 20, cx, cy + 29);
-      ctx.quadraticCurveTo(cx - 22, cy + 20, cx - 22, cy + 2);
+      ctx.moveTo(-22, -25); ctx.lineTo(22, -25); ctx.lineTo(22, 2);
+      ctx.quadraticCurveTo(22, 20, 0, 29);
+      ctx.quadraticCurveTo(-22, 20, -22, 2);
       ctx.closePath();
       ctx.fillStyle = 'rgba(12, 18, 32, 0.88)';
       ctx.fill();
@@ -1874,34 +2125,42 @@
         ctx.font = '800 15px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(initials, cx, cy + 1);
+        ctx.fillText(initials, 0, 1);
       } else {
-        drawStarShape(ctx, cx, cy, 9.5, 4);
+        drawStarShape(ctx, 0, 0, 9.5, 4);
         ctx.fillStyle = cfg.trim;
         ctx.fill();
       }
-    } else if (cfg.crest === 'circle') {
-      drawnH = 48;
-      ctx.beginPath(); ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+      ctx.restore();
+    } else if (crestType === 'circle') {
+      drawnH = 48 * scale;
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+      ctx.beginPath(); ctx.arc(0, 0, 24, 0, Math.PI * 2);
       ctx.fillStyle = 'rgba(12, 18, 32, 0.88)';
       ctx.fill();
       ctx.lineWidth = 3.2; ctx.strokeStyle = cfg.trim; ctx.stroke();
 
-      ctx.beginPath(); ctx.arc(cx, cy, 17.5, 0, Math.PI * 2);
+      ctx.beginPath(); ctx.arc(0, 0, 17.5, 0, Math.PI * 2);
       ctx.lineWidth = 1.3; ctx.stroke();
 
-      drawStarShape(ctx, cx, cy, 10, 4.2);
+      drawStarShape(ctx, 0, 0, 10, 4.2);
       ctx.fillStyle = cfg.trim;
       ctx.fill();
-    } else if (cfg.crest === 'laurel') {
-      drawnH = 50;
-      ctx.beginPath(); ctx.arc(cx, cy, 19.5, 0, Math.PI * 2);
+      ctx.restore();
+    } else if (crestType === 'laurel') {
+      drawnH = 50 * scale;
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+      ctx.beginPath(); ctx.arc(0, 0, 19.5, 0, Math.PI * 2);
       ctx.fillStyle = 'rgba(12, 18, 32, 0.84)';
       ctx.fill();
       ctx.lineWidth = 2.6; ctx.strokeStyle = cfg.trim; ctx.stroke();
 
-      ctx.beginPath(); ctx.arc(cx, cy + 2, 25, Math.PI * 0.18, Math.PI * 0.82); ctx.stroke();
-      ctx.beginPath(); ctx.arc(cx, cy + 2, 25, Math.PI * 1.18, Math.PI * 1.82); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 2, 25, Math.PI * 0.18, Math.PI * 0.82); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 2, 25, Math.PI * 1.18, Math.PI * 1.82); ctx.stroke();
 
       const initials = cfg.teamName ? cfg.teamName.split(/\s+/).map((w) => w[0] || '').join('').slice(0, 3).toUpperCase() : '';
       if (initials) {
@@ -1909,29 +2168,81 @@
         ctx.font = '800 13px "Oswald", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(initials, cx, cy + 1);
+        ctx.fillText(initials, 0, 1);
       } else {
-        drawStarShape(ctx, cx, cy, 9, 3.8);
+        drawStarShape(ctx, 0, 0, 9, 3.8);
         ctx.fillStyle = cfg.trim;
         ctx.fill();
       }
-    } else if (cfg.crest === 'star') {
-      drawnH = 46;
-      drawStarShape(ctx, cx, cy, 23, 9.2);
+      ctx.restore();
+    } else if (crestType === 'star') {
+      drawnH = 46 * scale;
+      drawStarShape(ctx, cx, cy, 23 * scale, 9.2 * scale);
       ctx.fillStyle = cfg.trim;
       ctx.fill();
-      ctx.lineWidth = 1.8;
+      ctx.lineWidth = Math.max(1.8, 1.8 * scale);
       ctx.strokeStyle = 'rgba(0,0,0,0.3)';
       ctx.stroke();
     }
+    return drawnH;
+  }
+
+  function drawCrestOrFlag(ctx, cfg) {
+    const layout = cfg.logoLayout || 'classic';
+    if (layout === 'none') return;
+    if ((!cfg.crest || cfg.crest === 'none') && layout !== 'dual_sym') return;
+
+    const hasBrand = Boolean(cfg.brand && cfg.brand !== 'none');
+    const hasSp = hasActiveSponsor(cfg);
+    let cx = LOGO_SPEC.CREST_CX;
+    let cy = LOGO_SPEC.CHEST_Y;
+    let maxW = LOGO_SPEC.CREST_MAX_W;
+    let maxH = LOGO_SPEC.CREST_MAX_H;
+    let primaryType = cfg.crest;
+
+    if (layout === 'center') {
+      // Trung tâm (Nhật Bản / Ajax / Barca): thẳng trục CF ngay dưới logo hãng
+      cx = LOGO_SPEC.CF;
+      cy = hasBrand ? (cfg.stars > 0 ? 256 : 250) : LOGO_SPEC.CHEST_Y;
+      maxW = 54;
+      maxH = 60;
+    } else if (layout === 'right') {
+      // Ngực phải (Napoli EA7): huy hiệu CLB sang ngực phải cầu thủ (trái ảnh)
+      cx = LOGO_SPEC.BRAND_CX;
+      cy = LOGO_SPEC.CHEST_Y;
+    } else if (layout === 'giant') {
+      // Logo khổng lồ (Pumas UNAM): chiếm ~60% chiều ngang ngực; nếu có nhà tài trợ phía trên thì đặt ở giữa bụng-ngực
+      cx = LOGO_SPEC.CF;
+      cy = hasSp ? 410 : 354;
+      maxW = hasSp ? 212 : 220;
+      maxH = hasSp ? 228 : 236;
+    } else if (layout === 'dual_sym') {
+      // 2 Logo đối xứng (Thụy Sĩ Puma): Ngực phải (x=274) là Logo Liên đoàn ĐTQG, giữa (x=360) là Hãng, ngực trái (x=446) là Quốc kỳ
+      cx = LOGO_SPEC.CF - 86;
+      cy = LOGO_SPEC.CHEST_Y;
+      maxW = 52;
+      maxH = 56;
+      primaryType = (!cfg.crest || cfg.crest === 'none' || cfg.crest === 'flag') ? 'fed_crest' : cfg.crest;
+    }
+
+    ctx.save();
+    const drawnH = drawSingleCrestType(ctx, cfg, primaryType, cx, cy, maxW, maxH);
+
+    if (layout === 'dual_sym') {
+      // Vẽ Quốc kỳ đối xứng 1:1 ở ngực trái cầu thủ (phải ảnh, x=446, y=236)
+      drawSingleCrestType(ctx, cfg, 'flag', LOGO_SPEC.CF + 86, LOGO_SPEC.CHEST_Y, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H);
+    }
 
     if (cfg.stars > 0) {
+      const isGiant = layout === 'giant';
       ctx.fillStyle = cfg.trim;
-      const gap = 12;
+      const gap = isGiant ? 18 : 12;
+      const outerR = isGiant ? 7.2 : 5.2;
+      const innerR = isGiant ? 3.0 : 2.2;
       const startX = cx - ((cfg.stars - 1) * gap) / 2;
-      const starY = cy - drawnH / 2 - 9;
+      const starY = cy - drawnH / 2 - (isGiant ? 14 : 9);
       for (let i = 0; i < cfg.stars; i++) {
-        drawStarShape(ctx, startX + i * gap, starY, 5.2, 2.2);
+        drawStarShape(ctx, startX + i * gap, starY, outerR, innerR);
         ctx.fill();
       }
     }
@@ -1967,14 +2278,68 @@
   }
 
   function drawFrontPrints(ctx, cfg) {
+    const layout = cfg.logoLayout || 'classic';
     const hasLogoSponsor = cfg.sponsorLogo && cfg.sponsorLogo !== 'none' && (cfg.sponsorLogo !== 'custom' || Boolean(cfg.customSponsor));
-    const hasAnySponsor = Boolean(hasLogoSponsor || cfg.sponsor);
+    const hasAnySponsor = Boolean(hasLogoSponsor || (cfg.sponsor && String(cfg.sponsor).trim()));
+    const teamBandText = layout === 'none' && cfg.teamName ? String(cfg.teamName).trim().toUpperCase() : '';
+
+    // Phong cách "Không logo CLB" (Puma 21/22 BVB 09 / Man City / AC Milan):
+    // Nếu có tên đội, vẽ dải chữ tên CLB kẹp giữa 2 vạch ngang ngay dưới logo hãng
+    if (teamBandText) {
+      ctx.save();
+      clipTorsoOnly(ctx, true);
+      const bandCol = cfg.print || cfg.trim || '#111827';
+      ctx.fillStyle = bandCol;
+      ctx.fillRect(172, 240, 376, 6);
+      ctx.fillRect(172, 298, 376, 6);
+      const tSize = teamBandText.length > 14 ? 26 : teamBandText.length > 10 ? 32 : 38;
+      ctx.font = `900 ${tSize}px "Oswald", "Be Vietnam Pro", sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(teamBandText, LOGO_SPEC.CF, 273, 300);
+      ctx.restore();
+    }
 
     if (cfg.frontNumber && cfg.number) {
-      const numX = LOGO_SPEC.CF;
-      const numY = hasAnySponsor ? 250 : 352;
-      const numSz = hasAnySponsor ? 40 : 72;
+      let numX = LOGO_SPEC.CF;
+      let numY = hasAnySponsor ? 250 : 352;
+      let numSz = hasAnySponsor ? 40 : 72;
+      if (layout === 'center') {
+        numX = hasAnySponsor ? LOGO_SPEC.BRAND_CX : LOGO_SPEC.CF;
+        numY = hasAnySponsor ? 248 : 376;
+        numSz = hasAnySponsor ? 40 : 72;
+      } else if (layout === 'dual_sym') {
+        numX = LOGO_SPEC.CF;
+        numY = hasAnySponsor ? 186 : 348;
+        numSz = hasAnySponsor ? 34 : 70;
+      } else if (layout === 'giant') {
+        numX = 456;
+        numY = 192;
+        numSz = 34;
+      } else if (layout === 'none') {
+        numX = hasAnySponsor ? 438 : LOGO_SPEC.CF;
+        numY = hasAnySponsor ? 206 : (teamBandText ? 386 : 348);
+        numSz = hasAnySponsor ? 36 : (teamBandText ? 68 : 72);
+      }
       drawProKitNumber(ctx, cfg.number, numX, numY, numSz, cfg.print, cfg.primary);
+    }
+
+    // Quy chuẩn vị trí & khung giới hạn Nhà tài trợ theo từng kiểu bố trí:
+    // - classic / right / dual_sym: giữa bụng-ngực dưới hàng logo (minTop=301, baseCy=354)
+    // - center: lùi thêm ~1.8cm dưới huy hiệu giữa ngực (minTop=314, baseCy=364)
+    // - giant (Pumas UNAM): dải nhà tài trợ gọn nằm PHÍA TRÊN logo khổng lồ (cy=236, maxH=44..54)
+    // - none (Puma 21/22): dưới băng tên CLB nếu có (minTop=322, baseCy=368) hoặc thoáng giữa ngực (minTop=278, baseCy=338)
+    let spMinTop = LOGO_SPEC.SPONSOR_MIN_TOP;
+    let spBaseCy = LOGO_SPEC.SPONSOR_BASE_CY;
+    if (layout === 'center') {
+      spMinTop = 314;
+      spBaseCy = 364;
+    } else if (layout === 'giant') {
+      spMinTop = 208;
+      spBaseCy = 236;
+    } else if (layout === 'none') {
+      spMinTop = teamBandText ? 322 : 278;
+      spBaseCy = teamBandText ? 368 : 338;
     }
 
     if (hasLogoSponsor) {
@@ -1986,7 +2351,11 @@
       } else {
         const spMeta = SPONSORS.find((s) => s.id === cfg.sponsorLogo);
         if (spMeta && cfg.sponsorColorMode === 'orig' && spMeta.hasColor) {
-          drawSource = getExternalImage(getSponsorAssetUrl(cfg.sponsorLogo, 'orig'));
+          const origUrl = getSponsorAssetUrl(cfg.sponsorLogo, 'orig');
+          drawSource = getExternalImage(origUrl);
+          if (!drawSource && isExternalImageFailed(origUrl)) {
+            drawSource = getSponsorFallbackImage(cfg.sponsorLogo, cfg.print, true);
+          }
         } else {
           drawSource = getTintedSponsorCanvas(cfg.sponsorLogo, cfg.print);
         }
@@ -1995,20 +2364,22 @@
       if (drawSource) {
         const { sx, sy, sw, sh } = getTrimmedBounds(drawSource);
         const aspect = sw / Math.max(1, sh);
-        let maxW = LOGO_SPEC.SPONSOR_WIDE_W;
-        let maxH = LOGO_SPEC.SPONSOR_WIDE_H;
+        let maxW = layout === 'giant' ? 204 : layout === 'none' && !teamBandText ? 214 : LOGO_SPEC.SPONSOR_WIDE_W;
+        let maxH = layout === 'giant' ? 44 : layout === 'none' && !teamBandText ? 88 : LOGO_SPEC.SPONSOR_WIDE_H;
         if (aspect < 1.35) {
-          maxW = LOGO_SPEC.SPONSOR_SQ_W;
-          maxH = LOGO_SPEC.SPONSOR_SQ_H;
+          maxW = layout === 'giant' ? 78 : LOGO_SPEC.SPONSOR_SQ_W;
+          maxH = layout === 'giant' ? 54 : LOGO_SPEC.SPONSOR_SQ_H;
         } else if (aspect < 2.15) {
-          maxW = LOGO_SPEC.SPONSOR_MED_W;
-          maxH = LOGO_SPEC.SPONSOR_MED_H;
+          maxW = layout === 'giant' ? 162 : LOGO_SPEC.SPONSOR_MED_W;
+          maxH = layout === 'giant' ? 50 : LOGO_SPEC.SPONSOR_MED_H;
         }
         const ratio = Math.min(maxW / sw, maxH / sh);
         const dw = sw * ratio;
         const dh = sh * ratio;
         const cx = LOGO_SPEC.CF;
-        const cy = Math.max(LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_MIN_TOP + dh / 2);
+        const cy = layout === 'giant'
+          ? spBaseCy
+          : Math.max(spBaseCy, spMinTop + dh / 2);
 
         ctx.save();
         ctx.shadowColor = colorLuminance(cfg.print) > 0.5 ? 'rgba(0,0,0,0.32)' : 'rgba(255,255,255,0.28)';
@@ -2023,21 +2394,26 @@
     if (cfg.sponsor) {
       ctx.save();
       const sp = cfg.sponsor.toUpperCase();
-      const fSize = sp.length > 13 ? 30 : sp.length > 9 ? 36 : 42;
+      const fSize = layout === 'giant'
+        ? (sp.length > 13 ? 24 : sp.length > 9 ? 30 : 34)
+        : (sp.length > 13 ? 30 : sp.length > 9 ? 36 : 42);
       ctx.font = `800 ${fSize}px "Oswald", "Be Vietnam Pro", sans-serif`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.lineJoin = 'round';
       ctx.lineWidth = 3.0;
       ctx.strokeStyle = colorLuminance(cfg.print) > 0.5 ? 'rgba(0,0,0,0.38)' : 'rgba(255,255,255,0.4)';
-      ctx.strokeText(sp, LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_WIDE_W);
+      ctx.strokeText(sp, LOGO_SPEC.CF, spBaseCy, layout === 'giant' ? 204 : LOGO_SPEC.SPONSOR_WIDE_W);
       ctx.fillStyle = cfg.print;
-      ctx.fillText(sp, LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_BASE_CY, LOGO_SPEC.SPONSOR_WIDE_W);
+      ctx.fillText(sp, LOGO_SPEC.CF, spBaseCy, layout === 'giant' ? 204 : LOGO_SPEC.SPONSOR_WIDE_W);
       ctx.restore();
     }
   }
 
-  function drawLogoSpecGuides(ctx) {
+  function drawLogoSpecGuides(ctx, cfg) {
+    const layout = cfg?.logoLayout || 'classic';
+    const hasSp = hasActiveSponsor(cfg);
+    const hasBand = layout === 'none' && Boolean(cfg?.teamName && String(cfg.teamName).trim());
     ctx.save();
     // 1. Trục giữa thân áo (CF 50% | 50%)
     ctx.setLineDash([8, 6]);
@@ -2060,36 +2436,11 @@
     ctx.strokeStyle = 'rgba(244, 114, 182, 0.65)';
     ctx.beginPath();
     ctx.moveTo(LOGO_SPEC.ARMPIT_L, 175);
-    ctx.lineTo(LOGO_SPEC.ARMPIT_L, 385);
+    ctx.lineTo(LOGO_SPEC.ARMPIT_L, 420);
     ctx.moveTo(LOGO_SPEC.ARMPIT_R, 175);
-    ctx.lineTo(LOGO_SPEC.ARMPIT_R, 385);
+    ctx.lineTo(LOGO_SPEC.ARMPIT_R, 420);
     ctx.stroke();
 
-    // 4. Khung quy chuẩn Brand (~13%), Team Crest (~14%) & Vùng Sponsor (cách 3.5–5 cm)
-    ctx.setLineDash([5, 4]);
-    ctx.lineWidth = 1.6;
-    ctx.strokeStyle = 'rgba(34, 197, 94, 0.9)';
-    ctx.strokeRect(
-      LOGO_SPEC.BRAND_CX - LOGO_SPEC.BRAND_MAX_W / 2,
-      LOGO_SPEC.CHEST_Y - LOGO_SPEC.BRAND_MAX_H / 2,
-      LOGO_SPEC.BRAND_MAX_W,
-      LOGO_SPEC.BRAND_MAX_H
-    );
-    ctx.strokeRect(
-      LOGO_SPEC.CREST_CX - LOGO_SPEC.CREST_MAX_W / 2,
-      LOGO_SPEC.CHEST_Y - LOGO_SPEC.CREST_MAX_H / 2,
-      LOGO_SPEC.CREST_MAX_W,
-      LOGO_SPEC.CREST_MAX_H
-    );
-    ctx.strokeStyle = 'rgba(250, 204, 21, 0.88)';
-    ctx.strokeRect(
-      LOGO_SPEC.CF - LOGO_SPEC.SPONSOR_WIDE_W / 2,
-      LOGO_SPEC.SPONSOR_MIN_TOP,
-      LOGO_SPEC.SPONSOR_WIDE_W,
-      LOGO_SPEC.SPONSOR_WIDE_H + 14
-    );
-
-    // 5. Nhãn thông số gọn
     ctx.setLineDash([]);
     ctx.font = '700 11px "Be Vietnam Pro", sans-serif';
     ctx.textAlign = 'center';
@@ -2100,10 +2451,71 @@
       ctx.fillStyle = '#FFFFFF';
       ctx.fillText(txt, x, y + 3);
     };
-    drawTag('Hãng ~13%', LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.BRAND_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
-    drawTag('CLB ~14%', LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.CREST_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
-    drawTag('Nhà tài trợ · cách 3.5–5cm', LOGO_SPEC.CF, LOGO_SPEC.SPONSOR_MIN_TOP + LOGO_SPEC.SPONSOR_WIDE_H + 28, 'rgba(15, 23, 42, 0.82)');
-    drawTag('CF 50% | 50%', LOGO_SPEC.CF, 455, 'rgba(185, 28, 28, 0.85)');
+    const drawBox = (x, y, w, h, stroke) => {
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = stroke;
+      ctx.strokeRect(x - w / 2, y - h / 2, w, h);
+      ctx.restore();
+    };
+
+    if (layout === 'center') {
+      drawBox(LOGO_SPEC.CF, 186, 48, 30, 'rgba(56, 189, 248, 0.92)');
+      drawBox(LOGO_SPEC.CF, 250, 54, 60, 'rgba(34, 197, 94, 0.92)');
+      drawBox(LOGO_SPEC.CF, 364, LOGO_SPEC.SPONSOR_WIDE_W, 92, 'rgba(250, 204, 21, 0.88)');
+      drawTag('Trung tâm CF: Hãng + CLB (cách ≥2cm)', LOGO_SPEC.CF, 158, 'rgba(15, 23, 42, 0.84)');
+      drawTag('Nhà tài trợ · cách ≥5cm', LOGO_SPEC.CF, 426, 'rgba(15, 23, 42, 0.82)');
+    } else if (layout === 'right') {
+      drawBox(LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H, 'rgba(34, 197, 94, 0.92)');
+      drawBox(LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.BRAND_MAX_W, LOGO_SPEC.BRAND_MAX_H, 'rgba(56, 189, 248, 0.92)');
+      drawBox(LOGO_SPEC.CF, 354, LOGO_SPEC.SPONSOR_WIDE_W, 96, 'rgba(250, 204, 21, 0.88)');
+      drawTag('CLB Ngực phải ~14%', LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y - 40, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Hãng ~13%', LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y - 28, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Nhà tài trợ · cách 3.5–5cm', LOGO_SPEC.CF, 418, 'rgba(15, 23, 42, 0.82)');
+    } else if (layout === 'dual_sym') {
+      drawBox(LOGO_SPEC.CF - 86, LOGO_SPEC.CHEST_Y, 52, 56, 'rgba(34, 197, 94, 0.92)');
+      drawBox(LOGO_SPEC.CF, LOGO_SPEC.CHEST_Y, 46, 32, 'rgba(56, 189, 248, 0.92)');
+      drawBox(LOGO_SPEC.CF + 86, LOGO_SPEC.CHEST_Y, LOGO_SPEC.FLAG_W, LOGO_SPEC.FLAG_H, 'rgba(34, 197, 94, 0.92)');
+      drawBox(LOGO_SPEC.CF, 354, LOGO_SPEC.SPONSOR_WIDE_W, 96, 'rgba(250, 204, 21, 0.88)');
+      drawTag('Logo ĐTQG', LOGO_SPEC.CF - 86, LOGO_SPEC.CHEST_Y - 39, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Hãng', LOGO_SPEC.CF, LOGO_SPEC.CHEST_Y - 28, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Quốc kỳ', LOGO_SPEC.CF + 86, LOGO_SPEC.CHEST_Y - 29, 'rgba(15, 23, 42, 0.82)');
+      drawTag('3 Logo đồng trục ngang · Nhà tài trợ / Số', LOGO_SPEC.CF, 418, 'rgba(15, 23, 42, 0.82)');
+    } else if (layout === 'giant') {
+      drawBox(LOGO_SPEC.CF, 178, 44, 28, 'rgba(56, 189, 248, 0.92)');
+      drawBox(LOGO_SPEC.CF, 236, 204, 52, 'rgba(250, 204, 21, 0.90)');
+      const gCy = hasSp ? 410 : 354;
+      const gW = hasSp ? 212 : 220;
+      const gH = hasSp ? 228 : 236;
+      drawBox(LOGO_SPEC.CF, gCy, gW, gH, 'rgba(34, 197, 94, 0.92)');
+      drawTag('Hãng CF', LOGO_SPEC.CF, 152, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Nhà tài trợ trên (~58% ngực)', LOGO_SPEC.CF, 274, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Logo khổng lồ (~60% ngực)', LOGO_SPEC.CF, gCy + gH / 2 + 15, 'rgba(15, 23, 42, 0.84)');
+    } else if (layout === 'none') {
+      drawBox(LOGO_SPEC.CF, 198, 48, 32, 'rgba(56, 189, 248, 0.92)');
+      if (hasBand) {
+        drawBox(LOGO_SPEC.CF, 272, 264, 62, 'rgba(244, 114, 182, 0.9)');
+        drawBox(LOGO_SPEC.CF, 368, LOGO_SPEC.SPONSOR_WIDE_W, 92, 'rgba(250, 204, 21, 0.88)');
+        drawTag('Hãng CF · Không huy hiệu CLB', LOGO_SPEC.CF, 168, 'rgba(15, 23, 42, 0.84)');
+        drawTag('Băng tên CLB (Puma 21/22)', LOGO_SPEC.CF, 230, 'rgba(15, 23, 42, 0.82)');
+        drawTag('Nhà tài trợ chính', LOGO_SPEC.CF, 430, 'rgba(15, 23, 42, 0.82)');
+      } else {
+        drawBox(LOGO_SPEC.CF, 338, 214, 96, 'rgba(250, 204, 21, 0.88)');
+        drawTag('Hãng CF · Không huy hiệu CLB', LOGO_SPEC.CF, 168, 'rgba(15, 23, 42, 0.84)');
+        drawTag('Nhà tài trợ giữa ngực', LOGO_SPEC.CF, 402, 'rgba(15, 23, 42, 0.82)');
+      }
+    } else {
+      drawBox(LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.BRAND_MAX_W, LOGO_SPEC.BRAND_MAX_H, 'rgba(56, 189, 248, 0.92)');
+      drawBox(LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y, LOGO_SPEC.CREST_MAX_W, LOGO_SPEC.CREST_MAX_H, 'rgba(34, 197, 94, 0.92)');
+      drawBox(LOGO_SPEC.CF, 354, LOGO_SPEC.SPONSOR_WIDE_W, 96, 'rgba(250, 204, 21, 0.88)');
+      drawTag('Hãng ~13%', LOGO_SPEC.BRAND_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.BRAND_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
+      drawTag('CLB ~14%', LOGO_SPEC.CREST_CX, LOGO_SPEC.CHEST_Y - LOGO_SPEC.CREST_MAX_H / 2 - 11, 'rgba(15, 23, 42, 0.82)');
+      drawTag('Nhà tài trợ · cách 3.5–5cm', LOGO_SPEC.CF, 418, 'rgba(15, 23, 42, 0.82)');
+    }
+
+    const cfTagY = layout === 'giant' ? (hasSp ? 566 : 512) : 456;
+    drawTag('CF 50% | 50%', LOGO_SPEC.CF, cfTagY, 'rgba(185, 28, 28, 0.85)');
     ctx.restore();
   }
 
@@ -2229,7 +2641,7 @@
     if (isFront && opts.showGuides) {
       outCtx.save();
       outCtx.scale(outW / BASE_W, outH / BASE_H);
-      drawLogoSpecGuides(outCtx);
+      drawLogoSpecGuides(outCtx, cfg);
       outCtx.restore();
     }
   }
@@ -2257,7 +2669,8 @@
     canvases.forEach((cv) => {
       try {
         const cfg = JSON.parse(cv.dataset.ksCfg || '{}');
-        paintJerseyToCanvas(cv, cfg, cv.dataset.ksSide || 'front');
+        const side = cv.dataset.ksSide || 'front';
+        paintJerseyToCanvas(cv, cfg, side, { showGuides: side === 'front' && state.showSpecGuides });
       } catch (_) {}
     });
   }
@@ -2814,7 +3227,7 @@
     const prevClubVlistScrollTop = root.querySelector('#ksClubVirtualList')?.scrollTop || 0;
     const myDesigns = loadMyDesigns();
     const c = state.cfg;
-    const needCountryList = c.crest === 'flag' || c.crest === 'fed_crest';
+    const needCountryList = c.crest === 'flag' || c.crest === 'fed_crest' || c.logoLayout === 'dual_sym';
     const countryOpts = needCountryList ? getAllCountryOptions() : [];
 
     // Cắt gọn danh sách dài (có nút Xem thêm / Thu gọn)
@@ -2903,6 +3316,11 @@
     const activeClubEntry = c.crest === 'club_crest' ? findClubCrestEntry(c.clubId) : null;
 
     const sec5Html = `
+      <small class="ks-sub-lbl">Kiểu bố trí vị trí logo trên mặt trước áo (${LOGO_LAYOUTS.length} kiểu):</small>
+      <div class="ks-opt-grid cols-2" style="margin-bottom:10px;">
+        ${LOGO_LAYOUTS.map((ly) => `<button type="button" class="ks-opt-btn ${(c.logoLayout || 'classic') === ly.id ? 'active' : ''}" data-ks-logo-layout="${ly.id}">${esc(ly.label)}</button>`).join('')}
+      </div>
+      <small class="ks-sub-lbl">Loại huy hiệu / Logo đội bóng:</small>
       <div class="ks-opt-grid cols-2">
         ${CRESTS.map((cr) => `<button type="button" class="ks-opt-btn ${c.crest === cr.id ? 'active' : ''}" data-ks-crest="${cr.id}">${esc(cr.label)}</button>`).join('')}
       </div>
@@ -2979,7 +3397,7 @@
         <div class="ks-sponsor-grid">
           ${spSlice.visible.map((sp) => `
             <button type="button" class="ks-opt-btn ks-sponsor-btn ${c.sponsorLogo === sp.id ? 'active' : ''}" data-ks-sponsor-logo="${esc(sp.id)}">
-              ${sp.id !== 'none' && sp.id !== 'custom' ? `<img class="ks-sponsor-ico" src="assets/kit-studio/sponsors/${esc(sp.id)}.png?v=${SPONSOR_ASSET_VER}" alt="" loading="lazy" />` : ''}
+              ${sp.id !== 'none' && sp.id !== 'custom' ? `<img class="ks-sponsor-ico" src="assets/kit-studio/sponsors/${esc(sp.id)}.png?v=${SPONSOR_ASSET_VER}" alt="" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=window.__ksSponsorFallbackUrl('${esc(sp.id)}');}" />` : ''}
               <span>${esc(sp.label)}</span>
             </button>`).join('')}
         </div>
@@ -3055,8 +3473,8 @@
               <button type="button" class="seg-btn ${state.previewMode === 'both' ? 'active' : ''}" data-ks-pvm="both">Cả trước &amp; sau</button>
               <button type="button" class="seg-btn ${state.previewMode === 'back' ? 'active' : ''}" data-ks-pvm="back">Mặt sau 3D</button>
             </div>
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="btn-ghost btn-xs ${state.showSpecGuides ? 'active' : ''}" id="ksSpecGuidesBtn" title="Hiển thị đường trục & khung tỉ lệ quy chuẩn đặt logo trên áo đấu Size M–L">📐 Lưới quy chuẩn${state.showSpecGuides ? ' (Bật)' : ''}</button>
+            <div class="ks-stage-meta">
+              <button type="button" class="btn-ghost btn-xs ks-spec-btn ${state.showSpecGuides ? 'active' : ''}" id="ksSpecGuidesBtn" title="Hiển thị đường trục & khung tỉ lệ quy chuẩn đặt logo trên áo đấu Size M–L">📐 Lưới quy chuẩn</button>
               <span class="hc-pill is-gold">Phôi Vải 3D Studio Thực Tế</span>
             </div>
           </div>
@@ -3211,11 +3629,9 @@
     root.querySelector('#ksSpecGuidesBtn')?.addEventListener('click', () => {
       state.showSpecGuides = !state.showSpecGuides;
       const btn = root.querySelector('#ksSpecGuidesBtn');
-      if (btn) {
-        btn.classList.toggle('active', state.showSpecGuides);
-        btn.textContent = `📐 Lưới quy chuẩn${state.showSpecGuides ? ' (Bật)' : ''}`;
-      }
+      if (btn) btn.classList.toggle('active', state.showSpecGuides);
       redrawLiveStageCanvases();
+      hydrateAllKitCanvases();
     });
 
     root.querySelectorAll('[data-ks-pat]').forEach((b) => {
@@ -3230,6 +3646,26 @@
     root.querySelectorAll('[data-ks-cuff]').forEach((b) => {
       b.addEventListener('click', () => { state.cfg.cuffStyle = b.dataset.ksCuff; renderStudio(); });
     });
+    root.querySelectorAll('[data-ks-logo-layout]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const nextLayout = b.dataset.ksLogoLayout || 'classic';
+        state.cfg.logoLayout = nextLayout;
+        if (nextLayout === 'dual_sym') {
+          if (!state.cfg.crest || state.cfg.crest === 'none') state.cfg.crest = 'fed_crest';
+          const fUrl = `assets/fifa/flags/${state.cfg.flagCode || 'VIE'}.png`;
+          getExternalImage(fUrl);
+          const fedUrl = findFederationCrestUrl(state.cfg.flagCode || 'VIE');
+          if (fedUrl) getExternalImage(fedUrl);
+        } else if (nextLayout === 'giant' && (!state.cfg.crest || state.cfg.crest === 'none')) {
+          state.cfg.crest = 'club_crest';
+          ensureWorldClubsCatalog();
+          const u = findClubCrestUrl(state.cfg.clubId);
+          if (u) getExternalImage(u);
+        }
+        renderStudio();
+      });
+    });
+
     root.querySelectorAll('[data-ks-crest]').forEach((b) => {
       b.addEventListener('click', () => {
         state.cfg.crest = b.dataset.ksCrest;
