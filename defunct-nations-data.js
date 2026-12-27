@@ -235,9 +235,9 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Jürgen Sparwasser', 'Joachim Streich', 'Matthias Sammer', 'Jürgen Croy', 'Hans-Jürgen Dörner', 'Ulf Kirsten'],
     kits: [
-      { year: 1974, label: 'World Cup 1974 (Sân nhà — Xanh DDR)', brand: 'Cổ điển', svgKit: { primary: '#1E5CC6', secondary: '#FFFFFF', collar: '#FFFFFF', cuff: '#FFFFFF', text: 'DDR', textColor: '#FFFFFF', stripe: false }, desc: 'Áo xanh lam in chữ DDR trắng trước ngực — chứng nhân chiến thắng 1–0 lịch sử trước Tây Đức.' },
-      { year: 1974, label: 'World Cup 1974 (Sân khách — Trắng)', brand: 'Cổ điển', svgKit: { primary: '#F3F5F8', secondary: '#1E5CC6', collar: '#1E5CC6', cuff: '#1E5CC6', text: 'DDR', textColor: '#1E5CC6', stripe: false }, desc: 'Bộ áo trắng chữ DDR xanh lam thường dùng tại vòng bảng và Olympic.' },
-      { year: 1990, label: 'Trận đấu cuối cùng 1990', brand: 'Adidas', svgKit: { primary: '#1A52B2', secondary: '#FFFFFF', collar: '#FFFFFF', cuff: '#FFFFFF', text: 'DDR', textColor: '#FFFFFF', stripe: true }, desc: 'Áo Adidas xanh 3 sọc vai mà Matthias Sammer lập cú đúp hạ Bỉ 2–0 tại Brussels để khép lại lịch sử DDR.' }
+      { year: 1974, label: 'World Cup 1974 (Sân nhà — Xanh DDR)', brand: 'Cổ điển', photo: 'assets/defunct-kits/ddr-1974-home.webp', primary: '#1E5CC6', secondary: '#FFFFFF', shorts: '#FFFFFF', collarLabel: 'Cổ tim viền trắng · Chữ DDR + Quốc huy ngực trái', material: 'Cotton thể thao cổ điển thập niên 1970', desc: 'Áo xanh lam in chữ DDR trắng trước ngực — chứng nhân chiến thắng 1–0 lịch sử trước Tây Đức tại Hamburg.' },
+      { year: 1974, label: 'World Cup 1974 (Sân khách — Trắng)', brand: 'Cổ điển', photo: 'assets/defunct-kits/ddr-1974-away.webp', primary: '#F3F5F8', secondary: '#1E5CC6', shorts: '#1E5CC6', collarLabel: 'Cổ tim xanh lam · Chữ DDR xanh ngực trái', material: 'Cotton thể thao cổ điển thập niên 1970', desc: 'Bộ áo sân khách trắng chữ DDR xanh lam thường dùng tại vòng bảng World Cup 1974 và Olympic.' },
+      { year: 1990, label: 'Trận đấu cuối cùng 1990 (Sân nhà)', brand: 'Adidas', photo: 'assets/defunct-kits/ddr-1990-home.webp', primary: '#F8FAFC', secondary: '#1D4ED8', shorts: '#1D4ED8', collarLabel: 'Cổ tim xanh trắng · Tay dài 3 sọc Adidas vai', material: 'Polyester dệt Adidas Originals cuối thập niên 1980', desc: 'Áo trắng tay dài Adidas 3 sọc xanh mà Matthias Sammer lập cú đúp hạ Bỉ 2–0 tại Brussels để khép lại lịch sử bóng đá Đông Đức.' }
     ],
     successors: [
       { code: 'GER', name: 'Đức (Thống nhất)', note: 'Sáp nhập DFV vào DFB ngày 20/11/1990' }
@@ -370,7 +370,7 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Helmut Schön (HLV)', 'Herbert Binkert', 'Herbert Martin', 'Waldemar Philippi', 'Gerhard Siedl'],
     kits: [
-      { year: 1954, label: 'Vòng loại World Cup 1954 (Sân nhà)', brand: 'Cổ điển', svgKit: { primary: '#2D82D4', secondary: '#FFFFFF', collar: '#FFFFFF', cuff: '#FFFFFF', text: 'SAAR', textColor: '#FFFFFF', stripe: false }, desc: 'Áo xanh da trời cổ trắng đặc trưng của Vùng Bảo hộ Saar dưới thời HLV Helmut Schön.' }
+      { year: 1953, label: 'Vòng loại World Cup 1954 (1953 — Sân nhà)', brand: 'Cổ điển', photo: 'assets/defunct-kits/saarland-1953-home.webp', primary: '#5A8EC4', secondary: '#FFFFFF', shorts: '#FFFFFF', collarLabel: 'Cổ polo bẻ gài nút · Quốc huy Saarland ngực trái', material: 'Cotton dệt dày cổ điển thập niên 1950', desc: 'Áo xanh da trời cổ polo gắn quốc huy Vùng Bảo hộ Saar dưới thời HLV Helmut Schön tại vòng loại World Cup 1954.' }
     ],
     successors: [
       { code: 'GER', name: 'Đức (qua Tây Đức)', note: 'Sáp nhập trở lại Tây Đức ngày 1/1/1957' }
@@ -569,8 +569,8 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Phạm Huỳnh Tam Lang', 'Phạm Văn Rạng (Lưỡng thủ vạn năng)', 'Đỗ Thới Vinh', 'Nguyễn Văn Mộng', 'Nguyễn Thế Anh (Ba Đẻn)', 'Trần Duy Long'],
     kits: [
-      { year: 1959, label: 'VNCH 1959 (HCV SEAP Games đầu tiên)', brand: 'Cổ điển', svgKit: { primary: '#F2C529', secondary: '#C81E24', collar: '#C81E24', cuff: '#C81E24', text: 'VN', textColor: '#C81E24', stripe: true }, desc: 'Áo vàng phối viền đỏ truyền thống của ĐT miền Nam thời vô địch SEAP Games 1959 và Merdeka 1966.' },
-      { year: 1966, label: 'VNDCCH 1956–1975 (Áo đỏ sao vàng)', brand: 'Cổ điển', svgKit: { primary: '#C81D25', secondary: '#F5CE27', collar: '#FFFFFF', cuff: '#FFFFFF', text: '★', textColor: '#F5CE27', stripe: false }, desc: 'Áo đỏ sao vàng của ĐT miền Bắc thi đấu các giải quốc tế với Trung Quốc, Triều Tiên, Cuba, Indonesia.' }
+      { year: 1959, label: 'VNCH 1959 (HCV SEAP Games đầu tiên)', brand: 'Cổ điển', photo: 'assets/defunct-kits/south-vietnam-1959-home.webp', primary: '#F2C529', secondary: '#C81E24', shorts: '#FFFFFF', collarLabel: 'Cổ tim viền đỏ · 3 sọc đỏ ngang ngực & khiên Việt Nam', material: 'Cotton thể thao cổ điển thập niên 1950', desc: 'Áo vàng phối viền đỏ truyền thống của ĐT miền Nam thời vô địch SEAP Games 1959 và Merdeka 1966.' },
+      { year: 1966, label: 'VNDCCH 1956–1975 (Áo đỏ sao vàng)', brand: 'Cổ điển', photo: 'assets/defunct-kits/north-vietnam-1966-home.webp', primary: '#C81D25', secondary: '#F5CE27', shorts: '#FFFFFF', collarLabel: 'Cổ tròn đỏ viền vàng · Sao vàng 5 cánh ngực trái', material: 'Cotton thể thao cổ điển thập niên 1960', desc: 'Áo đỏ sao vàng của ĐT miền Bắc thi đấu các giải quốc tế với Trung Quốc, Triều Tiên, Cuba, Indonesia.' }
     ],
     successors: [
       { code: 'VIE', name: 'Việt Nam', note: 'Thống nhất hoàn toàn từ 1976 · VĐ AFF Cup 2008, 2018, 2024' }
@@ -609,8 +609,8 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Abubakar Al-Mass', 'Jamil Saif', 'Khaled Afarah'],
     kits: [
-      { year: 1976, label: 'Nam Yemen 1976 (VCK Asian Cup)', brand: 'Cổ điển', svgKit: { primary: '#CE1126', secondary: '#FFFFFF', collar: '#141414', cuff: '#FFFFFF', text: 'PDRY', textColor: '#FFFFFF', stripe: false }, desc: 'Áo đỏ cổ đen/trắng của Nam Yemen trong lần duy nhất dự VCK Asian Cup 1976.' },
-      { year: 1986, label: 'Bắc Yemen 1986 (Vòng loại WC)', brand: 'Cổ điển', svgKit: { primary: '#F3F4F6', secondary: '#CE1126', collar: '#CE1126', cuff: '#141414', text: 'YAR', textColor: '#CE1126', stripe: false }, desc: 'Áo trắng viền đỏ đen của Cộng hòa Ả Rập Yemen trước ngày thống nhất.' }
+      { year: 1985, label: 'Nam Yemen 1985 (PDR Yemen — Sân nhà)', brand: 'Adidas', photo: 'assets/defunct-kits/south-yemen-1985-home.webp', primary: '#7FB3D5', secondary: '#1E3A5F', shorts: '#1E3A5F', collarLabel: 'Cổ tim xanh navy · 3 sọc Adidas & chữ PDR YEMEN', material: 'Polyester dệt sọc mờ Adidas thập niên 1980', desc: 'Áo xanh da trời sọc chìm Adidas in chữ PDR YEMEN của Cộng hòa Dân chủ Nhân dân Yemen giai đoạn vòng loại World Cup 1986.' },
+      { year: 1989, label: 'Bắc Yemen 1989 (Yemen AR — Sân nhà)', brand: 'Adidas', photo: 'assets/defunct-kits/north-yemen-1989-home.webp', primary: '#F8FAFC', secondary: '#1B6B3A', shorts: '#1B6B3A', collarLabel: 'Cổ tròn xanh lá · 3 sọc Adidas vai & huy hiệu YAR', material: 'Polyester dệt Adidas cuối thập niên 1980', desc: 'Mẫu áo trắng phối xanh lá Adidas của Bắc Yemen (Cộng hòa Ả Rập Yemen) ngay trước mốc thống nhất tháng 5/1990.' }
     ],
     successors: [
       { code: 'YEM', name: 'Yemen', note: 'Thống nhất 22/5/1990' }
@@ -649,8 +649,8 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Billy Gillespie', 'Elisha Scott', 'Joe Bambrick', 'Peter Doherty', 'Olphie Stanfield'],
     kits: [
-      { year: 1914, label: 'Ireland IFA 1914 (VĐ Anh Quốc)', brand: 'Cổ điển', svgKit: { primary: '#1E4DB7', secondary: '#FFFFFF', collar: '#FFFFFF', cuff: '#FFFFFF', text: 'IFA', textColor: '#FFFFFF', stripe: false }, desc: 'Áo xanh St. Patrick Blue cổ điển trước khi đảo Ireland chuyển sang sắc xanh lục nổi tiếng.' },
-      { year: 1938, label: 'Ireland IFA 1930s (Xanh lục)', brand: 'Cổ điển', svgKit: { primary: '#0F8A47', secondary: '#FFFFFF', collar: '#FFFFFF', cuff: '#FFFFFF', text: '☘', textColor: '#FFFFFF', stripe: false }, desc: 'Mẫu áo xanh lục truyền thống những năm cuối thời kỳ triệu tập cầu thủ toàn đảo.' }
+      { year: 1914, label: 'Ireland IFA 1914 (VĐ Anh Quốc)', brand: 'Cổ điển', photo: 'assets/defunct-kits/ireland-ifa-1914-home.webp', primary: '#1E4DB7', secondary: '#FFFFFF', shorts: '#FFFFFF', collarLabel: 'Cổ bẻ thắt dây trắng · Tay dài xanh St. Patrick Blue', material: 'Cotton dệt dày cổ điển thập niên 1910', desc: 'Áo xanh St. Patrick Blue cổ điển trước khi đảo Ireland chuyển sang sắc xanh lục nổi tiếng.' },
+      { year: 1938, label: 'Ireland IFA 1938 (Xanh lục cổ dây)', brand: 'Cổ điển', photo: 'assets/defunct-kits/ireland-ifa-1938-home.webp', primary: '#0F8A47', secondary: '#FFFFFF', shorts: '#FFFFFF', collarLabel: 'Cổ bẻ thắt dây trắng · Thập tự Celtic IFA ngực trái', material: 'Cotton dệt dày cổ điển thập niên 1930', desc: 'Mẫu áo xanh lục truyền thống những năm cuối thời kỳ IFA triệu tập cầu thủ toàn đảo Ireland.' }
     ],
     successors: [
       { code: 'NIR', name: 'Bắc Ireland', note: 'Kế thừa lịch sử IFA (1882–1950)' },
@@ -768,7 +768,7 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Jan Košek', 'Josef Bělka', 'Jindřich Baumruk', 'Karel Pešek'],
     kits: [
-      { year: 1907, label: 'Bohemia 1907 (Sư tử Bohemia)', brand: 'Cổ điển', svgKit: { primary: '#F5F6F8', secondary: '#C41E2A', collar: '#C41E2A', cuff: '#C41E2A', text: 'ČSF', textColor: '#C41E2A', stripe: false }, desc: 'Áo trắng viền đỏ mang sắc cờ truyền thống của Vương quốc Bohemia đầu thế kỷ 20.' }
+      { year: 1907, label: 'Bohemia 1907 (Sư tử Bohemia)', brand: 'Cổ điển', photo: 'assets/defunct-kits/bohemia-1907-home.webp', primary: '#F5F6F8', secondary: '#C41E2A', shorts: '#C41E2A', collarLabel: 'Cổ bẻ dây buộc đỏ · Khiên Sư tử Bohemia hai đuôi ngực trái', material: 'Cotton dệt dày cổ điển đầu thế kỷ 20', desc: 'Áo trắng tay dài dây buộc đỏ mang sắc cờ truyền thống và huy hiệu Sư tử Bohemia đầu thế kỷ 20.' }
     ],
     successors: [
       { code: 'CZE', name: 'Cộng hòa Séc', note: 'Kế thừa trực tiếp trung tâm Praha' },
@@ -808,7 +808,7 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Avraham Reznik', 'Gaul Machlis', 'Werner Kaspi', 'Perry Neufeld'],
     kits: [
-      { year: 1938, label: 'Vòng loại World Cup 1938', brand: 'Cổ điển', svgKit: { primary: '#F3F5F8', secondary: '#1B55B5', collar: '#1B55B5', cuff: '#1B55B5', text: 'PFA', textColor: '#1B55B5', stripe: false }, desc: 'Áo trắng phối xanh dương cổ điển sử dụng tại vòng loại World Cup 1934 và 1938.' }
+      { year: 1938, label: 'Vòng loại World Cup 1938', brand: 'Cổ điển', photo: 'assets/defunct-kits/mandatory-palestine-1938-home.webp', primary: '#F3F5F8', secondary: '#1B55B5', shorts: '#1B55B5', collarLabel: 'Cổ polo thắt dây xanh navy · Huy hiệu tam giác PFA 1938', material: 'Cotton dệt dày cổ điển thập niên 1930', desc: 'Áo trắng cổ dây xanh navy gắn huy hiệu tam giác LĐBĐ Palestine Ủy trị tại vòng loại World Cup 1934 và 1938.' }
     ],
     successors: [
       { code: 'ISR', name: 'Israel', note: 'Kế thừa pháp lý PFA từ 1948' },
@@ -848,7 +848,7 @@ window.DEFUNCT_NATIONS_DATA = [
     ],
     legends: ['Abdul Ghani Minhat', 'Arthur Koh', 'Robert Choe', 'Edwin Dutton', 'Sexton Lourdes'],
     kits: [
-      { year: 1961, label: 'Malaya 1961 (HCV SEAP Games & HCĐ ASIAD)', brand: 'Cổ điển', svgKit: { primary: '#F5C400', secondary: '#141414', collar: '#141414', cuff: '#141414', text: 'MALAYA', textColor: '#141414', stripe: true }, desc: 'Chiếc áo sọc vàng đen "Harimau Malaya" đặt nền móng cho biểu tượng Hổ Mã Lai đến tận hôm nay.' }
+      { year: 1961, label: 'Malaya 1961 (HCV SEAP Games & HCĐ ASIAD)', brand: 'Cổ điển', photo: 'assets/defunct-kits/malaya-1961-home.webp', primary: '#F5C400', secondary: '#141414', shorts: '#141414', collarLabel: 'Cổ polo đen · Sọc dọc vàng-đen Harimau Malaya & Quốc huy Malaya', material: 'Cotton thể thao cổ điển thập niên 1960', desc: 'Chiếc áo sọc vàng đen "Harimau Malaya" đặt nền móng cho biểu tượng Hổ Mã Lai đến tận hôm nay.' }
     ],
     successors: [
       { code: 'MAS', name: 'Malaysia', note: 'Kế thừa trực tiếp kỷ lục Malaya từ 16/9/1963' },

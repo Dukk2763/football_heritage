@@ -124,11 +124,88 @@
     return true;
   }
 
+  function pickHeroKit(kits) {
+    if (!Array.isArray(kits) || !kits.length) return null;
+    // Ưu tiên mẫu áo cuối cùng (năm cao nhất); cùng năm ưu tiên Sân nhà trước Sân khách và ưu tiên ảnh thật
+    return [...kits].sort((a, b) => {
+      const yrDiff = (Number(b.year) || 0) - (Number(a.year) || 0);
+      if (yrDiff !== 0) return yrDiff;
+      const aAway = /sân khách|away/i.test(a.label || '') ? 1 : 0;
+      const bAway = /sân khách|away/i.test(b.label || '') ? 1 : 0;
+      if (aAway !== bAway) return aAway - bAway;
+      return Number(Boolean(b.photo)) - Number(Boolean(a.photo));
+    })[0];
+  }
+
+  function inferDefunctKitType(label) {
+    const s = String(label || '').toLowerCase();
+    if (s.includes('sân khách') || s.includes('away')) return 'Sân khách';
+    if (s.includes('thứ 3') || s.includes('third')) return 'Áo thứ 3';
+    if (s.includes('đặc biệt') || s.includes('special')) return 'Phiên bản đặc biệt';
+    return 'Sân nhà';
+  }
+
+  function registerDefunctKitsForModal(items) {
+    const entities = [];
+    const allItems = [];
+    items.forEach((it) => {
+      const entityId = `defunct-${it.id}`;
+      const crestSrc = it.crest || `assets/defunct-crests/${it.id}.svg`;
+      const entityKits = [];
+      (it.kits || []).forEach((k, idx) => {
+        const kitId = `dn-kit-${it.id}-${idx}`;
+        const typeStr = inferDefunctKitType(k.label);
+        const primary = k.primary || (k.svgKit && k.svgKit.primary) || it.accentColor || '#d4af37';
+        const secondary = k.secondary || (k.svgKit && k.svgKit.secondary) || '#FFFFFF';
+        const shorts = k.shorts || secondary || '#111827';
+        const kitObj = {
+          id: kitId,
+          _isDefunct: true,
+          countryId: entityId,
+          countryName: it.name,
+          year: Number(k.year) || 0,
+          season: String(k.year || ''),
+          type: typeStr,
+          title: k.label || `${it.name} ${k.year}`,
+          tournament: `${k.label || it.years} · ${it.years}`,
+          brandName: k.brand || 'Cổ điển',
+          collarLabel: k.collarLabel || `Thiết kế cổ điển thời kỳ ${k.year || it.years}`,
+          material: k.material || (Number(k.year) < 1980 ? 'Cotton thể thao cổ điển' : 'Polyester dệt cổ điển'),
+          primary,
+          secondary,
+          shorts,
+          realPhoto: k.photo ? resolvePhoto(k.photo) : '',
+          story: k.desc || it.story || ''
+        };
+        k._modalKitId = kitId;
+        entityKits.push(kitObj);
+        allItems.push(kitObj);
+      });
+      entities.push({
+        id: entityId,
+        name: it.name,
+        isClub: false,
+        fifaCode: it.code,
+        federationCode: it.code,
+        federationName: `${it.name} (${it.years})`,
+        federationCrest: crestSrc,
+        flag: it.flagBadge || '🏛',
+        nickname: `${it.nameEn} · ${it.region}`,
+        historicalAlias: it.years,
+        kits: entityKits
+      });
+    });
+    window.__DEFUNCT_KIT_ENTITIES = entities;
+    window.__DEFUNCT_KIT_ITEMS = allItems;
+  }
+
   function initDefunctNations() {
     const root = document.getElementById('defunctNationsApp');
     const items = window.DEFUNCT_NATIONS_DATA;
     const cats = window.DEFUNCT_NATIONS_CATEGORIES || [];
     if (!root || !Array.isArray(items) || !items.length) return;
+
+    registerDefunctKitsForModal(items);
 
     const byId = new Map(items.map((x) => [x.id, x]));
     const state = {
@@ -203,11 +280,11 @@
       const filtered = getFiltered();
       const navList = filtered.some((x) => x.id === id) ? filtered : items;
       const navIdx = Math.max(0, navList.findIndex((x) => x.id === id));
-      const prev = navList.length > 1 ? navList[(navIdx - 1 + navList.length) % navList.length] : null;
-      const next = navList.length > 1 ? navList[(navIdx + 1) % navList.length] : null;
 
-      const kitsHtml = (it.kits || []).map((k) => `
-        <div class="dn-modal-kit-card">
+      const kitsHtml = (it.kits || []).map((k, idx) => {
+        const kitId = k._modalKitId || `dn-kit-${it.id}-${idx}`;
+        return `
+        <div class="dn-modal-kit-card is-clickable" data-open-kit-id="${esc(kitId)}" role="button" tabindex="0" title="Nhấn để xem chi tiết & soi phóng to mẫu áo này">
           <div class="dn-modal-kit-stage">
             ${renderKitVisual(k, 'dn-modal-kit-img')}
           </div>
@@ -218,9 +295,11 @@
             </div>
             <strong>${esc(k.label)}</strong>
             <p>${esc(k.desc || '')}</p>
+            <span class="dn-kit-zoom-cta">🔍 Xem chi tiết áo →</span>
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
 
       const succHtml = (it.successors || []).map((s) => {
         const existsInApp = typeof COUNTRIES_DATA !== 'undefined' &&
@@ -280,6 +359,7 @@
 
           <section class="dn-section">
             <h3>👕 Bộ sưu tập áo đấu tiêu biểu (${(it.kits || []).length} mẫu)</h3>
+            <p class="dn-section-hint">Nhấn vào từng mẫu áo để mở chế độ xem chi tiết, phóng to soi vải &amp; thông số như tủ áo đấu.</p>
             <div class="dn-modal-kits-grid">${kitsHtml}</div>
           </section>
 
@@ -302,12 +382,6 @@
               </div>
             ` : ''}
           </section>
-        </div>
-
-        <div class="dn-modal-nav">
-          <button type="button" class="btn-ghost btn-sm" id="dnPrevBtn" data-dn-nav="${prev ? esc(prev.id) : ''}" ${prev ? '' : 'disabled'}>← ${prev ? esc(prev.name) : 'Đầu danh sách'}</button>
-          <button type="button" class="btn-ghost btn-sm" id="dnModalCloseBottom" data-dn-close="1">Đóng hồ sơ</button>
-          <button type="button" class="btn-ghost btn-sm" id="dnNextBtn" data-dn-nav="${next ? esc(next.id) : ''}" ${next ? '' : 'disabled'}>${next ? esc(next.name) : 'Cuối danh sách'} →</button>
         </div>
       `;
 
@@ -336,10 +410,12 @@
         closeModal();
         return;
       }
-      const navBtn = e.target.closest('[data-dn-nav]');
-      if (navBtn && !navBtn.disabled && navBtn.dataset.dnNav) {
+      const kitEl = e.target.closest('[data-open-kit-id]');
+      if (kitEl && kitEl.dataset.openKitId) {
         e.stopPropagation();
-        openDetail(navBtn.dataset.dnNav);
+        if (typeof window.openKitModal === 'function') {
+          window.openKitModal(kitEl.dataset.openKitId, 'both');
+        }
         return;
       }
       const jumpEl = e.target.closest('[data-jump-code]');
@@ -351,6 +427,14 @@
 
     modalBody.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
+      const kitEl = e.target.closest('[data-open-kit-id]');
+      if (kitEl && kitEl.dataset.openKitId) {
+        e.preventDefault();
+        if (typeof window.openKitModal === 'function') {
+          window.openKitModal(kitEl.dataset.openKitId, 'both');
+        }
+        return;
+      }
       const jumpEl = e.target.closest('[data-jump-code]');
       if (jumpEl && jumpEl.dataset.jumpCode) {
         e.preventDefault();
@@ -364,18 +448,20 @@
 
     document.addEventListener('keydown', (e) => {
       if (modal.classList.contains('hidden')) return;
+      const kitModal = document.getElementById('kitModal');
+      if (kitModal && !kitModal.classList.contains('hidden')) return;
       if (e.key === 'Escape') closeModal();
       else if (e.key === 'ArrowLeft') {
-        (modal.querySelector('.player-nav [data-step="-1"]') || modalBody.querySelector('#dnPrevBtn:not(:disabled)'))?.click();
+        modal.querySelector('.player-nav [data-step="-1"]')?.click();
       } else if (e.key === 'ArrowRight') {
-        (modal.querySelector('.player-nav [data-step="1"]') || modalBody.querySelector('#dnNextBtn:not(:disabled)'))?.click();
+        modal.querySelector('.player-nav [data-step="1"]')?.click();
       }
     });
 
     function render() {
       const list = getFiltered();
       const gridHtml = list.length ? list.map((it) => {
-        const heroKit = (it.kits || [])[0];
+        const heroKit = pickHeroKit(it.kits || []);
         const succs = it.successors || [];
         const shownSuccs = succs.slice(0, 6);
         const moreCount = succs.length - shownSuccs.length;

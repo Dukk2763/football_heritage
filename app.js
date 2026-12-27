@@ -199,7 +199,8 @@
   function findGalleryEntity(id) {
     return COUNTRIES_DATA.find((c) => c.id === id) ||
       (Array.isArray(window.CLUB_KITS_CLUBS) ? window.CLUB_KITS_CLUBS.find((c) => c.id === id) : null) ||
-      (Array.isArray(window.VN_CLUB_KITS_CLUBS) ? window.VN_CLUB_KITS_CLUBS.find((c) => c.id === id) : null);
+      (Array.isArray(window.VN_CLUB_KITS_CLUBS) ? window.VN_CLUB_KITS_CLUBS.find((c) => c.id === id) : null) ||
+      (Array.isArray(window.__DEFUNCT_KIT_ENTITIES) ? window.__DEFUNCT_KIT_ENTITIES.find((c) => c.id === id) : null);
   }
 
   function setCollectionMode(mode, keepFilters) {
@@ -294,6 +295,7 @@
     return ALL_KITS.find((k) => k.id === id) ||
       (Array.isArray(window.ALL_CLUB_KITS) ? window.ALL_CLUB_KITS.find((k) => k.id === id) : null) ||
       (Array.isArray(window.ALL_VN_CLUB_KITS) ? window.ALL_VN_CLUB_KITS.find((k) => k.id === id) : null) ||
+      (Array.isArray(window.__DEFUNCT_KIT_ITEMS) ? window.__DEFUNCT_KIT_ITEMS.find((k) => k.id === id) : null) ||
       ALL_KITS[0];
   }
 
@@ -1959,6 +1961,8 @@
       const filtered = galleryKits.get(kit.countryId);
       modalSequence = filtered?.some(k => k.id === kit.id)
         ? filtered : findGalleryEntity(kit.countryId)?.kits;
+    } else if (kit._isDefunct) {
+      modalSequence = findGalleryEntity(kit.countryId)?.kits || null;
     }
     if (!modalSequence) {
       els.kitModal.classList.remove('player-profile');
@@ -1973,7 +1977,7 @@
 
     renderModalContent();
     if (modalSequence) {
-      const gallery = state.activeView === 'gallery';
+      const gallery = state.activeView === 'gallery' || !!kit._isDefunct;
       const labels = modalSequence.map(k => gallery
         ? kitEraLabel(k) + ' · ' + k.type
         : kitEraLabel(k) + ' · ' + k.countryName + ' · ' + k.type);
@@ -3017,7 +3021,10 @@
 
   function closeKitModal() {
     els.kitModal.classList.add('hidden');
-    document.body.style.overflow = '';
+    const dnModal = document.getElementById('defunctNationsModal');
+    if (!dnModal || dnModal.classList.contains('hidden')) {
+      document.body.style.overflow = '';
+    }
   }
 
   // --------------------------------------------------------------------------

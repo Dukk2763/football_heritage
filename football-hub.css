@@ -10340,3 +10340,29 @@ main.container:has(> #view-wc-archive.active) {
   flex-shrink: 0;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.55));
 }
+/* Stack kit detail modal cleanly above Defunct Nations modal */
+#kitModal {
+  z-index: 120;
+}
+#kitModal .fifa-side-nav {
+  z-index: 125;
+}
+.dn-modal-kit-card.is-clickable {
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.dn-modal-kit-card.is-clickable:hover {
+  transform: translateY(-3px);
+  border-color: rgba(243, 198, 79, 0.65);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+.dn-kit-zoom-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #f3c64f;
+}
