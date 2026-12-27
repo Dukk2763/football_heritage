@@ -124,9 +124,9 @@
     return true;
   }
 
-  function pickHeroKit(kits) {
-    if (!Array.isArray(kits) || !kits.length) return null;
-    // Ưu tiên mẫu áo cuối cùng (năm cao nhất); cùng năm ưu tiên Sân nhà trước Sân khách và ưu tiên ảnh thật
+  function sortDefunctKitsDesc(kits) {
+    if (!Array.isArray(kits) || !kits.length) return [];
+    // Xếp áo theo năm giảm dần (mới nhất -> cũ nhất từ trái qua phải); cùng năm ưu tiên Sân nhà trước Sân khách
     return [...kits].sort((a, b) => {
       const yrDiff = (Number(b.year) || 0) - (Number(a.year) || 0);
       if (yrDiff !== 0) return yrDiff;
@@ -134,7 +134,11 @@
       const bAway = /sân khách|away/i.test(b.label || '') ? 1 : 0;
       if (aAway !== bAway) return aAway - bAway;
       return Number(Boolean(b.photo)) - Number(Boolean(a.photo));
-    })[0];
+    });
+  }
+
+  function pickHeroKit(kits) {
+    return sortDefunctKitsDesc(kits)[0] || null;
   }
 
   function inferDefunctKitType(label) {
@@ -152,7 +156,9 @@
       const entityId = `defunct-${it.id}`;
       const crestSrc = it.crest || `assets/defunct-crests/${it.id}.svg`;
       const entityKits = [];
-      (it.kits || []).forEach((k, idx) => {
+      const sortedKits = sortDefunctKitsDesc(it.kits || []);
+      it.kits = sortedKits;
+      sortedKits.forEach((k, idx) => {
         const kitId = `dn-kit-${it.id}-${idx}`;
         const typeStr = inferDefunctKitType(k.label);
         const primary = k.primary || (k.svgKit && k.svgKit.primary) || it.accentColor || '#d4af37';
@@ -281,7 +287,7 @@
       const navList = filtered.some((x) => x.id === id) ? filtered : items;
       const navIdx = Math.max(0, navList.findIndex((x) => x.id === id));
 
-      const kitsHtml = (it.kits || []).map((k, idx) => {
+      const kitsHtml = sortDefunctKitsDesc(it.kits || []).map((k, idx) => {
         const kitId = k._modalKitId || `dn-kit-${it.id}-${idx}`;
         return `
         <div class="dn-modal-kit-card is-clickable" data-open-kit-id="${esc(kitId)}" role="button" tabindex="0" title="Nhấn để xem chi tiết & soi phóng to mẫu áo này">
