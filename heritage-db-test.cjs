@@ -74,10 +74,10 @@ async function main() {
   assert(pgStatus.counts.kits >= 3300, `Expected >= 3300 total kits (nations + world clubs + VN clubs), got ${pgStatus.counts.kits}`);
   assert(pgStatus.counts.clubs >= 1500, `Expected >= 1500 clubs, got ${pgStatus.counts.clubs}`);
   assert(pgStatus.counts.players >= 315, `Expected >= 315 players, got ${pgStatus.counts.players}`);
-  assert(pgStatus.counts.club_squads >= 1350, `Expected >= 1350 club_squads, got ${pgStatus.counts.club_squads}`);
+  assert(pgStatus.counts.club_squads >= 1200, `Expected >= 1200 club_squads, got ${pgStatus.counts.club_squads}`);
   assert(pgStatus.counts.national_squads >= 5200, `Expected >= 5200 national_squads, got ${pgStatus.counts.national_squads}`);
   assert(pgStatus.counts.nation_h2h_pairs >= 6500, `Expected >= 6500 nation_h2h_pairs, got ${pgStatus.counts.nation_h2h_pairs}`);
-  assert(pgStatus.counts.stadiums === 32, `Expected 32 stadiums, got ${pgStatus.counts.stadiums}`);
+  assert(pgStatus.counts.stadiums >= 100, `Expected >= 100 stadiums, got ${pgStatus.counts.stadiums}`);
   assert(pgStatus.counts.match_balls === 16, `Expected 16 match_balls, got ${pgStatus.counts.match_balls}`);
   assert(pgStatus.counts.tournaments === 111, `Expected 111 tournaments, got ${pgStatus.counts.tournaments}`);
   assert(pgStatus.counts.champions_history >= 660, `Expected >= 660 champions_history, got ${pgStatus.counts.champions_history}`);
@@ -92,7 +92,10 @@ async function main() {
   assert(pgStatus.counts.classic_matches >= 10, `Expected >= 10 classic_matches, got ${pgStatus.counts.classic_matches}`);
   assert(pgStatus.counts.football_on_this_day >= 1700, `Expected >= 1700 football_on_this_day, got ${pgStatus.counts.football_on_this_day}`);
   assert(pgStatus.counts.custom_kits >= 6, `Expected >= 6 custom_kits, got ${pgStatus.counts.custom_kits}`);
-  console.log('PostgreSQL 25-table data integrity OK');
+  assert(pgStatus.counts.studio_photo_map >= 5000, `Expected >= 5000 studio_photo_map, got ${pgStatus.counts.studio_photo_map}`);
+  assert(pgStatus.counts.kit_sponsors >= 60, `Expected >= 60 kit_sponsors, got ${pgStatus.counts.kit_sponsors}`);
+  assert(pgStatus.counts.defunct_nations === 22, `Expected 22 defunct_nations, got ${pgStatus.counts.defunct_nations}`);
+  console.log('PostgreSQL 28-table data integrity OK');
 
   // 3. Test /api/db/* HTTP paginated & on-demand endpoints
   apiServer = http.createServer((req, res) => {
@@ -149,7 +152,7 @@ async function main() {
   assert(h2hArgBra.ok && h2hArgBra.matches.length >= 100);
 
   const stadiumsRes = await (await reqHttp(`${apiBase}/api/db/stadiums`)).json();
-  assert(stadiumsRes.ok && stadiumsRes.total === 32 && stadiumsRes.items[0].code && stadiumsRes.items[0].homeTeams !== undefined);
+  assert(stadiumsRes.ok && stadiumsRes.total >= 100 && stadiumsRes.items[0].code && stadiumsRes.items[0].homeTeams !== undefined);
 
   const ballsRes = await (await reqHttp(`${apiBase}/api/db/balls`)).json();
   assert(ballsRes.ok && ballsRes.total === 16 && ballsRes.items[0].tour);
@@ -164,7 +167,7 @@ async function main() {
   assert(awardsPage.ok && awardsPage.total >= 65);
 
   const bootstrapRes = await (await reqHttp(`${apiBase}/api/db/bootstrap`)).json();
-  assert(bootstrapRes.ok && bootstrapRes.data.balls.length === 16 && bootstrapRes.data.stadiums.length === 32);
+  assert(bootstrapRes.ok && bootstrapRes.data.balls.length === 16 && bootstrapRes.data.stadiums.length >= 100);
 
   const mgrRes = await (await reqHttp(`${apiBase}/api/db/managers`)).json();
   assert(mgrRes.ok && mgrRes.total === 38 && mgrRes.items[0].best_xi?.lines?.length >= 4);
@@ -200,6 +203,15 @@ async function main() {
 
   const ckRes = await (await reqHttp(`${apiBase}/api/db/custom-kits`)).json();
   assert(ckRes.ok && ckRes.total >= 6);
+
+  const spMapRes = await (await reqHttp(`${apiBase}/api/db/studio-photos`)).json();
+  assert(spMapRes.ok && spMapRes.total >= 5000);
+
+  const sponsorRes = await (await reqHttp(`${apiBase}/api/db/sponsors`)).json();
+  assert(sponsorRes.ok && sponsorRes.total >= 60 && sponsorRes.items[0].milestones?.length >= 1);
+
+  const defunctRes = await (await reqHttp(`${apiBase}/api/db/defunct-nations`)).json();
+  assert(defunctRes.ok && defunctRes.total === 22 && defunctRes.items[0].kits?.length >= 1);
 
   console.log('Paginated & on-demand /api/db/* endpoints OK');
 

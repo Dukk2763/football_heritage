@@ -588,6 +588,7 @@ async function seedStep3(client, ctx, overwrite = false) {
     ...(Array.isArray(ctx.VN_CLUB_KITS_CLUBS) ? ctx.VN_CLUB_KITS_CLUBS : [])
   ];
   const customPhotos = readJsonSafe(path.join(ROOT, 'assets', 'real-photos', 'custom-map.json'), {});
+  const studioMap = ctx.STUDIO_DARK_MAP || {};
   const kitRows = [];
   const seenKitIds = new Set();
   let order = 0;
@@ -602,6 +603,14 @@ async function seedStep3(client, ctx, overwrite = false) {
         legendName, legendNumber, realPhoto, isChampionKit, championEditionId, story,
         countryId, countryName, confed, ...rest
       } = k;
+      const rawPhoto = String(realPhoto || '');
+      const rawClean = rawPhoto ? rawPhoto.split('?')[0] : '';
+      const resolvedStudio = String(
+        studioMap['id:' + id] ||
+        (rawClean && studioMap[rawClean]) ||
+        (rawPhoto && studioMap[rawPhoto]) ||
+        ''
+      );
       kitRows.push({
         id: String(id),
         country_id: String(c.id),
@@ -619,7 +628,8 @@ async function seedStep3(client, ctx, overwrite = false) {
         shorts_color: String(shorts || '#0F172A'),
         legend_name: String(legendName || ''),
         legend_number: String(legendNumber || ''),
-        real_photo: String(realPhoto || ''),
+        real_photo: rawPhoto,
+        studio_photo: resolvedStudio,
         custom_photo: String(customPhotos[id] || ''),
         is_champion: Boolean(isChampionKit),
         champion_edition_id: String(championEditionId || ''),
@@ -636,7 +646,7 @@ async function seedStep3(client, ctx, overwrite = false) {
       'id', 'country_id', 'fifa_code', 'country_name', 'confed', 'year', 'title',
       'kit_type', 'tournament', 'brand_name', 'primary_color', 'secondary_color',
       'accent_color', 'shorts_color', 'legend_name', 'legend_number', 'real_photo',
-      'custom_photo', 'is_champion', 'champion_edition_id', 'story', 'sort_order', 'data'
+      'studio_photo', 'custom_photo', 'is_champion', 'champion_edition_id', 'story', 'sort_order', 'data'
     ],
     kitRows,
     new Set(['data']),
@@ -644,6 +654,55 @@ async function seedStep3(client, ctx, overwrite = false) {
   );
   if (overwrite && kitRows.length > 2199) {
     await client.query(`DELETE FROM kits WHERE NOT (id = ANY($1::text[]))`, [kitRows.map((r) => r.id)]);
+  }
+  // Preserve any admin-approved global_kit_photos into kits.custom_photo
+  await client.query(
+    `UPDATE kits k SET custom_photo = g.photo_url FROM global_kit_photos g WHERE k.id = g.kit_id AND k.custom_photo = '' AND g.photo_url <> ''`
+  );
+
+  const studioMapRows = Object.entries(studioMap)
+    .filter(([k, v]) => k && v)
+    .map(([k, v]) => ({ id: String(k), cutout_path: String(v) }));
+  await batchUpsert(
+    client,
+    'studio_photo_map',
+    ['id', 'cutout_path'],
+    studioMapRows,
+    new Set(),
+    overwrite
+  );
+  if (overwrite && studioMapRows.length) {
+    await client.query(`DELETE FROM studio_photo_map WHERE NOT (id = ANY($1::text[]))`, [studioMapRows.map((r) => r.id)]);
+  }
+
+  const sponsorRows = (ctx.SPONSORS_ENCYCLOPEDIA || []).map((s, idx) => ({
+    id: String(s.id),
+    name: String(s.name || s.id),
+    aliases: Array.isArray(s.aliases) ? s.aliases : [],
+    category: String(s.category || 'global'),
+    country: String(s.country || ''),
+    country_code: String(s.countryCode || ''),
+    founded: Number(s.founded) || 1900,
+    founder: String(s.founder || ''),
+    hq: String(s.hq || ''),
+    tagline: String(s.tagline || ''),
+    accent: String(s.accent || '#ffffff'),
+    origin: String(s.origin || ''),
+    evolution: String(s.evolution || ''),
+    iconic: String(s.iconic || ''),
+    milestones: Array.isArray(s.milestones) ? s.milestones : [],
+    sort_order: idx
+  }));
+  await batchUpsert(
+    client,
+    'kit_sponsors',
+    ['id', 'name', 'aliases', 'category', 'country', 'country_code', 'founded', 'founder', 'hq', 'tagline', 'accent', 'origin', 'evolution', 'iconic', 'milestones', 'sort_order'],
+    sponsorRows,
+    new Set(['aliases', 'milestones']),
+    overwrite
+  );
+  if (overwrite && sponsorRows.length) {
+    await client.query(`DELETE FROM kit_sponsors WHERE NOT (id = ANY($1::text[]))`, [sponsorRows.map((r) => r.id)]);
   }
 
   const stadiumSource = (Array.isArray(ctx.STADIUMS_DATA) && ctx.STADIUMS_DATA.length) ? ctx.STADIUMS_DATA : (ctx.HERITAGE_STADIUMS || []);
@@ -699,7 +758,13 @@ async function seedStep3(client, ctx, overwrite = false) {
     overwrite
   );
 
-  return { kits: kitRows.length, stadiums: stadiumRows.length, balls: ballRows.length };
+  return {
+    kits: kitRows.length,
+    studioPhotos: studioMapRows.length,
+    kitSponsors: sponsorRows.length,
+    stadiums: stadiumRows.length,
+    balls: ballRows.length
+  };
 }
 
 // Step 4: Lịch đấu, BXH, lịch sử giải đấu và giải thưởng
@@ -1228,20 +1293,63 @@ async function seedStep5(client, ctx, overwrite = false) {
         country_code: String(ev.countryCode || ''),
         title: String(ev.title || ''),
         description: String(ev.desc || ''),
-        sort_order: idx
+        sort_order: idx,
+        match_detail: ev.matchDetail || null,
+        club_logo: String(ev.clubLogo || '')
       });
     });
   }
   await batchUpsert(
     client,
     'football_on_this_day',
-    ['id', 'month_day', 'year', 'category', 'country_code', 'title', 'description', 'sort_order'],
+    ['id', 'month_day', 'year', 'category', 'country_code', 'title', 'description', 'sort_order', 'match_detail', 'club_logo'],
     otdRows,
-    new Set(),
+    new Set(['match_detail']),
     overwrite
   );
 
-  // 8. Seed initial Community Custom Kits for Weekly Voting Board (chuẩn mẫu áo thực tế ngoài đời)
+  // 8. Defunct National Teams (22 ĐTQG đã giải thể lịch sử + 84 áo đấu thực tế)
+  const defunctRows = (ctx.DEFUNCT_NATIONS_DATA || []).map((d, idx) => ({
+    id: String(d.id),
+    name: String(d.name || d.id),
+    name_en: String(d.nameEn || ''),
+    code: String(d.code || ''),
+    years: String(d.years || ''),
+    confed: String(d.confed || ''),
+    region: String(d.region || ''),
+    category: String(d.category || 'breakup'),
+    category_label: String(d.categoryLabel || ''),
+    dissolution_date: String(d.dissolutionDate || ''),
+    dissolution_cause: String(d.dissolutionCause || ''),
+    crest: String(d.crest || ''),
+    flag_badge: String(d.flagBadge || ''),
+    accent_color: String(d.accentColor || '#D4AF37'),
+    fifa_successor: d.fifaSuccessor || {},
+    stats: d.stats || {},
+    highlights: Array.isArray(d.highlights) ? d.highlights : [],
+    legends: Array.isArray(d.legends) ? d.legends : [],
+    kits: Array.isArray(d.kits) ? d.kits : [],
+    successors: Array.isArray(d.successors) ? d.successors : [],
+    story: String(d.story || ''),
+    sort_order: idx
+  }));
+  await batchUpsert(
+    client,
+    'defunct_nations',
+    [
+      'id', 'name', 'name_en', 'code', 'years', 'confed', 'region', 'category', 'category_label',
+      'dissolution_date', 'dissolution_cause', 'crest', 'flag_badge', 'accent_color',
+      'fifa_successor', 'stats', 'highlights', 'legends', 'kits', 'successors', 'story', 'sort_order'
+    ],
+    defunctRows,
+    new Set(['fifa_successor', 'stats', 'highlights', 'legends', 'kits', 'successors']),
+    overwrite
+  );
+  if (overwrite && defunctRows.length) {
+    await client.query(`DELETE FROM defunct_nations WHERE NOT (id = ANY($1::text[]))`, [defunctRows.map((r) => r.id)]);
+  }
+
+  // 9. Seed initial Community Custom Kits for Weekly Voting Board (chuẩn mẫu áo thực tế ngoài đời)
   const seedCustomKits = [
     { id: 'ck-seed-vn-lac-hong', title: 'ĐT Việt Nam Sân Nhà 2024–2026 — Đỏ Sao Vàng (Jogarbola)', creator_name: 'MinhKitsVN', votes: 49, config: { teamName: 'VIỆT NAM', sponsor: '', sponsorLogo: 'none', primary: '#DA1A22', secondary: '#BE1119', trim: '#FFD600', collarTone: 'body', cuffStyle: 'band', shoulder: 'flash', brand: 'jogarbola', brandColor: '#FFFFFF', print: '#FFD600', pattern: 'jacquard', collar: 'vneck', crest: 'flag', flagCode: 'VIE', clubId: '', stars: 0, playerName: 'QUANG HẢI', number: '19', frontNumber: false } },
     { id: 'ck-seed-real-centenary', title: 'Real Madrid Sân Nhà 2026/27 — Los Blancos (Adidas)', creator_name: 'Madridista_HN', votes: 45, config: { teamName: 'REAL MADRID', sponsor: '', sponsorLogo: 'emirates', primary: '#F8FAFC', secondary: '#EEF2F6', trim: '#111827', collarTone: 'body', cuffStyle: 'none', shoulder: 'stripes3', brand: 'adidas', brandColor: '#111827', print: '#111827', pattern: 'micro_check', collar: 'vneck', crest: 'club_crest', clubId: 'club-real-madrid', flagCode: 'ESP', stars: 0, playerName: 'MBAPPÉ', number: '9', frontNumber: false } },
@@ -1268,6 +1376,7 @@ async function seedStep5(client, ctx, overwrite = false) {
     transfers: tfRows.length,
     classicMatches: cmRows.length,
     onThisDay: otdRows.length,
+    defunctNations: defunctRows.length,
     customKits: seedCustomKits.length
   };
 }
@@ -1295,6 +1404,9 @@ async function seedAll({ overwrite = false } = {}) {
       'national-additions.js',
       'club-kits-data.js',
       'vn-club-kits-data.js',
+      'studio-photos-map.js',
+      'sponsors-data.js',
+      'defunct-nations-data.js',
       'champions-data.js',
       'wc-archive-data.js',
       'wc-matches-details.js',
@@ -1372,8 +1484,18 @@ async function seedAll({ overwrite = false } = {}) {
 async function ensureSeeded() {
   if (!db.isConfigured()) return false;
   await db.ensureReady();
-  const { rows } = await db.query(`SELECT COUNT(*)::int AS c FROM kits`);
-  if ((rows[0]?.c || 0) > 0) {
+  const [kitsRes, defunctRes, studioRes, sponsorRes] = await Promise.all([
+    db.query(`SELECT COUNT(*)::int AS c FROM kits`),
+    db.query(`SELECT COUNT(*)::int AS c FROM defunct_nations`),
+    db.query(`SELECT COUNT(*)::int AS c FROM studio_photo_map`),
+    db.query(`SELECT COUNT(*)::int AS c FROM kit_sponsors`)
+  ]);
+  const hasAllCore =
+    (kitsRes.rows[0]?.c || 0) > 0 &&
+    (defunctRes.rows[0]?.c || 0) > 0 &&
+    (studioRes.rows[0]?.c || 0) > 0 &&
+    (sponsorRes.rows[0]?.c || 0) > 0;
+  if (hasAllCore) {
     // Still warm Redis if Redis has no keys yet
     const redisCache = require('./redis-cache.cjs');
     const hit = await redisCache.getRaw('kits:summary');

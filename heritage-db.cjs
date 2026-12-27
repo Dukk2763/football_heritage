@@ -223,6 +223,7 @@ CREATE TABLE IF NOT EXISTS kits (
   legend_name TEXT NOT NULL DEFAULT '',
   legend_number TEXT NOT NULL DEFAULT '',
   real_photo TEXT NOT NULL DEFAULT '',
+  studio_photo TEXT NOT NULL DEFAULT '',
   custom_photo TEXT NOT NULL DEFAULT '',
   is_champion BOOLEAN NOT NULL DEFAULT FALSE,
   champion_edition_id TEXT NOT NULL DEFAULT '',
@@ -231,6 +232,7 @@ CREATE TABLE IF NOT EXISTS kits (
   data JSONB NOT NULL DEFAULT '{}'::jsonb,
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+ALTER TABLE kits ADD COLUMN IF NOT EXISTS studio_photo TEXT NOT NULL DEFAULT '';
 CREATE INDEX IF NOT EXISTS idx_kits_country ON kits(country_id, year DESC);
 CREATE INDEX IF NOT EXISTS idx_kits_fifa ON kits(fifa_code, year DESC);
 CREATE INDEX IF NOT EXISTS idx_kits_confed ON kits(confed, year DESC);
@@ -531,6 +533,60 @@ CREATE TABLE IF NOT EXISTS football_on_this_day (
 ALTER TABLE football_on_this_day ADD COLUMN IF NOT EXISTS match_detail JSONB;
 ALTER TABLE football_on_this_day ADD COLUMN IF NOT EXISTS club_logo TEXT NOT NULL DEFAULT '';
 CREATE INDEX IF NOT EXISTS idx_otd_md ON football_on_this_day(month_day, sort_order ASC);
+
+CREATE TABLE IF NOT EXISTS studio_photo_map (
+  id TEXT PRIMARY KEY,
+  cutout_path TEXT NOT NULL,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS kit_sponsors (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  aliases JSONB NOT NULL DEFAULT '[]'::jsonb,
+  category TEXT NOT NULL DEFAULT 'global',
+  country TEXT NOT NULL DEFAULT '',
+  country_code TEXT NOT NULL DEFAULT '',
+  founded INTEGER NOT NULL DEFAULT 1900,
+  founder TEXT NOT NULL DEFAULT '',
+  hq TEXT NOT NULL DEFAULT '',
+  tagline TEXT NOT NULL DEFAULT '',
+  accent TEXT NOT NULL DEFAULT '#ffffff',
+  origin TEXT NOT NULL DEFAULT '',
+  evolution TEXT NOT NULL DEFAULT '',
+  iconic TEXT NOT NULL DEFAULT '',
+  milestones JSONB NOT NULL DEFAULT '[]'::jsonb,
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_kit_sponsors_cat ON kit_sponsors(category, sort_order ASC);
+
+CREATE TABLE IF NOT EXISTS defunct_nations (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  name_en TEXT NOT NULL DEFAULT '',
+  code TEXT NOT NULL DEFAULT '',
+  years TEXT NOT NULL DEFAULT '',
+  confed TEXT NOT NULL DEFAULT '',
+  region TEXT NOT NULL DEFAULT '',
+  category TEXT NOT NULL DEFAULT 'breakup',
+  category_label TEXT NOT NULL DEFAULT '',
+  dissolution_date TEXT NOT NULL DEFAULT '',
+  dissolution_cause TEXT NOT NULL DEFAULT '',
+  crest TEXT NOT NULL DEFAULT '',
+  flag_badge TEXT NOT NULL DEFAULT '',
+  accent_color TEXT NOT NULL DEFAULT '#D4AF37',
+  fifa_successor JSONB NOT NULL DEFAULT '{}'::jsonb,
+  stats JSONB NOT NULL DEFAULT '{}'::jsonb,
+  highlights JSONB NOT NULL DEFAULT '[]'::jsonb,
+  legends JSONB NOT NULL DEFAULT '[]'::jsonb,
+  kits JSONB NOT NULL DEFAULT '[]'::jsonb,
+  successors JSONB NOT NULL DEFAULT '[]'::jsonb,
+  story TEXT NOT NULL DEFAULT '',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_defunct_nations_cat ON defunct_nations(category, sort_order ASC);
 `;
 
 let pool = null;
@@ -611,6 +667,7 @@ const TABLE_SPECS = {
       { key: 'legend_name', label: 'Tên danh thủ in lưng', type: 'text' },
       { key: 'legend_number', label: 'Số áo danh thủ', type: 'text' },
       { key: 'real_photo', label: 'Đường dẫn ảnh áo thật', type: 'text' },
+      { key: 'studio_photo', label: 'Ảnh cắt nền studio (.webp)', type: 'text' },
       { key: 'custom_photo', label: 'Ảnh tùy chỉnh (URL/path)', type: 'text' },
       { key: 'story', label: 'Câu chuyện lịch sử', type: 'textarea' },
       { key: 'data', label: 'Cấu hình SVG & chi tiết mở rộng (JSON)', type: 'json' }
@@ -1230,7 +1287,86 @@ const TABLE_SPECS = {
       { key: 'country_code', label: 'Mã FIFA', type: 'text' },
       { key: 'title', label: 'Tiêu đề sự kiện', type: 'text', required: true },
       { key: 'description', label: 'Mô tả chi tiết', type: 'textarea' },
-      { key: 'match_detail', label: 'Chi tiết trận đấu (JSON)', type: 'json' }
+      { key: 'match_detail', label: 'Chi tiết trận đấu (JSON)', type: 'json' },
+      { key: 'club_logo', label: 'Logo CLB (nếu có)', type: 'text' }
+    ]
+  },
+  studio_photo_map: {
+    id: 'studio_photo_map',
+    label: 'Bản đồ ảnh áo đấu Studio (Cutouts)',
+    group: '3. Áo đấu, SVĐ & Bóng',
+    cachePrefixes: ['studio_photos:', 'kits:'],
+    publicInvalidate: '/api/db/studio-photos',
+    listColumns: ['id', 'cutout_path', 'updated_at'],
+    searchColumns: ['id', 'cutout_path'],
+    orderBy: 'id ASC',
+    fields: [
+      { key: 'id', label: 'Khóa nguồn ảnh (path gốc hoặc id:<kitId>)', type: 'text', required: true },
+      { key: 'cutout_path', label: 'Đường dẫn ảnh cắt nền WebP (?v=...)', type: 'text', required: true }
+    ]
+  },
+  kit_sponsors: {
+    id: 'kit_sponsors',
+    label: 'Bách khoa Nhà tài trợ & Hãng áo đấu',
+    group: '3. Áo đấu, SVĐ & Bóng',
+    cachePrefixes: ['kit_sponsors:'],
+    publicInvalidate: '/api/db/sponsors',
+    listColumns: ['id', 'name', 'category', 'country', 'founded', 'founder'],
+    searchColumns: ['id', 'name', 'country', 'founder', 'tagline', 'iconic'],
+    filterColumn: 'category',
+    filterOptions: ['global', 'europe', 'asia', 'regional', 'vietnam'],
+    orderBy: 'sort_order ASC, founded ASC',
+    fields: [
+      { key: 'id', label: 'Mã hãng (slug, vd: adidas)', type: 'text', required: true },
+      { key: 'name', label: 'Tên thương hiệu', type: 'text', required: true },
+      { key: 'aliases', label: 'Tên gọi khác (JSON mảng)', type: 'json' },
+      { key: 'category', label: 'Phân nhóm', type: 'select', options: ['global', 'europe', 'asia', 'regional', 'vietnam'] },
+      { key: 'country', label: 'Quốc gia', type: 'text' },
+      { key: 'country_code', label: 'Mã quốc gia', type: 'text' },
+      { key: 'founded', label: 'Năm thành lập', type: 'number' },
+      { key: 'founder', label: 'Nhà sáng lập', type: 'text' },
+      { key: 'hq', label: 'Trụ sở chính', type: 'text' },
+      { key: 'tagline', label: 'Khẩu hiệu / Điểm nhấn', type: 'text' },
+      { key: 'accent', label: 'Màu nhận diện (#HEX)', type: 'text' },
+      { key: 'origin', label: 'Lịch sử ra đời', type: 'textarea' },
+      { key: 'evolution', label: 'Quá trình phát triển', type: 'textarea' },
+      { key: 'iconic', label: 'Đội bóng & Dấu ấn tiêu biểu', type: 'textarea' },
+      { key: 'milestones', label: 'Cột mốc lịch sử (JSON)', type: 'json' }
+    ]
+  },
+  defunct_nations: {
+    id: 'defunct_nations',
+    label: 'Các ĐTQG Đã Giải Thể Lịch Sử (22)',
+    group: '5. Định giá 16/12/2026 & Hồ sơ Lịch sử',
+    cachePrefixes: ['defunct_nations:'],
+    publicInvalidate: '/api/db/defunct-nations',
+    listColumns: ['id', 'code', 'name', 'years', 'category', 'dissolution_date', 'confed'],
+    searchColumns: ['id', 'code', 'name', 'name_en', 'region', 'dissolution_cause', 'story'],
+    filterColumn: 'category',
+    filterOptions: ['breakup', 'reunification', 'regime', 'transition'],
+    orderBy: 'sort_order ASC, id ASC',
+    fields: [
+      { key: 'id', label: 'Mã ĐTQG (slug, vd: ussr, yugoslavia)', type: 'text', required: true },
+      { key: 'name', label: 'Tên đội tuyển (Tiếng Việt)', type: 'text', required: true },
+      { key: 'name_en', label: 'Tên tiếng Anh', type: 'text' },
+      { key: 'code', label: 'Mã FIFA cũ', type: 'text' },
+      { key: 'years', label: 'Giai đoạn tồn tại', type: 'text' },
+      { key: 'confed', label: 'Liên đoàn châu lục', type: 'text' },
+      { key: 'region', label: 'Khu vực', type: 'text' },
+      { key: 'category', label: 'Nhóm lịch sử', type: 'select', options: ['breakup', 'reunification', 'regime', 'transition'] },
+      { key: 'category_label', label: 'Nhãn phân loại', type: 'text' },
+      { key: 'dissolution_date', label: 'Mốc giải thể / chuyển đổi', type: 'text' },
+      { key: 'dissolution_cause', label: 'Nguyên nhân giải thể', type: 'textarea' },
+      { key: 'crest', label: 'Đường dẫn logo ĐTQG (.webp)', type: 'text' },
+      { key: 'flag_badge', label: 'Biểu tượng / Quốc kỳ cũ', type: 'text' },
+      { key: 'accent_color', label: 'Màu nhận diện (#HEX)', type: 'text' },
+      { key: 'fifa_successor', label: 'Đội kế thừa FIFA (JSON)', type: 'json' },
+      { key: 'stats', label: 'Thống kê thành tích (JSON)', type: 'json' },
+      { key: 'highlights', label: 'Dấu ấn nổi bật (JSON mảng)', type: 'json' },
+      { key: 'legends', label: 'Huyền thoại tiêu biểu (JSON mảng)', type: 'json' },
+      { key: 'kits', label: 'Bộ sưu tập áo đấu lịch sử (JSON)', type: 'json' },
+      { key: 'successors', label: 'Các quốc gia tách ra / kế thừa (JSON)', type: 'json' },
+      { key: 'story', label: 'Bài viết lịch sử chi tiết', type: 'textarea' }
     ]
   }
 };
@@ -1632,6 +1768,7 @@ function formatKitRow(r, compact = false) {
     legendName: r.legend_name,
     legendNumber: r.legend_number,
     realPhoto: r.real_photo,
+    studioPhoto: r.studio_photo || undefined,
     customPhoto: r.custom_photo || undefined,
     isChampionKit: r.is_champion || undefined,
     championEditionId: r.champion_edition_id || undefined
@@ -2192,10 +2329,12 @@ async function buildLiveKitsCatalogJs() {
     const countries = nationsRes.rows.map((n) => {
       const kits = kitsByCountry.get(n.id) || [];
       kits.sort((a, b) => {
+        const aw = a.gender === 'women' ? 1 : 0;
+        const bw = b.gender === 'women' ? 1 : 0;
         if (b.year !== a.year) return b.year - a.year;
-        if (a.type === 'Sân nhà' && b.type !== 'Sân nhà') return -1;
-        if (b.type === 'Sân nhà' && a.type !== 'Sân nhà') return 1;
-        return 0;
+        if (aw !== bw) return aw - bw;
+        const rankType = (t) => (t === 'Sân nhà' ? 0 : t === 'Sân khách' ? 1 : t === 'Áo thứ ba' ? 2 : 3);
+        return rankType(a.type) - rankType(b.type);
       });
       return {
         id: n.id,
@@ -2399,7 +2538,10 @@ async function warmRedisCache(ttlSeconds = 3600) {
       return { asOf: '16/12/2026', topNations: ntRes.rows, topClubs: clRes.rows, topPlayers: plRes.rows };
     }],
     ['superlatives:all', ttlSeconds, async () => getSuperlatives({})],
-    ['scandals:all', ttlSeconds, async () => getScandals({})]
+    ['scandals:all', ttlSeconds, async () => getScandals({})],
+    ['studio_photos:map', ttlSeconds, async () => getStudioPhotoMap()],
+    ['kit_sponsors:all', ttlSeconds, async () => getKitSponsors({})],
+    ['defunct_nations:all', ttlSeconds, async () => getDefunctNations({})]
   ];
 
   for (const [key, ttl, loader] of tasks) {
@@ -2790,6 +2932,64 @@ async function getOnThisDay({ day = '', category = '', q = '' } = {}) {
   return { total: rows.length, items: rows };
 }
 
+async function getStudioPhotoMap() {
+  await ensureReady();
+  return redisCache.remember('studio_photos:map', 1800, async () => {
+    const { rows } = await query(`SELECT id, cutout_path FROM studio_photo_map ORDER BY id ASC`);
+    const map = {};
+    for (const r of rows) map[r.id] = r.cutout_path;
+    return map;
+  });
+}
+
+async function getKitSponsors({ category = '', q = '', id = '' } = {}) {
+  await ensureReady();
+  if (id) {
+    const { rows } = await query(`SELECT * FROM kit_sponsors WHERE id = $1`, [String(id)]);
+    return { total: rows.length, items: rows };
+  }
+  const cacheKey = `kit_sponsors:list:${category}:${q}`;
+  return redisCache.remember(cacheKey, 1800, async () => {
+    const conds = [];
+    const args = [];
+    if (category && category !== 'ALL') {
+      args.push(category);
+      conds.push(`category = $${args.length}`);
+    }
+    if (q && q.trim()) {
+      args.push(`%${q.trim()}%`);
+      conds.push(`(name ILIKE $${args.length} OR country ILIKE $${args.length} OR founder ILIKE $${args.length} OR tagline ILIKE $${args.length} OR iconic ILIKE $${args.length})`);
+    }
+    const where = conds.length ? `WHERE ${conds.join(' AND ')}` : '';
+    const { rows } = await query(`SELECT * FROM kit_sponsors ${where} ORDER BY sort_order ASC, founded ASC`, args);
+    return { total: rows.length, items: rows };
+  });
+}
+
+async function getDefunctNations({ category = '', q = '', id = '' } = {}) {
+  await ensureReady();
+  if (id) {
+    const { rows } = await query(`SELECT * FROM defunct_nations WHERE id = $1`, [String(id)]);
+    return { total: rows.length, items: rows };
+  }
+  const cacheKey = `defunct_nations:list:${category}:${q}`;
+  return redisCache.remember(cacheKey, 1800, async () => {
+    const conds = [];
+    const args = [];
+    if (category && category !== 'ALL') {
+      args.push(category);
+      conds.push(`category = $${args.length}`);
+    }
+    if (q && q.trim()) {
+      args.push(`%${q.trim()}%`);
+      conds.push(`(name ILIKE $${args.length} OR name_en ILIKE $${args.length} OR code ILIKE $${args.length} OR region ILIKE $${args.length} OR dissolution_cause ILIKE $${args.length} OR story ILIKE $${args.length})`);
+    }
+    const where = conds.length ? `WHERE ${conds.join(' AND ')}` : '';
+    const { rows } = await query(`SELECT * FROM defunct_nations ${where} ORDER BY sort_order ASC, id ASC`, args);
+    return { total: rows.length, items: rows };
+  });
+}
+
 const SENSITIVE_LOG_KEYS = /pass|secret|token|otp|cookie|credential|authorization|key/i;
 function sanitizeLogMeta(value, depth = 0) {
   if (value == null || depth > 3) return value ?? null;
@@ -2962,6 +3162,9 @@ module.exports = {
   getTransfers,
   getClassicMatches,
   getOnThisDay,
+  getStudioPhotoMap,
+  getKitSponsors,
+  getDefunctNations,
   getTournamentsSnapshot,
   saveTournamentsSnapshot,
   saveSportsSnapshot,

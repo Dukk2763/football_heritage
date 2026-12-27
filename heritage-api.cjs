@@ -310,6 +310,29 @@ async function handle(req, res, parsedUrl) {
       return sendApiJson(req, res, 200, { ok: true, total: items.length, items });
     }
 
+    if (pathname === '/api/db/studio-photos') {
+      const map = await db.getStudioPhotoMap();
+      return sendApiJson(req, res, 200, { ok: true, total: Object.keys(map).length, map });
+    }
+
+    if (pathname === '/api/db/sponsors') {
+      const data = await db.getKitSponsors({
+        category: sp.get('category') || '',
+        q: sp.get('q') || '',
+        id: sp.get('id') || ''
+      });
+      return sendApiJson(req, res, 200, { ok: true, ...data });
+    }
+
+    if (pathname === '/api/db/defunct-nations') {
+      const data = await db.getDefunctNations({
+        category: sp.get('category') || '',
+        q: sp.get('q') || '',
+        id: sp.get('id') || ''
+      });
+      return sendApiJson(req, res, 200, { ok: true, ...data });
+    }
+
     if (pathname === '/api/db/logs') {
       const isLocal =
         !req.headers['x-forwarded-for'] &&

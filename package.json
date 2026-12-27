@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node server.js",
     "db:seed": "node seed-heritage-db.cjs",
+    "db:sync": "node seed-heritage-db.cjs --force",
     "test": "node guest-test.cjs && node player-test.cjs && node cup-test.cjs && node club-cup-test.cjs && node season-test.cjs && node heritage-db-test.cjs",
     "bench": "node guest-test.cjs --bench && node public-cache-test.cjs",
     "webp": "node optimize-images.cjs"
