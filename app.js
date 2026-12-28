@@ -2874,12 +2874,34 @@
       applyAt(e.clientX, e.clientY);
     }, { passive: false });
     stage.addEventListener('touchstart', (e) => {
-      if (e.touches && e.touches[0]) applyAt(e.touches[0].clientX, e.touches[0].clientY);
+      if (e.touches && e.touches.length === 1) applyAt(e.touches[0].clientX, e.touches[0].clientY);
+      else resetZoom();
     }, { passive: true });
     stage.addEventListener('touchmove', (e) => {
-      if (e.touches && e.touches[0]) applyAt(e.touches[0].clientX, e.touches[0].clientY);
+      if (e.touches && e.touches.length === 1) applyAt(e.touches[0].clientX, e.touches[0].clientY);
+      else resetZoom();
     }, { passive: true });
-    stage.addEventListener('touchend', resetZoom);
+    stage.addEventListener('touchend', resetZoom, { passive: true });
+    stage.addEventListener('touchcancel', resetZoom, { passive: true });
+  }
+
+  // Khắc phục lỗi iOS Safari bị lệch/vỡ khung modal sau khi pinch-zoom lên rồi zoom về 1x
+  if (window.visualViewport && !window.__fhVvZoomFixBound) {
+    window.__fhVvZoomFixBound = true;
+    let vvTimer = null;
+    const syncAfterPinch = () => {
+      clearTimeout(vvTimer);
+      vvTimer = setTimeout(() => {
+        if (!window.visualViewport || window.visualViewport.scale > 1.02) return;
+        document.querySelectorAll('.modal-backdrop:not(.hidden)').forEach((bd) => {
+          bd.scrollLeft = 0;
+          const panel = bd.querySelector('.modal-panel');
+          if (panel) panel.scrollLeft = 0;
+        });
+      }, 120);
+    };
+    window.visualViewport.addEventListener('resize', syncAfterPinch);
+    window.visualViewport.addEventListener('scroll', syncAfterPinch);
   }
 
   function renderModalContent() {

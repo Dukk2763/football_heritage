@@ -10350,12 +10350,23 @@ button.tm-daily-pill[aria-pressed=true]::after { content:' ×'; }
   .modal-backdrop {
     padding: 48px 12px 76px !important;
     align-items: flex-start !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(4, 7, 14, 0.92) !important;
+    overflow: hidden !important;
+    overscroll-behavior: contain;
+    box-sizing: border-box !important;
   }
   .modal-panel {
-    width: calc(100vw - 24px) !important;
+    width: 100% !important;
     max-width: 480px !important;
     max-height: calc(100dvh - 126px) !important;
     padding: 16px 14px !important;
+    box-sizing: border-box !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
   }
   .fm-kit-card {
     padding: 10px 8px !important;
