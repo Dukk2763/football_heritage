@@ -119,7 +119,7 @@
       (typeof ALL_KITS !== 'undefined' ? ALL_KITS.find((k) => k.id === kitId) : null) ||
       (Array.isArray(window.ALL_CLUB_KITS) ? window.ALL_CLUB_KITS.find((k) => k.id === kitId) : null) ||
       (Array.isArray(window.ALL_VN_CLUB_KITS) ? window.ALL_VN_CLUB_KITS.find((k) => k.id === kitId) : null);
-    if (!kit || !kit.realPhoto) return null;
+    if (!kit || kit.qualityHidden || !kit.realPhoto) return null;
     const it = itemById.get(editionId);
     if (it && Number.isFinite(kit.year) && Number.isFinite(it.year)) {
       if (kit.year > it.year || it.year - kit.year > 1) return null;
