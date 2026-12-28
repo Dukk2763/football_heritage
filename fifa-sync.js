@@ -175,7 +175,7 @@ async function ensureAssets(codes, concurrency = 12) {
       const cp = path.join(CRESTS_DIR, `${code}.png`);
       try {
         if (!fs.existsSync(fp)) {
-          const b = await fetchBinary(`https://api.fifa.com/api/v3/picture/flags-sq-2/${code}`);
+          const b = await fetchBinary(`https://api.fifa.com/api/v3/picture/flags-sq-5/${code}`);
           if (b) { fs.writeFileSync(fp, b); flags++; }
         }
         if (!fs.existsSync(cp)) {

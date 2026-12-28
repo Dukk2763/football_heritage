@@ -41,9 +41,9 @@
 
   const state = { gender: 'men', query: '', confed: 'ALL', data: window.FIFA_INITIAL_DATA || null, loading: false, offlineNote: '', activeCode: null, modalKitIdx: 0 };
 
-  const flagUrl = (c) => `assets/fifa/flags/${c}.png`;
+  const flagUrl = (c) => `assets/fifa/flags/${c}.png?v=20261228flag1`;
   const crestUrl = (c) => `assets/fifa/team-crests/${c}.png?v=20261228crest2`;
-  const flagFallback = (c) => `https://api.fifa.com/api/v3/picture/flags-sq-2/${c}`;
+  const flagFallback = (c) => `https://api.fifa.com/api/v3/picture/flags-sq-5/${c}`;
   const crestFallback = (c) => `assets/fifa/crests/${c}.png?v=20261228crest2`;
 
   // Nếu ảnh cục bộ chưa có, tự dùng ảnh gốc từ FIFA; nếu vẫn lỗi thì ẩn
