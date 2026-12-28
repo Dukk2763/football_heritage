@@ -87,6 +87,12 @@
     return `<img class="${cls || 'dn-crest'}" src="${esc(src)}" alt="Logo ${esc(it && it.name || '')}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
+  function defunctFlagImg(it, cls) {
+    const src = (it && it.flagImg) ? it.flagImg : (it && it.id ? `assets/defunct-flags/${it.id}.png` : '');
+    if (!src) return '';
+    return `<img class="${cls || 'dn-nation-flag'}" src="${esc(src)}" alt="Quốc kỳ ${esc(it && it.name || '')}" loading="lazy" onerror="this.style.display='none'" />`;
+  }
+
   function jumpToSuccessorNation(fifaCode) {
     if (!fifaCode) return false;
     const modal = document.getElementById('defunctNationsModal');
@@ -339,6 +345,7 @@
             <button type="button" class="dn-close-btn" id="dnModalClose" data-dn-close="1" aria-label="Đóng" title="Đóng (Esc)">✕</button>
           </div>
           <div class="dn-modal-title-row">
+            ${defunctFlagImg(it, 'dn-modal-flag')}
             ${crestImg(it, 'dn-modal-crest')}
             <div>
               <h2>${esc(it.name)}</h2>
@@ -477,6 +484,7 @@
           <article class="dn-card" data-dn-id="${esc(it.id)}" style="--dn-accent:${esc(it.accentColor || '#d4af37')}">
             <div class="dn-card-head">
               <div class="dn-card-meta">
+                ${defunctFlagImg(it, 'dn-card-flag')}
                 <span class="dn-pill dn-pill-code">${esc(it.code)}</span>
                 <span class="dn-pill dn-pill-era">${esc(it.years)}</span>
               </div>
@@ -485,6 +493,7 @@
 
             <div class="dn-kit-stage">
               ${crestImg(it, 'dn-stage-crest')}
+              ${defunctFlagImg(it, 'dn-stage-flag')}
               ${renderKitVisual(heroKit, 'dn-card-kit-img')}
               <span class="dn-kit-count">${(it.kits || []).length} mẫu áo</span>
             </div>

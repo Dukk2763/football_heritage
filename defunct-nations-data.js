@@ -219,7 +219,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "name": "Turkmenistan"
       }
     ],
-    "story": "Đội tuyển Liên Xô (CCCP) từng là một trong những thế lực đáng gờm nhất bóng đá thế giới thế kỷ 20. Nổi tiếng với thứ bóng đá khoa học, kỷ luật thể lực và tư duy pressing hiện đại do HLV Valeriy Lobanovskyi xây dựng, Liên Xô vô địch EURO đầu tiên năm 1960, 3 lần về nhì châu Âu và 2 lần đoạt HCV Olympic. Sau khi Liên Xô giải thể tháng 12/1991, di sản bóng đá khổng lồ ấy chia tách thành 15 đội tuyển quốc gia tại cả UEFA lẫn AFC."
+    "story": "Đội tuyển Liên Xô (CCCP) từng là một trong những thế lực đáng gờm nhất bóng đá thế giới thế kỷ 20. Nổi tiếng với thứ bóng đá khoa học, kỷ luật thể lực và tư duy pressing hiện đại do HLV Valeriy Lobanovskyi xây dựng, Liên Xô vô địch EURO đầu tiên năm 1960, 3 lần về nhì châu Âu và 2 lần đoạt HCV Olympic. Sau khi Liên Xô giải thể tháng 12/1991, di sản bóng đá khổng lồ ấy chia tách thành 15 đội tuyển quốc gia tại cả UEFA lẫn AFC.",
+    "flagImg": "assets/defunct-flags/ussr.png?v=20261228dflag1"
   },
   {
     "id": "yugoslavia",
@@ -390,7 +391,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Gia nhập FIFA 2016"
       }
     ],
-    "story": "Bóng đá Nam Tư được giới chuyên môn tôn vinh là \"Brazil của châu Âu\" — một lò đào tạo thiên tài không ngừng nghỉ suốt 7 thập kỷ. Nỗi tiếc nuối lớn nhất lịch sử túc cầu là thế hệ vàng đầu thập niên 1990 (Prosinečki, Boban, Šuker, Stojković, Savićević, Mijatović, Mihajlović) bị chia cắt bởi nội chiến đúng vào đỉnh cao phong độ. Từ đống tro tàn của Nam Tư, 7 đội tuyển quốc gia ra đời — nổi bật nhất là Croatia với 3 tấm huy chương World Cup."
+    "story": "Bóng đá Nam Tư được giới chuyên môn tôn vinh là \"Brazil của châu Âu\" — một lò đào tạo thiên tài không ngừng nghỉ suốt 7 thập kỷ. Nỗi tiếc nuối lớn nhất lịch sử túc cầu là thế hệ vàng đầu thập niên 1990 (Prosinečki, Boban, Šuker, Stojković, Savićević, Mijatović, Mihajlović) bị chia cắt bởi nội chiến đúng vào đỉnh cao phong độ. Từ đống tro tàn của Nam Tư, 7 đội tuyển quốc gia ra đời — nổi bật nhất là Croatia với 3 tấm huy chương World Cup.",
+    "flagImg": "assets/defunct-flags/yugoslavia.png?v=20261228dflag1"
   },
   {
     "id": "czechoslovakia",
@@ -533,7 +535,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Vòng 1/8 WC 2010 · EURO 2016, 2020, 2024"
       }
     ],
-    "story": "Tiệp Khắc là cường quốc bóng đá hàng đầu Trung Âu suốt thế kỷ 20, đóng góp tới 8 cầu thủ Slovakia trong đội hình xuất phát vô địch EURO 1976 bên cạnh các ngôi sao người Séc. Khác với bi kịch Nam Tư, \"Cuộc ly hôn Nhung\" diễn ra hoàn toàn hòa bình — cả hai quốc gia thậm chí còn chơi nốt vòng loại World Cup 1994 cùng nhau dưới tên RČS trước khi chính thức chia đôi di sản."
+    "story": "Tiệp Khắc là cường quốc bóng đá hàng đầu Trung Âu suốt thế kỷ 20, đóng góp tới 8 cầu thủ Slovakia trong đội hình xuất phát vô địch EURO 1976 bên cạnh các ngôi sao người Séc. Khác với bi kịch Nam Tư, \"Cuộc ly hôn Nhung\" diễn ra hoàn toàn hòa bình — cả hai quốc gia thậm chí còn chơi nốt vòng loại World Cup 1994 cùng nhau dưới tên RČS trước khi chính thức chia đôi di sản.",
+    "flagImg": "assets/defunct-flags/czechoslovakia.png?v=20261228dflag1"
   },
   {
     "id": "west-germany",
@@ -690,7 +693,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Kế thừa 3 sao World Cup & 2 EURO của Tây Đức"
       }
     ],
-    "story": "Đội tuyển Tây Đức (FRG) ra đời sau sự chia cắt nước Đức hậu Thế chiến II và nhanh chóng trở thành cỗ máy chiến thắng đáng sợ nhất hành tinh. Với 3 chức vô địch World Cup (1954, 1974, 1990) và 2 chức vô địch EURO (1972, 1980), Tây Đức khép lại kỷ nguyên 40 năm chia cắt bằng ngôi vương Italia 1990 trước khi hòa chung một nhà với Đông Đức."
+    "story": "Đội tuyển Tây Đức (FRG) ra đời sau sự chia cắt nước Đức hậu Thế chiến II và nhanh chóng trở thành cỗ máy chiến thắng đáng sợ nhất hành tinh. Với 3 chức vô địch World Cup (1954, 1974, 1990) và 2 chức vô địch EURO (1972, 1980), Tây Đức khép lại kỷ nguyên 40 năm chia cắt bằng ngôi vương Italia 1990 trước khi hòa chung một nhà với Đông Đức.",
+    "flagImg": "assets/defunct-flags/west-germany.png?v=20261228dflag1"
   },
   {
     "id": "east-germany",
@@ -796,7 +800,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Sáp nhập DFV vào DFB ngày 20/11/1990"
       }
     ],
-    "story": "Dù chỉ 1 lần dự VCK World Cup (1974) và chưa từng góp mặt tại EURO, Đông Đức (DDR) lại để lại hai dấu ấn bất tử: đánh bại người anh em Tây Đức 1–0 ngay trên đất Tây Đức tại World Cup 1974 bằng pha lập công của Jürgen Sparwasser, và đoạt HCV Olympic 1976. Một chi tiết thú vị: vì chỉ thắng Tây Đức ở trận duy nhất hai đội gặp nhau, Đông Đức rời lịch sử với tỷ lệ thắng 100% trước Tây Đức!"
+    "story": "Dù chỉ 1 lần dự VCK World Cup (1974) và chưa từng góp mặt tại EURO, Đông Đức (DDR) lại để lại hai dấu ấn bất tử: đánh bại người anh em Tây Đức 1–0 ngay trên đất Tây Đức tại World Cup 1974 bằng pha lập công của Jürgen Sparwasser, và đoạt HCV Olympic 1976. Một chi tiết thú vị: vì chỉ thắng Tây Đức ở trận duy nhất hai đội gặp nhau, Đông Đức rời lịch sử với tỷ lệ thắng 100% trước Tây Đức!",
+    "flagImg": "assets/defunct-flags/east-germany.png?v=20261228dflag1"
   },
   {
     "id": "serbia-montenegro",
@@ -913,7 +918,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Gia nhập FIFA 2016"
       }
     ],
-    "story": "Sau khi 4 nước cộng hòa tách khỏi Nam Tư cũ năm 1991–1992, Serbia và Montenegro lập nên CHLB Nam Tư (từ 2003 đổi tên thành Liên minh Serbia & Montenegro). Ở kỳ World Cup 2006, đội tuyển ra sân trong bối cảnh hoàn toàn đặc biệt: Montenegro vừa chính thức độc lập chỉ vài ngày trước giải, khiến \"bảng tử thần\" cùng Argentina và Hà Lan trở thành lời chia tay buồn của đội bóng xanh lam."
+    "story": "Sau khi 4 nước cộng hòa tách khỏi Nam Tư cũ năm 1991–1992, Serbia và Montenegro lập nên CHLB Nam Tư (từ 2003 đổi tên thành Liên minh Serbia & Montenegro). Ở kỳ World Cup 2006, đội tuyển ra sân trong bối cảnh hoàn toàn đặc biệt: Montenegro vừa chính thức độc lập chỉ vài ngày trước giải, khiến \"bảng tử thần\" cùng Argentina và Hà Lan trở thành lời chia tay buồn của đội bóng xanh lam.",
+    "flagImg": "assets/defunct-flags/serbia-montenegro.png?v=20261228dflag1"
   },
   {
     "id": "cis",
@@ -1017,7 +1023,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "name": "Turkmenistan"
       }
     ],
-    "story": "Không có quốc gia riêng, không có quốc kỳ chính thức và hát nhạc Beethoven thay quốc ca — đội tuyển SNG (CIS) tại EURO 1992 là chương đặc biệt bậc nhất lịch sử bóng đá thế giới. Chỉ tồn tại vỏn vẹn 6 tháng với 10 trận đấu, tập thể gồm các ngôi sao Nga, Ukraina, Belarus và Gruzia đã chơi kiên cường trước Đức và Hà Lan trước khi tan rã ngay sau trận gặp Scotland."
+    "story": "Không có quốc gia riêng, không có quốc kỳ chính thức và hát nhạc Beethoven thay quốc ca — đội tuyển SNG (CIS) tại EURO 1992 là chương đặc biệt bậc nhất lịch sử bóng đá thế giới. Chỉ tồn tại vỏn vẹn 6 tháng với 10 trận đấu, tập thể gồm các ngôi sao Nga, Ukraina, Belarus và Gruzia đã chơi kiên cường trước Đức và Hà Lan trước khi tan rã ngay sau trận gặp Scotland.",
+    "flagImg": "assets/defunct-flags/cis.png?v=20261228dflag1"
   },
   {
     "id": "saarland",
@@ -1080,7 +1087,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Sáp nhập trở lại Tây Đức ngày 1/1/1957"
       }
     ],
-    "story": "Ít người biết rằng giữa hai nước Tây Đức và Đông Đức trong thập niên 1950 từng tồn tại một \"nước Đức thứ ba\" ở FIFA: Vùng Bảo hộ Saarland. Dù dân số chưa tới 1 triệu người, Saarland vẫn đánh bại Na Uy ở vòng loại World Cup 1954 và là bệ phóng sự nghiệp của vị HLV huyền thoại Helmut Schön."
+    "story": "Ít người biết rằng giữa hai nước Tây Đức và Đông Đức trong thập niên 1950 từng tồn tại một \"nước Đức thứ ba\" ở FIFA: Vùng Bảo hộ Saarland. Dù dân số chưa tới 1 triệu người, Saarland vẫn đánh bại Na Uy ở vòng loại World Cup 1954 và là bệ phóng sự nghiệp của vị HLV huyền thoại Helmut Schön.",
+    "flagImg": "assets/defunct-flags/saarland.png?v=20261228dflag1"
   },
   {
     "id": "dutch-east-indies",
@@ -1140,7 +1148,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Kế thừa lịch sử World Cup 1938"
       }
     ],
-    "story": "Năm 1938, sau khi Nhật Bản rút lui khỏi vòng loại, Đông Ấn Hà Lan vượt nửa vòng trái đất bằng tàu biển tới Pháp để trở thành đội bóng châu Á đầu tiên dự World Cup. Dù thua á quân Hungary 0–6 ngay trận ra quân theo thể thức loại trực tiếp, dấu ấn áo cam năm 1938 vẫn là niềm tự hào lịch sử của bóng đá Indonesia và Đông Nam Á."
+    "story": "Năm 1938, sau khi Nhật Bản rút lui khỏi vòng loại, Đông Ấn Hà Lan vượt nửa vòng trái đất bằng tàu biển tới Pháp để trở thành đội bóng châu Á đầu tiên dự World Cup. Dù thua á quân Hungary 0–6 ngay trận ra quân theo thể thức loại trực tiếp, dấu ấn áo cam năm 1938 vẫn là niềm tự hào lịch sử của bóng đá Indonesia và Đông Nam Á.",
+    "flagImg": "assets/defunct-flags/dutch-east-indies.png?v=20261228dflag1"
   },
   {
     "id": "zaire",
@@ -1214,7 +1223,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Kế thừa 2 cúp AFCON (1968, 1974) & kỷ lục WC 1974"
       }
     ],
-    "story": "Năm 1974 là đỉnh cao không thể nào quên của bóng đá Zaire: vô địch châu Phi cùng kỷ lục 9 bàn của Ndaye Mulamba và trở thành lá cờ đầu của châu Phi đen tại World Cup. Dù dính bê bối đe dọa chính trị ở trận gặp Brazil (tình huống Mwepu Ilunga chạy khỏi hàng rào sút bóng nổi tiếng), hình ảnh chiếc áo xanh in đầu báo Zaire vẫn mãi là biểu tượng retro kinh điển."
+    "story": "Năm 1974 là đỉnh cao không thể nào quên của bóng đá Zaire: vô địch châu Phi cùng kỷ lục 9 bàn của Ndaye Mulamba và trở thành lá cờ đầu của châu Phi đen tại World Cup. Dù dính bê bối đe dọa chính trị ở trận gặp Brazil (tình huống Mwepu Ilunga chạy khỏi hàng rào sút bóng nổi tiếng), hình ảnh chiếc áo xanh in đầu báo Zaire vẫn mãi là biểu tượng retro kinh điển.",
+    "flagImg": "assets/defunct-flags/zaire.png?v=20261228dflag1"
   },
   {
     "id": "netherlands-antilles",
@@ -1283,7 +1293,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Tách sớm năm 1986"
       }
     ],
-    "story": "Hơn nửa thế kỷ tồn tại trên bản đồ CONCACAF, Antille thuộc Hà Lan quy tụ các hòn đảo Caribe thuộc Vương quốc Hà Lan (Curaçao, Bonaire, Sint Maarten, Saba, Sint Eustatius và trước 1986 là Aruba). Sau ngày giải thể 10/10/2010, Curaçao kế thừa ghế FIFA và vươn mình mạnh mẽ với làn sóng cầu thủ Hà Lan gốc đảo, trong khi Sint Maarten và Bonaire thi đấu tại CONCACAF."
+    "story": "Hơn nửa thế kỷ tồn tại trên bản đồ CONCACAF, Antille thuộc Hà Lan quy tụ các hòn đảo Caribe thuộc Vương quốc Hà Lan (Curaçao, Bonaire, Sint Maarten, Saba, Sint Eustatius và trước 1986 là Aruba). Sau ngày giải thể 10/10/2010, Curaçao kế thừa ghế FIFA và vươn mình mạnh mẽ với làn sóng cầu thủ Hà Lan gốc đảo, trong khi Sint Maarten và Bonaire thi đấu tại CONCACAF.",
+    "flagImg": "assets/defunct-flags/netherlands-antilles.png?v=20261228dflag1"
   },
   {
     "id": "united-arab-republic",
@@ -1346,7 +1357,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Tách khỏi liên minh năm 1961"
       }
     ],
-    "story": "Sự kiện Ai Cập và Syria sáp nhập năm 1958 tạo nên Cộng hòa Ả Rập Thống Nhất — quốc gia liên lục địa hiếm hoi trải dài từ Bắc Phi sang Trung Đông. Dưới quốc hiệu UAR, đội tuyển đã đăng quang AFCON 1959, vào chung kết AFCON 1962 và xếp hạng 4 Olympic 1964 trước khi Ai Cập khôi phục quốc hiệu năm 1971."
+    "story": "Sự kiện Ai Cập và Syria sáp nhập năm 1958 tạo nên Cộng hòa Ả Rập Thống Nhất — quốc gia liên lục địa hiếm hoi trải dài từ Bắc Phi sang Trung Đông. Dưới quốc hiệu UAR, đội tuyển đã đăng quang AFCON 1959, vào chung kết AFCON 1962 và xếp hạng 4 Olympic 1964 trước khi Ai Cập khôi phục quốc hiệu năm 1971.",
+    "flagImg": "assets/defunct-flags/united-arab-republic.png?v=20261228dflag1"
   },
   {
     "id": "south-vietnam",
@@ -1410,7 +1422,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Thống nhất đất nước 1975–1976 · FIFA kế thừa dữ liệu"
       }
     ],
-    "story": "Đội tuyển Việt Nam Cộng hòa (thành viên FIFA/AFC từ thập niên 1950) từng là một trong những đội bóng mạnh nhất Đông Nam Á với HCV SEAP Games đầu tiên năm 1959, 2 lần dự VCK Asian Cup (1956, 1960), hạng 4 ASIAD 1962 và cúp Merdeka 1966. Sau năm 1975, di sản bóng đá miền Nam hòa chung dòng chảy thống nhất cùng miền Bắc."
+    "story": "Đội tuyển Việt Nam Cộng hòa (thành viên FIFA/AFC từ thập niên 1950) từng là một trong những đội bóng mạnh nhất Đông Nam Á với HCV SEAP Games đầu tiên năm 1959, 2 lần dự VCK Asian Cup (1956, 1960), hạng 4 ASIAD 1962 và cúp Merdeka 1966. Sau năm 1975, di sản bóng đá miền Nam hòa chung dòng chảy thống nhất cùng miền Bắc.",
+    "flagImg": "assets/defunct-flags/south-vietnam.png?v=20261228dflag1"
   },
   {
     "id": "north-vietnam",
@@ -1474,7 +1487,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Thống nhất hoàn toàn năm 1976 · VĐ AFF Cup 2008, 2018, 2024"
       }
     ],
-    "story": "Dù không nằm trong hệ thống FIFA giai đoạn chiến tranh (1956–1975), Đội tuyển Việt Nam Dân chủ Cộng hòa vẫn ghi dấu ấn đậm nét bằng lối đá kỹ thuật, kỷ luật và tinh thần quả cảm tại GANEFO 1963, GANEFO 1966 và các chuyến du đấu khối XHCN. Màu áo đỏ sao vàng và nòng cốt Thể Công – Hải Phòng – Hà Nội đã hòa nhịp cùng bóng đá miền Nam sau ngày thống nhất."
+    "story": "Dù không nằm trong hệ thống FIFA giai đoạn chiến tranh (1956–1975), Đội tuyển Việt Nam Dân chủ Cộng hòa vẫn ghi dấu ấn đậm nét bằng lối đá kỹ thuật, kỷ luật và tinh thần quả cảm tại GANEFO 1963, GANEFO 1966 và các chuyến du đấu khối XHCN. Màu áo đỏ sao vàng và nòng cốt Thể Công – Hải Phòng – Hà Nội đã hòa nhịp cùng bóng đá miền Nam sau ngày thống nhất.",
+    "flagImg": "assets/defunct-flags/north-vietnam.png?v=20261228dflag1"
   },
   {
     "id": "north-yemen",
@@ -1535,7 +1549,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Thống nhất 22/5/1990 · Kế thừa trực tiếp hồ sơ FIFA của Bắc Yemen"
       }
     ],
-    "story": "Cộng hòa Ả Rập Yemen (Bắc Yemen) thành lập Liên đoàn bóng đá từ năm 1962 và chính thức gia nhập FIFA năm 1980. Dù chưa kịp giành vé dự VCK Asian Cup trước khi thống nhất năm 1990, Bắc Yemen là nền tảng pháp lý trực tiếp mà FIFA ghi nhận cho đội tuyển Cộng hòa Yemen ngày nay."
+    "story": "Cộng hòa Ả Rập Yemen (Bắc Yemen) thành lập Liên đoàn bóng đá từ năm 1962 và chính thức gia nhập FIFA năm 1980. Dù chưa kịp giành vé dự VCK Asian Cup trước khi thống nhất năm 1990, Bắc Yemen là nền tảng pháp lý trực tiếp mà FIFA ghi nhận cho đội tuyển Cộng hòa Yemen ngày nay.",
+    "flagImg": "assets/defunct-flags/north-yemen.png?v=20261228dflag1"
   },
   {
     "id": "south-yemen",
@@ -1596,7 +1611,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Thống nhất cùng Bắc Yemen ngày 22/5/1990"
       }
     ],
-    "story": "Đặt trụ sở tại thành phố cảng Aden — nơi bóng đá du nhập từ rất sớm, Cộng hòa Dân chủ Nhân dân Yemen (Nam Yemen) gia nhập FIFA từ năm 1967 và tạo nên kỳ tích lọt vào VCK Asian Cup 1976 tại Iran. Năm 1990, Nam Yemen hòa chung một nhà với Bắc Yemen, để lại dấu ấn đặc biệt trong lịch sử bóng đá Tây Á."
+    "story": "Đặt trụ sở tại thành phố cảng Aden — nơi bóng đá du nhập từ rất sớm, Cộng hòa Dân chủ Nhân dân Yemen (Nam Yemen) gia nhập FIFA từ năm 1967 và tạo nên kỳ tích lọt vào VCK Asian Cup 1976 tại Iran. Năm 1990, Nam Yemen hòa chung một nhà với Bắc Yemen, để lại dấu ấn đặc biệt trong lịch sử bóng đá Tây Á.",
+    "flagImg": "assets/defunct-flags/south-yemen.png?v=20261228dflag1"
   },
   {
     "id": "ireland-ifa",
@@ -1676,7 +1692,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Tách riêng dưới FAI từ 1921"
       }
     ],
-    "story": "Đội tuyển Ireland của IFA thành lập năm 1882 là một trong bốn đội tuyển đầu tiên trên địa cầu. Biến cố chia cắt đảo Ireland năm 1921 tạo nên giai đoạn hỗn loạn chưa từng có khi cả IFA lẫn FAI đều tự nhận đại diện cho toàn đảo Ireland và dùng chung cầu thủ. Phải tới năm 1950, FIFA mới chính thức phân định ranh giới thành Bắc Ireland và Cộng hòa Ireland."
+    "story": "Đội tuyển Ireland của IFA thành lập năm 1882 là một trong bốn đội tuyển đầu tiên trên địa cầu. Biến cố chia cắt đảo Ireland năm 1921 tạo nên giai đoạn hỗn loạn chưa từng có khi cả IFA lẫn FAI đều tự nhận đại diện cho toàn đảo Ireland và dùng chung cầu thủ. Phải tới năm 1950, FIFA mới chính thức phân định ranh giới thành Bắc Ireland và Cộng hòa Ireland.",
+    "flagImg": "assets/defunct-flags/ireland-ifa.png?v=20261228dflag1"
   },
   {
     "id": "rhodesia",
@@ -1733,7 +1750,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Độc lập & tái gia nhập FIFA năm 1980"
       }
     ],
-    "story": "Hành trình vòng loại World Cup 1970 của Rhodesia là một trong những câu chuyện địa chính trị kỳ lạ nhất lịch sử FIFA: bị châu Phi tẩy chay, họ phải sang thi đấu nhánh châu Á – Thái Bình Dương và chỉ cách vòng loại cuối cùng đúng 1 trận đấu với Úc. Năm 1980, khi đất nước trở thành Zimbabwe, thủ môn huyền thoại Liverpool Bruce Grobbelaar tiếp tục khoác áo đội tuyển mới."
+    "story": "Hành trình vòng loại World Cup 1970 của Rhodesia là một trong những câu chuyện địa chính trị kỳ lạ nhất lịch sử FIFA: bị châu Phi tẩy chay, họ phải sang thi đấu nhánh châu Á – Thái Bình Dương và chỉ cách vòng loại cuối cùng đúng 1 trận đấu với Úc. Năm 1980, khi đất nước trở thành Zimbabwe, thủ môn huyền thoại Liverpool Bruce Grobbelaar tiếp tục khoác áo đội tuyển mới.",
+    "flagImg": "assets/defunct-flags/rhodesia.png?v=20261228dflag1"
   },
   {
     "id": "khmer-republic",
@@ -1790,7 +1808,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Tái thiết đội tuyển từ thập niên 1990"
       }
     ],
-    "story": "Giai đoạn 1970–1974 chứng kiến đỉnh cao rực rỡ nhất trong lịch sử bóng đá Campuchia dưới quốc hiệu Cộng hòa Khmer: đánh bại Kuwait 4–0, vào tới Bán kết Asian Cup 1972 và đăng quang tại Seoul năm 1973. Đáng tiếc, biến cố chính trị năm 1975 đã cắt đứt hoàn toàn thế hệ tài năng ấy suốt gần hai thập kỷ."
+    "story": "Giai đoạn 1970–1974 chứng kiến đỉnh cao rực rỡ nhất trong lịch sử bóng đá Campuchia dưới quốc hiệu Cộng hòa Khmer: đánh bại Kuwait 4–0, vào tới Bán kết Asian Cup 1972 và đăng quang tại Seoul năm 1973. Đáng tiếc, biến cố chính trị năm 1975 đã cắt đứt hoàn toàn thế hệ tài năng ấy suốt gần hai thập kỷ.",
+    "flagImg": "assets/defunct-flags/khmer-republic.png?v=20261228dflag1"
   },
   {
     "id": "bohemia",
@@ -1857,7 +1876,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Cùng hợp thành Tiệp Khắc giai đoạn 1918–1992"
       }
     ],
-    "story": "Dù chỉ kịp đá 7 trận chính thức trong 5 năm tồn tại (1903–1908) trước khi bị LĐBĐ Áo phản đối tại đại hội FIFA, Đội tuyển Bohemia chính là cái nôi khai sinh nền bóng đá Séc – Tiệp Khắc lừng lẫy. Hai CLB Sparta Praha và Slavia Praha thời Bohemia đã nuôi dưỡng trường phái ban bật đẹp mắt làm say lòng cả châu Âu suốt thế kỷ 20."
+    "story": "Dù chỉ kịp đá 7 trận chính thức trong 5 năm tồn tại (1903–1908) trước khi bị LĐBĐ Áo phản đối tại đại hội FIFA, Đội tuyển Bohemia chính là cái nôi khai sinh nền bóng đá Séc – Tiệp Khắc lừng lẫy. Hai CLB Sparta Praha và Slavia Praha thời Bohemia đã nuôi dưỡng trường phái ban bật đẹp mắt làm say lòng cả châu Âu suốt thế kỷ 20.",
+    "flagImg": "assets/defunct-flags/bohemia.png?v=20261228dflag1"
   },
   {
     "id": "mandatory-palestine",
@@ -1924,7 +1944,8 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Gia nhập FIFA năm 1998 (AFC)"
       }
     ],
-    "story": "Được thành lập dưới thời Ủy trị Anh năm 1928 và dự vòng loại World Cup từ rất sớm (1934, 1938), đội tuyển Palestine Ủy trị chỉ thi đấu đúng 5 trận chính thức trong lịch sử. Sau biến cố địa chính trị năm 1948, dòng lịch sử bóng đá vùng đất này phân tách thành hai đội tuyển độc lập thuộc hai liên đoàn châu lục khác nhau: Israel (UEFA) và Palestine (AFC)."
+    "story": "Được thành lập dưới thời Ủy trị Anh năm 1928 và dự vòng loại World Cup từ rất sớm (1934, 1938), đội tuyển Palestine Ủy trị chỉ thi đấu đúng 5 trận chính thức trong lịch sử. Sau biến cố địa chính trị năm 1948, dòng lịch sử bóng đá vùng đất này phân tách thành hai đội tuyển độc lập thuộc hai liên đoàn châu lục khác nhau: Israel (UEFA) và Palestine (AFC).",
+    "flagImg": "assets/defunct-flags/mandatory-palestine.png?v=20261228dflag1"
   },
   {
     "id": "malaya",
@@ -1992,6 +2013,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "note": "Từng thuộc Liên bang Malaysia (1963–1965) rồi độc lập"
       }
     ],
-    "story": "Trước khi Liên bang Malaysia ra đời ngày 16/9/1963, đội tuyển Liên bang Mã Lai (Malaya) đã làm mưa làm gió khắp Đông Nam Á và châu Á trong giai đoạn 1958–1962 với 3 cúp Merdeka liên tiếp, HCV SEAP Games 1961 và HCĐ ASIAD 1962. Cũng chính từ thời Malaya, màu áo vàng sọc đen \"Harimau Malaya\" trở thành di sản bất diệt của bóng đá Malaysia."
+    "story": "Trước khi Liên bang Malaysia ra đời ngày 16/9/1963, đội tuyển Liên bang Mã Lai (Malaya) đã làm mưa làm gió khắp Đông Nam Á và châu Á trong giai đoạn 1958–1962 với 3 cúp Merdeka liên tiếp, HCV SEAP Games 1961 và HCĐ ASIAD 1962. Cũng chính từ thời Malaya, màu áo vàng sọc đen \"Harimau Malaya\" trở thành di sản bất diệt của bóng đá Malaysia.",
+    "flagImg": "assets/defunct-flags/malaya.png?v=20261228dflag1"
   }
 ];
