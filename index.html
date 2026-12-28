@@ -877,7 +877,7 @@
   <script src="kits-data.js?v=20261224cutouts3"></script>
   <template id="worldKitsBackup"><script src="world-kits-data.js?v=20261227defunct1"></script></template>
   <script src="champion-kits-data.js?v=20261227brand1"></script>
-  <script src="club-kits-data.js?v=20261228new68"></script>
+  <script src="club-kits-data.js?v=20261228champ170"></script>
   <script src="vn-club-kits-data.js?v=20261216m65"></script>
   <script src="/api/db/live-catalog.js?v=20261223kits27b"></script>
   <script src="national-additions.js?v=20261227fix3"></script>
@@ -895,6 +895,14 @@
     }
   }
   ALL_KITS.splice(0, ALL_KITS.length, ...ALL_KITS.filter(visible));
+  if (Array.isArray(window.CLUB_KITS_CLUBS)) {
+    for (const club of window.CLUB_KITS_CLUBS) {
+      if (Array.isArray(club.kits)) club.kits = club.kits.filter(visible);
+    }
+  }
+  if (Array.isArray(window.ALL_CLUB_KITS)) {
+    window.ALL_CLUB_KITS.splice(0, window.ALL_CLUB_KITS.length, ...window.ALL_CLUB_KITS.filter(visible));
+  }
 })();
 </script>
   <script src="db-client.js?v=20261225ukr1"></script>
