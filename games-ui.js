@@ -1035,15 +1035,17 @@
         ac.hidden = false;
         ac.querySelectorAll('[data-cp-pick]').forEach((item) => item.addEventListener('mousedown', (e) => {
           e.preventDefault();
-          submitGuess(item.dataset.cpPick);
+          const picked = item.dataset.cpPick || '';
+          inp.value = picked;
+          cpState.inputVal = picked;
+          ac.hidden = true;
+          inp.focus();
         }));
       };
       inp.addEventListener('input', updateAc);
       inp.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {
           e.preventDefault();
-          const first = ac.querySelector('[data-cp-pick]');
-          submitGuess(!ac.hidden && first ? first.dataset.cpPick : inp.value);
         }
       });
       inp.addEventListener('blur', () => setTimeout(() => { ac.hidden = true; }, 160));
