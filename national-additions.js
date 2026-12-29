@@ -135,7 +135,7 @@
       federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
   }
   const kitTextPatches = {
-    'h-ind-1996-home-55246': { qualityHidden: false },
+    'h-ind-1996-home-55246': {"year":1997,"title":"Ấn Độ 1997 — Áo Sân Nhà Vô Địch SAFF Gold Cup (Umbro)","tournament":"SAFF Championship 1997 • Vô địch","collarLabel":"Cổ bẻ Polo ba màu quốc kỳ Ấn Độ (Xanh lá – Trắng – Cam) • Umbro","story":"Mẫu áo sân nhà trắng cổ bẻ polo viền ba màu quốc kỳ của Umbro đồng hành cùng Đội tuyển Ấn Độ thắng đậm Maldives 5–1 ở trận chung kết tại Kathmandu để lần thứ 2 vô địch SAFF Gold Cup 1997.","qualityHidden":false},
     'w-cze-2027-away': {
       tournament: 'UEFA Nations League 2026/27 (gặp Croatia)',
       story: 'Áo sân khách Séc 2027 (sử dụng tại UEFA Nations League 2026/27 gặp Croatia) đảo màu huy hiệu thành sư tử đỏ trên khiên trắng. Logo ba lá Adidas màu đỏ sẫm là điểm khác biệt với mẫu sân nhà. Ba sọc xanh đậm kéo từ cổ xuống vai, cùng màu với bo tay và cổ đắp chéo.'
