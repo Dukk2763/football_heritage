@@ -122,7 +122,18 @@
     if (!kit || kit.qualityHidden || !kit.realPhoto) return null;
     const it = itemById.get(editionId);
     if (it && Number.isFinite(kit.year) && Number.isFinite(it.year)) {
-      if (kit.year > it.year || it.year - kit.year > 1) return null;
+      const yr = it.year;
+      const seasonStr = String(kit.season || '');
+      const tourStr = String(kit.tournament || '');
+      const explicitInMeta = tourStr.includes(String(yr)) || seasonStr.includes(String(yr));
+      const rangeM = seasonStr.match(/^(\d{4})[–-](\d{2,4})$/);
+      let inRange = false;
+      if (rangeM) {
+        const y1 = Number(rangeM[1]);
+        const y2 = rangeM[2].length === 2 ? Math.floor(y1 / 100) * 100 + Number(rangeM[2]) : Number(rangeM[2]);
+        if (yr >= y1 && yr <= y2) inRange = true;
+      }
+      if (!explicitInMeta && !inRange && Math.abs(yr - kit.year) > 1) return null;
     }
     const rawClean = String(kit.realPhoto).split('?')[0];
     const cutMap = window.STUDIO_DARK_MAP || {};
