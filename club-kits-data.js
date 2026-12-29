@@ -23976,7 +23976,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#5BBCE4",
         "accent": "#FFD700",
         "shorts": "#0B224B",
-        "realPhoto": "assets/real-photos/clubs/pyramids/home-2425.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/pyramids/home-2425.webp?v=20261229c1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 24/25 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Pyramids FC • Puma (Mùa 24/25)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 24/25 của CLB Pyramids FC (The Sky Blues (Kim Tự Tháp Cairo)) do hãng Puma sản xuất tại đấu trường Egyptian Premier League. Thành tích nổi bật tính đến 12/2026: 1× CAF Champions League (2024/25) • 1× CAF Super Cup (2025) • 1× Egypt Cup (2024)."
@@ -24942,7 +24942,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#00843D",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/once-caldas/champ-2004-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/once-caldas/champ-2004-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2004 (FSS)",
         "material": "Trang phục thi đấu chính hãng CLB Once Caldas • FSS (Mùa 2004)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2004 của CLB Once Caldas (El Blanco Blanco) gắn liền với thành tích: Vô địch Copa Libertadores 2004 (Kỳ tích hạ Boca Juniors). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (2004) • 4× VĐQG Colombia."
@@ -25155,7 +25155,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#E30613",
-        "realPhoto": "assets/real-photos/clubs/aberdeen/champ-8283-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/aberdeen/champ-8283-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 82/83 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Aberdeen FC • Adidas (Mùa 82/83)",
         "story": "Mẫu áo đấu sân nhà mùa giải 82/83 của CLB Aberdeen FC (The Dons) gắn liền với thành tích: Cú đúp Vô địch Cúp C2 Châu Âu & Siêu cúp Châu Âu 1983 (Sir Alex Ferguson). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C2 Châu Âu (1983) • 1× Siêu cúp Châu Âu (1983) • 4× VĐQG Scotland • 7× Scottish Cup."
@@ -25678,7 +25678,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#C8102E",
-        "realPhoto": "assets/real-photos/clubs/kaiserslautern/champ-9798-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/kaiserslautern/champ-9798-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 97/98 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB 1. FC Kaiserslautern • Adidas (Mùa 97/98)",
         "story": "Mẫu áo đấu sân nhà mùa giải 97/98 của CLB 1. FC Kaiserslautern (Die Roten Teufel (Quỷ Đỏ vùng Palatinate)) gắn liền với thành tích: Vô địch Bundesliga 1997/98 (Kỳ tích tân binh duy nhất lịch sử). Thành tích nổi bật của CLB tính đến 12/2026: 4× Vô địch Đức (1951, 1953, 1991, 1998) • 2× DFB-Pokal (1990, 1996)."
@@ -25723,7 +25723,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/fc-koln/champ-7778-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/fc-koln/champ-7778-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 77/78 (Erima)",
         "material": "Trang phục thi đấu chính hãng CLB 1. FC Köln • Erima (Mùa 77/78)",
         "story": "Mẫu áo đấu sân nhà mùa giải 77/78 của CLB 1. FC Köln (Die Geißböcke (Bầy Dê)) gắn liền với thành tích: Cú đúp Vô địch Bundesliga & DFB-Pokal 1977/78. Thành tích nổi bật của CLB tính đến 12/2026: 3× Vô địch Đức (1962, 1964 — nhà vô địch Bundesliga đầu tiên, 1978) • 4× DFB-Pokal."
@@ -26052,7 +26052,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/panathinaikos/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/panathinaikos/champ-2324-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Panathinaikos FC • Adidas (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Panathinaikos FC (To Trifylli (Cỏ Ba Lá Xanh)) gắn liền với thành tích: Vô địch Cúp Quốc gia Hy Lạp 2023/24 (Danh hiệu thứ 20). Thành tích nổi bật của CLB tính đến 12/2026: 20× VĐQG Hy Lạp • 20× Cúp Quốc gia Hy Lạp (2024) • Á quân Cúp C1 Châu Âu 1971."
@@ -26168,7 +26168,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/seongnam/champ-2010-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/seongnam/champ-2010-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2010 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Seongnam FC • Lotto (Mùa 2010)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2010 của CLB Seongnam FC (The Magpies) gắn liền với thành tích: Vô địch AFC Champions League 2010 (Lần thứ 2). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Champions League (1995, 2010) • 7× K League 1 • 3× Korea Cup."
@@ -26213,7 +26213,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/vissel-kobe/champ-2024-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/vissel-kobe/champ-2024-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2024 (Asics)",
         "material": "Trang phục thi đấu chính hãng CLB Vissel Kobe • Asics (Mùa 2024)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2024 của CLB Vissel Kobe (Ushi (Sắc Đỏ Rượu Vang Kobe)) gắn liền với thành tích: Cú đúp Vô địch J1 League & Cúp Hoàng Đế Nhật Bản 2024. Thành tích nổi bật của CLB tính đến 12/2026: 2× J1 League (2023, 2024) • 2× Cúp Hoàng Đế Nhật Bản (2019, 2024) • 1× Siêu cúp Nhật Bản."
@@ -26258,7 +26258,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/shanghai-port/champ-2024-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/shanghai-port/champ-2024-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2024 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Shanghai Port FC • Nike (Mùa 2024)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2024 của CLB Shanghai Port FC (The Red Eagles) gắn liền với thành tích: Cú đúp Vô địch Chinese Super League & FA Cup Trung Quốc 2024. Thành tích nổi bật của CLB tính đến 12/2026: 3× Chinese Super League (2018, 2023, 2024) • 1× FA Cup Trung Quốc (2024) • 1× Siêu cúp Trung Quốc."
@@ -26303,7 +26303,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/western-sydney/champ-2014-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/western-sydney/champ-2014-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2014 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Western Sydney Wanderers • Nike (Mùa 2014)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2014 của CLB Western Sydney Wanderers (The Wanderers) gắn liền với thành tích: Vô địch AFC Champions League 2014 (CLB Úc đầu tiên vô địch Châu Á). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Champions League (2014) • 1× A-League Premiership (2012/13)."
@@ -26348,7 +26348,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/persepolis/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/persepolis/champ-2324-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Majid)",
         "material": "Trang phục thi đấu chính hãng CLB Persepolis FC • Majid (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Persepolis FC (Sorkhpoushan (Quân Đoàn Đỏ Tehran)) gắn liền với thành tích: Vô địch Persian Gulf Pro League 2023/24 (Danh hiệu thứ 16). Thành tích nổi bật của CLB tính đến 12/2026: 16× VĐQG Iran (Kỷ lục) • 7× Hazfi Cup • 1× Cúp C2 Châu Á (1991) • 2× Á quân AFC CL."
@@ -27214,7 +27214,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#FFFFFF",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/defensa-y-justicia/champ-2020-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/defensa-y-justicia/champ-2020-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2020 (Lyon)",
         "material": "Trang phục thi đấu chính hãng CLB Defensa y Justicia • Lyon (Mùa 2020)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2020 của CLB Defensa y Justicia (El Halcón (Chim Ưng)) gắn liền với thành tích: Vô địch Copa Sudamericana 2020 (Hernán Crespo — Danh hiệu Nam Mỹ đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2020) • 1× Recopa Sudamericana (2021)."
@@ -27259,7 +27259,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#002B5C",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/cienciano/champ-2003-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/cienciano/champ-2003-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2003 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Club Cienciano • Lotto (Mùa 2003)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2003 của CLB Club Cienciano (El Papá (Niềm Tự Hào Thành Cusco)) gắn liền với thành tích: Vô địch Copa Sudamericana 2003 (Kỳ tích hạ River Plate — CLB Peru duy nhất). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2003) • 1× Recopa Sudamericana (2004)."
@@ -27304,7 +27304,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#00AEEF",
-        "realPhoto": "assets/real-photos/clubs/arsenal-sarandi/champ-2007-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/arsenal-sarandi/champ-2007-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2007 (Mitre)",
         "material": "Trang phục thi đấu chính hãng CLB Arsenal de Sarandí • Mitre (Mùa 2007)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2007 của CLB Arsenal de Sarandí (El Viaducto) gắn liền với thành tích: Vô địch Copa Sudamericana 2007 (Thắng Club América ở chung kết). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2007) • 1× VĐQG Argentina Clausura (2012) • 1× Copa Argentina (2013)."
@@ -27349,7 +27349,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D81E28",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/universidad-de-chile/champ-2011-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/universidad-de-chile/champ-2011-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2011 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Universidad de Chile • Adidas (Mùa 2011)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2011 của CLB Universidad de Chile (La U (Bầy Cú Xanh)) gắn liền với thành tích: Vô địch Copa Sudamericana 2011 (Bất bại toàn giải • Jorge Sampaoli). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2011 — Bất bại) • 18× VĐQG Chile • 6× Copa Chile."
@@ -27394,7 +27394,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/santa-fe/champ-2015-away.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/santa-fe/champ-2015-away.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2015 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Independiente Santa Fe • Umbro (Mùa 2015)",
         "story": "Mẫu áo đấu sân khách mùa giải 2015 của CLB Independiente Santa Fe (Los Cardenales (Hồng Y Giáo Chủ)) gắn liền với thành tích: Vô địch Copa Sudamericana 2015 (CLB Colombia đầu tiên đăng quang). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2015) • 9× VĐQG Colombia • 1× Suruga Bank Cup (2016)."
@@ -27439,7 +27439,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/chapecoense/champ-2016-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/chapecoense/champ-2016-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2016 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Chapecoense • Umbro (Mùa 2016)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2016 của CLB Chapecoense (Verdão do Oeste (Cơn Lốc Xanh)) gắn liền với thành tích: Vô địch Copa Sudamericana 2016 (Tưởng niệm bất tử — Forza Chape). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Sudamericana (2016) • 7× VĐ bang Santa Catarina."
@@ -27484,7 +27484,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/hapoel-tel-aviv/champ-1967-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/hapoel-tel-aviv/champ-1967-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1967 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Hapoel Tel Aviv • Retro (Mùa 1967)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1967 của CLB Hapoel Tel Aviv (HaAdumim (Quỷ Đỏ Tel Aviv)) gắn liền với thành tích: Vô địch Asian Club Championship 1967 (Nhà vô địch Cúp C1 Châu Á đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1967 — Nhà vô địch đầu tiên) • 13× VĐQG Israel • 16× Cúp Israel."
@@ -27600,7 +27600,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D81E28",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/busan-ipark/champ-8586-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/busan-ipark/champ-8586-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 85/86 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Busan IPark (Daewoo Royals) • Adidas (Mùa 85/86)",
         "story": "Mẫu áo đấu sân nhà mùa giải 85/86 của CLB Busan IPark (Daewoo Royals) (Daewoo Royals (Hoàng Gia Busan)) gắn liền với thành tích: Vô địch Asian Club Championship 1985/86 (CLB Hàn Quốc đầu tiên — Daewoo Royals). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1985/86) • 4× K League 1 • 1× Cúp Liên lục địa Á-Phi (1986)."
@@ -27645,7 +27645,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#D81E28",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/jef-united/champ-1986-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/jef-united/champ-1986-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1986 (Hummel)",
         "material": "Trang phục thi đấu chính hãng CLB JEF United Chiba (Furukawa) • Hummel (Mùa 1986)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1986 của CLB JEF United Chiba (Furukawa) (Furukawa Electric / JEF) gắn liền với thành tích: Vô địch Asian Club Championship 1986 (CLB Nhật Bản đầu tiên — Furukawa Electric). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1986 — CLB Nhật đầu tiên) • 2× JSL • 4× Cúp Hoàng Đế."
@@ -27690,7 +27690,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/tokyo-verdy/champ-1987-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/tokyo-verdy/champ-1987-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1987 (Mizuno)",
         "material": "Trang phục thi đấu chính hãng CLB Tokyo Verdy (Yomiuri FC) • Mizuno (Mùa 1987)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1987 của CLB Tokyo Verdy (Yomiuri FC) (Verdy (Sắc Xanh Thủ Đô)) gắn liền với thành tích: Vô địch Asian Club Championship 1987 (Yomiuri FC — Cúp C1 Châu Á). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1987) • 2× J1 League (1993, 1994) • 5× JSL • 5× Cúp Hoàng Đế."
@@ -27735,7 +27735,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/liaoning-whowin/champ-1990-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/liaoning-whowin/champ-1990-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 89/90 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Liaoning FC • Nike (Mùa 89/90)",
         "story": "Mẫu áo đấu sân nhà mùa giải 89/90 của CLB Liaoning FC (Đông Bắc Hổ (Hổ Liêu Ninh)) gắn liền với thành tích: Vô địch Asian Club Championship 1989/90 (CLB Trung Quốc đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1989/90 — CLB Trung Quốc đầu tiên) • 10× VĐQG Trung Quốc liên tiếp."
@@ -27780,7 +27780,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/pas-tehran/champ-9293-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/pas-tehran/champ-9293-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 92/93 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB PAS Tehran • Retro (Mùa 92/93)",
         "story": "Mẫu áo đấu sân nhà mùa giải 92/93 của CLB PAS Tehran (Đội bóng Xanh Lá Tehran) gắn liền với thành tích: Vô địch Asian Club Championship 1992/93 (Ngôi vương Châu Á tại Bahrain). Thành tích nổi bật của CLB tính đến 12/2026: 1× Asian Club Championship (1992/93) • 5× VĐQG Iran."
@@ -27896,7 +27896,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/sharjah/champ-2025-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/sharjah/champ-2025-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 24/25 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Sharjah FC • Adidas (Mùa 24/25)",
         "story": "Mẫu áo đấu sân nhà mùa giải 24/25 của CLB Sharjah FC (The King (Nhà Vua Sharjah)) gắn liền với thành tích: Vô địch AFC Champions League Two 2024/25 (Nhà vô địch phiên bản ACL2 đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Champions League Two (2024/25) • 6× UAE Pro League • 10× UAE President's Cup."
@@ -27941,7 +27941,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#002B5C",
         "accent": "#FFFFFF",
         "shorts": "#002B5C",
-        "realPhoto": "assets/real-photos/clubs/central-coast-mariners/champ-2024-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/central-coast-mariners/champ-2024-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Cikers)",
         "material": "Trang phục thi đấu chính hãng CLB Central Coast Mariners • Cikers (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Central Coast Mariners (The Mariners) gắn liền với thành tích: Cú Ăn Ba: AFC Cup 2023/24, A-League Championship & Premiership. Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2023/24 — Cú Ăn Ba lịch sử) • 3× A-League Championship • 3× Premiership."
@@ -27986,7 +27986,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#FFFFFF",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/al-seeb/champ-2022-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-seeb/champ-2022-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2022 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Seeb Club • Joma (Mùa 2022)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2022 của CLB Al-Seeb Club (Hoàng Đế Oman) gắn liền với thành tích: Vô địch AFC Cup 2022 (CLB Oman đầu tiên lên ngôi Châu Á). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2022 — CLB Oman đầu tiên) • 4× VĐQG Oman • 4× Sultan Qaboos Cup."
@@ -28031,7 +28031,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/al-muharraq/champ-2008-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-muharraq/champ-2008-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2021 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Muharraq SC • Macron (Mùa 2021)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2021 của CLB Al-Muharraq SC (Red Wolf (Sói Đỏ Bahrain)) gắn liền với thành tích: Vô địch AFC Cup 2021 (Lần thứ 2 — 2008 & 2021 • Thắng Nasaf 3-0). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Cup (2008, 2021) • 35× VĐQG Bahrain (Kỷ lục) • 33× King's Cup."
@@ -28076,7 +28076,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/kuwait-sc/champ-2009-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/kuwait-sc/champ-2009-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2009–13 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Kuwait SC • Adidas (Mùa 2009–13)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2009–13 của CLB Kuwait SC (Al-Ameed (Đội Bóng Hoàng Gia)) gắn liền với thành tích: Kỷ lục 3× Vô địch AFC Cup (2009, 2012, 2013) & AFC Challenge League 2025/26. Thành tích nổi bật của CLB tính đến 12/2026: 3× AFC Cup (2009, 2012, 2013 — Đồng kỷ lục) • 1× AFC Challenge League (2025/26) • 20× VĐQG Kuwait."
@@ -28121,7 +28121,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFD700",
         "accent": "#FFFFFF",
         "shorts": "#8B0029",
-        "realPhoto": "assets/real-photos/clubs/nasaf-qarshi/champ-2011-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/nasaf-qarshi/champ-2011-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2011 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB FC Nasaf Qarshi • Adidas (Mùa 2011)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2011 của CLB FC Nasaf Qarshi (Những Chú Rồng Qarshi) gắn liền với thành tích: Vô địch AFC Cup 2011 (CLB Trung Á đầu tiên vô địch Châu Á). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2011 — CLB Trung Á đầu tiên) • 1× VĐQG Uzbekistan (2024) • 4× Cúp Uzbekistan."
@@ -28166,7 +28166,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#009FE3",
-        "realPhoto": "assets/real-photos/clubs/al-faisaly/champ-2006-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-faisaly/champ-2006-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2005–06 (Kelme)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Faisaly SC (Jordan) • Kelme (Mùa 2005–06)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2005–06 của CLB Al-Faisaly SC (Jordan) (Al-Zaeem (Đại Bàng Xanh Jordan)) gắn liền với thành tích: Vô địch AFC Cup 2 năm liên tiếp (2005 & 2006 — Đại Bàng Xanh Jordan). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Cup (2005, 2006 — 2 năm liên tiếp) • 35× VĐQG Jordan (Kỷ lục) • 21× FA Cup."
@@ -28211,7 +28211,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/al-jaish/champ-2004-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-jaish/champ-2004-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2004 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Jaish SC (Syria) • Adidas (Mùa 2004)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2004 của CLB Al-Jaish SC (Syria) (Al-Zaeem (Đội Quân Thủ Đô)) gắn liền với thành tích: Vô địch AFC Cup 2004 (Nhà vô địch đầu tiên trong lịch sử AFC Cup). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2004 — Nhà vô địch đầu tiên) • 17× VĐQG Syria (Kỷ lục) • 9× Cúp Syria."
@@ -28256,7 +28256,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/shabab-al-ordon/champ-2007-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/shabab-al-ordon/champ-2007-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2007 (Jako)",
         "material": "Trang phục thi đấu chính hãng CLB Shabab Al-Ordon • Jako (Mùa 2007)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2007 của CLB Shabab Al-Ordon (Al-Fursan (Hiệp Sĩ Jordan)) gắn liền với thành tích: Vô địch AFC Cup 2007 (Thắng Al-Faisaly ở chung kết toàn Jordan). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2007) • 2× VĐQG Jordan (2006, 2013) • 2× Jordan FA Cup."
@@ -28301,7 +28301,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/al-ittihad-aleppo/champ-2010-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-ittihad-aleppo/champ-2010-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2010 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Ittihad Aleppo • Adidas (Mùa 2010)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2010 của CLB Al-Ittihad Aleppo (Al-Ahli Aleppo) gắn liền với thành tích: Vô địch AFC Cup 2010 (Thắng Qadsia SC trên chấm luân lưu). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2010) • 6× VĐQG Syria • 9× Cúp Syria."
@@ -28346,7 +28346,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/qadsia/champ-2014-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/qadsia/champ-2014-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2014 (Erreà)",
         "material": "Trang phục thi đấu chính hãng CLB Qadsia SC • Erreà (Mùa 2014)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2014 của CLB Qadsia SC (Al-Malaki (Hoàng Gia Vàng-Đen)) gắn liền với thành tích: Vô địch AFC Cup 2014 (Thắng Erbil ở chung kết tại Dubai). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2014) • 17× VĐQG Kuwait • 16× Kuwait Emir Cup."
@@ -28391,7 +28391,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/al-quwa-al-jawiya/champ-2018-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-quwa-al-jawiya/champ-2018-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2016–18 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Quwa Al-Jawiya • Adidas (Mùa 2016–18)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2016–18 của CLB Al-Quwa Al-Jawiya (Chim Ưng Không Quân Iraq) gắn liền với thành tích: Kỷ lục 3× Vô địch AFC Cup liên tiếp (2016, 2017, 2018). Thành tích nổi bật của CLB tính đến 12/2026: 3× AFC Cup liên tiếp (2016, 2017, 2018 — Kỷ lục hat-trick) • 7× VĐQG Iraq • 6× Cúp Iraq."
@@ -28436,7 +28436,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/al-ahed/champ-2019-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/al-ahed/champ-2019-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2019 (Jako)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Ahed FC • Jako (Mùa 2019)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2019 của CLB Al-Ahed FC (The Yellow Castle) gắn liền với thành tích: Vô địch AFC Cup 2019 (Bất bại — CLB Lebanon đầu tiên vô địch Châu Á). Thành tích nổi bật của CLB tính đến 12/2026: 1× AFC Cup (2019 — Bất bại, CLB Lebanon đầu tiên) • 9× VĐQG Lebanon • 6× FA Cup Lebanon."
@@ -28481,7 +28481,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/oryx-douala/champ-1965-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/oryx-douala/champ-1965-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 64/65 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Oryx Douala • Retro (Mùa 64/65)",
         "story": "Mẫu áo đấu sân nhà mùa giải 64/65 của CLB Oryx Douala (Nhà Vô Địch Châu Phi Đầu Tiên) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1964/65 (Nhà vô địch đầu tiên lịch sử CAF CL). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1964/65 — Nhà vô địch đầu tiên lịch sử) • 5× VĐQG Cameroon."
@@ -28526,7 +28526,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/stade-dabidjan/champ-1966-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/stade-dabidjan/champ-1966-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1966 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Stade d'Abidjan • Retro (Mùa 1966)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1966 của CLB Stade d'Abidjan (Les Yéyés) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1966 (CLB Bờ Biển Ngà đầu tiên lên ngôi). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1966 — CLB Bờ Biển Ngà đầu tiên) • 6× VĐQG Bờ Biển Ngà."
@@ -28571,7 +28571,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/ismaily/champ-1969-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/ismaily/champ-1969-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1969 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Ismaily SC • Retro (Mùa 1969)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1969 của CLB Ismaily SC (Brazil của Ai Cập (El Darawish)) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1969 (CLB Ai Cập & Ả Rập đầu tiên vô địch). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1969 — CLB Ai Cập & Ả Rập đầu tiên) • 3× VĐQG Ai Cập • 2× Cúp Ai Cập."
@@ -28616,7 +28616,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#FFFFFF",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/canon-yaounde/champ-1971-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/canon-yaounde/champ-1971-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1971–80 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Canon Yaoundé • Retro (Mùa 1971–80)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1971–80 của CLB Canon Yaoundé (Kpa-Kum (Sắc Đỏ-Xanh Yaoundé)) gắn liền với thành tích: 3× Vô địch Cúp C1 Châu Phi (1971, 1978, 1980) & Cúp C2 Châu Phi 1979. Thành tích nổi bật của CLB tính đến 12/2026: 3× Cúp C1 Châu Phi (1971, 1978, 1980) • 1× Cúp C2 Châu Phi (1979) • 10× VĐQG Cameroon."
@@ -28661,7 +28661,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/hafia-fc/champ-1972-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/hafia-fc/champ-1972-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1972–77 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Hafia FC • Retro (Mùa 1972–77)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1972–77 của CLB Hafia FC (Babata (Đế Chế Thập Niên 70)) gắn liền với thành tích: 3× Vô địch Cúp C1 Châu Phi (1972, 1975, 1977 — Giữ vĩnh viễn Cúp Châu Phi). Thành tích nổi bật của CLB tính đến 12/2026: 3× Cúp C1 Châu Phi (1972, 1975, 1977 — Giữ vĩnh viễn cúp Nkrumah) • 16× VĐQG Guinea."
@@ -28706,7 +28706,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFDF00",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/as-vita-club/champ-1973-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/as-vita-club/champ-1973-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1973 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB AS Vita Club • Joma (Mùa 1973)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1973 của CLB AS Vita Club (Les Dauphins Noirs (Cá Heo Đen)) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1973 (Chiến thắng trước Asante Kotoko tại Kinshasa). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1973) • 15× VĐQG CHDC Congo • 9× Cúp Congo."
@@ -28751,7 +28751,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/cara-brazzaville/champ-1974-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/cara-brazzaville/champ-1974-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1974 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB CARA Brazzaville • Retro (Mùa 1974)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1974 của CLB CARA Brazzaville (Les Aiglons (Đại Bàng Đỏ-Đen)) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1974 (CLB CH Congo duy nhất vô địch Châu Phi). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1974 — CLB CH Congo duy nhất) • 6× VĐQG CH Congo."
@@ -28796,7 +28796,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/mc-alger/champ-1976-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/mc-alger/champ-1976-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1976 (Le Coq Sportif)",
         "material": "Trang phục thi đấu chính hãng CLB MC Alger • Le Coq Sportif (Mùa 1976)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1976 của CLB MC Alger (El Doyen (Lão Đại Algeria)) gắn liền với thành tích: Cú Ăn Ba: Cúp C1 Châu Phi 1976 (CLB Algeria đầu tiên), VĐQG & Cúp Algeria. Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1976 — Cú Ăn Ba lịch sử) • 9× VĐQG Algeria • 8× Cúp Algeria."
@@ -28841,7 +28841,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/union-douala/champ-1979-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/union-douala/champ-1979-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1979 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Union Douala • Retro (Mùa 1979)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1979 của CLB Union Douala (Les Nassaras (Quân Đoàn Xanh-Trắng)) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1979 (Thắng Hearts of Oak ở chung kết). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1979) • 1× Cúp C2 Châu Phi (1981) • 5× VĐQG Cameroon."
@@ -28957,7 +28957,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#00843D",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/far-rabat/champ-1985-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/far-rabat/champ-1985-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1985 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB AS FAR Rabat • Joma (Mùa 1985)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1985 của CLB AS FAR Rabat (Đội Bóng Hoàng Gia Quân Đội Maroc) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1985 (CLB Maroc đầu tiên lên ngôi Châu Phi). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1985 — CLB Maroc đầu tiên) • 1× CAF Confederation Cup (2005) • 13× Botola Pro."
@@ -29002,7 +29002,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/club-africain/champ-1991-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/club-africain/champ-1991-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1991 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Club Africain • Retro (Mùa 1991)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1991 của CLB Club Africain (Đỏ-Trắng Thủ Đô Tunis) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1991 (CLB Tunisia đầu tiên vô địch Châu Phi). Thành tích nổi bật của CLB tính đến 12/2026: 1× Cúp C1 Châu Phi (1991 — CLB Tunisia đầu tiên) • 1× Cúp Liên lục địa Á-Phi (1992) • 13× VĐQG Tunisia."
@@ -29047,7 +29047,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/asec-mimosas/champ-1998-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/asec-mimosas/champ-1998-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1998 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB ASEC Mimosas • Retro (Mùa 1998)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1998 của CLB ASEC Mimosas (Les Mimos (Lò Đào Tạo Số 1 Tây Phi)) gắn liền với thành tích: Vô địch CAF Champions League 1998 & CAF Super Cup 1999. Thành tích nổi bật của CLB tính đến 12/2026: 1× CAF Champions League (1998) • 1× CAF Super Cup (1999) • 29× VĐQG Bờ Biển Ngà (Kỷ lục)."
@@ -29092,7 +29092,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFDF00",
         "accent": "#0038A8",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/hearts-of-oak/champ-2000-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/hearts-of-oak/champ-2000-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2000 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Hearts of Oak • Umbro (Mùa 2000)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2000 của CLB Hearts of Oak (Phobia (Cầu Vồng Thủ Đô Accra)) gắn liền với thành tích: Vô địch CAF Champions League 2000 (Thắng Espérance Tunis cả hai lượt). Thành tích nổi bật của CLB tính đến 12/2026: 1× CAF Champions League (2000) • 1× CAF Super Cup (2001) • 1× CAF Confederation Cup (2004) • 21× VĐQG Ghana."
@@ -29137,7 +29137,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/etoile-du-sahel/champ-2007-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/etoile-du-sahel/champ-2007-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2007 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Étoile du Sahel • Umbro (Mùa 2007)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2007 của CLB Étoile du Sahel (Ngôi Sao Vùng Sahel) gắn liền với thành tích: Vô địch CAF Champions League 2007 (Hạ Al Ahly 3-1 ngay tại Cairo). Thành tích nổi bật của CLB tính đến 12/2026: 1× CAF Champions League (2007) • 2× CAF Confederation Cup • 2× CAF Cup Winners' Cup • 11× VĐQG Tunisia."
@@ -29182,7 +29182,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/club-leon/champ-2023-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/club-leon/champ-2023-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2023 (Charly)",
         "material": "Trang phục thi đấu chính hãng CLB Club León • Charly (Mùa 2023)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2023 của CLB Club León (La Fiera (Sư Tử Xanh Ngọc)) gắn liền với thành tích: Vô địch CONCACAF Champions League 2023 (Hạ LAFC 3-1 sau 2 lượt). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions League (2023) • 8× Liga MX • 5× Copa MX."
@@ -29227,7 +29227,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/racing-ch/champ-1963-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/racing-ch/champ-1963-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1963 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Racing Club Haïtien • Retro (Mùa 1963)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1963 của CLB Racing Club Haïtien (Vieux Lion (Sư Tử Già Haiti)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1963 (CLB Caribê đầu tiên vô địch). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1963 — CLB Caribê đầu tiên) • 11× VĐQG Haiti."
@@ -29272,7 +29272,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#0038A8",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/alianza-fc/champ-1967-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/alianza-fc/champ-1967-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1967 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Alianza FC (El Salvador) • Umbro (Mùa 1967)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1967 của CLB Alianza FC (El Salvador) (Los Albos (Voi Trắng San Salvador)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1967 (CLB Trung Mỹ đầu tiên vô địch). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1967 — CLB Trung Mỹ đầu tiên) • 19× VĐQG El Salvador."
@@ -29317,7 +29317,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#111111",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/transvaal/champ-1973-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/transvaal/champ-1973-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1973–81 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB SV Transvaal • Retro (Mùa 1973–81)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1973–81 của CLB SV Transvaal (Groen-Witte (Đội Hình Xanh-Trắng)) gắn liền với thành tích: 2× Vô địch CONCACAF Champions Cup (1973 & 1981 — CLB Suriname duy nhất). Thành tích nổi bật của CLB tính đến 12/2026: 2× CONCACAF Champions Cup (1973, 1981 — CLB Suriname duy nhất) • 19× VĐQG Suriname."
@@ -29362,7 +29362,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/municipal/champ-1974-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/municipal/champ-1974-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1974 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB CSD Municipal • Umbro (Mùa 1974)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1974 của CLB CSD Municipal (Los Rojos (Quỷ Đỏ Guatemala)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1974 (CLB Guatemala đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1974) • 32× VĐQG Guatemala • 4× Copa Interclubes UNCAF."
@@ -29407,7 +29407,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/cd-aguila/champ-1976-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/cd-aguila/champ-1976-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1976 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB CD Águila • Retro (Mùa 1976)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1976 của CLB CD Águila (Los Emplumados (Đại Bàng Cam-Đen)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1976 (Thắng Robinhood 5-1 ở chung kết). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1976) • 17× VĐQG El Salvador."
@@ -29452,7 +29452,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFDF00",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/leones-negros/champ-1978-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/leones-negros/champ-1978-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1978 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Leones Negros UdeG • Retro (Mùa 1978)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1978 của CLB Leones Negros UdeG (Leones Negros (Sư Tử Đen)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1978 (Khu vực Bắc Mỹ). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1978 — Đồng vô địch) • 1× Copa MX (1991)."
@@ -29497,7 +29497,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#0038A8",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/comunicaciones/champ-1978-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/comunicaciones/champ-1978-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1978 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Comunicaciones FC • Retro (Mùa 1978)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1978 của CLB Comunicaciones FC (Los Cremas (Kem Trắng Guatemala)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1978 & CONCACAF League 2021. Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1978) • 1× CONCACAF League (2021) • 32× VĐQG Guatemala."
@@ -29542,7 +29542,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/cd-fas/champ-1979-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/cd-fas/champ-1979-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1979 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB CD FAS • Joma (Mùa 1979)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1979 của CLB CD FAS (Tigrillos (Hổ Santa Ana — Mágico González)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1979 (Thế hệ Jorge \"Mágico\" González). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1979) • 19× VĐQG El Salvador (Đồng kỷ lục)."
@@ -29658,7 +29658,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/violette/champ-1984-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/violette/champ-1984-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1984 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Violette AC • Retro (Mùa 1984)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1984 của CLB Violette AC (Le Vieux Tigre (Hổ Xanh-Trắng Haiti)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1984 (Nhà vô địch vùng Caribê & CONCACAF). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1984) • 1× Caribbean Club Championship (2022) • 8× VĐQG Haiti."
@@ -29703,7 +29703,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/defence-force/champ-1985-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/defence-force/champ-1985-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1985 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Defence Force FC • Retro (Mùa 1985)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1985 của CLB Defence Force FC (The Army / Coast Guard) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1985 (Lần thứ 2 — 1978 & 1985). Thành tích nổi bật của CLB tính đến 12/2026: 2× CONCACAF Champions Cup (1978, 1985 — CLB T&T duy nhất) • 23× VĐQG Trinidad & Tobago."
@@ -29819,7 +29819,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#111111",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/puebla/champ-1991-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/puebla/champ-1991-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1991 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB Club Puebla • Retro (Mùa 1991)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1991 của CLB Club Puebla (La Franja (Dải Băng Xanh)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1991 (Thắng Police FC 4-2). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1991) • 2× Liga MX (1983, 1990) • 5× Copa MX."
@@ -29864,7 +29864,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D81E28",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/cartagines/champ-1994-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/cartagines/champ-1994-home.webp?v=20261229c1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1994 (Retro)",
         "material": "Trang phục thi đấu chính hãng CLB CS Cartaginés • Retro (Mùa 1994)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1994 của CLB CS Cartaginés (Los Brumosos (CLB Lâu Đời Nhất Costa Rica)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1994 (Hạ Atlante 3-2 tại California). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1994) • 4× VĐQG Costa Rica (1923, 1936, 1940, 2022)."
