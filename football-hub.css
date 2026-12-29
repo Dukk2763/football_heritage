@@ -6331,8 +6331,9 @@ button.mv-line-card.is-clickable.active small {
 :root[data-theme="light"] .ks-vote-btn.voted { background: #ecfdf5; border-color: #059669; color: #065f46; }
 
 @media (max-width: 920px) {
-  .ks-studio-grid, .tf-summary-grid, .tf-kpi-strip { grid-template-columns: 1fr; }
-  .cm-scoreboard-box { grid-template-columns: 1fr; text-align: center; }
+  .ks-studio-grid, .tf-summary-grid, .tf-kpi-strip { grid-template-columns: minmax(0, 1fr); }
+  .ks-stage-card, .ks-controls-card { min-width: 0; max-width: 100%; }
+  .cm-scoreboard-box { grid-template-columns: minmax(0, 1fr); text-align: center; }
   .cm-sb-side, .cm-sb-side.away { justify-content: center; text-align: center; }
   .cm-tactical-pitch {
     max-width: 100%;
@@ -6341,7 +6342,15 @@ button.mv-line-card.is-clickable.active small {
     max-height: calc(100vh - 205px);
     aspect-ratio: 16 / 11;
   }
-  .otd-ev-card { grid-template-columns: 1fr; }
+  .otd-ev-card { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 680px) {
+  .ks-stage-card, .ks-controls-card { padding: 12px; }
+  .ks-stage-toolbar { gap: 6px; }
+  .ks-stage-meta { flex-wrap: wrap; gap: 6px; max-width: 100%; }
+  .ks-stage-meta .hc-pill { font-size: 0.7rem; padding: 3px 8px; }
+  .ks-live-stage { min-height: 300px; padding: 12px 8px; }
 }
 
 /* ============================================================================
