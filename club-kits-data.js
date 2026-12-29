@@ -8983,7 +8983,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#102A5E",
         "accent": "#F5C451",
         "shorts": "#102A5E",
-        "realPhoto": "assets/real-photos/clubs/boca-juniors/champ-2026-away.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/boca-juniors/champ-2026-away.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân khách mùa vô địch 2026",
         "material": "Trang phục thi đấu CLB Boca Juniors (Mùa 2026)",
         "story": "Mẫu áo đấu sân khách mùa giải 2026 của CLB Boca Juniors gắn liền với chức vô địch Copa Sudamericana 2026. Thành tích nổi bật của CLB: 6× Copa Libertadores • 3× Cúp Liên lục địa • 35× VĐQG Argentina • 2× Copa Sudamericana."
@@ -9325,7 +9325,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#102A5E",
         "accent": "#F5C451",
         "shorts": "#102A5E",
-        "realPhoto": "assets/real-photos/clubs/boca-juniors/champ-1977-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/boca-juniors/champ-1977-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1977",
         "material": "Trang phục thi đấu CLB Boca Juniors (Mùa 1977)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1977 của CLB Boca Juniors gắn liền với chức vô địch Copa Libertadores & Cúp Liên lục địa (Intercontinental Cup) 1977. Thành tích nổi bật của CLB: 6× Copa Libertadores • 3× Cúp Liên lục địa • 35× VĐQG Argentina • 2× Copa Sudamericana."
@@ -9934,7 +9934,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/palmeiras/champ-2020-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/palmeiras/champ-2020-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2020",
         "material": "Trang phục thi đấu CLB SE Palmeiras (Mùa 2020)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2020 của CLB SE Palmeiras gắn liền với chức vô địch Copa Libertadores 2020. Thành tích nổi bật của CLB: 3× Copa Libertadores (1999, 2020, 2021) • Kỷ lục 12× Brasileirão • 4× Copa do Brasil."
@@ -10012,7 +10012,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/palmeiras/champ-1999-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/palmeiras/champ-1999-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1999",
         "material": "Trang phục thi đấu CLB SE Palmeiras (Mùa 1999)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1999 của CLB SE Palmeiras gắn liền với chức vô địch Copa Libertadores 1999. Thành tích nổi bật của CLB: 3× Copa Libertadores (1999, 2020, 2021) • Kỷ lục 12× Brasileirão • 4× Copa do Brasil."
@@ -10189,7 +10189,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/santos/champ-1962-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/santos/champ-1962-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1962",
         "material": "Trang phục thi đấu CLB Santos FC (Mùa 1962)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1962 của CLB Santos FC gắn liền với chức vô địch Copa Libertadores & Cúp Liên lục địa (Intercontinental Cup) 1962. Thành tích nổi bật của CLB: 3× Copa Libertadores (1962, 1963, 2011) • 2× Cúp Liên lục địa • 8× Brasileirão."
@@ -10461,7 +10461,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D91A2A",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/sao-paulo/champ-2012-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/sao-paulo/champ-2012-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2012",
         "material": "Trang phục thi đấu CLB São Paulo FC (Mùa 2012)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2012 của CLB São Paulo FC gắn liền với chức vô địch Copa Sudamericana 2012. Thành tích nổi bật của CLB: 3× Copa Libertadores (1992, 1993, 2005) • 3× Cúp Liên lục địa / FIFA CWC • 6× Brasileirão."
@@ -10715,7 +10715,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FACC15",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/penarol/champ-1987-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/penarol/champ-1987-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1987",
         "material": "Trang phục thi đấu CLB CA Peñarol (Mùa 1987)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1987 của CLB CA Peñarol gắn liền với chức vô địch Copa Libertadores 1987. Thành tích nổi bật của CLB: 5× Copa Libertadores (1960, 1961, 1966, 1982, 1987) • 3× Cúp Liên lục địa • Kỷ lục 52× VĐQG Uruguay."
@@ -10769,7 +10769,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FACC15",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/penarol/champ-1966-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/penarol/champ-1966-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1966",
         "material": "Trang phục thi đấu CLB CA Peñarol (Mùa 1966)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1966 của CLB CA Peñarol gắn liền với chức vô địch Copa Libertadores & Cúp Liên lục địa (Intercontinental Cup) 1966. Thành tích nổi bật của CLB: 5× Copa Libertadores (1960, 1961, 1966, 1982, 1987) • 3× Cúp Liên lục địa • Kỷ lục 52× VĐQG Uruguay."
@@ -10795,7 +10795,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FACC15",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/penarol/champ-1960-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/penarol/champ-1960-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1960",
         "material": "Trang phục thi đấu CLB CA Peñarol (Mùa 1960)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1960 của CLB CA Peñarol gắn liền với chức vô địch Copa Libertadores 1960. Thành tích nổi bật của CLB: 5× Copa Libertadores (1960, 1961, 1966, 1982, 1987) • 3× Cúp Liên lục địa • Kỷ lục 52× VĐQG Uruguay."
@@ -11022,7 +11022,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#DC2626",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/colo-colo/champ-1991-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/colo-colo/champ-1991-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1991",
         "material": "Trang phục thi đấu CLB CSD Colo-Colo (Mùa 1991)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1991 của CLB CSD Colo-Colo gắn liền với chức vô địch Copa Libertadores 1991. Thành tích nổi bật của CLB: Vô địch Copa Libertadores 1991 (CLB Chile duy nhất) • Kỷ lục 34× VĐQG Chile • 14× Copa Chile."
@@ -11301,7 +11301,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/atletico-nacional/champ-1989-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/atletico-nacional/champ-1989-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1989",
         "material": "Trang phục thi đấu CLB Atlético Nacional (Mùa 1989)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1989 của CLB Atlético Nacional gắn liền với chức vô địch Copa Libertadores 1989. Thành tích nổi bật của CLB: 2× Copa Libertadores (1989, 2016) • Recopa Sudamericana 2017 • Kỷ lục 18× VĐQG Colombia • 7× Copa Colombia."
@@ -11531,7 +11531,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0046AD",
         "accent": "#93C5FD",
         "shorts": "#0046AD",
-        "realPhoto": "assets/real-photos/clubs/al-hilal/champ-2021-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-hilal/champ-2021-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2021",
         "material": "Trang phục thi đấu CLB Al-Hilal SFC (Mùa 2021)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2021 của CLB Al-Hilal SFC gắn liền với chức vô địch AFC Champions League 2021. Thành tích nổi bật của CLB: Kỷ lục 4× AFC Champions League (1991, 2000, 2019, 2021) • Kỷ lục 19× VĐQG Ả Rập Xê Út."
@@ -11687,7 +11687,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0046AD",
         "accent": "#93C5FD",
         "shorts": "#0046AD",
-        "realPhoto": "assets/real-photos/clubs/al-hilal/champ-2000-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-hilal/champ-2000-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2000",
         "material": "Trang phục thi đấu CLB Al-Hilal SFC (Mùa 2000)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2000 của CLB Al-Hilal SFC gắn liền với chức vô địch AFC Champions League 2000. Thành tích nổi bật của CLB: Kỷ lục 4× AFC Champions League (1991, 2000, 2019, 2021) • Kỷ lục 19× VĐQG Ả Rập Xê Út."
@@ -12201,7 +12201,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/gamba-osaka/champ-2026-away.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/gamba-osaka/champ-2026-away.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân khách mùa vô địch 2026",
         "material": "Trang phục thi đấu CLB Gamba Osaka (Mùa 2026)",
         "story": "Mẫu áo đấu sân khách mùa giải 2026 của CLB Gamba Osaka gắn liền với chức vô địch AFC Cup / AFC Champions League Two 2026. Thành tích nổi bật của CLB: AFC Champions League 2008 • 2× J1 League (2005, 2014 Cú ăn ba) • 5× Emperor's Cup • HCĐ FIFA CWC 2008."
@@ -12253,7 +12253,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/gamba-osaka/champ-2008-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/gamba-osaka/champ-2008-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2008",
         "material": "Trang phục thi đấu CLB Gamba Osaka (Mùa 2008)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2008 của CLB Gamba Osaka gắn liền với chức vô địch AFC Champions League 2008. Thành tích nổi bật của CLB: AFC Champions League 2008 • 2× J1 League (2005, 2014 Cú ăn ba) • 5× Emperor's Cup • HCĐ FIFA CWC 2008."
@@ -12726,7 +12726,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#DC2626",
         "accent": "#D4AF37",
         "shorts": "#1E3A8A",
-        "realPhoto": "assets/real-photos/clubs/jdt/champ-2015-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/jdt/champ-2015-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2015",
         "material": "Trang phục thi đấu CLB Johor Darul Ta'zim (Mùa 2015)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2015 của CLB Johor Darul Ta'zim gắn liền với chức vô địch AFC Cup / AFC Champions League Two 2015. Thành tích nổi bật của CLB: Vô địch AFC Cup 2015 (CLB Đông Nam Á đầu tiên) • Kỷ lục 11× VĐQG Malaysia liên tiếp • 4× Malaysia FA Cup."
@@ -13369,7 +13369,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#052E16",
         "accent": "#A3E635",
         "shorts": "#052E16",
-        "realPhoto": "assets/real-photos/clubs/jeonbuk/champ-2006-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/jeonbuk/champ-2006-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2006",
         "material": "Trang phục thi đấu CLB Jeonbuk Hyundai Motors (Mùa 2006)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2006 của CLB Jeonbuk Hyundai Motors gắn liền với chức vô địch AFC Champions League 2006. Thành tích nổi bật của CLB: 2× AFC Champions League (2006, 2016) • Kỷ lục 9× Vô địch K League 1 • 5× Korean FA Cup."
@@ -14219,7 +14219,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-ahly/champ-2024-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-ahly/champ-2024-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2024",
         "material": "Trang phục thi đấu CLB Al Ahly SC (Mùa 2024)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2024 của CLB Al Ahly SC gắn liền với chức vô địch CAF Champions League 2024. Thành tích nổi bật của CLB: Kỷ lục 12× CAF Champions League • Kỷ lục 45× VĐQG Ai Cập • 39× Cúp Quốc gia Ai Cập • 4× HCĐ FIFA CWC."
@@ -14245,7 +14245,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-ahly/champ-2023-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-ahly/champ-2023-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2023",
         "material": "Trang phục thi đấu CLB Al Ahly SC (Mùa 2023)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2023 của CLB Al Ahly SC gắn liền với chức vô địch CAF Champions League 2023. Thành tích nổi bật của CLB: Kỷ lục 12× CAF Champions League • Kỷ lục 45× VĐQG Ai Cập • 39× Cúp Quốc gia Ai Cập • 4× HCĐ FIFA CWC."
@@ -14872,7 +14872,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#CE1126",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/zamalek/champ-1986-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/zamalek/champ-1986-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1986",
         "material": "Trang phục thi đấu CLB Zamalek SC (Mùa 1986)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1986 của CLB Zamalek SC gắn liền với chức vô địch CAF Champions League 1986. Thành tích nổi bật của CLB: 5× CAF Champions League • 14× VĐQG Ai Cập • 28× Cúp Quốc gia Ai Cập • 5× Siêu cúp Châu Phi."
@@ -14898,7 +14898,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#CE1126",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/zamalek/champ-1984-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/zamalek/champ-1984-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1984",
         "material": "Trang phục thi đấu CLB Zamalek SC (Mùa 1984)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1984 của CLB Zamalek SC gắn liền với chức vô địch CAF Champions League 1984. Thành tích nổi bật của CLB: 5× CAF Champions League • 14× VĐQG Ai Cập • 28× Cúp Quốc gia Ai Cập • 5× Siêu cúp Châu Phi."
@@ -15328,7 +15328,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E11D48",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/orlando-pirates/champ-1995-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/orlando-pirates/champ-1995-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1995",
         "material": "Trang phục thi đấu CLB Orlando Pirates (Mùa 1995)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1995 của CLB Orlando Pirates gắn liền với chức vô địch CAF Champions League 1995. Thành tích nổi bật của CLB: CAF Champions League 1995 • Siêu cúp Châu Phi 1996 • 9× VĐQG Nam Phi • 10× Nedbank Cup."
@@ -15839,7 +15839,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0D2240",
         "accent": "#D91A2A",
         "shorts": "#F5D042",
-        "realPhoto": "assets/real-photos/clubs/america/champ-1990-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/america/champ-1990-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1990",
         "material": "Trang phục thi đấu CLB Club América (Mùa 1990)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1990 của CLB Club América gắn liền với chức vô địch CONCACAF Champions Cup / League 1990. Thành tích nổi bật của CLB: Kỷ lục 7× CONCACAF Champions Cup • Kỷ lục 16× VĐQG Mexico (Liga MX) • 6× Copa MX."
@@ -15865,7 +15865,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0D2240",
         "accent": "#D91A2A",
         "shorts": "#F5D042",
-        "realPhoto": "assets/real-photos/clubs/america/champ-1987-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/america/champ-1987-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1987",
         "material": "Trang phục thi đấu CLB Club América (Mùa 1987)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1987 của CLB Club América gắn liền với chức vô địch CONCACAF Champions Cup / League 1987. Thành tích nổi bật của CLB: Kỷ lục 7× CONCACAF Champions Cup • Kỷ lục 16× VĐQG Mexico (Liga MX) • 6× Copa MX."
@@ -15891,7 +15891,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0D2240",
         "accent": "#D91A2A",
         "shorts": "#F5D042",
-        "realPhoto": "assets/real-photos/clubs/america/champ-1977-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/america/champ-1977-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1977",
         "material": "Trang phục thi đấu CLB Club América (Mùa 1977)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1977 của CLB Club América gắn liền với chức vô địch CONCACAF Champions Cup / League 1977. Thành tích nổi bật của CLB: Kỷ lục 7× CONCACAF Champions Cup • Kỷ lục 16× VĐQG Mexico (Liga MX) • 6× Copa MX."
@@ -16014,7 +16014,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#0A2240",
         "shorts": "#0A2240",
-        "realPhoto": "assets/real-photos/clubs/chivas/champ-1962-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/chivas/champ-1962-home.webp?v=20261229d1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1962",
         "material": "Trang phục thi đấu CLB CD Guadalajara (Chivas) (Mùa 1962)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1962 của CLB CD Guadalajara (Chivas) gắn liền với chức vô địch CONCACAF Champions Cup / League 1962. Thành tích nổi bật của CLB: 2× CONCACAF Champions Cup (1962, 2018) • 12× VĐQG Mexico (Liga MX) • Á quân Copa Libertadores 2010."
@@ -16740,7 +16740,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#132257",
         "accent": "#001C58",
         "shorts": "#132257",
-        "realPhoto": "assets/real-photos/clubs/tottenham/home-2627.webp?v=20261228new35",
+        "realPhoto": "assets/real-photos/clubs/tottenham/home-2627.webp?v=20261229d1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Tottenham Hotspur • Nike (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Tottenham Hotspur (Spurs (The Lilywhites — Bầy Gà Trống Bắc London)) do hãng Nike sản xuất tại đấu trường Premier League. Thành tích nổi bật tính đến 12/2026: 3× UEFA Cup / Europa League (1972, 1984, 2025) • 1× Cup Winners' Cup (1963) • 2× Vô địch Anh • 8× FA Cup • 4× League Cup.",
@@ -16864,7 +16864,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#95BFE5",
         "accent": "#FEE505",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/aston-villa/home-2627.webp?v=20261228new35",
+        "realPhoto": "assets/real-photos/clubs/aston-villa/home-2627.webp?v=20261229d1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Aston Villa • Adidas (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Aston Villa (The Villans (Sư Tử Đỏ Rượu Vang Birmingham)) do hãng Adidas sản xuất tại đấu trường Premier League. Thành tích nổi bật tính đến 12/2026: 1× Cúp C1 châu Âu (1982) • 1× UEFA Europa League (2026) • 1× Siêu cúp châu Âu (1982) • 7× Vô địch Anh • 7× FA Cup.",
@@ -16978,7 +16978,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FACC15",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/nottingham-forest/home-2627.webp?v=20261228new35",
+        "realPhoto": "assets/real-photos/clubs/nottingham-forest/home-2627.webp?v=20261229d1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Nottingham Forest • Adidas (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Nottingham Forest (The Tricky Trees (Gã Khổng Lồ Rừng Sherwood)) do hãng Adidas sản xuất tại đấu trường Premier League. Thành tích nổi bật tính đến 12/2026: 2× Cúp C1 châu Âu liên tiếp (1979, 1980) • 1× Siêu cúp châu Âu (1979) • 1× Vô địch Anh (1978) • 2× FA Cup • 4× League Cup.",
@@ -17076,7 +17076,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FDBE11",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/leicester-city/home-2627.webp?v=20261228new35",
+        "realPhoto": "assets/real-photos/clubs/leicester-city/home-2627.webp?v=20261229d1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Leicester City • Adidas (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Leicester City (The Foxes (Bầy Cáo Xanh)) do hãng Adidas sản xuất tại đấu trường Premier League. Thành tích nổi bật tính đến 12/2026: 1× Vô địch Premier League (2015/16) • 1× FA Cup (2021) • 3× League Cup • 2× Community Shield.",
