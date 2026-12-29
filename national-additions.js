@@ -116,6 +116,16 @@
       collarLabel: 'Cổ chữ V viền trắng • Họa tiết Cây Sự Sống (Pomul Vieții) in chìm toàn thân & dải thổ cẩm trắng dọc sườn/bo tay (Jako)',
       material: 'Polyester thi đấu chính hãng Jako giai đoạn 2022–2024',
       story: 'Mẫu áo đấu thứ ba giai đoạn 2022–2024 của Đội tuyển Moldova do Jako thiết kế với sắc đỏ rực rỡ thuộc bộ sưu tập ba màu quốc kỳ (Xanh – Vàng – Đỏ). Toàn thân áo phủ họa tiết dân gian truyền thống "Cây Sự Sống" (Pomul Vieții) in chìm, phối dải hoa văn thổ cẩm trắng chạy dọc hai bên sườn và cổ tay áo, nổi bật cùng quốc huy đại bàng Moldova trên ngực phải, huy hiệu FMF bên trái và chữ JAKO ở chính giữa.'
+    },
+    {
+      id: 'w-irn-2023-cafa-champ', fifaCode: 'IRN', year: 2023, type: 'Sân khách',
+      title: 'Iran 2023 — Vô địch CAFA Nations Cup (Majid)', brandName: 'Majid',
+      tournament: 'Vô địch CAFA Nations Cup 2023',
+      primary: '#C81E2B', secondary: '#FFFFFF', accent: '#1E8A4C',
+      realPhoto: 'assets/cutouts/tournaments/IRN-2023-cafa.webp?v=20261229champ1',
+      collarLabel: 'Cổ tròn viền xanh lá – trắng • Tay áo họa tiết báo săn Ba Tư',
+      material: 'Polyester thi đấu Majid 2023',
+      story: 'Mẫu áo đỏ sân khách của ĐT Iran do Majid sản xuất, mặc trong chiến dịch vô địch CAFA Nations Cup 2023 (thắng Uzbekistan 1–0 ở chung kết tại Tashkent, Sardar Azmoun ghi bàn quyết định).'
     }
   ];
   for (const k of kits) {
@@ -135,6 +145,11 @@
       federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
   }
   const kitTextPatches = {
+    'h-uzb-2025-home-96737': {
+      title: 'Uzbekistan 2025 — Sân nhà (7Saber)',
+      brandName: '7Saber',
+      tournament: 'Vô địch CAFA Nations Cup 2025'
+    },
     'h-ind-1996-home-55246': {"year":1997,"title":"Ấn Độ 1997 — Áo Sân Nhà Vô Địch SAFF Gold Cup (Umbro)","tournament":"SAFF Championship 1997 • Vô địch","collarLabel":"Cổ bẻ Polo ba màu quốc kỳ Ấn Độ (Xanh lá – Trắng – Cam) • Umbro","story":"Mẫu áo sân nhà trắng cổ bẻ polo viền ba màu quốc kỳ của Umbro đồng hành cùng Đội tuyển Ấn Độ thắng đậm Maldives 5–1 ở trận chung kết tại Kathmandu để lần thứ 2 vô địch SAFF Gold Cup 1997.","qualityHidden":false},
     'w-cze-2027-away': {
       tournament: 'UEFA Nations League 2026/27 (gặp Croatia)',

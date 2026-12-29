@@ -342,13 +342,7 @@ window.CLUB_CHAMPION_LOGOS = {"Real Madrid":"https://a.espncdn.com/i/teamlogos/s
 
 // Các kỳ vô địch chưa có ảnh chụp đội vô địch / nâng cúp thực tế -> hiển thị Logo trên áo đấu ĐTQG / Logo CLB
 window.CHAMPIONS_NO_TROPHY_PHOTO_IDS = [
-  // ĐTQG chưa có ảnh đội vô địch chuẩn
-  'asian-1980','asian-1972',
-  'ofc-2024',
-  'eaff-2025','eaff-2017','eaff-2010','eaff-2008','eaff-2005','eaff-2003',
-  'saff-2026','saff-2005','saff-2003','saff-1997','saff-1995','saff-1993',
-  'waff-2008','waff-2007','waff-2000',
-  'intercontinental-2026','intercontinental-2025','intercontinental-2024'
+  'eaff-2010', 'eaff-2008', 'eaff-2005', 'eaff-2003', 'saff-2005', 'saff-2003', 'saff-1997', 'saff-1995', 'saff-1993', 'waff-2007', 'waff-2000'
 ];
 
 /* CLUB_CHAMPION_LOGOS_SYNC_231 */
