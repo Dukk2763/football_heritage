@@ -1350,7 +1350,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#272E61",
         "shorts": "#272E61",
-        "realPhoto": "assets/real-photos/clubs/atletico-madrid/champ-1974-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/atletico-madrid/champ-1974-home.webp?v=20261229b1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1974",
         "material": "Trang phục thi đấu CLB Atlético Madrid (Mùa 1974)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1974 của CLB Atlético Madrid gắn liền với chức vô địch Cúp Liên lục địa (Intercontinental Cup) 1974. Thành tích nổi bật của CLB: 11× La Liga • 10× Copa del Rey • 3× UEFA Europa League • 3× Siêu cúp Châu Âu."
@@ -11811,7 +11811,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1D4ED8",
         "accent": "#1D4ED8",
         "shorts": "#1D4ED8",
-        "realPhoto": "assets/real-photos/clubs/al-nassr/s2014-home.webp?v=20261216c5",
+        "realPhoto": "assets/real-photos/clubs/al-nassr/s2014-home.webp?v=20261229b1",
         "collarLabel": "Ảnh chụp mặt trước áo đấu vật lý nguyên bản mùa giải 14/15 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Al-Nassr FC • Adidas (Mùa 14/15)",
         "story": "Ảnh chụp thực tế mặt trước mẫu áo đấu sân nhà mùa giải 14/15 của CLB Al-Nassr FC (Al-Aalami (CLB Toàn Cầu)) do hãng Adidas sản xuất tại đấu trường Saudi Pro League — di sản sân Al-Awwal Park (Riyadh, Ả Rập Xê Út)."
@@ -13883,7 +13883,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FACC15",
         "accent": "#FFFFFF",
         "shorts": "#15803D",
-        "realPhoto": "assets/real-photos/clubs/beijing-guoan/s2018-home.webp?v=20261216c5",
+        "realPhoto": "assets/real-photos/clubs/beijing-guoan/s2018-home.webp?v=20261229b1",
         "collarLabel": "Ảnh chụp mặt trước áo đấu vật lý nguyên bản mùa giải 18/19 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Beijing Guoan • Nike (Mùa 18/19)",
         "story": "Mẫu áo đấu sân nhà mùa giải lịch sử 18/19 của CLB Beijing Guoan (Ngự Lâm Quân (Imperial Guards)) do hãng Nike sản xuất — gắn liền với chiến tích lẫy lừng: Vô địch FA Cup Trung Quốc lần thứ 4 tại thánh địa Workers' Stadium (Công Thể) (Bắc Kinh, Trung Quốc)."
@@ -16669,7 +16669,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FACC15",
         "accent": "#FFFFFF",
         "shorts": "#FACC15",
-        "realPhoto": "assets/real-photos/clubs/tigres-uanl/s2023-third.webp?v=20261216c5",
+        "realPhoto": "assets/real-photos/clubs/tigres-uanl/s2023-third.webp?v=20261229b1",
         "collarLabel": "Ảnh chụp mặt trước áo đấu vật lý nguyên bản mùa giải 23/24 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Tigres UANL • Adidas (Mùa 23/24)",
         "story": "Ảnh chụp thực tế mặt trước mẫu áo đấu áo thứ ba mùa giải 23/24 của CLB Tigres UANL (Los Auriazules (Những Chú Hổ Nuevo León)) do hãng Adidas sản xuất tại đấu trường Liga MX — di sản sân Estadio Universitario (El Volcán) (San Nicolás (Monterrey), Mexico)."
@@ -18923,7 +18923,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/sporting-cp/champ-2425-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/sporting-cp/champ-2425-home.webp?v=20261229b1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 24/25 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Sporting CP • Nike (Mùa 24/25)",
         "story": "Mẫu áo đấu sân nhà mùa giải 24/25 của CLB Sporting CP (Os Leões (Bầy Sư Tử Lisbon)) gắn liền với thành tích: Cú đúp Vô địch Primeira Liga (Lần thứ 21) & Taça de Portugal 2024/25. Thành tích nổi bật của CLB tính đến 12/2026: 21× Vô địch Primeira Liga (2023/24, 2024/25) • 1× Cup Winners' Cup (1964) • 18× Taça de Portugal."
@@ -18995,7 +18995,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/red-star-belgrade/champ-9091-home.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/red-star-belgrade/champ-9091-home.webp?v=20261229b1",
         "collarLabel": "Ảnh chụp chính thức áo đấu mùa vô địch 90/91 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Red Star Belgrade • Puma (Mùa 90/91)",
         "story": "Áo sọc Đỏ - Trắng kinh điển của thế hệ vàng Nam Tư (Dejan Savićević, Robert Prosinečki, Darko Pančev, Siniša Mihajlović) — vô địch Cúp C1 Châu Âu 1991 bất bại tại Bari."
