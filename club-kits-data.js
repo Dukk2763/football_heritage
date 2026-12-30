@@ -1780,7 +1780,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#F59E0B",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/man-utd/champ-6768-away.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/man-utd/champ-6768-away.webp?v=20261230d1",
         "collarLabel": "Cổ tròn dài tay xanh hoàng gia • Sân khách",
         "material": "Trang phục thi đấu chính thức Manchester United chung kết Cúp C1 1968 (Umbro)",
         "story": "Chiếc áo xanh dương huyền thoại gắn huy hiệu thành phố Manchester mà thầy trò Matt Busby (Bobby Charlton, George Best, Brian Kidd) mặc trong trận chung kết Cúp C1 1968 tại Wembley, thắng Benfica 4–1 sau hiệp phụ."
@@ -4071,7 +4071,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111827",
         "shorts": "#111827",
-        "realPhoto": "assets/real-photos/clubs/leverkusen/champ-8788-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/leverkusen/champ-8788-home.webp?v=20261230d1",
         "collarLabel": "Cổ V trắng 3 sọc vai • Adidas",
         "material": "Trang phục thi đấu chính thức Bayer Leverkusen mùa 1987/88 (Adidas)",
         "story": "Chiếc áo đỏ Adidas 3 sọc trắng mà Bayer Leverkusen mặc trong màn lội ngược dòng không tưởng ở chung kết UEFA Cup 1988 (thua Espanyol 0–3 lượt đi, thắng lại 3–0 lượt về và vô địch trên chấm luân lưu)."
@@ -6005,7 +6005,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D2122E",
         "accent": "#111827",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ajax/champ-7172-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/ajax/champ-7172-home.webp?v=20261230d1",
         "collarLabel": "Cổ tròn trắng dải đỏ giữa • Sân nhà",
         "material": "Trang phục thi đấu chính thức Ajax mùa 1971/72",
         "story": "Mẫu áo trắng dải đỏ giữa biểu tượng Bóng đá Tổng lực mà Ajax mặc ở chung kết Cúp C1 1972 tại De Kuip, đánh bại Inter Milan 2–0 bằng cú đúp của Johan Cruyff."

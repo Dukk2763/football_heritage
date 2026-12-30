@@ -145,6 +145,7 @@
       federationCode:c.federationCode, federationName:c.federationName, federationCrest:c.federationCrest, countryNickname:c.nickname});
   }
   const kitTextPatches = {
+    'w-png-2026-home': { qualityHidden: true },
     'h-uzb-2025-home-96737': {
       title: 'Uzbekistan 2025 — Sân nhà (7Saber)',
       brandName: '7Saber',
