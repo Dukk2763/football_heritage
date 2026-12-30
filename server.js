@@ -1168,7 +1168,9 @@ server.on('error', async err => {
 });
 
 server.listen({port:Number(PORT),backlog:2048}, () => {
-  require('./seed-heritage-db.cjs').ensureSeeded().catch(() => {});
+  setTimeout(() => {
+    require('./seed-heritage-db.cjs').ensureSeeded().catch(() => {});
+  }, 10000).unref();
   heritageDb.addLog({
     level: 'info',
     category: 'system',
