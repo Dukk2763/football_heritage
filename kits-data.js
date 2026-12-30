@@ -1814,7 +1814,7 @@ const COUNTRIES_DATA = [
         shorts: '#0A1A4F',
         legendName: 'FERRAN',
         legendNumber: '11',
-        realPhoto: 'assets/cutouts/world/es-2026-user102.svg',
+        realPhoto: 'assets/cutouts/world/es-2026-3d.webp?v=20261230b1',
         collarLabel: 'Cổ tròn xanh navy viền vàng kim, 3 sọc vàng cầu vai, mảng tay xanh navy & khiên RFEF 2 sao vàng (2010, 2026)',
         material: 'Adidas HEAT.RDY 2026 thế hệ mới dệt sọc dọc tinh tế',
         story: 'Mẫu áo đấu lịch sử giúp La Roja đánh bại Argentina 1–0 sau hiệp phụ tại sân MetLife (Ferran Torres 106\') để đăng quang FIFA World Cup 2026, chính thức gắn ngôi sao vàng thứ 2 trên khiên RFEF.'
