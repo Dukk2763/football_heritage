@@ -21732,7 +21732,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#179A49",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/monchengladbach/champ-9495-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/monchengladbach/champ-9495-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 94/95 (Asics)",
         "material": "Trang phục thi đấu chính hãng CLB Borussia Mönchengladbach • Asics (Mùa 94/95)",
         "story": "Mẫu áo đấu sân nhà mùa giải 94/95 của CLB Borussia Mönchengladbach (Die Fohlen (Những Chú Ngựa Non)) gắn liền với thành tích: Vô địch DFB-Pokal 1994/95. Thành tích nổi bật của CLB tính đến 12/2026: 5× Bundesliga (1970, 1971, 1975, 1976, 1977) • 2× UEFA Cup (1975, 1979) • 3× DFB-Pokal."
@@ -21829,7 +21829,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/schalke-04/home-2627.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/schalke-04/home-2627.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB FC Schalke 04 • Adidas (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB FC Schalke 04 (Die Königsblauen (Hoàng Gia Xanh)) do hãng Adidas sản xuất tại đấu trường 2. Bundesliga. Thành tích nổi bật tính đến 12/2026: 7× Vô địch Đức • 1× UEFA Cup (1997) • 5× DFB-Pokal.",
@@ -21856,7 +21856,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/schalke-04/champ-1011-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/schalke-04/champ-1011-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 10/11 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB FC Schalke 04 • Adidas (Mùa 10/11)",
         "story": "Mẫu áo đấu sân nhà mùa giải 10/11 của CLB FC Schalke 04 (Die Königsblauen (Hoàng Gia Xanh)) gắn liền với thành tích: Vô địch DFB-Pokal 2010/11 (Raúl González). Thành tích nổi bật của CLB tính đến 12/2026: 7× Vô địch Đức • 1× UEFA Cup (1997) • 5× DFB-Pokal."
@@ -21882,7 +21882,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#004D9D",
         "accent": "#111111",
         "shorts": "#004D9D",
-        "realPhoto": "assets/real-photos/clubs/schalke-04/champ-9697-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/schalke-04/champ-9697-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 96/97 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB FC Schalke 04 • Adidas (Mùa 96/97)",
         "story": "Mẫu áo đấu sân khách mùa giải 96/97 của CLB FC Schalke 04 (Die Königsblauen (Hoàng Gia Xanh)) gắn liền với thành tích: Vô địch UEFA Cup 1996/97 (Eurofighters). Thành tích nổi bật của CLB tính đến 12/2026: 7× Vô địch Đức • 1× UEFA Cup (1997) • 5× DFB-Pokal."
@@ -21927,7 +21927,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFD200",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/parma/home-2627.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/parma/home-2627.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Parma Calcio 1913 • Puma (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Parma Calcio 1913 (I Crociati (Thập Tự Chinh)) do hãng Puma sản xuất tại đấu trường Serie A. Thành tích nổi bật tính đến 12/2026: 2× UEFA Cup (1995, 1999) • 1× Cúp C2 Châu Âu (1993) • 1× Siêu cúp Châu Âu (1993) • 3× Coppa Italia.",
@@ -21954,7 +21954,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFD200",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/parma/champ-9899-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/parma/champ-9899-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 98/99 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Parma Calcio 1913 • Lotto (Mùa 98/99)",
         "story": "Mẫu áo đấu sân nhà mùa giải 98/99 của CLB Parma Calcio 1913 (I Crociati (Thập Tự Chinh)) gắn liền với thành tích: Cú đúp Vô địch UEFA Cup & Coppa Italia 1998/99. Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1995, 1999) • 1× Cúp C2 Châu Âu (1993) • 1× Siêu cúp Châu Âu (1993) • 3× Coppa Italia."
@@ -21980,7 +21980,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD200",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/parma/champ-9899-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/parma/champ-9899-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 98/99 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Parma Calcio 1913 • Lotto (Mùa 98/99)",
         "story": "Mẫu áo đấu sân khách mùa giải 98/99 của CLB Parma Calcio 1913 (I Crociati (Thập Tự Chinh)) gắn liền với thành tích: Cú đúp Vô địch UEFA Cup & Coppa Italia 1998/99. Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1995, 1999) • 1× Cúp C2 Châu Âu (1993) • 1× Siêu cúp Châu Âu (1993) • 3× Coppa Italia."
@@ -22006,7 +22006,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD200",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/parma/champ-9495-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/parma/champ-9495-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 94/95 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Parma Calcio 1913 • Umbro (Mùa 94/95)",
         "story": "Mẫu áo đấu sân nhà mùa giải 94/95 của CLB Parma Calcio 1913 (I Crociati (Thập Tự Chinh)) gắn liền với thành tích: Vô địch UEFA Cup 1994/95 (Dino Baggio & Gianfranco Zola). Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1995, 1999) • 1× Cúp C2 Châu Âu (1993) • 1× Siêu cúp Châu Âu (1993) • 3× Coppa Italia."
@@ -22051,7 +22051,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#C8102E",
         "shorts": "#4B2E83",
-        "realPhoto": "assets/real-photos/clubs/fiorentina/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/fiorentina/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB ACF Fiorentina • Kappa (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB ACF Fiorentina (La Viola (Sắc Tím Thành Florence)) do hãng Kappa sản xuất tại đấu trường Serie A. Thành tích nổi bật tính đến 12/2026: 2× Serie A (1956, 1969) • 1× Cúp C2 Châu Âu (1961) • 6× Coppa Italia.",
@@ -22078,7 +22078,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#C8102E",
         "shorts": "#4B2E83",
-        "realPhoto": "assets/real-photos/clubs/fiorentina/champ-0001-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/fiorentina/champ-0001-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 00/01 (Diadora)",
         "material": "Trang phục thi đấu chính hãng CLB ACF Fiorentina • Diadora (Mùa 00/01)",
         "story": "Mẫu áo đấu sân nhà mùa giải 00/01 của CLB ACF Fiorentina (La Viola (Sắc Tím Thành Florence)) gắn liền với thành tích: Vô địch Coppa Italia 2000/01 (Rui Costa). Thành tích nổi bật của CLB tính đến 12/2026: 2× Serie A (1956, 1969) • 1× Cúp C2 Châu Âu (1961) • 6× Coppa Italia."
@@ -22104,7 +22104,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#4B2E83",
         "accent": "#C8102E",
         "shorts": "#4B2E83",
-        "realPhoto": "assets/real-photos/clubs/fiorentina/champ-9596-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/fiorentina/champ-9596-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 95/96 (Reebok)",
         "material": "Trang phục thi đấu chính hãng CLB ACF Fiorentina • Reebok (Mùa 95/96)",
         "story": "Mẫu áo đấu sân khách mùa giải 95/96 của CLB ACF Fiorentina (La Viola (Sắc Tím Thành Florence)) gắn liền với thành tích: Vô địch Coppa Italia 1995/96 (Gabriel Batistuta). Thành tích nổi bật của CLB tính đến 12/2026: 2× Serie A (1956, 1969) • 1× Cúp C2 Châu Âu (1961) • 6× Coppa Italia."
@@ -22149,7 +22149,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/sampdoria/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/sampdoria/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB UC Sampdoria • Macron (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB UC Sampdoria (I Blucerchiati (Vòng Xanh - Trắng - Đỏ - Đen)) do hãng Macron sản xuất tại đấu trường Serie B. Thành tích nổi bật tính đến 12/2026: 1× Serie A (1990/91) • 1× Cúp C2 Châu Âu (1990) • 4× Coppa Italia • Á quân Cúp C1 1992.",
@@ -22176,7 +22176,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/sampdoria/champ-9091-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/sampdoria/champ-9091-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 90/91 (Asics)",
         "material": "Trang phục thi đấu chính hãng CLB UC Sampdoria • Asics (Mùa 90/91)",
         "story": "Mẫu áo đấu sân nhà mùa giải 90/91 của CLB UC Sampdoria (I Blucerchiati (Vòng Xanh - Trắng - Đỏ - Đen)) gắn liền với thành tích: Vô địch Serie A 1990/91 (Scudetto lịch sử — Vialli & Mancini). Thành tích nổi bật của CLB tính đến 12/2026: 1× Serie A (1990/91) • 1× Cúp C2 Châu Âu (1990) • 4× Coppa Italia • Á quân Cúp C1 1992."
@@ -22202,7 +22202,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0055A4",
         "accent": "#E30613",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/sampdoria/champ-9091-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/sampdoria/champ-9091-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 90/91 (Asics)",
         "material": "Trang phục thi đấu chính hãng CLB UC Sampdoria • Asics (Mùa 90/91)",
         "story": "Mẫu áo đấu sân khách mùa giải 90/91 của CLB UC Sampdoria (I Blucerchiati (Vòng Xanh - Trắng - Đỏ - Đen)) gắn liền với thành tích: Vô địch Serie A 1990/91 (Scudetto lịch sử — Vialli & Mancini). Thành tích nổi bật của CLB tính đến 12/2026: 1× Serie A (1990/91) • 1× Cúp C2 Châu Âu (1990) • 4× Coppa Italia • Á quân Cúp C1 1992."
@@ -22247,7 +22247,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#004C99",
-        "realPhoto": "assets/real-photos/clubs/deportivo/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/deportivo/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Deportivo La Coruña • Kappa (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB Deportivo La Coruña (Super Depor (Branquiazuis)) do hãng Kappa sản xuất tại đấu trường La Liga 2. Thành tích nổi bật tính đến 12/2026: 1× La Liga (1999/2000) • 2× Copa del Rey • 3× Siêu cúp Tây Ban Nha.",
@@ -22274,7 +22274,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#004C99",
-        "realPhoto": "assets/real-photos/clubs/deportivo/champ-9900-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/deportivo/champ-9900-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 99/00 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Deportivo La Coruña • Adidas (Mùa 99/00)",
         "story": "Mẫu áo đấu sân nhà mùa giải 99/00 của CLB Deportivo La Coruña (Super Depor (Branquiazuis)) gắn liền với thành tích: Vô địch La Liga 1999/2000 (Super Depor). Thành tích nổi bật của CLB tính đến 12/2026: 1× La Liga (1999/2000) • 2× Copa del Rey • 3× Siêu cúp Tây Ban Nha."
@@ -22319,7 +22319,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-sociedad/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/real-sociedad/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Real Sociedad • Macron (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB Real Sociedad (Txuri-urdin (Trắng - Xanh Xứ Basque)) do hãng Macron sản xuất tại đấu trường La Liga. Thành tích nổi bật tính đến 12/2026: 2× La Liga (1980/81, 1981/82) • 3× Copa del Rey (2020) • 1× Siêu cúp Tây Ban Nha.",
@@ -22346,7 +22346,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-sociedad/champ-1920-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/real-sociedad/champ-1920-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 19/20 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Real Sociedad • Macron (Mùa 19/20)",
         "story": "Mẫu áo đấu sân nhà mùa giải 19/20 của CLB Real Sociedad (Txuri-urdin (Trắng - Xanh Xứ Basque)) gắn liền với thành tích: Vô địch Copa del Rey 2019/20 (Thắng Derby xứ Basque). Thành tích nổi bật của CLB tính đến 12/2026: 2× La Liga (1980/81, 1981/82) • 3× Copa del Rey (2020) • 1× Siêu cúp Tây Ban Nha."
@@ -22372,7 +22372,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0067B1",
         "accent": "#111111",
         "shorts": "#0067B1",
-        "realPhoto": "assets/real-photos/clubs/real-sociedad/champ-1920-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/real-sociedad/champ-1920-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 19/20 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Real Sociedad • Macron (Mùa 19/20)",
         "story": "Mẫu áo đấu sân khách mùa giải 19/20 của CLB Real Sociedad (Txuri-urdin (Trắng - Xanh Xứ Basque)) gắn liền với thành tích: Vô địch Copa del Rey 2019/20 (Thắng Derby xứ Basque). Thành tích nổi bật của CLB tính đến 12/2026: 2× La Liga (1980/81, 1981/82) • 3× Copa del Rey (2020) • 1× Siêu cúp Tây Ban Nha."
@@ -22417,7 +22417,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1E224A",
         "accent": "#FFFFFF",
         "shorts": "#1E224A",
-        "realPhoto": "assets/real-photos/clubs/lille/home-2627.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/lille/home-2627.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB LOSC Lille • New Balance (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB LOSC Lille (Les Dogues (Những Chú Chó Ngao)) do hãng New Balance sản xuất tại đấu trường Ligue 1. Thành tích nổi bật tính đến 12/2026: 4× Ligue 1 (1946, 1954, 2011, 2020/21) • 6× Coupe de France • 1× Trophée des Champions.",
@@ -22444,7 +22444,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1E224A",
         "accent": "#FFFFFF",
         "shorts": "#1E224A",
-        "realPhoto": "assets/real-photos/clubs/lille/champ-2021-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/lille/champ-2021-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 20/21 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB LOSC Lille • New Balance (Mùa 20/21)",
         "story": "Mẫu áo đấu sân nhà mùa giải 20/21 của CLB LOSC Lille (Les Dogues (Những Chú Chó Ngao)) gắn liền với thành tích: Vô địch Ligue 1 2020/21 (Lật đổ PSG). Thành tích nổi bật của CLB tính đến 12/2026: 4× Ligue 1 (1946, 1954, 2011, 2020/21) • 6× Coupe de France • 1× Trophée des Champions."
@@ -22470,7 +22470,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E01E26",
         "accent": "#FFFFFF",
         "shorts": "#E01E26",
-        "realPhoto": "assets/real-photos/clubs/lille/champ-2021-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/lille/champ-2021-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 20/21 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB LOSC Lille • New Balance (Mùa 20/21)",
         "story": "Mẫu áo đấu sân khách mùa giải 20/21 của CLB LOSC Lille (Les Dogues (Những Chú Chó Ngao)) gắn liền với thành tích: Vô địch Ligue 1 2020/21 (Lật đổ PSG). Thành tích nổi bật của CLB tính đến 12/2026: 4× Ligue 1 (1946, 1954, 2011, 2020/21) • 6× Coupe de France • 1× Trophée des Champions."
@@ -22515,7 +22515,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/saint-etienne/home-2627.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/saint-etienne/home-2627.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (Hummel)",
         "material": "Trang phục thi đấu chính hãng CLB AS Saint-Étienne • Hummel (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB AS Saint-Étienne (Les Verts (Sắc Xanh Huyền Thoại)) do hãng Hummel sản xuất tại đấu trường Ligue 1. Thành tích nổi bật tính đến 12/2026: 10× Ligue 1 (1957–1981) • 6× Coupe de France • Á quân Cúp C1 1976.",
@@ -22542,7 +22542,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/saint-etienne/champ-1213-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/saint-etienne/champ-1213-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 12/13 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB AS Saint-Étienne • Adidas (Mùa 12/13)",
         "story": "Mẫu áo đấu sân nhà mùa giải 12/13 của CLB AS Saint-Étienne (Les Verts (Sắc Xanh Huyền Thoại)) gắn liền với thành tích: Vô địch Coupe de la Ligue 2012/13 (Aubameyang). Thành tích nổi bật của CLB tính đến 12/2026: 10× Ligue 1 (1957–1981) • 6× Coupe de France • Á quân Cúp C1 1976."
@@ -22568,7 +22568,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00874E",
         "accent": "#FFD700",
         "shorts": "#00874E",
-        "realPhoto": "assets/real-photos/clubs/saint-etienne/champ-1213-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/saint-etienne/champ-1213-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 12/13 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB AS Saint-Étienne • Adidas (Mùa 12/13)",
         "story": "Mẫu áo đấu sân khách mùa giải 12/13 của CLB AS Saint-Étienne (Les Verts (Sắc Xanh Huyền Thoại)) gắn liền với thành tích: Vô địch Coupe de la Ligue 2012/13 (Aubameyang). Thành tích nổi bật của CLB tính đến 12/2026: 10× Ligue 1 (1957–1981) • 6× Coupe de France • Á quân Cúp C1 1976."
@@ -22613,7 +22613,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0055A4",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB FC Dynamo Kyiv • New Balance (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB FC Dynamo Kyiv (Bilo-Syni (Trắng - Xanh)) do hãng New Balance sản xuất tại đấu trường Ukrainian Premier League. Thành tích nổi bật tính đến 12/2026: 2× Cúp C2 Châu Âu (1975, 1986) • 1× Siêu cúp Châu Âu (1975) • 17× Vô địch Ukraine • 13× Vô địch Liên Xô.",
@@ -22640,7 +22640,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0055A4",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/champ-2021-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/champ-2021-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 20/21 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB FC Dynamo Kyiv • New Balance (Mùa 20/21)",
         "story": "Mẫu áo đấu sân nhà mùa giải 20/21 của CLB FC Dynamo Kyiv (Bilo-Syni (Trắng - Xanh)) gắn liền với thành tích: Cú Ăn Ba Quốc Nội Ukraine 2020/21. Thành tích nổi bật của CLB tính đến 12/2026: 2× Cúp C2 Châu Âu (1975, 1986) • 1× Siêu cúp Châu Âu (1975) • 17× Vô địch Ukraine • 13× Vô địch Liên Xô."
@@ -22666,7 +22666,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/champ-2021-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dynamo-kyiv/champ-2021-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 20/21 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB FC Dynamo Kyiv • New Balance (Mùa 20/21)",
         "story": "Mẫu áo đấu sân khách mùa giải 20/21 của CLB FC Dynamo Kyiv (Bilo-Syni (Trắng - Xanh)) gắn liền với thành tích: Cú Ăn Ba Quốc Nội Ukraine 2020/21. Thành tích nổi bật của CLB tính đến 12/2026: 2× Cúp C2 Châu Âu (1975, 1986) • 1× Siêu cúp Châu Âu (1975) • 17× Vô địch Ukraine • 13× Vô địch Liên Xô."
@@ -22711,7 +22711,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#552583",
-        "realPhoto": "assets/real-photos/clubs/anderlecht/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/anderlecht/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB RSC Anderlecht • Joma (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB RSC Anderlecht (Paars-Wit (Tím - Trắng Hoàng Gia)) do hãng Joma sản xuất tại đấu trường Belgian Pro League. Thành tích nổi bật tính đến 12/2026: 2× Cúp C2 Châu Âu (1976, 1978) • 1× UEFA Cup (1983) • 2× Siêu cúp Châu Âu • 34× Vô địch Bỉ.",
@@ -22738,7 +22738,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#552583",
         "accent": "#FFD700",
         "shorts": "#552583",
-        "realPhoto": "assets/real-photos/clubs/anderlecht/champ-1617-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/anderlecht/champ-1617-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 16/17 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB RSC Anderlecht • Adidas (Mùa 16/17)",
         "story": "Mẫu áo đấu sân khách mùa giải 16/17 của CLB RSC Anderlecht (Paars-Wit (Tím - Trắng Hoàng Gia)) gắn liền với thành tích: Vô địch Belgian Pro League 2016/17 (Danh hiệu thứ 34). Thành tích nổi bật của CLB tính đến 12/2026: 2× Cúp C2 Châu Âu (1976, 1978) • 1× UEFA Cup (1983) • 2× Siêu cúp Châu Âu • 34× Vô địch Bỉ."
@@ -22764,7 +22764,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#552583",
-        "realPhoto": "assets/real-photos/clubs/anderlecht/champ-1314-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/anderlecht/champ-1314-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 13/14 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB RSC Anderlecht • Adidas (Mùa 13/14)",
         "story": "Mẫu áo đấu sân nhà mùa giải 13/14 của CLB RSC Anderlecht (Paars-Wit (Tím - Trắng Hoàng Gia)) gắn liền với thành tích: Vô địch Belgian Pro League 2013/14. Thành tích nổi bật của CLB tính đến 12/2026: 2× Cúp C2 Châu Âu (1976, 1978) • 1× UEFA Cup (1983) • 2× Siêu cúp Châu Âu • 34× Vô địch Bỉ."
@@ -22835,7 +22835,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/estudiantes/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/estudiantes/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Ruge)",
         "material": "Trang phục thi đấu chính hãng CLB Estudiantes de La Plata • Ruge (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB Estudiantes de La Plata (El Pincha / Los Pincharratas) do hãng Ruge sản xuất tại đấu trường Liga Profesional Argentina. Thành tích nổi bật tính đến 12/2026: 4× Copa Libertadores (1968, 1969, 1970, 2009) • 1× Cúp Liên lục địa (1968) • 6× VĐQG Argentina.",
@@ -22862,7 +22862,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/estudiantes/champ-2009-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/estudiantes/champ-2009-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2009 (Topper)",
         "material": "Trang phục thi đấu chính hãng CLB Estudiantes de La Plata • Topper (Mùa 2009)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2009 của CLB Estudiantes de La Plata (El Pincha / Los Pincharratas) gắn liền với thành tích: Vô địch Copa Libertadores 2009 (Lần thứ 4 — Juan Sebastián Verón). Thành tích nổi bật của CLB tính đến 12/2026: 4× Copa Libertadores (1968, 1969, 1970, 2009) • 1× Cúp Liên lục địa (1968) • 6× VĐQG Argentina."
@@ -22959,7 +22959,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/olimpia/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/olimpia/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Club Olimpia • Nike (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB Club Olimpia (El Decano / Rey de Copas Paraguay) do hãng Nike sản xuất tại đấu trường Primera División Paraguay. Thành tích nổi bật tính đến 12/2026: 3× Copa Libertadores (1979, 1990, 2002) • 1× Cúp Liên lục địa (1979) • 47× VĐQG Paraguay.",
@@ -22986,7 +22986,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/olimpia/champ-2002-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/olimpia/champ-2002-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2002 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Club Olimpia • Kappa (Mùa 2002)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2002 của CLB Club Olimpia (El Decano / Rey de Copas Paraguay) gắn liền với thành tích: Vô địch Copa Libertadores 2002 (Lần thứ 3 — Kỷ niệm 100 năm). Thành tích nổi bật của CLB tính đến 12/2026: 3× Copa Libertadores (1979, 1990, 2002) • 1× Cúp Liên lục địa (1979) • 47× VĐQG Paraguay."
@@ -23083,7 +23083,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/internacional/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/internacional/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB SC Internacional • Adidas (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB SC Internacional (Colorado (Quỷ Đỏ Porto Alegre)) do hãng Adidas sản xuất tại đấu trường Brasileirão Série A. Thành tích nổi bật tính đến 12/2026: 2× Copa Libertadores (2006, 2010) • 1× FIFA Club World Cup (2006) • 3× Brasileirão (1979 bất bại).",
@@ -23110,7 +23110,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/internacional/champ-2010-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/internacional/champ-2010-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2010 (Reebok)",
         "material": "Trang phục thi đấu chính hãng CLB SC Internacional • Reebok (Mùa 2010)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2010 của CLB SC Internacional (Colorado (Quỷ Đỏ Porto Alegre)) gắn liền với thành tích: Vô địch Copa Libertadores 2010 (Lần thứ 2). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Libertadores (2006, 2010) • 1× FIFA Club World Cup (2006) • 3× Brasileirão (1979 bất bại)."
@@ -23136,7 +23136,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#FFD700",
         "shorts": "#E30613",
-        "realPhoto": "assets/real-photos/clubs/internacional/champ-2010-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/internacional/champ-2010-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2010 (Reebok)",
         "material": "Trang phục thi đấu chính hãng CLB SC Internacional • Reebok (Mùa 2010)",
         "story": "Mẫu áo đấu sân khách mùa giải 2010 của CLB SC Internacional (Colorado (Quỷ Đỏ Porto Alegre)) gắn liền với thành tích: Vô địch Copa Libertadores 2010 (Lần thứ 2). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Libertadores (2006, 2010) • 1× FIFA Club World Cup (2006) • 3× Brasileirão (1979 bất bại)."
@@ -23162,7 +23162,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/internacional/champ-2008-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/internacional/champ-2008-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2008",
         "material": "Trang phục thi đấu CLB SC Internacional (Mùa 2008)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2008 của CLB SC Internacional gắn liền với chức vô địch Copa Sudamericana 2008. Thành tích nổi bật của CLB: 2× Copa Libertadores (2006, 2010) • 1× FIFA Club World Cup (2006) • 3× Brasileirão (1979 bất bại)."
@@ -23188,7 +23188,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#FFD700",
         "shorts": "#E30613",
-        "realPhoto": "assets/real-photos/clubs/internacional/champ-2006-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/internacional/champ-2006-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2006 (Reebok)",
         "material": "Trang phục thi đấu chính hãng CLB SC Internacional • Reebok (Mùa 2006)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2006 của CLB SC Internacional (Colorado (Quỷ Đỏ Porto Alegre)) gắn liền với thành tích: Cú đúp Vô địch FIFA Club World Cup & Copa Libertadores 2006 (Hạ Barcelona 1-0). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Libertadores (2006, 2010) • 1× FIFA Club World Cup (2006) • 3× Brasileirão (1979 bất bại)."
@@ -23233,7 +23233,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/cruzeiro/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/cruzeiro/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2003 (Topper)",
         "material": "Trang phục thi đấu chính hãng CLB Cruzeiro EC • Topper (Mùa 2003)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2003 của CLB Cruzeiro EC (A Raposa / Celeste (Xanh Thiên Thanh)) do hãng Topper sản xuất tại đấu trường Brasileirão Série A. Thành tích nổi bật tính đến 12/2026: 2× Copa Libertadores (1976, 1997) • 4× Brasileirão (1966, 2003, 2013, 2014) • 6× Copa do Brasil (Kỷ lục)."
@@ -23259,7 +23259,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/cruzeiro/champ-1997-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/cruzeiro/champ-1997-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1997",
         "material": "Trang phục thi đấu CLB Cruzeiro EC (Mùa 1997)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1997 của CLB Cruzeiro EC gắn liền với chức vô địch Copa Libertadores 1997. Thành tích nổi bật của CLB: 2× Copa Libertadores (1976, 1997) • 4× Brasileirão (1966, 2003, 2013, 2014) • 6× Copa do Brasil (Kỷ lục)."
@@ -23285,7 +23285,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/cruzeiro/champ-1976-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/cruzeiro/champ-1976-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1976",
         "material": "Trang phục thi đấu CLB Cruzeiro EC (Mùa 1976)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1976 của CLB Cruzeiro EC gắn liền với chức vô địch Copa Libertadores 1976. Thành tích nổi bật của CLB: 2× Copa Libertadores (1976, 1997) • 4× Brasileirão (1966, 2003, 2013, 2014) • 6× Copa do Brasil (Kỷ lục)."
@@ -23330,7 +23330,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/atletico-mineiro/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/atletico-mineiro/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Atlético Mineiro • Nike (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB Atlético Mineiro (Galo (Gà Trống Minas Gerais)) do hãng Nike sản xuất tại đấu trường Brasileirão Série A. Thành tích nổi bật tính đến 12/2026: 1× Copa Libertadores (2013) • 3× Brasileirão (1937, 1971, 2021) • 2× Copa do Brasil.",
@@ -23357,7 +23357,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/atletico-mineiro/champ-2021-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/atletico-mineiro/champ-2021-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2021 (Le Coq Sportif)",
         "material": "Trang phục thi đấu chính hãng CLB Atlético Mineiro • Le Coq Sportif (Mùa 2021)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2021 của CLB Atlético Mineiro (Galo (Gà Trống Minas Gerais)) gắn liền với thành tích: Cú đúp Vô địch Brasileirão & Copa do Brasil 2021 (Hulk). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (2013) • 3× Brasileirão (1937, 1971, 2021) • 2× Copa do Brasil."
@@ -23428,7 +23428,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#003366",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/racing-club/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/racing-club/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Racing Club • Kappa (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB Racing Club (La Academia (Học Viện Bóng Đá)) do hãng Kappa sản xuất tại đấu trường Liga Profesional Argentina. Thành tích nổi bật tính đến 12/2026: 1× Copa Libertadores (1967) • 1× Cúp Liên lục địa (1967) • 1× Copa Sudamericana (2024) • 1× Recopa Sudamericana (2025) • 18× VĐQG Argentina.",
@@ -23455,7 +23455,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#003366",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/racing-club/champ-2024-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/racing-club/champ-2024-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2024 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Racing Club • Kappa (Mùa 2024)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2024 của CLB Racing Club (La Academia (Học Viện Bóng Đá)) gắn liền với thành tích: Vô địch Copa Sudamericana 2024 (Danh hiệu quốc tế sau 36 năm). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1967) • 1× Cúp Liên lục địa (1967) • 1× Copa Sudamericana (2024) • 1× Recopa Sudamericana (2025) • 18× VĐQG Argentina."
@@ -23481,7 +23481,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#55B3E6",
         "accent": "#003366",
         "shorts": "#55B3E6",
-        "realPhoto": "assets/real-photos/clubs/racing-club/champ-2024-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/racing-club/champ-2024-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2024 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Racing Club • Kappa (Mùa 2024)",
         "story": "Mẫu áo đấu sân khách mùa giải 2024 của CLB Racing Club (La Academia (Học Viện Bóng Đá)) gắn liền với thành tích: Vô địch Copa Sudamericana 2024 (Danh hiệu quốc tế sau 36 năm). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1967) • 1× Cúp Liên lục địa (1967) • 1× Copa Sudamericana (2024) • 1× Recopa Sudamericana (2025) • 18× VĐQG Argentina."
@@ -23552,7 +23552,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/pohang-steelers/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/pohang-steelers/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Pohang Steelers • Puma (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB Pohang Steelers (The Steelers (Đội Bóng Thép)) do hãng Puma sản xuất tại đấu trường K League 1. Thành tích nổi bật tính đến 12/2026: 3× AFC Champions League (1997, 1998, 2009) • 5× K League 1 • 6× Korea Cup.",
@@ -23579,7 +23579,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2023-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2023-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2023 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Pohang Steelers • Puma (Mùa 2023)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2023 của CLB Pohang Steelers (The Steelers (Đội Bóng Thép)) gắn liền với thành tích: Vô địch Korea Cup 2023 (Lần thứ 5). Thành tích nổi bật của CLB tính đến 12/2026: 3× AFC Champions League (1997, 1998, 2009) • 5× K League 1 • 6× Korea Cup."
@@ -23605,7 +23605,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2023-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2023-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2023 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Pohang Steelers • Puma (Mùa 2023)",
         "story": "Mẫu áo đấu sân khách mùa giải 2023 của CLB Pohang Steelers (The Steelers (Đội Bóng Thép)) gắn liền với thành tích: Vô địch Korea Cup 2023 (Lần thứ 5). Thành tích nổi bật của CLB tính đến 12/2026: 3× AFC Champions League (1997, 1998, 2009) • 5× K League 1 • 6× Korea Cup."
@@ -23631,7 +23631,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2009-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/pohang-steelers/champ-2009-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 2009",
         "material": "Trang phục thi đấu CLB Pohang Steelers (Mùa 2009)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2009 của CLB Pohang Steelers gắn liền với chức vô địch AFC Champions League 2009. Thành tích nổi bật của CLB: 3× AFC Champions League (1997, 1998, 2009) • 5× K League 1 • 6× Korea Cup."
@@ -23702,7 +23702,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-sadd/home-2627.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/al-sadd/home-2627.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 26/27 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB Al Sadd SC • New Balance (Mùa 26/27)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 26/27 của CLB Al Sadd SC (Al-Zaeem (Ông Chủ Qatar)) do hãng New Balance sản xuất tại đấu trường Qatar Stars League. Thành tích nổi bật tính đến 12/2026: 2× AFC Champions League (1989, 2011) • 18× VĐQG Qatar (Kỷ lục) • 19× Emir Cup.",
@@ -23729,7 +23729,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2122-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2122-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 21/22 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB Al Sadd SC • New Balance (Mùa 21/22)",
         "story": "Mẫu áo đấu sân nhà mùa giải 21/22 của CLB Al Sadd SC (Al-Zaeem (Ông Chủ Qatar)) gắn liền với thành tích: Vô địch Qatar Stars League 2021/22 (Bất bại cả mùa). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Champions League (1989, 2011) • 18× VĐQG Qatar (Kỷ lục) • 19× Emir Cup."
@@ -23755,7 +23755,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2122-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2122-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 21/22 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB Al Sadd SC • New Balance (Mùa 21/22)",
         "story": "Mẫu áo đấu sân khách mùa giải 21/22 của CLB Al Sadd SC (Al-Zaeem (Ông Chủ Qatar)) gắn liền với thành tích: Vô địch Qatar Stars League 2021/22 (Bất bại cả mùa). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Champions League (1989, 2011) • 18× VĐQG Qatar (Kỷ lục) • 19× Emir Cup."
@@ -23781,7 +23781,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2011-third.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-2011-third.webp?v=20261230a1",
         "collarLabel": "Áo đấu áo đấu thứ 3 mùa vô địch 2011",
         "material": "Trang phục thi đấu CLB Al Sadd SC (Mùa 2011)",
         "story": "Mẫu áo đấu áo đấu thứ 3 mùa giải 2011 của CLB Al Sadd SC gắn liền với chức vô địch AFC Champions League 2011. Thành tích nổi bật của CLB: 2× AFC Champions League (1989, 2011) • 18× VĐQG Qatar (Kỷ lục) • 19× Emir Cup."
@@ -23807,7 +23807,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-1989-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/al-sadd/champ-1989-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1989",
         "material": "Trang phục thi đấu CLB Al Sadd SC (Mùa 1989)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1989 của CLB Al Sadd SC gắn liền với chức vô địch AFC Champions League 1989. Thành tích nổi bật của CLB: 2× AFC Champions League (1989, 2011) • 18× VĐQG Qatar (Kỷ lục) • 19× Emir Cup."
@@ -23852,7 +23852,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/esteghlal/home-2425.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/esteghlal/home-2425.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 24/25 (Yousef Jame)",
         "material": "Trang phục thi đấu chính hãng CLB Esteghlal FC • Yousef Jame (Mùa 24/25)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 24/25 của CLB Esteghlal FC (Taj / Hoàng Gia Xanh Tehran) do hãng Yousef Jame sản xuất tại đấu trường Persian Gulf Pro League. Thành tích nổi bật tính đến 12/2026: 2× AFC Champions League (1970, 1991) • 9× VĐQG Iran • 8× Hazfi Cup.",
@@ -23879,7 +23879,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-2122-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-2122-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 21/22 (Majid)",
         "material": "Trang phục thi đấu chính hãng CLB Esteghlal FC • Majid (Mùa 21/22)",
         "story": "Mẫu áo đấu sân nhà mùa giải 21/22 của CLB Esteghlal FC (Taj / Hoàng Gia Xanh Tehran) gắn liền với thành tích: Vô địch Persian Gulf Pro League 2021/22 (Bất bại cả mùa). Thành tích nổi bật của CLB tính đến 12/2026: 2× AFC Champions League (1970, 1991) • 9× VĐQG Iran • 8× Hazfi Cup."
@@ -23905,7 +23905,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-1991-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-1991-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1991",
         "material": "Trang phục thi đấu CLB Esteghlal FC (Mùa 1991)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1991 của CLB Esteghlal FC gắn liền với chức vô địch AFC Champions League 1991. Thành tích nổi bật của CLB: 2× AFC Champions League (1970, 1991) • 9× VĐQG Iran • 8× Hazfi Cup."
@@ -23931,7 +23931,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-1970-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/esteghlal/champ-1970-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1970",
         "material": "Trang phục thi đấu CLB Esteghlal FC (Mùa 1970)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1970 của CLB Esteghlal FC gắn liền với chức vô địch AFC Champions League 1970. Thành tích nổi bật của CLB: 2× AFC Champions League (1970, 1991) • 9× VĐQG Iran • 8× Hazfi Cup."
@@ -24021,7 +24021,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/tp-mazembe/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/tp-mazembe/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Sogam)",
         "material": "Trang phục thi đấu chính hãng CLB TP Mazembe • Sogam (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB TP Mazembe (Les Corbeaux (Bầy Quạ Đen)) do hãng Sogam sản xuất tại đấu trường Linafoot (DR Congo). Thành tích nổi bật tính đến 12/2026: 5× CAF Champions League (1967, 1968, 2009, 2010, 2015) • 2× CAF Confederation Cup • Á quân FIFA Club World Cup 2010.",
@@ -24048,7 +24048,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/tp-mazembe/champ-2015-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/tp-mazembe/champ-2015-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2015 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB TP Mazembe • Adidas (Mùa 2015)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2015 của CLB TP Mazembe (Les Corbeaux (Bầy Quạ Đen)) gắn liền với thành tích: Vô địch CAF Champions League 2015 (Lần thứ 5). Thành tích nổi bật của CLB tính đến 12/2026: 5× CAF Champions League (1967, 1968, 2009, 2010, 2015) • 2× CAF Confederation Cup • Á quân FIFA Club World Cup 2010."
@@ -24074,7 +24074,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/tp-mazembe/champ-2009-away.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/tp-mazembe/champ-2009-away.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân khách mùa vô địch 2009",
         "material": "Trang phục thi đấu CLB TP Mazembe (Mùa 2009)",
         "story": "Mẫu áo đấu sân khách mùa giải 2009 của CLB TP Mazembe gắn liền với chức vô địch CAF Champions League 2009. Thành tích nổi bật của CLB: 5× CAF Champions League (1967, 1968, 2009, 2010, 2015) • 2× CAF Confederation Cup • Á quân FIFA Club World Cup 2010."
@@ -24145,7 +24145,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/raja-casablanca/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/raja-casablanca/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Raja Casablanca • Umbro (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB Raja Casablanca (Les Aigles Verts (Đại Bàng Xanh)) do hãng Umbro sản xuất tại đấu trường Botola Pro (Morocco). Thành tích nổi bật tính đến 12/2026: 3× CAF Champions League (1989, 1997, 1999) • 2× CAF Confederation Cup • 13× Botola Pro • Á quân FIFA Club World Cup 2013.",
@@ -24172,7 +24172,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/raja-casablanca/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/raja-casablanca/champ-2324-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Raja Casablanca • Umbro (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Raja Casablanca (Les Aigles Verts (Đại Bàng Xanh)) gắn liền với thành tích: Cú đúp VĐQG Maroc (Bất bại) & Throne Cup 2023/24. Thành tích nổi bật của CLB tính đến 12/2026: 3× CAF Champions League (1989, 1997, 1999) • 2× CAF Confederation Cup • 13× Botola Pro • Á quân FIFA Club World Cup 2013."
@@ -24295,7 +24295,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/toluca/home-2526.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/toluca/home-2526.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 25/26 (New Balance)",
         "material": "Trang phục thi đấu chính hãng CLB Deportivo Toluca • New Balance (Mùa 25/26)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 25/26 của CLB Deportivo Toluca (Los Diablos Rojos (Quỷ Đỏ Toluca)) do hãng New Balance sản xuất tại đấu trường Liga MX. Thành tích nổi bật tính đến 12/2026: 3× CONCACAF Champions Cup (1968, 2003, 2026) • 11× Liga MX (2025)."
@@ -24392,7 +24392,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#005595",
         "accent": "#FFFFFF",
         "shorts": "#005595",
-        "realPhoto": "assets/real-photos/clubs/seattle-sounders/home-2026.webp?v=20261228new68",
+        "realPhoto": "assets/real-photos/clubs/seattle-sounders/home-2026.webp?v=20261230a1",
         "collarLabel": "Ảnh chụp chính thức áo đấu sân nhà mùa giải 2026 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Seattle Sounders FC • Adidas (Mùa 2026)",
         "story": "Mẫu áo đấu sân nhà chính thức mùa giải 2026 của CLB Seattle Sounders FC (The Rave Green) do hãng Adidas sản xuất tại đấu trường Major League Soccer (MLS). Thành tích nổi bật tính đến 12/2026: 1× CONCACAF Champions League (2022) • 2× MLS Cup (2016, 2019) • 4× US Open Cup.",
@@ -24419,7 +24419,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#005595",
         "accent": "#FFFFFF",
         "shorts": "#005595",
-        "realPhoto": "assets/real-photos/clubs/seattle-sounders/champ-2022-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/seattle-sounders/champ-2022-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2022 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Seattle Sounders FC • Adidas (Mùa 2022)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2022 của CLB Seattle Sounders FC (The Rave Green) gắn liền với thành tích: Vô địch CONCACAF Champions League 2022 (CLB MLS đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions League (2022) • 2× MLS Cup (2016, 2019) • 4× US Open Cup."
@@ -24445,7 +24445,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#5D9732",
         "accent": "#FFFFFF",
         "shorts": "#5D9732",
-        "realPhoto": "assets/real-photos/clubs/seattle-sounders/champ-2019-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/seattle-sounders/champ-2019-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2019 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Seattle Sounders FC • Adidas (Mùa 2019)",
         "story": "Mẫu áo đấu sân khách mùa giải 2019 của CLB Seattle Sounders FC (The Rave Green) gắn liền với thành tích: Vô địch MLS Cup 2019 (Lần thứ 2). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions League (2022) • 2× MLS Cup (2016, 2019) • 4× US Open Cup."
@@ -24490,7 +24490,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#002F6C",
-        "realPhoto": "assets/real-photos/clubs/auckland-city/champ-2024-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/auckland-city/champ-2024-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2024 (Dynasty)",
         "material": "Trang phục thi đấu chính hãng CLB Auckland City FC • Dynasty (Mùa 2024)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2024 của CLB Auckland City FC (The Navy Blues (Gã khổng lồ Châu Đại Dương)) gắn liền với thành tích: Vô địch OFC Champions League 2024 (Lần thứ 12 — Kỷ lục Châu Đại Dương). Thành tích nổi bật của CLB tính đến 12/2026: 12× OFC Champions League (Kỷ lục thế giới) • 10× VĐQG New Zealand • Hạng 3 FIFA Club World Cup 2014."
@@ -24516,7 +24516,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#002F6C",
         "accent": "#FFD700",
         "shorts": "#002F6C",
-        "realPhoto": "assets/real-photos/clubs/auckland-city/champ-2024-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/auckland-city/champ-2024-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2024 (Dynasty)",
         "material": "Trang phục thi đấu chính hãng CLB Auckland City FC • Dynasty (Mùa 2024)",
         "story": "Mẫu áo đấu sân khách mùa giải 2024 của CLB Auckland City FC (The Navy Blues (Gã khổng lồ Châu Đại Dương)) gắn liền với thành tích: Vô địch OFC Champions League 2024 (Lần thứ 12 — Kỷ lục Châu Đại Dương). Thành tích nổi bật của CLB tính đến 12/2026: 12× OFC Champions League (Kỷ lục thế giới) • 10× VĐQG New Zealand • Hạng 3 FIFA Club World Cup 2014."
@@ -24561,7 +24561,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/vasco-da-gama/champ-2000-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/vasco-da-gama/champ-2000-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2000 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB CR Vasco da Gama • Kappa (Mùa 2000)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2000 của CLB CR Vasco da Gama (Gigante da Colina (Gã khổng lồ trên đồi)) gắn liền với thành tích: Cú đúp Vô địch Brasileirão & Copa Mercosur 2000 (Romário). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1998) • 4× Brasileirão Série A • 1× Copa do Brasil (2011) • 1× Copa Mercosur (2000)."
@@ -24587,7 +24587,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#E30613",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/vasco-da-gama/champ-1998-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/vasco-da-gama/champ-1998-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1998",
         "material": "Trang phục thi đấu CLB CR Vasco da Gama (Mùa 1998)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1998 của CLB CR Vasco da Gama gắn liền với chức vô địch Copa Libertadores 1998. Thành tích nổi bật của CLB: 1× Copa Libertadores (1998) • 4× Brasileirão Série A • 1× Copa do Brasil (2011) • 1× Copa Mercosur (2000)."
@@ -24632,7 +24632,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/velez-sarsfield/champ-2024-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/velez-sarsfield/champ-2024-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2024 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB CA Vélez Sarsfield • Kappa (Mùa 2024)",
         "story": "Mẫu áo đấu sân khách mùa giải 2024 của CLB CA Vélez Sarsfield (El Fortín (Pháo Đài)) gắn liền với thành tích: Vô địch Liga Profesional Argentina 2024. Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1994) • 1× Cúp Liên lục địa (1994) • 11× VĐQG Argentina (2024)."
@@ -24658,7 +24658,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/velez-sarsfield/champ-1994-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/velez-sarsfield/champ-1994-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1994 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB CA Vélez Sarsfield • Umbro (Mùa 1994)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1994 của CLB CA Vélez Sarsfield (El Fortín (Pháo Đài)) gắn liền với thành tích: Cú đúp Vô địch Copa Libertadores & Cúp Liên lục địa 1994. Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1994) • 1× Cúp Liên lục địa (1994) • 11× VĐQG Argentina (2024)."
@@ -24703,7 +24703,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#CE1126",
         "accent": "#FFFFFF",
         "shorts": "#002B5C",
-        "realPhoto": "assets/real-photos/clubs/san-lorenzo/champ-2014-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/san-lorenzo/champ-2014-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2014 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB CA San Lorenzo • Lotto (Mùa 2014)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2014 của CLB CA San Lorenzo (El Ciclón (Cơn Lốc Xoáy)) gắn liền với thành tích: Vô địch Copa Libertadores 2014 (Ngôi vương Nam Mỹ đầu tiên). Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (2014) • 1× Copa Sudamericana (2002) • 15× VĐQG Argentina."
@@ -24729,7 +24729,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#CE1126",
         "accent": "#FFFFFF",
         "shorts": "#002B5C",
-        "realPhoto": "assets/real-photos/clubs/san-lorenzo/champ-2002-away.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/san-lorenzo/champ-2002-away.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân khách mùa vô địch 2002",
         "material": "Trang phục thi đấu CLB CA San Lorenzo (Mùa 2002)",
         "story": "Mẫu áo đấu sân khách mùa giải 2002 của CLB CA San Lorenzo gắn liền với chức vô địch Copa Sudamericana 2002. Thành tích nổi bật của CLB: 1× Copa Libertadores (2014) • 1× Copa Sudamericana (2002) • 15× VĐQG Argentina."
@@ -24774,7 +24774,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#E30613",
-        "realPhoto": "assets/real-photos/clubs/argentinos-juniors/champ-2010-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/argentinos-juniors/champ-2010-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2010 (Olympikus)",
         "material": "Trang phục thi đấu chính hãng CLB Argentinos Juniors • Olympikus (Mùa 2010)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2010 của CLB Argentinos Juniors (El Bicho (Cái nôi của Diego Maradona)) gắn liền với thành tích: Vô địch Primera División Argentina Clausura 2010. Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (1985) • 3× VĐQG Argentina (1984, 1985, 2010)."
@@ -24845,7 +24845,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#002B5C",
         "accent": "#E30613",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ldu-quito/champ-2023-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ldu-quito/champ-2023-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2023 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB LDU Quito • Puma (Mùa 2023)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2023 của CLB LDU Quito (Los Albos (Nhà Vua Cúp Nam Mỹ của Ecuador)) gắn liền với thành tích: Cú đúp Vô địch Copa Sudamericana & LigaPro Ecuador 2023. Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (2008) • 2× Copa Sudamericana (2009, 2023) • 2× Recopa Sudamericana • 13× VĐQG Ecuador."
@@ -24871,7 +24871,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ldu-quito/champ-2023-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ldu-quito/champ-2023-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2023 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB LDU Quito • Puma (Mùa 2023)",
         "story": "Mẫu áo đấu sân khách mùa giải 2023 của CLB LDU Quito (Los Albos (Nhà Vua Cúp Nam Mỹ của Ecuador)) gắn liền với thành tích: Cú đúp Vô địch Copa Sudamericana & LigaPro Ecuador 2023. Thành tích nổi bật của CLB tính đến 12/2026: 1× Copa Libertadores (2008) • 2× Copa Sudamericana (2009, 2023) • 2× Recopa Sudamericana • 13× VĐQG Ecuador."
@@ -24987,7 +24987,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#005BAC",
-        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8687-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8687-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 86/87 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB IFK Göteborg • Adidas (Mùa 86/87)",
         "story": "Mẫu áo đấu sân nhà mùa giải 86/87 của CLB IFK Göteborg (Blåvitt (Xanh-Trắng Bắc Âu)) gắn liền với thành tích: Cú đúp Vô địch UEFA Cup 1986/87 (Lần thứ 2) & Allsvenskan. Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1982, 1987) • 18× VĐQG Thụy Điển • 8× Cúp Thụy Điển."
@@ -25013,7 +25013,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#005BAC",
         "accent": "#FFD700",
         "shorts": "#005BAC",
-        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8687-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8687-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 86/87 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB IFK Göteborg • Adidas (Mùa 86/87)",
         "story": "Mẫu áo đấu sân khách mùa giải 86/87 của CLB IFK Göteborg (Blåvitt (Xanh-Trắng Bắc Âu)) gắn liền với thành tích: Cú đúp Vô địch UEFA Cup 1986/87 (Lần thứ 2) & Allsvenskan. Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1982, 1987) • 18× VĐQG Thụy Điển • 8× Cúp Thụy Điển."
@@ -25039,7 +25039,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#005BAC",
-        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8182-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/ifk-goteborg/champ-8182-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 81/82 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB IFK Göteborg • Adidas (Mùa 81/82)",
         "story": "Mẫu áo đấu sân nhà mùa giải 81/82 của CLB IFK Göteborg (Blåvitt (Xanh-Trắng Bắc Âu)) gắn liền với thành tích: Cú Ăn Ba: UEFA Cup, Allsvenskan & Cúp Thụy Điển 1981/82 (Sven-Göran Eriksson). Thành tích nổi bật của CLB tính đến 12/2026: 2× UEFA Cup (1982, 1987) • 18× VĐQG Thụy Điển • 8× Cúp Thụy Điển."
@@ -25084,7 +25084,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ipswich-town/champ-8081-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ipswich-town/champ-8081-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 80/81 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Ipswich Town • Adidas (Mùa 80/81)",
         "story": "Mẫu áo đấu sân nhà mùa giải 80/81 của CLB Ipswich Town (The Tractor Boys) gắn liền với thành tích: Vô địch UEFA Cup 1980/81 (Triều đại Bobby Robson). Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (1981) • 1× Vô địch Anh (1962) • 1× FA Cup (1978)."
@@ -25110,7 +25110,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0044A9",
         "accent": "#E30613",
         "shorts": "#0044A9",
-        "realPhoto": "assets/real-photos/clubs/ipswich-town/champ-8081-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/ipswich-town/champ-8081-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 80/81 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB Ipswich Town • Adidas (Mùa 80/81)",
         "story": "Mẫu áo đấu sân khách mùa giải 80/81 của CLB Ipswich Town (The Tractor Boys) gắn liền với thành tích: Vô địch UEFA Cup 1980/81 (Triều đại Bobby Robson). Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (1981) • 1× Vô địch Anh (1962) • 1× FA Cup (1978)."
@@ -25200,7 +25200,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFD700",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-1516-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-1516-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 15/16 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB CSKA Moscow • Adidas (Mùa 15/16)",
         "story": "Mẫu áo đấu sân nhà mùa giải 15/16 của CLB CSKA Moscow (Đội bóng Quân đội Đỏ-Xanh) gắn liền với thành tích: Vô địch Russian Premier League 2015/16. Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (2005) • 13× VĐQG Nga/Liên Xô • 13× Cúp Quốc gia."
@@ -25226,7 +25226,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D81E28",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-1516-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-1516-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 15/16 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB CSKA Moscow • Adidas (Mùa 15/16)",
         "story": "Mẫu áo đấu sân khách mùa giải 15/16 của CLB CSKA Moscow (Đội bóng Quân đội Đỏ-Xanh) gắn liền với thành tích: Vô địch Russian Premier League 2015/16. Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (2005) • 13× VĐQG Nga/Liên Xô • 13× Cúp Quốc gia."
@@ -25297,7 +25297,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#0038A8",
         "shorts": "#009FE3",
-        "realPhoto": "assets/real-photos/clubs/zenit/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/zenit/champ-2324-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB Zenit St. Petersburg • Joma (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Zenit St. Petersburg (Sine-Belo-Golubye) gắn liền với thành tích: Cú Ăn Ba Quốc Nội Nga 2023/24 (6 mùa VĐQG liên tiếp). Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (2008) • 1× Siêu cúp Châu Âu (2008) • 11× VĐQG Nga/Liên Xô."
@@ -25323,7 +25323,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#009FE3",
         "accent": "#0038A8",
         "shorts": "#009FE3",
-        "realPhoto": "assets/real-photos/clubs/zenit/champ-2324-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/zenit/champ-2324-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 23/24 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB Zenit St. Petersburg • Joma (Mùa 23/24)",
         "story": "Mẫu áo đấu sân khách mùa giải 23/24 của CLB Zenit St. Petersburg (Sine-Belo-Golubye) gắn liền với thành tích: Cú Ăn Ba Quốc Nội Nga 2023/24 (6 mùa VĐQG liên tiếp). Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (2008) • 1× Siêu cúp Châu Âu (2008) • 11× VĐQG Nga/Liên Xô."
@@ -25349,7 +25349,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#0038A8",
         "shorts": "#009FE3",
-        "realPhoto": "assets/real-photos/clubs/zenit/champ-0708-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/zenit/champ-0708-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 07/08 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Zenit St. Petersburg • Puma (Mùa 07/08)",
         "story": "Mẫu áo đấu sân nhà mùa giải 07/08 của CLB Zenit St. Petersburg (Sine-Belo-Golubye) gắn liền với thành tích: Vô địch UEFA Cup & Siêu cúp Châu Âu 2008 (Andrey Arshavin). Thành tích nổi bật của CLB tính đến 12/2026: 1× UEFA Cup (2008) • 1× Siêu cúp Châu Âu (2008) • 11× VĐQG Nga/Liên Xô."
@@ -25394,7 +25394,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/torino/champ-9293-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/torino/champ-9293-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 92/93 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Torino FC • Lotto (Mùa 92/93)",
         "story": "Mẫu áo đấu sân nhà mùa giải 92/93 của CLB Torino FC (Il Toro (Grande Torino)) gắn liền với thành tích: Vô địch Coppa Italia 1992/93 (Danh hiệu thứ 5). Thành tích nổi bật của CLB tính đến 12/2026: 7× Scudetto Serie A • 5× Coppa Italia (1993)."
@@ -25420,7 +25420,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#7B1126",
         "accent": "#D4AF37",
         "shorts": "#7B1126",
-        "realPhoto": "assets/real-photos/clubs/torino/champ-9293-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/torino/champ-9293-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 92/93 (Lotto)",
         "material": "Trang phục thi đấu chính hãng CLB Torino FC • Lotto (Mùa 92/93)",
         "story": "Mẫu áo đấu sân khách mùa giải 92/93 của CLB Torino FC (Il Toro (Grande Torino)) gắn liền với thành tích: Vô địch Coppa Italia 1992/93 (Danh hiệu thứ 5). Thành tích nổi bật của CLB tính đến 12/2026: 7× Scudetto Serie A • 5× Coppa Italia (1993)."
@@ -25465,7 +25465,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#B71C1C",
         "accent": "#FFFFFF",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/bologna/champ-2425-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/bologna/champ-2425-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 24/25 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Bologna FC 1909 • Macron (Mùa 24/25)",
         "story": "Mẫu áo đấu sân nhà mùa giải 24/25 của CLB Bologna FC 1909 (I Rossoblù) gắn liền với thành tích: Vô địch Coppa Italia 2024/25 (Danh hiệu lớn sau 51 năm). Thành tích nổi bật của CLB tính đến 12/2026: 7× Scudetto Serie A • 3× Coppa Italia (2025) • 1× UEFA Intertoto Cup (1998)."
@@ -25491,7 +25491,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1A2B56",
         "accent": "#FFFFFF",
         "shorts": "#1A2B56",
-        "realPhoto": "assets/real-photos/clubs/bologna/champ-2425-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/bologna/champ-2425-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 24/25 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Bologna FC 1909 • Macron (Mùa 24/25)",
         "story": "Mẫu áo đấu sân khách mùa giải 24/25 của CLB Bologna FC 1909 (I Rossoblù) gắn liền với thành tích: Vô địch Coppa Italia 2024/25 (Danh hiệu lớn sau 51 năm). Thành tích nổi bật của CLB tính đến 12/2026: 7× Scudetto Serie A • 3× Coppa Italia (2025) • 1× UEFA Intertoto Cup (1998)."
@@ -25536,7 +25536,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0A2240",
         "accent": "#FFD700",
         "shorts": "#0A2240",
-        "realPhoto": "assets/real-photos/clubs/genoa/champ-9091-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/genoa/champ-9091-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 90/91 (Erreà)",
         "material": "Trang phục thi đấu chính hãng CLB Genoa CFC • Erreà (Mùa 90/91)",
         "story": "Mẫu áo đấu sân nhà mùa giải 90/91 của CLB Genoa CFC (Il Grifone (CLB lâu đời nhất nước Ý)) gắn liền với thành tích: Di sản 9× Scudetto Serie A & Cúp Anh-Ý 1996 (CLB lâu đời nhất Ý). Thành tích nổi bật của CLB tính đến 12/2026: 9× Scudetto Serie A • 1× Coppa Italia (1937) • 1× Cúp Anh-Ý (1996)."
@@ -25562,7 +25562,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#A6192E",
         "accent": "#FFD700",
         "shorts": "#A6192E",
-        "realPhoto": "assets/real-photos/clubs/genoa/champ-9091-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/genoa/champ-9091-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 90/91 (Erreà)",
         "material": "Trang phục thi đấu chính hãng CLB Genoa CFC • Erreà (Mùa 90/91)",
         "story": "Mẫu áo đấu sân khách mùa giải 90/91 của CLB Genoa CFC (Il Grifone (CLB lâu đời nhất nước Ý)) gắn liền với thành tích: Di sản 9× Scudetto Serie A & Cúp Anh-Ý 1996 (CLB lâu đời nhất Ý). Thành tích nổi bật của CLB tính đến 12/2026: 9× Scudetto Serie A • 1× Coppa Italia (1937) • 1× Cúp Anh-Ý (1996)."
@@ -25607,7 +25607,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/wolfsburg/champ-0809-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/wolfsburg/champ-0809-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 08/09 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB VfL Wolfsburg • Nike (Mùa 08/09)",
         "story": "Mẫu áo đấu sân nhà mùa giải 08/09 của CLB VfL Wolfsburg (Die Wölfe (Bầy Sói Xanh)) gắn liền với thành tích: Vô địch Bundesliga 2008/09 (Grafite & Edin Džeko). Thành tích nổi bật của CLB tính đến 12/2026: 1× Bundesliga (2008/09) • 1× DFB-Pokal (2014/15) • 1× Siêu cúp Đức (2015)."
@@ -25633,7 +25633,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#65B32E",
         "accent": "#111111",
         "shorts": "#65B32E",
-        "realPhoto": "assets/real-photos/clubs/wolfsburg/champ-0809-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/wolfsburg/champ-0809-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 08/09 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB VfL Wolfsburg • Nike (Mùa 08/09)",
         "story": "Mẫu áo đấu sân khách mùa giải 08/09 của CLB VfL Wolfsburg (Die Wölfe (Bầy Sói Xanh)) gắn liền với thành tích: Vô địch Bundesliga 2008/09 (Grafite & Edin Džeko). Thành tích nổi bật của CLB tính đến 12/2026: 1× Bundesliga (2008/09) • 1× DFB-Pokal (2014/15) • 1× Siêu cúp Đức (2015)."
@@ -25768,7 +25768,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#0E1F3D",
-        "realPhoto": "assets/real-photos/clubs/bordeaux/champ-0809-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/bordeaux/champ-0809-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 08/09 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Girondins de Bordeaux • Puma (Mùa 08/09)",
         "story": "Mẫu áo đấu sân nhà mùa giải 08/09 của CLB Girondins de Bordeaux (Les Girondins) gắn liền với thành tích: Cú đúp Vô địch Ligue 1 (Lần thứ 6) & Coupe de la Ligue 2008/09. Thành tích nổi bật của CLB tính đến 12/2026: 6× Ligue 1 (2009) • 4× Coupe de France • 3× Coupe de la Ligue."
@@ -25794,7 +25794,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0E1F3D",
         "accent": "#D4AF37",
         "shorts": "#0E1F3D",
-        "realPhoto": "assets/real-photos/clubs/bordeaux/champ-0809-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/bordeaux/champ-0809-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 08/09 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Girondins de Bordeaux • Puma (Mùa 08/09)",
         "story": "Mẫu áo đấu sân khách mùa giải 08/09 của CLB Girondins de Bordeaux (Les Girondins) gắn liền với thành tích: Cú đúp Vô địch Ligue 1 (Lần thứ 6) & Coupe de la Ligue 2008/09. Thành tích nổi bật của CLB tính đến 12/2026: 6× Ligue 1 (2009) • 4× Coupe de France • 3× Coupe de la Ligue."
@@ -25839,7 +25839,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#FFFFFF",
         "shorts": "#FFDF00",
-        "realPhoto": "assets/real-photos/clubs/nantes/champ-0001-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/nantes/champ-0001-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 00/01 (Le Coq Sportif)",
         "material": "Trang phục thi đấu chính hãng CLB FC Nantes • Le Coq Sportif (Mùa 00/01)",
         "story": "Mẫu áo đấu sân nhà mùa giải 00/01 của CLB FC Nantes (Les Canaris (Chim Hoàng Yến)) gắn liền với thành tích: Vô địch Ligue 1 2000/01 (Danh hiệu thứ 8). Thành tích nổi bật của CLB tính đến 12/2026: 8× Ligue 1 (2001) • 4× Coupe de France (2022) • 3× Trophée des Champions."
@@ -25865,7 +25865,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFDF00",
         "accent": "#FFFFFF",
         "shorts": "#FFDF00",
-        "realPhoto": "assets/real-photos/clubs/nantes/champ-0001-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/nantes/champ-0001-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 00/01 (Le Coq Sportif)",
         "material": "Trang phục thi đấu chính hãng CLB FC Nantes • Le Coq Sportif (Mùa 00/01)",
         "story": "Mẫu áo đấu sân khách mùa giải 00/01 của CLB FC Nantes (Les Canaris (Chim Hoàng Yến)) gắn liền với thành tích: Vô địch Ligue 1 2000/01 (Danh hiệu thứ 8). Thành tích nổi bật của CLB tính đến 12/2026: 8× Ligue 1 (2001) • 4× Coupe de France (2022) • 3× Trophée des Champions."
@@ -25910,7 +25910,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/club-brugge/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/club-brugge/champ-2324-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Club Brugge • Macron (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Club Brugge (Blauw-Zwart (Xanh-Đen)) gắn liền với thành tích: Vô địch Belgian Pro League 2023/24 (Danh hiệu thứ 19). Thành tích nổi bật của CLB tính đến 12/2026: 19× VĐQG Bỉ (2024) • 11× Cúp Quốc gia Bỉ • 17× Siêu cúp Bỉ • Á quân Cúp C1 1978."
@@ -25936,7 +25936,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0055A4",
         "accent": "#FFFFFF",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/club-brugge/champ-2324-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/club-brugge/champ-2324-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 23/24 (Macron)",
         "material": "Trang phục thi đấu chính hãng CLB Club Brugge • Macron (Mùa 23/24)",
         "story": "Mẫu áo đấu sân khách mùa giải 23/24 của CLB Club Brugge (Blauw-Zwart (Xanh-Đen)) gắn liền với thành tích: Vô địch Belgian Pro League 2023/24 (Danh hiệu thứ 19). Thành tích nổi bật của CLB tính đến 12/2026: 19× VĐQG Bỉ (2024) • 11× Cúp Quốc gia Bỉ • 17× Siêu cúp Bỉ • Á quân Cúp C1 1978."
@@ -25981,7 +25981,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#E30613",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/dinamo-zagreb/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dinamo-zagreb/champ-2324-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Castore)",
         "material": "Trang phục thi đấu chính hãng CLB GNK Dinamo Zagreb • Castore (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB GNK Dinamo Zagreb (Modri (Sắc Xanh Zagreb)) gắn liền với thành tích: Cú đúp VĐQG Croatia (Lần thứ 25) & Cúp Quốc gia 2023/24. Thành tích nổi bật của CLB tính đến 12/2026: 25× VĐQG Croatia • 17× Cúp Quốc gia Croatia • 1× Inter-Cities Fairs Cup (1967)."
@@ -26007,7 +26007,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#E30613",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/dinamo-zagreb/champ-2324-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dinamo-zagreb/champ-2324-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 23/24 (Castore)",
         "material": "Trang phục thi đấu chính hãng CLB GNK Dinamo Zagreb • Castore (Mùa 23/24)",
         "story": "Mẫu áo đấu sân khách mùa giải 23/24 của CLB GNK Dinamo Zagreb (Modri (Sắc Xanh Zagreb)) gắn liền với thành tích: Cú đúp VĐQG Croatia (Lần thứ 25) & Cúp Quốc gia 2023/24. Thành tích nổi bật của CLB tính đến 12/2026: 25× VĐQG Croatia • 17× Cúp Quốc gia Croatia • 1× Inter-Cities Fairs Cup (1967)."
@@ -26097,7 +26097,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#0A2240",
         "shorts": "#E30613",
-        "realPhoto": "assets/real-photos/clubs/rb-salzburg/champ-2223-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/rb-salzburg/champ-2223-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 22/23 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Red Bull Salzburg • Nike (Mùa 22/23)",
         "story": "Mẫu áo đấu sân nhà mùa giải 22/23 của CLB Red Bull Salzburg (Die Roten Bullen) gắn liền với thành tích: Vô địch Austrian Bundesliga 2022/23 (10 mùa liên tiếp). Thành tích nổi bật của CLB tính đến 12/2026: 17× VĐQG Áo (10 mùa liên tiếp 2014–2023) • 9× Cúp Quốc gia Áo."
@@ -26123,7 +26123,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#0A2240",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/rb-salzburg/champ-2223-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/rb-salzburg/champ-2223-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 22/23 (Nike)",
         "material": "Trang phục thi đấu chính hãng CLB Red Bull Salzburg • Nike (Mùa 22/23)",
         "story": "Mẫu áo đấu sân khách mùa giải 22/23 của CLB Red Bull Salzburg (Die Roten Bullen) gắn liền với thành tích: Vô địch Austrian Bundesliga 2022/23 (10 mùa liên tiếp). Thành tích nổi bật của CLB tính đến 12/2026: 17× VĐQG Áo (10 mùa liên tiếp 2014–2023) • 9× Cúp Quốc gia Áo."
@@ -26393,7 +26393,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#0055A4",
-        "realPhoto": "assets/real-photos/clubs/enyimba/champ-1314-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/enyimba/champ-1314-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 13/14 (Joma)",
         "material": "Trang phục thi đấu chính hãng CLB Enyimba FC • Joma (Mùa 13/14)",
         "story": "Mẫu áo đấu sân nhà mùa giải 13/14 của CLB Enyimba FC (The People's Elephant) gắn liền với thành tích: Vô địch Federation Cup Nigeria 2013 & 2014 (2× CAF Champions League). Thành tích nổi bật của CLB tính đến 12/2026: 2× CAF Champions League (2003, 2004) • 2× CAF Super Cup • 9× VĐQG Nigeria (Kỷ lục)."
@@ -26464,7 +26464,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/es-setif/champ-1415-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/es-setif/champ-1415-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 14/15 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB ES Sétif • Umbro (Mùa 14/15)",
         "story": "Mẫu áo đấu sân nhà mùa giải 14/15 của CLB ES Sétif (L'Aigle Noir (Đại Bàng Đen)) gắn liền với thành tích: Vô địch CAF Champions League 2014 & Ligue 1 Algeria 2014/15. Thành tích nổi bật của CLB tính đến 12/2026: 2× CAF Champions League (1988, 2014) • 1× CAF Super Cup (2015) • 8× VĐQG Algeria."
@@ -26490,7 +26490,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#D4AF37",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/es-setif/champ-1415-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/es-setif/champ-1415-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 14/15 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB ES Sétif • Umbro (Mùa 14/15)",
         "story": "Mẫu áo đấu sân khách mùa giải 14/15 của CLB ES Sétif (L'Aigle Noir (Đại Bàng Đen)) gắn liền với thành tích: Vô địch CAF Champions League 2014 & Ligue 1 Algeria 2014/15. Thành tích nổi bật của CLB tính đến 12/2026: 2× CAF Champions League (1988, 2014) • 1× CAF Super Cup (2015) • 8× VĐQG Algeria."
@@ -26561,7 +26561,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#D81E28",
-        "realPhoto": "assets/real-photos/clubs/asante-kotoko/champ-2122-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/asante-kotoko/champ-2122-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 21/22 (Erreà)",
         "material": "Trang phục thi đấu chính hãng CLB Asante Kotoko SC • Erreà (Mùa 21/22)",
         "story": "Mẫu áo đấu sân nhà mùa giải 21/22 của CLB Asante Kotoko SC (The Porcupine Warriors) gắn liền với thành tích: Vô địch Ghana Premier League 2021/22 (Danh hiệu thứ 24). Thành tích nổi bật của CLB tính đến 12/2026: 2× CAF Champions League (1970, 1983) • 24× VĐQG Ghana (Kỷ lục) • 9× Ghanaian FA Cup."
@@ -26658,7 +26658,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#5A1B47",
-        "realPhoto": "assets/real-photos/clubs/saprissa/champ-2324-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/saprissa/champ-2324-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 23/24 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB Deportivo Saprissa • Kappa (Mùa 23/24)",
         "story": "Mẫu áo đấu sân nhà mùa giải 23/24 của CLB Deportivo Saprissa (El Monstruo Morado (Quái Vật Tím)) gắn liền với thành tích: Vô địch Liga FPD Costa Rica 2023/24 (Kỷ lục 40 lần vô địch). Thành tích nổi bật của CLB tính đến 12/2026: 3× CONCACAF Champions Cup (1993, 1995, 2005) • 40× VĐQG Costa Rica (Kỷ lục) • Hạng 3 Club WC 2005."
@@ -26781,7 +26781,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#002B5C",
         "accent": "#C59B27",
         "shorts": "#002B5C",
-        "realPhoto": "assets/real-photos/clubs/pumas-unam/champ-1011-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/pumas-unam/champ-1011-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 10/11 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB Pumas UNAM • Puma (Mùa 10/11)",
         "story": "Mẫu áo đấu sân nhà mùa giải 10/11 của CLB Pumas UNAM (Los Pumas (Đại học Quốc gia Mexico)) gắn liền với thành tích: Vô địch Liga MX Clausura 2011 (Danh hiệu thứ 7). Thành tích nổi bật của CLB tính đến 12/2026: 3× CONCACAF Champions Cup (1980, 1982, 1989) • 7× Liga MX • 1× Copa Interamericana."
@@ -26904,7 +26904,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/dc-united/champ-2004-home.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dc-united/champ-2004-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2004 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB D.C. United • Adidas (Mùa 2004)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2004 của CLB D.C. United (Black-and-Red) gắn liền với thành tích: Vô địch MLS Cup 2004 (Danh hiệu thứ 4). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1998) • 1× Copa Interamericana (1998) • 4× MLS Cup • 4× Supporters' Shield."
@@ -26930,7 +26930,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/dc-united/champ-2004-away.webp?v=20261228champ170",
+        "realPhoto": "assets/real-photos/clubs/dc-united/champ-2004-away.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân khách mùa vô địch 2004 (Adidas)",
         "material": "Trang phục thi đấu chính hãng CLB D.C. United • Adidas (Mùa 2004)",
         "story": "Mẫu áo đấu sân khách mùa giải 2004 của CLB D.C. United (Black-and-Red) gắn liền với thành tích: Vô địch MLS Cup 2004 (Danh hiệu thứ 4). Thành tích nổi bật của CLB tính đến 12/2026: 1× CONCACAF Champions Cup (1998) • 1× Copa Interamericana (1998) • 4× MLS Cup • 4× Supporters' Shield."
@@ -26956,7 +26956,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#E30613",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/dc-united/champ-1998-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/dc-united/champ-1998-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1998",
         "material": "Trang phục thi đấu CLB D.C. United (Mùa 1998)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1998 của CLB D.C. United gắn liền với chức vô địch CONCACAF Champions Cup / League 1998. Thành tích nổi bật của CLB: 1× CONCACAF Champions Cup (1998) • 1× Copa Interamericana (1998) • 4× MLS Cup • 4× Supporters' Shield."
@@ -27001,7 +27001,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#7B1126",
-        "realPhoto": "assets/real-photos/clubs/lanus/champ-2025-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/lanus/champ-2025-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2025 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB CA Lanús • Umbro (Mùa 2025)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2025 của CLB CA Lanús (El Granate (Sắc Đỏ Đô)) gắn liền với thành tích: Vô địch Copa Sudamericana 2025 (Lần thứ 2 trong lịch sử CLB). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Sudamericana (2013, 2025) • 2× VĐQG Argentina (2007, 2016) • 1× Copa CONMEBOL (1996)."
@@ -27072,7 +27072,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#E91E63",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/independiente-del-valle/champ-2022-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/independiente-del-valle/champ-2022-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2022 (Marathon)",
         "material": "Trang phục thi đấu chính hãng CLB Independiente del Valle • Marathon (Mùa 2022)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2022 của CLB Independiente del Valle (Los Negriazules (Kẻ Diệt Ông Lớn)) gắn liền với thành tích: Vô địch Copa Sudamericana 2022 (Lần thứ 2 — Hạ São Paulo 2-0). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Sudamericana (2019, 2022) • 1× Recopa Sudamericana (2023) • 1× VĐQG Ecuador (2021)."
@@ -27143,7 +27143,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/athletico-paranaense/champ-2021-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/athletico-paranaense/champ-2021-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2021 (Umbro)",
         "material": "Trang phục thi đấu chính hãng CLB Athletico Paranaense • Umbro (Mùa 2021)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2021 của CLB Athletico Paranaense (Furacão (Cơn Bão Đỏ-Đen)) gắn liền với thành tích: Vô địch Copa Sudamericana 2021 (Lần thứ 2 trong 4 năm). Thành tích nổi bật của CLB tính đến 12/2026: 2× Copa Sudamericana (2018, 2021) • 1× Brasileirão Série A (2001) • 1× Copa do Brasil (2019)."
@@ -27169,7 +27169,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/athletico-paranaense/champ-2018-away.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/athletico-paranaense/champ-2018-away.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân khách mùa vô địch 2018",
         "material": "Trang phục thi đấu CLB Athletico Paranaense (Mùa 2018)",
         "story": "Mẫu áo đấu sân khách mùa giải 2018 của CLB Athletico Paranaense gắn liền với chức vô địch Copa Sudamericana 2018. Thành tích nổi bật của CLB: 2× Copa Sudamericana (2018, 2021) • 1× Brasileirão Série A (2001) • 1× Copa do Brasil (2019)."
@@ -27529,7 +27529,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#0038A8",
         "accent": "#FFFFFF",
         "shorts": "#0038A8",
-        "realPhoto": "assets/real-photos/clubs/maccabi-tel-aviv/champ-1971-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/maccabi-tel-aviv/champ-1971-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1971 (Fila)",
         "material": "Trang phục thi đấu chính hãng CLB Maccabi Tel Aviv • Fila (Mùa 1971)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1971 của CLB Maccabi Tel Aviv (The Yellows (Sắc Vàng-Xanh)) gắn liền với thành tích: Vô địch Asian Club Championship 1971 (Lần thứ 2 — 1969 & 1971). Thành tích nổi bật của CLB tính đến 12/2026: 2× Asian Club Championship (1969, 1971) • 26× VĐQG Israel (Kỷ lục) • 24× Cúp Israel."
@@ -28886,7 +28886,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#00843D",
         "accent": "#FFFFFF",
         "shorts": "#00843D",
-        "realPhoto": "assets/real-photos/clubs/js-kabylie/champ-1990-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/js-kabylie/champ-1990-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1990 (Kappa)",
         "material": "Trang phục thi đấu chính hãng CLB JS Kabylie • Kappa (Mùa 1990)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1990 của CLB JS Kabylie (Les Canaris (Chim Hoàng Yến Kabylie)) gắn liền với thành tích: Vô địch Cúp C1 Châu Phi 1990 (Lần thứ 2 — 1981 & 1990). Thành tích nổi bật của CLB tính đến 12/2026: 2× Cúp C1 Châu Phi (1981, 1990) • 1× Cúp C2 Châu Phi (1995) • 3× CAF Cup • 14× VĐQG Algeria (Kỷ lục)."
@@ -29587,7 +29587,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#8B0029",
         "accent": "#FFFFFF",
         "shorts": "#002B5C",
-        "realPhoto": "assets/real-photos/clubs/atlante/champ-2009-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/atlante/champ-2009-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 08/09 (Charly)",
         "material": "Trang phục thi đấu chính hãng CLB Atlante FC • Charly (Mùa 08/09)",
         "story": "Mẫu áo đấu sân nhà mùa giải 08/09 của CLB Atlante FC (Potros de Hierro (Ngựa Sắt)) gắn liền với thành tích: Vô địch CONCACAF Champions League 2008/09 (Lần thứ 2 — 1983 & 2009). Thành tích nổi bật của CLB tính đến 12/2026: 2× CONCACAF Champions Cup / League (1983, 2008/09) • 3× Liga MX • 3× Copa MX."
@@ -29748,7 +29748,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111111",
         "accent": "#FFFFFF",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/alajuelense/champ-2004-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/alajuelense/champ-2004-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 2004 (Puma)",
         "material": "Trang phục thi đấu chính hãng CLB LD Alajuelense • Puma (Mùa 2004)",
         "story": "Mẫu áo đấu sân nhà mùa giải 2004 của CLB LD Alajuelense (La Liga / Los Manudos (Sư Tử Đỏ-Đen)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 2004 (Lần thứ 2 — Thắng Saprissa 5-1). Thành tích nổi bật của CLB tính đến 12/2026: 2× CONCACAF Champions Cup (1986, 2004) • 30× VĐQG Costa Rica • 2× CONCACAF Central American Cup."
@@ -29909,7 +29909,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111111",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/necaxa/champ-1999-home.webp?v=20261228champ231",
+        "realPhoto": "assets/real-photos/clubs/necaxa/champ-1999-home.webp?v=20261230a1",
         "collarLabel": "Ảnh thật áo đấu sân nhà mùa vô địch 1999 (Pirma)",
         "material": "Trang phục thi đấu chính hãng CLB Club Necaxa • Pirma (Mùa 1999)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1999 của CLB Club Necaxa (Los Rayos (Tia Chớp Đỏ-Trắng)) gắn liền với thành tích: Vô địch CONCACAF Champions Cup 1999 (Lần thứ 2) & Hạng 3 Club World Cup 2000. Thành tích nổi bật của CLB tính đến 12/2026: 2× CONCACAF Champions Cup (1975 — Atlético Español, 1999) • 3× Liga MX • Hạng 3 FIFA Club WC 2000."
@@ -30006,7 +30006,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#D4AF37",
         "shorts": "#111111",
-        "realPhoto": "assets/real-photos/clubs/cd-olimpia/champ-1972-home.webp?v=20261228all11",
+        "realPhoto": "assets/real-photos/clubs/cd-olimpia/champ-1972-home.webp?v=20261230a1",
         "collarLabel": "Áo đấu sân nhà mùa vô địch 1972",
         "material": "Trang phục thi đấu CLB CD Olimpia (Honduras) (Mùa 1972)",
         "story": "Mẫu áo đấu sân nhà mùa giải 1972 của CLB CD Olimpia (Honduras) gắn liền với chức vô địch CONCACAF Champions Cup / League 1972. Thành tích nổi bật của CLB: 2× CONCACAF Champions Cup (1972, 1988) • 2× CONCACAF League (2017, 2022) • 39× VĐQG Honduras (Kỷ lục)."
