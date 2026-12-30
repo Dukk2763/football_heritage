@@ -3384,7 +3384,7 @@ window.STUDIO_DARK_MAP = {
   "assets/real-photos/tournaments/GAB-2021-afcon.png": "assets/cutouts/tournaments/GAB-2021-afcon.webp?v=20261225gab1",
   "assets/real-photos/tournaments/GAM-2021-afcon.png": "assets/cutouts/tournaments/GAM-2021-afcon.webp?v=20261226gam1",
   "assets/real-photos/tournaments/GER-1934-worldcup.png": "assets/cutouts/tournaments/GER-1934-worldcup.webp?v=20261219real3db",
-  "assets/real-photos/tournaments/GER-1938-worldcup.png": "assets/cutouts/tournaments/GER-1938-worldcup.webp?v=20261224ger3",
+  "assets/real-photos/tournaments/GER-1938-worldcup.png": "assets/cutouts/tournaments/GER-1938-worldcup.webp?v=20261230ger38",
   "assets/real-photos/tournaments/GER-1958-worldcup.png": "assets/cutouts/tournaments/GER-1958-worldcup.webp?v=20261224ger3",
   "assets/real-photos/tournaments/GER-1962-worldcup.png": "assets/cutouts/tournaments/GER-1962-worldcup.webp?v=20261224ger3",
   "assets/real-photos/tournaments/GER-1966-worldcup.png": "assets/cutouts/tournaments/GER-1966-worldcup.webp?v=20261224ger3",
@@ -6123,5 +6123,6 @@ window.STUDIO_DARK_MAP = {
   "assets/cutouts/world/BAH-away.webp": "assets/cutouts/world/BAH-away.webp?v=20261230d7",
   "assets/cutouts/world/AIA-home.webp": "assets/cutouts/world/AIA-home.webp?v=20261230d7",
   "assets/cutouts/world/AIA-away.webp": "assets/cutouts/world/AIA-away.webp?v=20261230d7",
-  "assets/cutouts/history/SMR/2024-away-94690.webp": "assets/cutouts/history/SMR/2024-away-94690.webp?v=20261230d7"
+  "assets/cutouts/history/SMR/2024-away-94690.webp": "assets/cutouts/history/SMR/2024-away-94690.webp?v=20261230d7",
+  "assets/cutouts/tournaments/GER-1938-worldcup.webp": "assets/cutouts/tournaments/GER-1938-worldcup.webp?v=20261230ger38"
 };
