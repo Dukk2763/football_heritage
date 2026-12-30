@@ -6004,5 +6004,16 @@ window.STUDIO_DARK_MAP = {
   "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-home.webp": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-home.webp?v=20261230b1",
   "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-home-sieu-cup-quoc-gia.webp": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-home-sieu-cup-quoc-gia.webp?v=20261230b1",
   "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-away.webp": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-away.webp?v=20261230b1",
-  "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-third.webp": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-third.webp?v=20261230b1"
+  "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-third.webp": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2023-third.webp?v=20261230b1",
+  "assets/real-photos/clubs/real-madrid/champ-9798-home.webp": "assets/real-photos/clubs/real-madrid/champ-9798-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/real-madrid/champ-5859-home.webp": "assets/real-photos/clubs/real-madrid/champ-5859-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/real-madrid/champ-5758-home.webp": "assets/real-photos/clubs/real-madrid/champ-5758-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/real-madrid/champ-5657-home.webp": "assets/real-photos/clubs/real-madrid/champ-5657-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/inter-milan/champ-6465-home.webp": "assets/real-photos/clubs/inter-milan/champ-6465-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/ajax/champ-9495-away.webp": "assets/real-photos/clubs/ajax/champ-9495-away.webp?v=20261230c1",
+  "assets/real-photos/clubs/ajax/champ-7273-home.webp": "assets/real-photos/clubs/ajax/champ-7273-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/nottingham-forest/champ-7879-home.webp": "assets/real-photos/clubs/nottingham-forest/champ-7879-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/feyenoord/champ-7374-home.webp": "assets/real-photos/clubs/feyenoord/champ-7374-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/monchengladbach/champ-7879-home.webp": "assets/real-photos/clubs/monchengladbach/champ-7879-home.webp?v=20261230c1",
+  "assets/real-photos/clubs/cska-moscow/champ-0405-home.webp": "assets/real-photos/clubs/cska-moscow/champ-0405-home.webp?v=20261230c1"
 };

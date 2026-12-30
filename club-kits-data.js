@@ -515,7 +515,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#4C1D95",
         "accent": "#1E3A8A",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-9798-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-9798-home.webp?v=20261230c1",
         "collarLabel": "Cổ bẻ tím-trắng • Kelme",
         "material": "Trang phục thi đấu chính thức Real Madrid mùa 1997/98 (Kelme • Teka)",
         "story": "Chiếc áo trắng Kelme cổ tím lịch sử Real Madrid mặc trong trận chung kết UEFA Champions League 1998 tại Amsterdam, đánh bại Juventus 1–0 bằng bàn thắng của Predrag Mijatović để giành danh hiệu C1 thứ 7 (La Séptima)."
@@ -653,7 +653,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1F2937",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5859-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5859-home.webp?v=20261230c1",
         "collarLabel": "Cổ V cổ điển • Sân nhà",
         "material": "Trang phục thi đấu chính thức Real Madrid mùa 1958/59",
         "story": "Mẫu áo trắng dài tay Real Madrid mặc ở chung kết Cúp C1 Châu Âu 1959 tại Stuttgart, đánh bại Stade de Reims 2–0 nhờ công Enrique Mateos và Alfredo Di Stéfano."
@@ -679,7 +679,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1F2937",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5758-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5758-home.webp?v=20261230c1",
         "collarLabel": "Cổ V cổ điển • Sân nhà",
         "material": "Trang phục thi đấu chính thức Real Madrid mùa 1957/58",
         "story": "Mẫu áo trắng dài tay Real Madrid mặc ở chung kết Cúp C1 Châu Âu 1958 tại Brussels, đánh bại AC Milan 3–2 sau hiệp phụ với bàn ấn định của Francisco Gento để hoàn tất cú hat-trick vô địch C1."
@@ -705,7 +705,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1F2937",
         "accent": "#D4AF37",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5657-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/real-madrid/champ-5657-home.webp?v=20261230c1",
         "collarLabel": "Cổ V cổ điển • Sân nhà",
         "material": "Trang phục thi đấu chính thức Real Madrid mùa 1956/57",
         "story": "Chiếc áo trắng dài tay lịch sử Real Madrid mặc trong trận chung kết Cúp C1 Châu Âu 1957 tại Santiago Bernabéu, đánh bại Fiorentina 2–0 nhờ các bàn thắng của Alfredo Di Stéfano và Francisco Gento."
@@ -4850,7 +4850,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111827",
         "accent": "#FFFFFF",
         "shorts": "#111827",
-        "realPhoto": "assets/real-photos/clubs/inter-milan/champ-6465-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/inter-milan/champ-6465-home.webp?v=20261230c1",
         "collarLabel": "Cổ tròn sọc xanh-đen • Sân nhà",
         "material": "Trang phục thi đấu chính thức Inter Milan mùa 1964/65",
         "story": "Mẫu áo sọc xanh-đen Nerazzurri có khiên Scudetto trước ngực mà La Grande Inter của HLV Helenio Herrera mặc trong trận chung kết Cúp C1 1965 tại San Siro, thắng Benfica 1–0 nhờ bàn thắng của Jair."
@@ -5929,7 +5929,7 @@ window.CLUB_KITS_CLUBS = [
         "primary": "#1E294B",
         "secondary": "#B91C1C",
         "accent": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ajax/champ-9495-away.webp?v=20261229champ1",
+        "realPhoto": "assets/real-photos/clubs/ajax/champ-9495-away.webp?v=20261230c1",
         "story": "Mẫu áo sân khách xanh navy họa tiết đỏ kinh điển của Umbro với logo ABN-AMRO chạy dọc — được Ajax sử dụng trong chiến dịch vô địch Champions League 1994/95 bất bại cùng thế hệ vàng Louis van Gaal."
       },
       {
@@ -5979,7 +5979,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#D2122E",
         "accent": "#111827",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/ajax/champ-7273-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/ajax/champ-7273-home.webp?v=20261230c1",
         "collarLabel": "Cổ tròn Le Coq Sportif • Sân nhà",
         "material": "Trang phục thi đấu chính thức Ajax mùa 1972/73 (Le Coq Sportif)",
         "story": "Chiếc áo Le Coq Sportif trắng-đỏ lịch sử mà Ajax mặc ở chung kết Cúp C1 1973 tại Belgrade, đánh bại Juventus 1–0 nhờ bàn thắng sớm của Johnny Rep để hoàn tất cú hat-trick C1."
@@ -17031,7 +17031,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111827",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/nottingham-forest/champ-7879-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/nottingham-forest/champ-7879-home.webp?v=20261230c1",
         "collarLabel": "Cổ V trắng • Adidas",
         "material": "Trang phục thi đấu chính thức Nottingham Forest chung kết Cúp C1 1979 (Adidas)",
         "story": "Chiếc áo đỏ cổ V trắng mang dòng thêu chung kết Munich 1979 mà Nottingham Forest của HLV Brian Clough mặc khi đánh bại Malmö FF 1–0 bằng cú đánh đầu của Trevor Francis."
@@ -18825,7 +18825,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#111827",
         "shorts": "#111827",
-        "realPhoto": "assets/real-photos/clubs/feyenoord/champ-7374-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/feyenoord/champ-7374-home.webp?v=20261230c1",
         "collarLabel": "Cổ tròn nửa đỏ nửa trắng • Le Coq Sportif",
         "material": "Trang phục thi đấu chính thức Feyenoord mùa 1973/74 (Le Coq Sportif)",
         "story": "Mẫu áo nửa đỏ nửa trắng kinh điển của Feyenoord với logo Le Coq Sportif, được Willem van Hanegem và đồng đội mặc khi đánh bại Tottenham Hotspur 4–2 sau 2 lượt chung kết UEFA Cup 1974."
@@ -21758,7 +21758,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#15803D",
         "accent": "#111827",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/real-photos/clubs/monchengladbach/champ-7879-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/monchengladbach/champ-7879-home.webp?v=20261230c1",
         "collarLabel": "Cổ tròn xanh-trắng dài tay • Puma",
         "material": "Trang phục thi đấu chính thức Borussia Mönchengladbach cuối thập niên 1970 (Puma)",
         "story": "Mẫu áo trắng tay dài viền xanh-đen đặc trưng của Borussia Mönchengladbach thời kỳ hoàng kim cuối thập niên 1970, đánh bại Red Star Belgrade 2–1 sau 2 lượt chung kết UEFA Cup 1979."
@@ -25252,7 +25252,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#1D4ED8",
         "accent": "#FFFFFF",
         "shorts": "#1D4ED8",
-        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-0405-home.webp?v=20261228ucl14",
+        "realPhoto": "assets/real-photos/clubs/cska-moscow/champ-0405-home.webp?v=20261230c1",
         "collarLabel": "Cổ tròn sọc đỏ-xanh • Umbro",
         "material": "Trang phục thi đấu chính thức CSKA Moscow mùa 2004/05 (Umbro)",
         "story": "Chiếc áo sọc đỏ-xanh Umbro mà Vágner Love, Daniel Carvalho và Igor Akinfeev mặc trong trận chung kết UEFA Cup 2005 ngay tại sân José Alvalade của Sporting CP, ngược dòng thắng 3–1."
