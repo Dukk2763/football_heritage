@@ -16,7 +16,7 @@
     if (src) {
       document.write(
         '<script src="' + src + '"><\/script>' +
-        '<script src="champion-kits-data.js?v=20261216m13"><\/script>'
+        '<script src="champion-kits-data.js?v=20261230b1"><\/script>'
       );
     }
   } else if (typeof window.__applyChampionKits === 'function') {
