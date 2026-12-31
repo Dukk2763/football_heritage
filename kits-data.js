@@ -303,7 +303,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2017 (Grand Sport • Đỏ – Vàng)",
-        "material": "Polyester dệt thể thao thấm hút Grand Sport",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -321,7 +321,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2017 (Grand Sport • Trắng – Đỏ)",
-        "material": "Polyester dệt thể thao thấm hút Grand Sport",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -339,7 +339,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2016 (Grand Sport • Đỏ – Vàng)",
-        "material": "Polyester dệt thể thao thấm hút Grand Sport",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -357,7 +357,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2016 (Grand Sport • Trắng – Đỏ)",
-        "material": "Polyester dệt thể thao thấm hút Grand Sport",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -376,7 +376,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2014-2015-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2014-2015 (Grand Sport • Trắng – Đỏ)",
-        "material": "Polyester dệt thể thao thấm hút Grand Sport",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo được Grand Sport hỗ trợ gấp rút để đội tuyển Việt Nam có thể sử dụng sớm tại AFF Cup 2014"
       },
       {
