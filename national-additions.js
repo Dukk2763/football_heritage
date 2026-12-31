@@ -190,7 +190,7 @@
       year: 1991,
       type: 'Sân nhà',
       title: 'Mali 1991 — Áo Sân nhà',
-      brandName: 'Chưa xác định',
+      brandName: 'Liên đoàn tự sản xuất',
       collarLabel: 'Cổ bẻ Polo chữ V trắng • Dải vai & bo tay trắng trên nền xanh lá cổ điển',
       material: 'Polyester dệt Jacquard bóng cổ điển',
       story: 'Mẫu áo đấu sân nhà cổ điển năm 1991 của Đội tuyển Mali (biệt danh "Les Aigles") với sắc xanh lá truyền thống phối cổ bẻ polo chữ V, dải vai và bo tay trắng cùng huy hiệu FEMAFOOT.'
@@ -1014,14 +1014,14 @@
       "story": "Áo sân nhà của Kuwait mùa 2026 do Adidas sản xuất. Ngày 26/9/2026, Kuwait thua Iraq 2–3 tại Gulf Cup. Tính riêng năm 2026 tại Gulf Cup, đội thua 3 trận."
     },
     'tour-cgo-1972-afcon': {
-      "brandName": "Chưa xác định",
+      "brandName": "Liên đoàn tự sản xuất",
       "title": "Cộng hòa Congo 1972 — Áo Đấu AFCON 1972",
       "material": "Cotton dệt kim cổ điển 100%",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân nhà của Cộng hòa Congo mùa 1972. Ngày 29/2/1972, Cộng hòa Congo thắng Sudan 4–2 tại AFCON 1972. Trong 5 trận tại giải, đội thắng 3 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
     },
     'tour-cgo-1968-afcon': {
-      "brandName": "Chưa xác định",
+      "brandName": "Liên đoàn tự sản xuất",
       "title": "Cộng hòa Congo 1968 — Áo Đấu AFCON 1968",
       "material": "Cotton dệt kim cổ điển 100%",
       "collarLabel": "Chưa xác định",
@@ -1189,7 +1189,7 @@
       "story": "Áo sân khách của Chad mùa 2026 do YP sản xuất. Ngày 31/3/2026, Chad thua Burundi 0–4 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
     },
     'w-blz-2026-home': {
-      "brandName": "Chưa xác định",
+      "brandName": "Liên đoàn tự sản xuất",
       "title": "Belize 2026 — Sân nhà",
       "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi",
       "collarLabel": "Chưa xác định",
@@ -1217,7 +1217,7 @@
       "story": "Áo sân nhà của Eritrea mùa 2026 do AMS sản xuất. Ngày 25/3/2026, Eritrea thắng Eswatini 2–0 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 3 trận."
     },
     'w-eri-2026-away': {
-      "brandName": "Chưa xác định",
+      "brandName": "Liên đoàn tự sản xuất",
       "title": "Eritrea 2026 — Sân khách",
       "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi",
       "collarLabel": "Chưa xác định",
@@ -1346,7 +1346,7 @@
       "brandName": "Shammel",
       "title": "Ả Rập Xê Út 1996 — Áo Vô Địch AFC Asian Cup (Shammel)",
       "material": "Polyester dệt Jacquard bóng cổ điển (Shammel)",
-      "collarLabel": "Áo đấu vô địch AFC Asian Cup 1996 • Shammel",
+      "collarLabel": "Thiết kế cổ & họa tiết áo vô địch AFC Asian Cup 1996 • Shammel",
       "story": "Chiếc áo đấu lịch sử đồng hành cùng Đội tuyển Ả Rập Xê Út lên ngôi vô địch AFC Asian Cup 1996 (danh hiệu thứ 3) tại UAE, sau chiến thắng 0–0 (4–2 pen) trước UAE ở trận chung kết. Ả Rập Xê Út đánh bại chủ nhà UAE trên chấm luân lưu để lần thứ 3 đăng quang châu Á."
     }
   };
