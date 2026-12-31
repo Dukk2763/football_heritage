@@ -327,7 +327,7 @@
       ...ALL_KITS,
       ...(Array.isArray(window.ALL_CLUB_KITS) ? window.ALL_CLUB_KITS : []),
       ...(Array.isArray(window.ALL_VN_CLUB_KITS) ? window.ALL_VN_CLUB_KITS : [])
-    ];
+    ].filter((k) => k && !k.qualityHidden);
   }
 
   function updatePhotosStatCount() {

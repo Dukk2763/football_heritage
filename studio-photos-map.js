@@ -7195,5 +7195,13 @@ window.STUDIO_DARK_MAP = {
   "assets/cutouts/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-away.webp": "assets/cutouts/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-away.webp?v=20261231fix1",
   "assets/cutouts/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-home.webp": "assets/cutouts/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-home.webp?v=20261231fix1",
   "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-away.webp": "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-away.webp?v=20261231fix1",
-  "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-home.webp": "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-home.webp?v=20261231fix1"
+  "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-home.webp": "assets/cutouts/vn-clubs/zantino-vinh-phuc/zantino-vinh-phuc-2024-home.webp?v=20261231fix1",
+  "assets/cutouts/w-arg-2027-away.webp": "assets/cutouts/w-arg-2027-away.webp?v=20261231fix2",
+  "id:w-arg-2027-away": "assets/cutouts/w-arg-2027-away.webp?v=20261231fix2",
+  "assets/cutouts/arg-2026-messi-tribute.webp": "assets/cutouts/arg-2026-messi-tribute.webp?v=20261231fix2",
+  "id:arg-2026-messi-tribute": "assets/cutouts/arg-2026-messi-tribute.webp?v=20261231fix2",
+  "assets/cutouts/w-wal-2027-home.webp": "assets/cutouts/w-wal-2027-home.webp?v=20261231fix2",
+  "id:w-wal-2027-home": "assets/cutouts/w-wal-2027-home.webp?v=20261231fix2",
+  "assets/cutouts/w-wal-2027-away.webp": "assets/cutouts/w-wal-2027-away.webp?v=20261231fix2",
+  "id:w-wal-2027-away": "assets/cutouts/w-wal-2027-away.webp?v=20261231fix2"
 };
