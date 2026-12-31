@@ -3089,7 +3089,16 @@
         panel.style.top = '';
         panel.style.left = '';
         panel.style.display = '';
+        panel.style.transform = '';
         if (panel.parentNode !== menu) menu.appendChild(panel);
+        if (menu.open) {
+          const rect = panel.getBoundingClientRect();
+          const pad = 12;
+          let shiftX = 0;
+          if (rect.left < pad) shiftX = Math.ceil(pad - rect.left);
+          else if (rect.right > window.innerWidth - pad) shiftX = Math.floor(window.innerWidth - pad - rect.right);
+          if (shiftX !== 0) panel.style.transform = `translateX(${shiftX}px)`;
+        }
       }
     }
     for (const menu of menus) {

@@ -8205,8 +8205,10 @@ textarea {
   display: none;
   position: absolute;
   top: calc(100% + 8px);
-  right: 0;
+  left: 0;
+  right: auto;
   min-width: 265px;
+  max-width: calc(100vw - 24px);
   padding: 7px;
   border-radius: 14px;
   background: #11192c;
@@ -8215,6 +8217,10 @@ textarea {
   z-index: 250;
   flex-direction: column;
   gap: 4px;
+}
+.nav-tabs .nav-drop:nth-last-child(-n+2) .nav-drop-menu {
+  left: auto;
+  right: 0;
 }
 .nav-drop.open .nav-drop-menu { display: flex; }
 .nav-drop-item {
