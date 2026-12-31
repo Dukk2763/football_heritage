@@ -606,7 +606,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Đỏ – Trắng)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -624,7 +624,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-1.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Trắng – Xanh dương)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 1) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -642,7 +642,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Trắng – Xanh dương)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -660,7 +660,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2003 (Adidas • Đỏ – Trắng)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -678,7 +678,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2003 (Adidas • Trắng – Xanh dương)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -696,7 +696,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-1.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Đỏ – Trắng)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 1) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -716,7 +716,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Đỏ – Trắng)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2002. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -734,7 +734,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Trắng – Xanh dương)",
-        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Từ 2002-2005, áo sân khách của đội tuyển Việt Nam thường được phối cùng sắc xanh dương theo màu của nhà tài trợ VFF lúc bấy giờ, Công ty PepsiCo"
       },
       {

@@ -175,7 +175,7 @@
       brandName: 'Nike',
       tournament: 'CAF / AFCON 2002',
       collarLabel: 'Cổ bẻ Polo vàng viền chữ V xanh navy • Mảng sườn & dưới tay phối xanh navy - trắng (Nike)',
-      material: 'Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi',
+      material: 'Nike Cool Motion 2 lớp lưới / Dri-FIT · polyester thoáng khí',
       story: 'Mẫu áo đấu sân nhà năm 2002 của Đội tuyển CHDC Congo (biệt danh "Les Léopards") do Nike sản xuất, đồng hành cùng đội tại VCK AFCON 2002 (lọt vào Tứ kết) với sắc vàng chủ đạo phối mảng sườn xanh navy - trắng và huy hiệu FECOFA.'
     },
     'h-cmr-1980-home-2949': {
@@ -192,7 +192,7 @@
       title: 'Mali 1991 — Áo Sân nhà',
       brandName: 'Chưa xác định',
       collarLabel: 'Cổ bẻ Polo chữ V trắng • Dải vai & bo tay trắng trên nền xanh lá cổ điển',
-      material: 'Polyester / Cotton thi đấu giai đoạn 1991',
+      material: 'Polyester dệt Jacquard bóng cổ điển',
       story: 'Mẫu áo đấu sân nhà cổ điển năm 1991 của Đội tuyển Mali (biệt danh "Les Aigles") với sắc xanh lá truyền thống phối cổ bẻ polo chữ V, dải vai và bo tay trắng cùng huy hiệu FEMAFOOT.'
     },
     'h-srb-2006-away-69386': {
@@ -285,7 +285,7 @@
       secondary: '#FFFFFF',
       accent: '#F5D033',
       collarLabel: 'Cổ tròn bo trắng cổ điển • Viền tay áo trắng, logo Nike kèm nhà tài trợ Eni',
-      material: 'Polyester Dri-FIT thi đấu Nike giai đoạn 2009',
+      material: 'Nike Dri-FIT / Sphere Dry · polyester tái chế thấm hút mồ hôi',
       story: 'Mẫu áo đấu sân nhà năm 2009 của Đội tuyển Libya do Nike sản xuất với tông xanh lục truyền thống thời kỳ trước năm 2011, nổi bật với cổ tròn và bo tay áo màu trắng tương phản cùng dấu ấn đặc trưng của logo Nike và biểu trưng nhà tài trợ Eni trên ngực phải.'
     },
     'tour-mtn-2021-afcon': {
@@ -503,7 +503,7 @@
       secondary: '#FFFFFF',
       accent: '#7F1218',
       collarLabel: 'Cổ chữ V viền trắng • Ba sọc vai trắng và bo tay trắng cổ điển (Adidas)',
-      material: 'Adidas Adizero / Techfit (Authentic) · ClimaCool (Replica)',
+      material: 'Adidas Adizero (Authentic — siêu nhẹ) / ClimaCool (Replica)',
       story: 'Mẫu áo đấu sân nhà giai đoạn 2015–2016 của Đội tuyển Quần đảo Cayman do Adidas sản xuất với sắc đỏ thẫm đặc trưng, phối cổ chữ V, 3 sọc vai và bo tay trắng gọn gàng cùng huy hiệu CIFA trên ngực trái.'
     },
     'h-cay-1995-home-90862': {
@@ -528,7 +528,7 @@
       secondary: '#F5C400',
       accent: '#1C7C54',
       collarLabel: 'Cổ tròn xanh thiên thanh • Họa tiết xoắn ốc chìm toàn thân & dải chữ V caro Madras đa sắc ngang ngực',
-      material: 'Polyester vi sợi thoáng khí thấm hút mồ hôi (mùa giải)'
+      material: 'Polyester vi sợi thoáng khí thấm hút mồ hôi'
     },
     'w-vgb-2026-home': {
       qualityHidden: false,
@@ -564,7 +564,7 @@
       secondary: '#F2C94C',
       accent: '#134B32',
       collarLabel: 'Cổ bẻ Polo vàng cổ điển • Phối tay xanh đậm & ba sọc vai vàng (Adidas)',
-      material: 'Adidas Adizero / Techfit (Authentic) · ClimaCool (Replica)'
+      material: 'Adidas Adizero (Authentic — siêu nhẹ) / ClimaCool (Replica)'
     },
     'h-vgb-1999-home-76353': {
       qualityHidden: false,
@@ -1016,14 +1016,14 @@
     'tour-cgo-1972-afcon': {
       "brandName": "Chưa xác định",
       "title": "Cộng hòa Congo 1972 — Áo Đấu AFCON 1972",
-      "material": "Chưa xác minh",
+      "material": "Cotton dệt kim cổ điển 100%",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân nhà của Cộng hòa Congo mùa 1972. Ngày 29/2/1972, Cộng hòa Congo thắng Sudan 4–2 tại AFCON 1972. Trong 5 trận tại giải, đội thắng 3 trận, hòa 1 trận, thua 1 trận (không tính luân lưu)."
     },
     'tour-cgo-1968-afcon': {
       "brandName": "Chưa xác định",
       "title": "Cộng hòa Congo 1968 — Áo Đấu AFCON 1968",
-      "material": "Chưa xác minh",
+      "material": "Cotton dệt kim cổ điển 100%",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân nhà của Cộng hòa Congo mùa 1968. Ngày 12/1/1968, Cộng hòa Congo thua CHDC Congo 0–3 tại AFCON 1968. Trong 3 trận tại giải, đội thua 3 trận (không tính luân lưu)."
     },
@@ -1100,14 +1100,14 @@
     'w-swz-2026-home': {
       "brandName": "Umbro",
       "title": "Eswatini 2026 — Sân nhà (Umbro)",
-      "material": "Chưa xác minh",
+      "material": "Umbro Micro-Eyelet / Climate Control · polyester dệt lưới siêu nhẹ thoáng khí",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân nhà của Eswatini mùa 2026 do Umbro sản xuất. Ngày 31/3/2026, Eswatini thua Eritrea 1–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
     },
     'w-swz-2026-away': {
       "brandName": "Umbro",
       "title": "Eswatini 2026 — Sân khách (Umbro)",
-      "material": "Chưa xác minh",
+      "material": "Umbro Micro-Eyelet / Climate Control · polyester dệt lưới siêu nhẹ thoáng khí",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân khách của Eswatini mùa 2026 do Umbro sản xuất. Ngày 25/3/2026, Eswatini thua Eritrea 0–2 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thua 2 trận."
     },
@@ -1121,7 +1121,7 @@
     'tour-afg-2011-saff': {
       "brandName": "Hummel",
       "title": "Afghanistan 2011 — Áo Đấu SAFF Championship 2011 (Hummel)",
-      "material": "Chưa xác minh",
+      "material": "Hummel BeeCool · polyester dệt thoáng khí",
       "collarLabel": "Chưa xác minh",
       "story": "Áo sân nhà của Afghanistan mùa 2011 do Hummel sản xuất. Ngày 9/12/2011, Afghanistan thắng Nepal 1–0 tại SAFF Championship 2011. Afghanistan giành ngôi á quân, xếp sau Ấn Độ."
     },
@@ -1191,7 +1191,7 @@
     'w-blz-2026-home': {
       "brandName": "Chưa xác định",
       "title": "Belize 2026 — Sân nhà",
-      "material": "Chưa xác minh",
+      "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân nhà của Belize mùa 2026. Ngày 26/9/2026, Belize thắng Sint Maarten 1–0 tại CONCACAF Nations League. Tính riêng năm 2026 tại CONCACAF Nations League, đội thắng 1 trận, thua 5 trận."
     },
@@ -1219,7 +1219,7 @@
     'w-eri-2026-away': {
       "brandName": "Chưa xác định",
       "title": "Eritrea 2026 — Sân khách",
-      "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Chưa xác định)",
+      "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi",
       "collarLabel": "Chưa xác định",
       "story": "Áo sân khách của Eritrea mùa 2026. Ngày 31/3/2026, Eritrea thắng Eswatini 2–1 tại vòng loại AFCON. Tính riêng năm 2026 tại vòng loại AFCON, đội thắng 2 trận, hòa 1 trận, thua 3 trận."
     },

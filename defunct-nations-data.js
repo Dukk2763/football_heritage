@@ -159,7 +159,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/RUS-1986-worldcup.webp?v=20261225rus2",
         "desc": "Thế hệ vàng Dynamo Kyiv của Lobanovskyi với cú đè bẹp Hungary 6–0 và Quả Bóng Vàng Igor Belanov.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1986",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1986"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1988,
@@ -168,7 +168,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/RUS/rus-1988-home.webp?v=20261225rus2",
         "desc": "Mẫu áo đỏ Adidas mang tính biểu tượng đưa Liên Xô vào chung kết EURO 1988.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1990,
@@ -177,7 +177,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/RUS/rus-1990-home.webp?v=20261225rus2",
         "desc": "Kỳ World Cup cuối cùng của Liên Xô trước khi tan rã.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       }
     ],
     "successors": [
@@ -394,7 +394,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1990-worldcup.webp?v=20261225srb1",
         "desc": "Kỳ World Cup cuối cùng của Nam Tư thống nhất; Dragan Stojković tỏa sáng rực rỡ hạ Tây Ban Nha.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       },
       {
         "year": 1992,
@@ -405,7 +405,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Adidas 1991–92 thực tế cuối cùng của Nam Tư cũ — đội dẫn đầu vòng loại EURO 1992 trước khi bị loại vì chiến tranh Nam Tư.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1992",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1992"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       }
     ],
     "successors": [
@@ -583,7 +583,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/CZE-1990-worldcup.webp?v=20261225cze2",
         "desc": "Kỳ World Cup cuối cùng của Tiệp Khắc — Tomáš Skuhravý ghi 5 bàn đưa đội vào Tứ kết.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       },
       {
         "year": 1993,
@@ -594,7 +594,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Adidas thực tế gắn huy hiệu RČS (Liên hợp Séc & Slovakia) mặc trong năm chia tay 1993 sau Cuộc ly hôn Nhung.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1993",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1993"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       }
     ],
     "successors": [
@@ -769,7 +769,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1986-worldcup.webp?v=20261224ger86",
         "desc": "Gỡ hòa 2–2 trước Argentina của Maradona ở trận chung kết nghẹt thở tại Azteca.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1986",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1986"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1988,
@@ -778,7 +778,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/GER/1988-home-82060.webp?v=20261224ger2",
         "desc": "Khởi đầu mẫu dải băng tam sắc biểu tượng tại kỳ EURO tổ chức trên sân nhà Tây Đức.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1990,
@@ -787,7 +787,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/de-1990.webp?v=20261224ger2",
         "desc": "Kiệt tác dải băng tam sắc gấp khúc — chiếc áo cuối cùng và huy hoàng nhất thời Tây Đức.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       }
     ],
     "successors": [
@@ -886,7 +886,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Áo xanh Adidas thực tế giai đoạn 1988–1989 của Đông Đức trong chiến dịch vòng loại World Cup 1990 cuối cùng.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1990,
@@ -960,7 +960,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1998-worldcup.webp?v=20261225srb1",
         "desc": "Áo xanh lam Adidas tại World Cup Pháp 1998 — lọt vào vòng 1/8.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1998",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1998"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       },
       {
         "year": 2000,
@@ -1094,7 +1094,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Áo đỏ Adidas 3 sọc vai thực tế không quốc huy, chỉ in chữ CIS — cầm hòa cả ĐKVĐ thế giới Đức (1–1) và ĐKVĐ châu Âu Hà Lan (0–0) tại EURO 1992.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1992",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1992"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       }
     ],
     "successors": [
@@ -1345,7 +1345,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Áo xanh lá tay dài 3 sọc trắng Adidas thực tế in chữ ZAIRE đỏ trước ngực giai đoạn giữa thập niên 1980.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1985",
-        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1985"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       }
     ],
     "successors": [
