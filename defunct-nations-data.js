@@ -132,7 +132,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/RUS-1970-worldcup.webp?v=20261225rus2",
         "desc": "Mẫu áo cổ điển tại Mexico 1970 — dẫn đầu bảng đấu bất bại trước chủ nhà Mexico và Bỉ.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
-        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1970"
+        "material": "Cotton dệt kim cổ điển 100%"
       },
       {
         "year": 1972,
@@ -141,7 +141,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/RUS-1972-euro.webp?v=20261225rus2",
         "desc": "Đưa Liên Xô lần thứ 3 góp mặt ở trận chung kết giải vô địch châu Âu tại Brussels.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
-        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
+        "material": "Cotton dệt kim cổ điển 100%"
       },
       {
         "year": 1982,
@@ -150,7 +150,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/RUS-1982-worldcup.webp?v=20261225rus2",
         "desc": "Áo đỏ Adidas thế hệ Oleg Blokhin & Rinat Dasayev — đánh bại New Zealand, hòa Scotland tại Tây Ban Nha.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1986,
@@ -358,7 +358,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1974-worldcup.webp?v=20261225srb1",
         "desc": "Áo Adidas xanh hoàng gia — ghi dấu chiến thắng kỷ lục 9–0 trước Zaire.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1976,
@@ -367,7 +367,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1976-euro.webp?v=20261225srb1",
         "desc": "Đăng cai VCK EURO 1976 tại Belgrade & Zagreb, suýt hạ Tây Đức ở bán kết kinh điển.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1982,
@@ -376,7 +376,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1982-worldcup.webp?v=20261225srb1",
         "desc": "Mẫu áo Adidas cổ điển thế hệ Safet Sušić và Vladimir Petrović.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1984,
@@ -385,7 +385,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-1984-euro.webp?v=20261225srb1",
         "desc": "Kỳ EURO cuối cùng của Nam Tư cũ — nơi Dragan Stojković ra mắt đấu trường lớn ở tuổi 19.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1984",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1984"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1990,
@@ -547,7 +547,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/CZE-1970-worldcup.webp?v=20261225cze2",
         "desc": "Áo trắng viền đỏ tại Mexico 1970 — đối đầu Brazil huyền thoại của Pelé và ĐKVĐ Anh.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
-        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1970"
+        "material": "Cotton dệt kim cổ điển 100%"
       },
       {
         "year": 1976,
@@ -556,7 +556,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/champions/CZE-1976.webp?v=20261225cze2",
         "desc": "Chiếc áo đỏ bất tử của đêm chung kết Belgrade và cú sục bóng Panenka.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1980,
@@ -565,7 +565,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/CZE-1980-euro.webp?v=20261225cze2",
         "desc": "Đánh bại chủ nhà Ý 9–8 trên chấm luân lưu giành HCĐ EURO 1980 và vô địch Olympic Moscow.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1980",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1980"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1982,
@@ -574,7 +574,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/CZE-1982-worldcup.webp?v=20261225cze2",
         "desc": "Mẫu áo Adidas cổ điển thế hệ Zdeněk Nehoda và Antonín Panenka.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1990,
@@ -697,7 +697,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1970-worldcup.webp?v=20261224ger3",
         "desc": "Gerd Müller đoạt Chiếc Giày Vàng (10 bàn) và trận bán kết 3–4 bất tử với Italia tại Azteca.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1970"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1972,
@@ -706,7 +706,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/champions/GER-1972.webp",
         "desc": "Đội hình mạnh nhất lịch sử Tây Đức (Beckenbauer, Müller, Netzer) đăng quang EURO đầu tiên.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1972"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1974,
@@ -715,7 +715,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/champions/GER-1974.webp?v=20261224ger2",
         "desc": "Franz Beckenbauer và Gerd Müller nâng cúp vàng ngay trên sân nhà Munich.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1976,
@@ -724,7 +724,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1976-euro.webp?v=20261224ger2",
         "desc": "Ngược dòng hạ Nam Tư 4–2 ở bán kết trước khi thua luân lưu Panenka ở chung kết Belgrade.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1978,
@@ -733,7 +733,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1978-worldcup.webp?v=20261224ger2",
         "desc": "ĐKVĐ thế giới Tây Đức với chiến thắng 6–0 trước Mexico tại Argentina 1978.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1978",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1978"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1980,
@@ -742,7 +742,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/champions/GER-1980.webp?v=20261224ger2",
         "desc": "Chức vô địch châu Âu thứ hai của Tây Đức tại Rome với cú đúp của Horst Hrubesch.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1980",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1980"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1982,
@@ -751,7 +751,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1982-worldcup.webp?v=20261224ger2",
         "desc": "Vượt qua Pháp trên chấm 11m ở \"Đêm Seville\" huyền thoại để vào chung kết tại Madrid.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1984,
@@ -760,7 +760,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/GER-1984-euro.webp?v=20261224ger2",
         "desc": "Mẫu áo Adidas sọc mảnh giai đoạn chuyển giao sang kỷ nguyên HLV Franz Beckenbauer.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1984",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1984"
+        "material": "Polyester pha Cotton dệt vân sọc chìm Adidas thập niên 1980"
       },
       {
         "year": 1986,
@@ -851,7 +851,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#1D4ED8",
         "desc": "Áo trắng thực tế giai đoạn 1968–1972 gắn quốc huy DDR lớn giữa ngực — cột mốc đoạt HCĐ Olympic Munich 1972.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
-        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
+        "material": "Cotton dệt kim cổ điển 100%"
       },
       {
         "year": 1974,
@@ -969,7 +969,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/tournaments/SRB-2000-euro.webp?v=20261225srb1",
         "desc": "Savo Milošević giành danh hiệu đồng Vua phá lưới EURO 2000.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2000",
-        "material": "Polyester thể thao thoáng khí Adidas giai đoạn 2000"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       },
       {
         "year": 2000,
@@ -980,7 +980,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#1D4ED8",
         "desc": "Áo sân khách trắng phối xanh Adidas thực tế của thế hệ Stojković & Mijatović tại EURO 2000.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2000",
-        "material": "Polyester thể thao thoáng khí Adidas giai đoạn 2000"
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990"
       },
       {
         "year": 2002,
@@ -991,7 +991,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#DC2626",
         "desc": "Áo xanh Lotto thực tế cuối cùng thi đấu dưới danh nghĩa CHLB Nam Tư (FR Yugoslavia) trước khi đổi quốc hiệu năm 2003.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2002",
-        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2002"
+        "material": "Polyester dệt Jacquard bóng Lotto"
       },
       {
         "year": 2003,
@@ -1002,7 +1002,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "secondary": "#FFFFFF",
         "desc": "Chiếc áo Lotto thực tế đầu tiên mang huy hiệu mới FSSCG tại vòng loại EURO 2004 và khởi đầu chiến dịch bất bại vòng loại WC 2006.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2003",
-        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2003"
+        "material": "Polyester dệt Jacquard bóng Lotto"
       },
       {
         "year": 2006,
@@ -1011,7 +1011,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/SRB/2006-home-22849.webp?v=20261225srb1",
         "desc": "Chiếc áo cuối cùng của Serbia & Montenegro tại World Cup 2006 ở Đức.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
-        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2006"
+        "material": "Lotto Deep Dry · polyester vi sợi thấm hút mồ hôi nhanh"
       },
       {
         "year": 2006,
@@ -1020,7 +1020,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/SRB/2006-away-69386.webp?v=20261225srb1",
         "desc": "Mẫu sân khách trắng Lotto sử dụng tại giải đấu chia tay năm 2006.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
-        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2006"
+        "material": "Lotto Deep Dry · polyester vi sợi thấm hút mồ hôi nhanh"
       }
     ],
     "successors": [
@@ -1325,7 +1325,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/COD/1974-home-784.webp?v=20261225cod1",
         "desc": "Áo xanh lá cổ vàng in hình báo Zaire huyền thoại tại AFCON & World Cup 1974.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
-        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
+        "material": "Cotton dệt kim cổ điển Adidas (pha polyamide nhẹ)"
       },
       {
         "year": 1979,
@@ -1334,7 +1334,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/COD/1979-home-43623.webp?v=20261225cod1",
         "desc": "Mẫu áo xanh lá viền vàng đỏ giai đoạn cuối thập niên 1970.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1979",
-        "material": "Cotton pha Polyester thi đấu Puma giai đoạn 1979"
+        "material": "Cotton pha Polyester dệt cổ điển PUMA"
       },
       {
         "year": 1985,
@@ -1405,7 +1405,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/CUW/2006-home-15914.webp?v=20261225cuw1",
         "desc": "Áo xanh lam phối đỏ trắng theo sắc cờ 5 ngôi sao của Antille thuộc Hà Lan.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
-        "material": "Polyester thể thao thoáng khí Beltona giai đoạn 2006"
+        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Beltona)"
       },
       {
         "year": 2006,
@@ -1414,7 +1414,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/CUW/2006-away-15937.webp?v=20261225cuw1",
         "desc": "Mẫu sân khách trắng xanh trước khi lãnh thổ giải thể năm 2010.",
         "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
-        "material": "Polyester thể thao thoáng khí Beltona giai đoạn 2006"
+        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Beltona)"
       }
     ],
     "successors": [
@@ -1940,7 +1940,7 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/gemini143/fka-519886.webp",
         "desc": "Chiếc áo thi đấu lịch sử đưa Cộng hòa Khmer vào tới Bán kết Asian Cup 1972.",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
-        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
+        "material": "Cotton dệt kim cổ điển 100%"
       }
     ],
     "successors": [

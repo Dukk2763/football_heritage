@@ -57,7 +57,7 @@ const COUNTRIES_DATA = [
         "legendNumber": "19",
         "realPhoto": "assets/cutouts/vn-2026-home.webp?v=20261231fix1",
         "collarLabel": "Cổ V đỏ viền đen mặt trong, hai mảng tam giác vàng cầu vai, bo tay vàng bản lớn & 3 tầng sóng núi chữ W chìm",
-        "material": "Jogarbola Jacquard 2025–2026 siêu nhẹ thoáng khí",
+        "material": "Jogarbola SPEED VAPOR · polyester siêu nhẹ chuẩn Oeko-Tex 100 phối lưới tản nhiệt hai bên sườn",
         "story": "Mẫu áo đấu chính thức mùa 2025–2026 của Đội tuyển Việt Nam do Jogarbola sản xuất: sắc đỏ cờ chủ đạo với 3 tầng sóng chữ W chìm gợi hình dãy Trường Sơn, nhấn mạnh bằng hai mảng vàng ở cổ vai và gấu tay vàng rực, logo hoa Jogarbola trắng cùng Cờ Đỏ Sao Vàng viền vàng."
       },
       {
@@ -77,7 +77,7 @@ const COUNTRIES_DATA = [
         "legendNumber": "22",
         "realPhoto": "assets/cutouts/vn-2026-away.webp?v=20261231fix1",
         "collarLabel": "Cổ V đỏ nổi bật kèm 2 mảng đỏ cầu vai, bo tay đỏ rực & 3 tầng sóng chữ W xám bạc tinh tế trên nền trắng",
-        "material": "Jogarbola Jacquard 2025–2026 siêu nhẹ thoáng khí",
+        "material": "Jogarbola SPEED VAPOR · polyester siêu nhẹ chuẩn Oeko-Tex 100 phối lưới tản nhiệt hai bên sườn",
         "story": "Phiên bản sân khách 2025–2026 của Jogarbola mang sắc trắng tinh khôi với hệ họa tiết 3 tầng sóng chữ W xám bạc chìm, nổi bật cổ chữ V đỏ, mảng vai đỏ, bo tay đỏ cùng logo Jogarbola đỏ và Cờ Đỏ Sao Vàng trên ngực trái."
       },
       {
@@ -115,7 +115,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2024-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2024 (Jogarbola • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Jogarbola (2024)",
+        "material": "Jogarbola Jacquard chuẩn Oeko-Tex 100 phối lưới thoáng khí hai bên sườn",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2024 của Đội tuyển Quốc gia Việt Nam do hãng Jogarbola tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2023 · ASEAN Championship 2024 · Vòng loại World Cup 2026. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -133,7 +133,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2023-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2023 (Grand Sport • Đỏ – Vàng đồng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2023)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2023 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2022 · Vòng loại World Cup 2026. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -151,7 +151,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2023-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2023 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2023)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2023 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2022 · Vòng loại World Cup 2026. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -189,7 +189,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2020-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2020 (Grand Sport • Đỏ – Vàng đồng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2020)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -209,7 +209,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2020-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2020 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2020)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -229,7 +229,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2019-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2019 (Grand Sport • Đỏ – Vàng đồng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2019)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2019 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2019 · King's Cup 2019 · Vòng loại World Cup 2022. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -247,7 +247,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2019-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2019 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2019)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2019 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2019 · King's Cup 2019 · Vòng loại World Cup 2022. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -285,7 +285,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2018-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2018 (Grand Sport • Trắng – Xám – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2018)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2018 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019 · AFF Cup 2018. Phối màu chủ đạo: Trắng – Xám – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -303,7 +303,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2017 (Grand Sport • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2017)",
+        "material": "Polyester dệt thể thao thấm hút Grand Sport",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -321,7 +321,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2017 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2017)",
+        "material": "Polyester dệt thể thao thấm hút Grand Sport",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -339,7 +339,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2016 (Grand Sport • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2016)",
+        "material": "Polyester dệt thể thao thấm hút Grand Sport",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -357,7 +357,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2016 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2016)",
+        "material": "Polyester dệt thể thao thấm hút Grand Sport",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -376,7 +376,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2014-2015-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2014-2015 (Grand Sport • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Grand Sport (2014-2015)",
+        "material": "Polyester dệt thể thao thấm hút Grand Sport",
         "story": "Mẫu áo được Grand Sport hỗ trợ gấp rút để đội tuyển Việt Nam có thể sử dụng sớm tại AFF Cup 2014"
       },
       {
@@ -395,7 +395,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2012-2014-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2012-2014 (Nike • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2012-2014)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2012-2014 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2012 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -414,7 +414,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2012-2014-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2012-2014 (Nike • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2012-2014)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Tại AFF Cup 2012, đội tuyển Việt Nam chỉ sử dụng duy nhất thiết kế sân khách màu trắng ở cả ba trận đấu Vòng bảng"
       },
       {
@@ -433,7 +433,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2010-2013-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2010-2013 (Nike • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2010-2013)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2010-2013 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2010 · Vòng loại World Cup 2014 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -452,7 +452,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2010-2013-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2010-2013 (Nike • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2010-2013)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2010-2013 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2010 · Vòng loại World Cup 2014 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -470,7 +470,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2009-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2009 (Nike • Trắng – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2009)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2009 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2011. Phối màu chủ đạo: Trắng – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -488,7 +488,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2009-interim.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2009 (Nike • Trắng – Đen)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Nike (2009)",
+        "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo được Nike cung cấp cho đội tuyển Việt Nam sử dụng tạm thời ở các trận đấu Vòng loại Asian Cup vào đầu năm 2009, trong thời gian chờ các thiết kế chính thức"
       },
       {
@@ -546,7 +546,7 @@ const COUNTRIES_DATA = [
         "shorts": "#E65656",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-dtqg-2006-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2006 (Li-Ning • Đỏ hồng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Li-Ning (2006)",
+        "material": "Li-Ning AT DRY · polyester siêu nhẹ thoát ẩm nhanh",
         "story": "Phiên bản áo đầu tiên của Li-Ning cung cấp cho đội tuyển Việt Nam, sử dụng tại VTV - T&T Cup 2006",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -566,7 +566,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2005-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2005 (Tự sản xuất • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (2005)",
+        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -586,7 +586,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2005-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2005 (Tự sản xuất • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (2005)",
+        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -606,7 +606,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2004)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -624,7 +624,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-1.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2004)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 1) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -642,7 +642,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2004 (Adidas • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2004)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -660,7 +660,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2003 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2003)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -678,7 +678,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2003 (Adidas • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2003)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -696,7 +696,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-1.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2002)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 1) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -716,7 +716,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2002)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2002. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -734,7 +734,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 2002 (Adidas • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (2002)",
+        "material": "Adidas Formotion / ClimaCool · polyester dệt lưới thoáng khí",
         "story": "Từ 2002-2005, áo sân khách của đội tuyển Việt Nam thường được phối cùng sắc xanh dương theo màu của nhà tài trợ VFF lúc bấy giờ, Công ty PepsiCo"
       },
       {
@@ -753,7 +753,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1999-2001-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1999-2001 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1999-2001)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1999-2001 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1999 · Vòng loại Asian Cup 2000 · Tiger Cup 2000 · Vòng loại World Cup 2002. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -772,7 +772,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1999-2001-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1999-2001 (Adidas • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1999-2001)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1999-2001 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1999 · Vòng loại Asian Cup 2000 · Tiger Cup 2000 · Vòng loại World Cup 2002. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -811,7 +811,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1998-1999-home-mau-1.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1998-1999 (Adidas • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1998-1999)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Phiên bản được gỡ bỏ sọc trên tay áo, được sử dụng từ vòng đấu thứ hai Tiger Cup 1998"
       },
       {
@@ -830,7 +830,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1998-1999-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1998-1999 (Adidas • Đỏ – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1998-1999)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo được sử dụng tại các trận đấu giao hữu với các CLB nước ngoài đầu năm 1998",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -850,7 +850,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1997-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1997 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1997)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1997. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -868,7 +868,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1997-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1997 (Adidas • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1997)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1997. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -887,7 +887,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1996-1997-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1996-1997 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1996-1997)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1996-1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 1996 · Vòng loại World Cup 1998. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -906,7 +906,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1996-1997-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1996-1997 (Adidas • Trắng – Đỏ)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1996-1997)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1996-1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 1996 · Vòng loại World Cup 1998. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -924,7 +924,7 @@ const COUNTRIES_DATA = [
         "shorts": "#E2481F",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1995-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1995 (Diadora • Đỏ cam – Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Diadora (1995)",
+        "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1995 của Đội tuyển Quốc gia Việt Nam do hãng Diadora tài trợ trang phục. Phối màu chủ đạo: Đỏ cam – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -944,7 +944,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1995-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1995 (Adidas • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Adidas (1995)",
+        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1995 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1995. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -962,7 +962,7 @@ const COUNTRIES_DATA = [
         "shorts": "#F5C400",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1995-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1995 (Diadora • Vàng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Diadora (1995)",
+        "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Đây là mẫu áo đến từ Diadora, nhưng logo hãng đã bị may đè lá Quốc kỳ lên vì thời điểm đó, adidas là nhà cung cấp trang phục cho đội tuyển Việt Nam"
       },
       {
@@ -981,7 +981,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1994-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1993-1994 (Diadora • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Diadora (1993-1994)",
+        "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Tới SEA Games 17 năm 1993, các cầu thủ đội tuyển Việt Nam mới có lần đầu được diện áo \"hãng\" từ Diadora - thương hiệu danh tiếng từ Ý - đồng thời là nhà tài trợ trang phục của đội tuyển Ý lúc bấy giờ"
       },
       {
@@ -999,7 +999,7 @@ const COUNTRIES_DATA = [
         "shorts": "#E00000",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1993 (Tự sản xuất • Đỏ – Trắng – Cam)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (1993)",
+        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo xuất hiện tại các buổi chụp hình chuẩn bị trước thềm Vòng loại World Cup 1994"
       },
       {
@@ -1018,7 +1018,7 @@ const COUNTRIES_DATA = [
         "shorts": "#F5C400",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1995-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1993-1994 (Diadora • Vàng – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Diadora (1993-1994)",
+        "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1993-1994 của Đội tuyển Quốc gia Việt Nam do hãng Diadora tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1993. Phối màu chủ đạo: Vàng – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -1036,7 +1036,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFEA05",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1993 (Umbro • Vàng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Umbro (1993)",
+        "material": "Polyester Umbro dệt Jacquard bóng đặc trưng",
         "story": "Mẫu áo duy nhất của Việt Nam tới từ Umbro, nhiều khả năng Liên đoàn tự cung, được sử dụng phần lớn tại Vòng loại World Cup 1994"
       },
       {
@@ -1055,7 +1055,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-home.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1991-1992 (Tự sản xuất • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (1991-1992)",
+        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -1076,7 +1076,7 @@ const COUNTRIES_DATA = [
         "shorts": "#C8102E",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-home-sea-games.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1991-1992 (Tự sản xuất • Đỏ – Trắng)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (1991-1992)",
+        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1991-1992 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất, sử dụng tại chiến dịch SEA Games 1991. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
@@ -1095,7 +1095,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-away.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1991-1992 (Tự sản xuất • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (1991-1992)",
+        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
         "qualityHidden": true,
         "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
@@ -1116,7 +1116,7 @@ const COUNTRIES_DATA = [
         "shorts": "#FFFFFF",
         "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-away-sea-games.webp?v=20261231fix1",
         "collarLabel": "Ảnh lưu trữ áo đấu ĐTQG Việt Nam giai đoạn 1991-1992 (Tự sản xuất • Trắng – Xanh dương)",
-        "material": "Trang phục thi đấu Đội tuyển Quốc gia Việt Nam • Tự sản xuất (1991-1992)",
+        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1991-1992 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất, sử dụng tại chiến dịch SEA Games 1991. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       }
     ]
@@ -1816,7 +1816,7 @@ const COUNTRIES_DATA = [
         legendNumber: '11',
         realPhoto: 'assets/cutouts/world/es-2026-3d.webp?v=20261230b1',
         collarLabel: 'Cổ tròn xanh navy viền vàng kim, 3 sọc vàng cầu vai, mảng tay xanh navy & khiên RFEF 2 sao vàng (2010, 2026)',
-        material: 'Adidas HEAT.RDY 2026 thế hệ mới dệt sọc dọc tinh tế',
+        material: 'Adidas CLIMACOOL+ (Authentic — cấu trúc nổi 3D tản nhiệt) / CLIMACOOL (Replica) · 100% polyester tái chế',
         story: 'Mẫu áo đấu lịch sử giúp La Roja đánh bại Argentina 1–0 sau hiệp phụ tại sân MetLife (Ferran Torres 106\') để đăng quang FIFA World Cup 2026, chính thức gắn ngôi sao vàng thứ 2 trên khiên RFEF.'
       }
     ]
