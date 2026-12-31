@@ -476,7 +476,7 @@ const COUNTRIES_DATA = [
       {
         "id": "vn-adv-viet-nam-2009-interim",
         "year": 2009,
-        "title": "Vòng loại Asian Cup 2011 — Áo Áo tạm thời ĐTQG Việt Nam (Nike)",
+        "title": "Vòng loại Asian Cup 2011 — Áo tạm thời ĐTQG Việt Nam (Nike)",
         "type": "Áo tạm thời",
         "tournament": "Vòng loại Asian Cup 2011",
         "brandName": "Nike",
@@ -534,7 +534,7 @@ const COUNTRIES_DATA = [
       {
         "id": "vn-adv-viet-nam-dtqg-2006-home",
         "year": 2006,
-        "title": "2006 — Áo Áo tạm thời ĐTQG Việt Nam (Li-Ning)",
+        "title": "2006 — Áo tạm thời ĐTQG Việt Nam (Li-Ning)",
         "type": "Áo tạm thời",
         "tournament": "ĐTQG Việt Nam (2006)",
         "brandName": "Li-Ning",

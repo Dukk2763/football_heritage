@@ -76,84 +76,108 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup 1958 (Lần đầu dự WC · Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1958-worldcup.webp?v=20261225rus2",
-        "desc": "Kỳ World Cup đầu tiên của Liên Xô tại Thụy Điển — đánh bại ĐT Anh ở trận play-off để vào Tứ kết."
+        "desc": "Kỳ World Cup đầu tiên của Liên Xô tại Thụy Điển — đánh bại ĐT Anh ở trận play-off để vào Tứ kết.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1960,
         "label": "EURO 1960 (Vô địch)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/champions/RUS-1960.webp?v=20261225rus2",
-        "desc": "Áo đỏ cổ điển chữ CCCP trắng trước ngực — chiếc áo vô địch EURO đầu tiên lịch sử."
+        "desc": "Áo đỏ cổ điển chữ CCCP trắng trước ngực — chiếc áo vô địch EURO đầu tiên lịch sử.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1962,
         "label": "World Cup 1962 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1962-worldcup.webp?v=20261225rus2",
-        "desc": "Áo đỏ CCCP tại Chile 1962, nơi Valentin Ivanov đồng danh hiệu Vua phá lưới World Cup."
+        "desc": "Áo đỏ CCCP tại Chile 1962, nơi Valentin Ivanov đồng danh hiệu Vua phá lưới World Cup.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1964,
         "label": "EURO 1964 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1964-euro.webp?v=20261225rus2",
-        "desc": "Chiếc áo đưa Liên Xô lần thứ hai liên tiếp vào chung kết EURO tại Madrid."
+        "desc": "Chiếc áo đưa Liên Xô lần thứ hai liên tiếp vào chung kết EURO tại Madrid.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1966,
         "label": "World Cup 1966 (Hạng 4)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1966-worldcup.webp?v=20261225rus2",
-        "desc": "Thành tích tốt nhất của Liên Xô tại World Cup cùng thủ thành huyền thoại Lev Yashin."
+        "desc": "Thành tích tốt nhất của Liên Xô tại World Cup cùng thủ thành huyền thoại Lev Yashin.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1966",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1968,
         "label": "EURO 1968 (Hạng 4 · Bán kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1968-euro.webp?v=20261225rus2",
-        "desc": "Lần thứ ba liên tiếp vào Bán kết EURO — chỉ chịu thua chủ nhà Ý bằng trò tung đồng xu lịch sử."
+        "desc": "Lần thứ ba liên tiếp vào Bán kết EURO — chỉ chịu thua chủ nhà Ý bằng trò tung đồng xu lịch sử.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1968",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1970,
         "label": "World Cup 1970 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1970-worldcup.webp?v=20261225rus2",
-        "desc": "Mẫu áo cổ điển tại Mexico 1970 — dẫn đầu bảng đấu bất bại trước chủ nhà Mexico và Bỉ."
+        "desc": "Mẫu áo cổ điển tại Mexico 1970 — dẫn đầu bảng đấu bất bại trước chủ nhà Mexico và Bỉ.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
+        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1970"
       },
       {
         "year": 1972,
         "label": "EURO 1972 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/RUS-1972-euro.webp?v=20261225rus2",
-        "desc": "Đưa Liên Xô lần thứ 3 góp mặt ở trận chung kết giải vô địch châu Âu tại Brussels."
+        "desc": "Đưa Liên Xô lần thứ 3 góp mặt ở trận chung kết giải vô địch châu Âu tại Brussels.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
+        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
       },
       {
         "year": 1982,
         "label": "World Cup 1982 (Vòng 2)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/RUS-1982-worldcup.webp?v=20261225rus2",
-        "desc": "Áo đỏ Adidas thế hệ Oleg Blokhin & Rinat Dasayev — đánh bại New Zealand, hòa Scotland tại Tây Ban Nha."
+        "desc": "Áo đỏ Adidas thế hệ Oleg Blokhin & Rinat Dasayev — đánh bại New Zealand, hòa Scotland tại Tây Ban Nha.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
       },
       {
         "year": 1986,
         "label": "World Cup 1986",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/RUS-1986-worldcup.webp?v=20261225rus2",
-        "desc": "Thế hệ vàng Dynamo Kyiv của Lobanovskyi với cú đè bẹp Hungary 6–0 và Quả Bóng Vàng Igor Belanov."
+        "desc": "Thế hệ vàng Dynamo Kyiv của Lobanovskyi với cú đè bẹp Hungary 6–0 và Quả Bóng Vàng Igor Belanov.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1986",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1986"
       },
       {
         "year": 1988,
         "label": "EURO 1988 (Á quân)",
         "brand": "Adidas",
         "photo": "assets/cutouts/history/RUS/rus-1988-home.webp?v=20261225rus2",
-        "desc": "Mẫu áo đỏ Adidas mang tính biểu tượng đưa Liên Xô vào chung kết EURO 1988."
+        "desc": "Mẫu áo đỏ Adidas mang tính biểu tượng đưa Liên Xô vào chung kết EURO 1988.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
       },
       {
         "year": 1990,
         "label": "World Cup 1990 (WC cuối cùng)",
         "brand": "Adidas",
         "photo": "assets/cutouts/history/RUS/rus-1990-home.webp?v=20261225rus2",
-        "desc": "Kỳ World Cup cuối cùng của Liên Xô trước khi tan rã."
+        "desc": "Kỳ World Cup cuối cùng của Liên Xô trước khi tan rã.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
       }
     ],
     "successors": [
@@ -269,84 +293,108 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup 1930 (Bán kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1930-worldcup.webp?v=20261225srb1",
-        "desc": "Áo xanh lam cổ điển tại kỳ World Cup khai sinh ở Uruguay — đánh bại Brazil ở vòng bảng để vào Bán kết."
+        "desc": "Áo xanh lam cổ điển tại kỳ World Cup khai sinh ở Uruguay — đánh bại Brazil ở vòng bảng để vào Bán kết.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1930s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1950,
         "label": "World Cup 1950 (Brazil)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1950-worldcup.webp?v=20261225srb1",
-        "desc": "Thế hệ Stjepan Bobek & Rajko Mitić đánh bại Thụy Sĩ 3–0 và Mexico 4–1 tại Brazil."
+        "desc": "Thế hệ Stjepan Bobek & Rajko Mitić đánh bại Thụy Sĩ 3–0 và Mexico 4–1 tại Brazil.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1954,
         "label": "World Cup 1954 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1954-worldcup.webp?v=20261225srb1",
-        "desc": "Thắng Pháp 1–0 và cầm hòa Brazil để lọt vào Tứ kết World Cup Thụy Sĩ."
+        "desc": "Thắng Pháp 1–0 và cầm hòa Brazil để lọt vào Tứ kết World Cup Thụy Sĩ.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1958,
         "label": "World Cup 1958 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1958-worldcup.webp?v=20261225srb1",
-        "desc": "Bất bại ở vòng bảng (thắng Pháp 3–2) tiến vào Tứ kết World Cup Thụy Điển."
+        "desc": "Bất bại ở vòng bảng (thắng Pháp 3–2) tiến vào Tứ kết World Cup Thụy Điển.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1960,
         "label": "EURO 1960 (Á quân & HCV Olympic)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1960-euro.webp?v=20261225srb1",
-        "desc": "Mùa hè rực rỡ 1960: Á quân EURO đầu tiên tại Paris và giành HCV Olympic Rome."
+        "desc": "Mùa hè rực rỡ 1960: Á quân EURO đầu tiên tại Paris và giành HCV Olympic Rome.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1962,
         "label": "World Cup 1962 (Hạng 4)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1962-worldcup.webp?v=20261225srb1",
-        "desc": "Đánh bại Tây Đức ở tứ kết Chile 1962 để tái lập thành tích hạng 4 thế giới."
+        "desc": "Đánh bại Tây Đức ở tứ kết Chile 1962 để tái lập thành tích hạng 4 thế giới.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1968,
         "label": "EURO 1968 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/SRB-1968-euro.webp?v=20261225srb1",
-        "desc": "Dragan Džajić hạ ĐKVĐ thế giới Anh ở bán kết để đưa Nam Tư vào chung kết EURO tại Rome."
+        "desc": "Dragan Džajić hạ ĐKVĐ thế giới Anh ở bán kết để đưa Nam Tư vào chung kết EURO tại Rome.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1968",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1974,
         "label": "World Cup 1974 (Vòng 2)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1974-worldcup.webp?v=20261225srb1",
-        "desc": "Áo Adidas xanh hoàng gia — ghi dấu chiến thắng kỷ lục 9–0 trước Zaire."
+        "desc": "Áo Adidas xanh hoàng gia — ghi dấu chiến thắng kỷ lục 9–0 trước Zaire.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
       },
       {
         "year": 1976,
         "label": "EURO 1976 (Chủ nhà · Hạng 4)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1976-euro.webp?v=20261225srb1",
-        "desc": "Đăng cai VCK EURO 1976 tại Belgrade & Zagreb, suýt hạ Tây Đức ở bán kết kinh điển."
+        "desc": "Đăng cai VCK EURO 1976 tại Belgrade & Zagreb, suýt hạ Tây Đức ở bán kết kinh điển.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
       },
       {
         "year": 1982,
         "label": "World Cup 1982 (Tây Ban Nha)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1982-worldcup.webp?v=20261225srb1",
-        "desc": "Mẫu áo Adidas cổ điển thế hệ Safet Sušić và Vladimir Petrović."
+        "desc": "Mẫu áo Adidas cổ điển thế hệ Safet Sušić và Vladimir Petrović.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
       },
       {
         "year": 1984,
         "label": "EURO 1984 (Pháp)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1984-euro.webp?v=20261225srb1",
-        "desc": "Kỳ EURO cuối cùng của Nam Tư cũ — nơi Dragan Stojković ra mắt đấu trường lớn ở tuổi 19."
+        "desc": "Kỳ EURO cuối cùng của Nam Tư cũ — nơi Dragan Stojković ra mắt đấu trường lớn ở tuổi 19.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1984",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1984"
       },
       {
         "year": 1990,
         "label": "World Cup 1990 (Tứ kết)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1990-worldcup.webp?v=20261225srb1",
-        "desc": "Kỳ World Cup cuối cùng của Nam Tư thống nhất; Dragan Stojković tỏa sáng rực rỡ hạ Tây Ban Nha."
+        "desc": "Kỳ World Cup cuối cùng của Nam Tư thống nhất; Dragan Stojković tỏa sáng rực rỡ hạ Tây Ban Nha.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
       },
       {
         "year": 1992,
@@ -355,7 +403,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/yug-1992-home.webp?v=20261227def6",
         "primary": "#1E3A8A",
         "secondary": "#FFFFFF",
-        "desc": "Chiếc áo Adidas 1991–92 thực tế cuối cùng của Nam Tư cũ — đội dẫn đầu vòng loại EURO 1992 trước khi bị loại vì chiến tranh Nam Tư."
+        "desc": "Chiếc áo Adidas 1991–92 thực tế cuối cùng của Nam Tư cũ — đội dẫn đầu vòng loại EURO 1992 trước khi bị loại vì chiến tranh Nam Tư.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1992",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1992"
       }
     ],
     "successors": [
@@ -441,77 +491,99 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup 1934 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1934-worldcup.webp?v=20261225cze2",
-        "desc": "Áo đỏ cổ điển cùng Vua phá lưới World Cup 1934 Oldřich Nejedlý."
+        "desc": "Áo đỏ cổ điển cùng Vua phá lưới World Cup 1934 Oldřich Nejedlý.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1930s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1938,
         "label": "World Cup 1938 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1938-worldcup.webp?v=20261225cze2",
-        "desc": "Gắn liền với trận tứ kết kinh điển \"Trận chiến Bordeaux\" hòa Brazil 1–1 tại Pháp."
+        "desc": "Gắn liền với trận tứ kết kinh điển \"Trận chiến Bordeaux\" hòa Brazil 1–1 tại Pháp.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1930s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1954,
         "label": "World Cup 1954 (Thụy Sĩ)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1954-worldcup.webp?v=20261225cze2",
-        "desc": "Trở lại sân chơi World Cup sau 16 năm gián đoạn vì Thế chiến II."
+        "desc": "Trở lại sân chơi World Cup sau 16 năm gián đoạn vì Thế chiến II.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1958,
         "label": "World Cup 1958 (Thụy Điển)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1958-worldcup.webp?v=20261225cze2",
-        "desc": "Đánh bại Argentina tới 6–1 ở vòng bảng — một trong những trận thắng đậm nhất lịch sử Tiệp Khắc."
+        "desc": "Đánh bại Argentina tới 6–1 ở vòng bảng — một trong những trận thắng đậm nhất lịch sử Tiệp Khắc.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1960,
         "label": "EURO 1960 (Hạng 3)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1960-euro.webp?v=20261225cze2",
-        "desc": "Thắng chủ nhà Pháp 2–0 ở Marseille để giành HCĐ kỳ EURO đầu tiên trong lịch sử."
+        "desc": "Thắng chủ nhà Pháp 2–0 ở Marseille để giành HCĐ kỳ EURO đầu tiên trong lịch sử.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1962,
         "label": "World Cup 1962 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1962-worldcup.webp?v=20261225cze2",
-        "desc": "Chiếc áo trắng đưa Quả Bóng Vàng Josef Masopust và Tiệp Khắc vào trận chung kết Chile 1962."
+        "desc": "Chiếc áo trắng đưa Quả Bóng Vàng Josef Masopust và Tiệp Khắc vào trận chung kết Chile 1962.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1970,
         "label": "World Cup 1970 (Mexico)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/CZE-1970-worldcup.webp?v=20261225cze2",
-        "desc": "Áo trắng viền đỏ tại Mexico 1970 — đối đầu Brazil huyền thoại của Pelé và ĐKVĐ Anh."
+        "desc": "Áo trắng viền đỏ tại Mexico 1970 — đối đầu Brazil huyền thoại của Pelé và ĐKVĐ Anh.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
+        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1970"
       },
       {
         "year": 1976,
         "label": "EURO 1976 (Vô địch)",
         "brand": "Adidas",
         "photo": "assets/cutouts/champions/CZE-1976.webp?v=20261225cze2",
-        "desc": "Chiếc áo đỏ bất tử của đêm chung kết Belgrade và cú sục bóng Panenka."
+        "desc": "Chiếc áo đỏ bất tử của đêm chung kết Belgrade và cú sục bóng Panenka.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
       },
       {
         "year": 1980,
         "label": "EURO 1980 (Hạng 3 & HCV Olympic)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/CZE-1980-euro.webp?v=20261225cze2",
-        "desc": "Đánh bại chủ nhà Ý 9–8 trên chấm luân lưu giành HCĐ EURO 1980 và vô địch Olympic Moscow."
+        "desc": "Đánh bại chủ nhà Ý 9–8 trên chấm luân lưu giành HCĐ EURO 1980 và vô địch Olympic Moscow.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1980",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1980"
       },
       {
         "year": 1982,
         "label": "World Cup 1982 (Tây Ban Nha)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/CZE-1982-worldcup.webp?v=20261225cze2",
-        "desc": "Mẫu áo Adidas cổ điển thế hệ Zdeněk Nehoda và Antonín Panenka."
+        "desc": "Mẫu áo Adidas cổ điển thế hệ Zdeněk Nehoda và Antonín Panenka.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
       },
       {
         "year": 1990,
         "label": "World Cup 1990 (Tứ kết)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/CZE-1990-worldcup.webp?v=20261225cze2",
-        "desc": "Kỳ World Cup cuối cùng của Tiệp Khắc — Tomáš Skuhravý ghi 5 bàn đưa đội vào Tứ kết."
+        "desc": "Kỳ World Cup cuối cùng của Tiệp Khắc — Tomáš Skuhravý ghi 5 bàn đưa đội vào Tứ kết.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
       },
       {
         "year": 1993,
@@ -520,7 +592,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/tch-1993-home.webp?v=20261227def6",
         "primary": "#C81E2B",
         "secondary": "#FFFFFF",
-        "desc": "Chiếc áo Adidas thực tế gắn huy hiệu RČS (Liên hợp Séc & Slovakia) mặc trong năm chia tay 1993 sau Cuộc ly hôn Nhung."
+        "desc": "Chiếc áo Adidas thực tế gắn huy hiệu RČS (Liên hợp Séc & Slovakia) mặc trong năm chia tay 1993 sau Cuộc ly hôn Nhung.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1993",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1993"
       }
     ],
     "successors": [
@@ -585,105 +659,135 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup 1954 (Vô địch)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/champions/GER-1954.webp?v=20261218ntw1",
-        "desc": "Áo trắng cổ dây rút của \"Phép màu thành Bern\" đánh bại Hungary 3–2."
+        "desc": "Áo trắng cổ dây rút của \"Phép màu thành Bern\" đánh bại Hungary 3–2.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1958,
         "label": "World Cup 1958 (Hạng 4)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/GER-1958-worldcup.webp?v=20261224ger3",
-        "desc": "Helmut Rahn ghi 6 bàn đưa ĐKVĐ Tây Đức tiến vào Bán kết tại Thụy Điển."
+        "desc": "Helmut Rahn ghi 6 bàn đưa ĐKVĐ Tây Đức tiến vào Bán kết tại Thụy Điển.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1950s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1962,
         "label": "World Cup 1962 (Tứ kết)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/GER-1962-worldcup.webp?v=20261224ger3",
-        "desc": "Thế hệ Uwe Seeler bất bại vòng bảng (thắng chủ nhà Chile 2–0) tại World Cup 1962."
+        "desc": "Thế hệ Uwe Seeler bất bại vòng bảng (thắng chủ nhà Chile 2–0) tại World Cup 1962.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1966,
         "label": "World Cup 1966 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/GER-1966-worldcup.webp?v=20261224ger3",
-        "desc": "Chiếc áo trắng cổ đen của Franz Beckenbauer tuổi 20 và trận chung kết Wembley lịch sử."
+        "desc": "Chiếc áo trắng cổ đen của Franz Beckenbauer tuổi 20 và trận chung kết Wembley lịch sử.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1966",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       },
       {
         "year": 1970,
         "label": "World Cup 1970 (Hạng 3 · Trận đấu Thế kỷ)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1970-worldcup.webp?v=20261224ger3",
-        "desc": "Gerd Müller đoạt Chiếc Giày Vàng (10 bàn) và trận bán kết 3–4 bất tử với Italia tại Azteca."
+        "desc": "Gerd Müller đoạt Chiếc Giày Vàng (10 bàn) và trận bán kết 3–4 bất tử với Italia tại Azteca.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1970",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1970"
       },
       {
         "year": 1972,
         "label": "EURO 1972 (Vô địch)",
         "brand": "Adidas",
         "photo": "assets/cutouts/champions/GER-1972.webp",
-        "desc": "Đội hình mạnh nhất lịch sử Tây Đức (Beckenbauer, Müller, Netzer) đăng quang EURO đầu tiên."
+        "desc": "Đội hình mạnh nhất lịch sử Tây Đức (Beckenbauer, Müller, Netzer) đăng quang EURO đầu tiên.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1972"
       },
       {
         "year": 1974,
         "label": "World Cup 1974 (Vô địch)",
         "brand": "Adidas",
         "photo": "assets/cutouts/champions/GER-1974.webp?v=20261224ger2",
-        "desc": "Franz Beckenbauer và Gerd Müller nâng cúp vàng ngay trên sân nhà Munich."
+        "desc": "Franz Beckenbauer và Gerd Müller nâng cúp vàng ngay trên sân nhà Munich.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
       },
       {
         "year": 1976,
         "label": "EURO 1976 (Á quân)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1976-euro.webp?v=20261224ger2",
-        "desc": "Ngược dòng hạ Nam Tư 4–2 ở bán kết trước khi thua luân lưu Panenka ở chung kết Belgrade."
+        "desc": "Ngược dòng hạ Nam Tư 4–2 ở bán kết trước khi thua luân lưu Panenka ở chung kết Belgrade.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1976",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1976"
       },
       {
         "year": 1978,
         "label": "World Cup 1978 (Vòng 2)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1978-worldcup.webp?v=20261224ger2",
-        "desc": "ĐKVĐ thế giới Tây Đức với chiến thắng 6–0 trước Mexico tại Argentina 1978."
+        "desc": "ĐKVĐ thế giới Tây Đức với chiến thắng 6–0 trước Mexico tại Argentina 1978.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1978",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1978"
       },
       {
         "year": 1980,
         "label": "EURO 1980 (Vô địch)",
         "brand": "Adidas",
         "photo": "assets/cutouts/champions/GER-1980.webp?v=20261224ger2",
-        "desc": "Chức vô địch châu Âu thứ hai của Tây Đức tại Rome với cú đúp của Horst Hrubesch."
+        "desc": "Chức vô địch châu Âu thứ hai của Tây Đức tại Rome với cú đúp của Horst Hrubesch.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1980",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1980"
       },
       {
         "year": 1982,
         "label": "World Cup 1982 (Á quân)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1982-worldcup.webp?v=20261224ger2",
-        "desc": "Vượt qua Pháp trên chấm 11m ở \"Đêm Seville\" huyền thoại để vào chung kết tại Madrid."
+        "desc": "Vượt qua Pháp trên chấm 11m ở \"Đêm Seville\" huyền thoại để vào chung kết tại Madrid.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1982",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1982"
       },
       {
         "year": 1984,
         "label": "EURO 1984 (Pháp)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1984-euro.webp?v=20261224ger2",
-        "desc": "Mẫu áo Adidas sọc mảnh giai đoạn chuyển giao sang kỷ nguyên HLV Franz Beckenbauer."
+        "desc": "Mẫu áo Adidas sọc mảnh giai đoạn chuyển giao sang kỷ nguyên HLV Franz Beckenbauer.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1984",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1984"
       },
       {
         "year": 1986,
         "label": "World Cup 1986 (Á quân)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/GER-1986-worldcup.webp?v=20261224ger86",
-        "desc": "Gỡ hòa 2–2 trước Argentina của Maradona ở trận chung kết nghẹt thở tại Azteca."
+        "desc": "Gỡ hòa 2–2 trước Argentina của Maradona ở trận chung kết nghẹt thở tại Azteca.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1986",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1986"
       },
       {
         "year": 1988,
         "label": "EURO 1988 (Chủ nhà · Bán kết)",
         "brand": "Adidas",
         "photo": "assets/cutouts/history/GER/1988-home-82060.webp?v=20261224ger2",
-        "desc": "Khởi đầu mẫu dải băng tam sắc biểu tượng tại kỳ EURO tổ chức trên sân nhà Tây Đức."
+        "desc": "Khởi đầu mẫu dải băng tam sắc biểu tượng tại kỳ EURO tổ chức trên sân nhà Tây Đức.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
       },
       {
         "year": 1990,
         "label": "World Cup 1990 (Vô địch · Giải cuối FRG)",
         "brand": "Adidas",
         "photo": "assets/cutouts/de-1990.webp?v=20261224ger2",
-        "desc": "Kiệt tác dải băng tam sắc gấp khúc — chiếc áo cuối cùng và huy hoàng nhất thời Tây Đức."
+        "desc": "Kiệt tác dải băng tam sắc gấp khúc — chiếc áo cuối cùng và huy hoàng nhất thời Tây Đức.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1990",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1990"
       }
     ],
     "successors": [
@@ -745,7 +849,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/ddr-1968-home.webp?v=20261227def6",
         "primary": "#F4F5F7",
         "secondary": "#1D4ED8",
-        "desc": "Áo trắng thực tế giai đoạn 1968–1972 gắn quốc huy DDR lớn giữa ngực — cột mốc đoạt HCĐ Olympic Munich 1972."
+        "desc": "Áo trắng thực tế giai đoạn 1968–1972 gắn quốc huy DDR lớn giữa ngực — cột mốc đoạt HCĐ Olympic Munich 1972.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
+        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
       },
       {
         "year": 1974,
@@ -778,7 +884,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/ddr-1988-home.webp?v=20261227def6",
         "primary": "#2062C8",
         "secondary": "#FFFFFF",
-        "desc": "Áo xanh Adidas thực tế giai đoạn 1988–1989 của Đông Đức trong chiến dịch vòng loại World Cup 1990 cuối cùng."
+        "desc": "Áo xanh Adidas thực tế giai đoạn 1988–1989 của Đông Đức trong chiến dịch vòng loại World Cup 1990 cuối cùng.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1988",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1988"
       },
       {
         "year": 1990,
@@ -850,14 +958,18 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup 1998 (CHLB Nam Tư)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-1998-worldcup.webp?v=20261225srb1",
-        "desc": "Áo xanh lam Adidas tại World Cup Pháp 1998 — lọt vào vòng 1/8."
+        "desc": "Áo xanh lam Adidas tại World Cup Pháp 1998 — lọt vào vòng 1/8.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1998",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1998"
       },
       {
         "year": 2000,
         "label": "EURO 2000 (Sân nhà · Tứ kết)",
         "brand": "Adidas",
         "photo": "assets/cutouts/tournaments/SRB-2000-euro.webp?v=20261225srb1",
-        "desc": "Savo Milošević giành danh hiệu đồng Vua phá lưới EURO 2000."
+        "desc": "Savo Milošević giành danh hiệu đồng Vua phá lưới EURO 2000.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2000",
+        "material": "Polyester thể thao thoáng khí Adidas giai đoạn 2000"
       },
       {
         "year": 2000,
@@ -866,7 +978,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/scg-2000-away.webp?v=20261227def6",
         "primary": "#F8FAFC",
         "secondary": "#1D4ED8",
-        "desc": "Áo sân khách trắng phối xanh Adidas thực tế của thế hệ Stojković & Mijatović tại EURO 2000."
+        "desc": "Áo sân khách trắng phối xanh Adidas thực tế của thế hệ Stojković & Mijatović tại EURO 2000.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2000",
+        "material": "Polyester thể thao thoáng khí Adidas giai đoạn 2000"
       },
       {
         "year": 2002,
@@ -875,7 +989,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/scg-2002-home.webp?v=20261227def6",
         "primary": "#1E40AF",
         "secondary": "#DC2626",
-        "desc": "Áo xanh Lotto thực tế cuối cùng thi đấu dưới danh nghĩa CHLB Nam Tư (FR Yugoslavia) trước khi đổi quốc hiệu năm 2003."
+        "desc": "Áo xanh Lotto thực tế cuối cùng thi đấu dưới danh nghĩa CHLB Nam Tư (FR Yugoslavia) trước khi đổi quốc hiệu năm 2003.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2002",
+        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2002"
       },
       {
         "year": 2003,
@@ -884,21 +1000,27 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/scg-2003-home.webp?v=20261227def6",
         "primary": "#1E40AF",
         "secondary": "#FFFFFF",
-        "desc": "Chiếc áo Lotto thực tế đầu tiên mang huy hiệu mới FSSCG tại vòng loại EURO 2004 và khởi đầu chiến dịch bất bại vòng loại WC 2006."
+        "desc": "Chiếc áo Lotto thực tế đầu tiên mang huy hiệu mới FSSCG tại vòng loại EURO 2004 và khởi đầu chiến dịch bất bại vòng loại WC 2006.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2003",
+        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2003"
       },
       {
         "year": 2006,
         "label": "World Cup 2006 (Sân nhà)",
         "brand": "Lotto",
         "photo": "assets/cutouts/history/SRB/2006-home-22849.webp?v=20261225srb1",
-        "desc": "Chiếc áo cuối cùng của Serbia & Montenegro tại World Cup 2006 ở Đức."
+        "desc": "Chiếc áo cuối cùng của Serbia & Montenegro tại World Cup 2006 ở Đức.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
+        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2006"
       },
       {
         "year": 2006,
         "label": "World Cup 2006 (Sân khách)",
         "brand": "Lotto",
         "photo": "assets/cutouts/history/SRB/2006-away-69386.webp?v=20261225srb1",
-        "desc": "Mẫu sân khách trắng Lotto sử dụng tại giải đấu chia tay năm 2006."
+        "desc": "Mẫu sân khách trắng Lotto sử dụng tại giải đấu chia tay năm 2006.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
+        "material": "Polyester thể thao thoáng khí Lotto giai đoạn 2006"
       }
     ],
     "successors": [
@@ -970,7 +1092,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/history/RUS/rus-1992-home.webp?v=20261218ntw1",
         "primary": "#D62828",
         "secondary": "#FFFFFF",
-        "desc": "Áo đỏ Adidas 3 sọc vai thực tế không quốc huy, chỉ in chữ CIS — cầm hòa cả ĐKVĐ thế giới Đức (1–1) và ĐKVĐ châu Âu Hà Lan (0–0) tại EURO 1992."
+        "desc": "Áo đỏ Adidas 3 sọc vai thực tế không quốc huy, chỉ in chữ CIS — cầm hòa cả ĐKVĐ thế giới Đức (1–1) và ĐKVĐ châu Âu Hà Lan (0–0) tại EURO 1992.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 1992",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1992"
       }
     ],
     "successors": [
@@ -1138,7 +1262,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/cutouts/idn-user-v2/fka-86144.webp",
         "primary": "#D9531E",
         "secondary": "#FFFFFF",
-        "desc": "Áo cam cổ dây buộc trắng nguyên bản năm 1938 (không gắn huy hiệu hiện đại) — đi vào lịch sử khi lần đầu mang bóng đá châu Á tới World Cup."
+        "desc": "Áo cam cổ dây buộc trắng nguyên bản năm 1938 (không gắn huy hiệu hiện đại) — đi vào lịch sử khi lần đầu mang bóng đá châu Á tới World Cup.",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1930s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       }
     ],
     "successors": [
@@ -1197,14 +1323,18 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "World Cup & VĐ AFCON 1974",
         "brand": "Adidas",
         "photo": "assets/cutouts/history/COD/1974-home-784.webp?v=20261225cod1",
-        "desc": "Áo xanh lá cổ vàng in hình báo Zaire huyền thoại tại AFCON & World Cup 1974."
+        "desc": "Áo xanh lá cổ vàng in hình báo Zaire huyền thoại tại AFCON & World Cup 1974.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1974",
+        "material": "Cotton pha Polyester thi đấu Adidas giai đoạn 1974"
       },
       {
         "year": 1979,
         "label": "Áo sân nhà 1979",
         "brand": "Puma",
         "photo": "assets/cutouts/history/COD/1979-home-43623.webp?v=20261225cod1",
-        "desc": "Mẫu áo xanh lá viền vàng đỏ giai đoạn cuối thập niên 1970."
+        "desc": "Mẫu áo xanh lá viền vàng đỏ giai đoạn cuối thập niên 1970.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1979",
+        "material": "Cotton pha Polyester thi đấu Puma giai đoạn 1979"
       },
       {
         "year": 1985,
@@ -1213,7 +1343,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "photo": "assets/defunct-kits/zaire-1985-home.webp?v=20261227def6",
         "primary": "#0E8A44",
         "secondary": "#FFFFFF",
-        "desc": "Áo xanh lá tay dài 3 sọc trắng Adidas thực tế in chữ ZAIRE đỏ trước ngực giai đoạn giữa thập niên 1980."
+        "desc": "Áo xanh lá tay dài 3 sọc trắng Adidas thực tế in chữ ZAIRE đỏ trước ngực giai đoạn giữa thập niên 1980.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1985",
+        "material": "Polyester dệt kim thi đấu Adidas giai đoạn 1985"
       }
     ],
     "successors": [
@@ -1271,14 +1403,18 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "Áo sân nhà 2006 (Beltona)",
         "brand": "Beltona",
         "photo": "assets/cutouts/history/CUW/2006-home-15914.webp?v=20261225cuw1",
-        "desc": "Áo xanh lam phối đỏ trắng theo sắc cờ 5 ngôi sao của Antille thuộc Hà Lan."
+        "desc": "Áo xanh lam phối đỏ trắng theo sắc cờ 5 ngôi sao của Antille thuộc Hà Lan.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
+        "material": "Polyester thể thao thoáng khí Beltona giai đoạn 2006"
       },
       {
         "year": 2006,
         "label": "Áo sân khách 2006 (Beltona)",
         "brand": "Beltona",
         "photo": "assets/cutouts/history/CUW/2006-away-15937.webp?v=20261225cuw1",
-        "desc": "Mẫu sân khách trắng xanh trước khi lãnh thổ giải thể năm 2010."
+        "desc": "Mẫu sân khách trắng xanh trước khi lãnh thổ giải thể năm 2010.",
+        "collarLabel": "Cổ thể thao phối viền tương phản giai đoạn 2006",
+        "material": "Polyester thể thao thoáng khí Beltona giai đoạn 2006"
       }
     ],
     "successors": [
@@ -1342,7 +1478,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "AFCON 1962 (Á quân)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/tournaments/EGY-1962-afcon.webp?v=20261224egy2",
-        "desc": "Áo đỏ truyền thống gắn quốc kỳ hai sao xanh (biểu trưng cho Ai Cập và Syria hợp nhất)."
+        "desc": "Áo đỏ truyền thống gắn quốc kỳ hai sao xanh (biểu trưng cho Ai Cập và Syria hợp nhất).",
+        "collarLabel": "Cổ tròn / cổ bẻ dệt kim cổ điển đặc trưng thập niên 1960s",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       }
     ],
     "successors": [
@@ -1740,7 +1878,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "Vòng loại World Cup 1970 (1969)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/zim-user-v2/fka-272052.webp",
-        "desc": "Áo xanh lá viền trắng sử dụng trong hành trình vòng loại World Cup 1970 đầy kịch tính gặp Úc."
+        "desc": "Áo xanh lá viền trắng sử dụng trong hành trình vòng loại World Cup 1970 đầy kịch tính gặp Úc.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1969",
+        "material": "Cotton dệt kim cổ điển 100% (Cổ điển)"
       }
     ],
     "successors": [
@@ -1798,7 +1938,9 @@ window.DEFUNCT_NATIONS_DATA = [
         "label": "VCK Asian Cup 1972 (Hạng 4 châu Á)",
         "brand": "Cổ điển",
         "photo": "assets/cutouts/gemini143/fka-519886.webp",
-        "desc": "Chiếc áo thi đấu lịch sử đưa Cộng hòa Khmer vào tới Bán kết Asian Cup 1972."
+        "desc": "Chiếc áo thi đấu lịch sử đưa Cộng hòa Khmer vào tới Bán kết Asian Cup 1972.",
+        "collarLabel": "Cổ tròn / cổ chữ V thể thao cổ điển giai đoạn 1972",
+        "material": "Cotton pha Polyester thi đấu Cổ điển giai đoạn 1972"
       }
     ],
     "successors": [

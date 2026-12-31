@@ -1601,7 +1601,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#DC2626",
         "accent": "#F5C451",
         "realPhoto": "assets/real-photos/clubs/man-utd/champ-1617-away.webp?v=20261229champ1",
-        "story": "Chiếc áo xanh dương sân khách Adidas với 3 sọc đỏ vai áo mà Manchester United mặc trong trận chung kết UEFA Europa League 2017 tại Stockholm, đánh bại Ajax 2–0 nhờ các bàn thắng của Paul Pogba và Henrikh Mkhitaryan."
+        "collarLabel": "Cổ tròn xanh navy viền đỏ, 3 sọc đỏ đặc trưng trên vai áo xanh hoàng gia", "material": "Polyester Adidas ClimaCool thi đấu mùa giải 2016/17", "story": "Chiếc áo xanh dương sân khách Adidas với 3 sọc đỏ vai áo mà Manchester United mặc trong trận chung kết UEFA Europa League 2017 tại Stockholm, đánh bại Ajax 2–0 nhờ các bàn thắng của Paul Pogba và Henrikh Mkhitaryan."
       },
       {
         "id": "club-man-utd-1213-home",
@@ -2029,7 +2029,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#FFFFFF",
         "accent": "#F5C451",
         "realPhoto": "assets/real-photos/clubs/liverpool/champ-0405-home.webp?v=20261229champ1",
-        "story": "Chiếc áo đỏ Reebok huyền thoại với dòng chữ Carlsberg gắn liền với 'Đêm kỳ diệu Istanbul' ngày 25/5/2005 — Liverpool lội ngược dòng từ 0–3 trước AC Milan để hòa 3–3 rồi thắng luân lưu, đoạt Cúp C1 thứ 5."
+        "collarLabel": "Cổ tròn đỏ phối mảng trắng ngang vai, thiết kế biểu tượng đêm Istanbul 2005", "material": "Polyester Reebok PlayDry thi đấu mùa giải 2004/05", "story": "Chiếc áo đỏ Reebok huyền thoại với dòng chữ Carlsberg gắn liền với 'Đêm kỳ diệu Istanbul' ngày 25/5/2005 — Liverpool lội ngược dòng từ 0–3 trước AC Milan để hòa 3–3 rồi thắng luân lưu, đoạt Cúp C1 thứ 5."
       },
       {
         "id": "club-liverpool-0405-away",
@@ -4294,7 +4294,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#B91C1C",
         "accent": "#111827",
         "realPhoto": "assets/real-photos/clubs/ac-milan/champ-0607-away.webp?v=20261229champ1",
-        "story": "Chiếc áo trắng sân khách may mắn mang tính biểu tượng của AC Milan trong trận chung kết UEFA Champions League 2006/07 tại Athens, nơi Filippo Inzaghi lập cú đúp giúp Rossoneri đánh bại Liverpool 2–1 để giành chức vô địch châu Âu thứ 7."
+        "collarLabel": "Cổ chữ V trắng viền đỏ-đen, 3 sọc đen trên vai, phiên bản chung kết Athens 2007", "material": "Polyester Adidas Formotion / ClimaCool thi đấu mùa giải 2006/07", "story": "Chiếc áo trắng sân khách may mắn mang tính biểu tượng của AC Milan trong trận chung kết UEFA Champions League 2006/07 tại Athens, nơi Filippo Inzaghi lập cú đúp giúp Rossoneri đánh bại Liverpool 2–1 để giành chức vô địch châu Âu thứ 7."
       },
       {
         "id": "club-ac-milan-0304-home-champ",
@@ -4362,7 +4362,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#C8102E",
         "accent": "#111827",
         "realPhoto": "assets/real-photos/clubs/ac-milan/champ-0203-away.webp?v=20261229champ1",
-        "story": "Chiếc áo trắng sân khách Adidas với nhà tài trợ OPEL mà AC Milan mặc trong trận chung kết toàn Ý tại Old Trafford 2003, vượt qua Juventus trên chấm luân lưu (3–2) để lên ngôi vô địch Champions League lần thứ 6."
+        "collarLabel": "Cổ tròn trắng viền đỏ-đen kèm 2 dải đỏ-đen ngang ngực, chung kết Old Trafford 2003", "material": "Polyester Adidas ClimaCool thi đấu mùa giải 2002/03", "story": "Chiếc áo trắng sân khách Adidas với nhà tài trợ OPEL mà AC Milan mặc trong trận chung kết toàn Ý tại Old Trafford 2003, vượt qua Juventus trên chấm luân lưu (3–2) để lên ngôi vô địch Champions League lần thứ 6."
       },
       {
         "id": "club-ac-milan-9394-home",
@@ -5930,7 +5930,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#B91C1C",
         "accent": "#FFFFFF",
         "realPhoto": "assets/real-photos/clubs/ajax/champ-9495-away.webp?v=20261230c1",
-        "story": "Mẫu áo sân khách xanh navy họa tiết đỏ kinh điển của Umbro với logo ABN-AMRO chạy dọc — được Ajax sử dụng trong chiến dịch vô địch Champions League 1994/95 bất bại cùng thế hệ vàng Louis van Gaal."
+        "collarLabel": "Cổ bẻ Polo xanh đậm phối vàng, họa tiết dệt chìm Umbro cổ điển chung kết Vienna 1995", "material": "Polyester jacquard dệt chìm Umbro giai đoạn 1994/95", "story": "Mẫu áo sân khách xanh navy họa tiết đỏ kinh điển của Umbro với logo ABN-AMRO chạy dọc — được Ajax sử dụng trong chiến dịch vô địch Champions League 1994/95 bất bại cùng thế hệ vàng Louis van Gaal."
       },
       {
         "id": "club-ajax-9192-home",
@@ -16910,7 +16910,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#6D5CAE",
         "accent": "#94A3B8",
         "realPhoto": "assets/real-photos/clubs/aston-villa/champ-2526-away.webp?v=20261229champ1",
-        "story": "Mẫu áo sân khách Adidas Originals logo ba lá của Aston Villa mùa 2025/26, mặc trong hành trình đăng quang UEFA Europa League 2025/26."
+        "collarLabel": "Cổ tròn tối giản phối 3 sọc vai Adidas, thiết kế sân khách mùa giải 2025/26", "material": "Polyester Adidas HEAT.RDY / AEROREADY thi đấu mùa giải 2025/26", "story": "Mẫu áo sân khách Adidas Originals logo ba lá của Aston Villa mùa 2025/26, mặc trong hành trình đăng quang UEFA Europa League 2025/26."
       },
       {
         "id": "club-aston-villa-8182-home-champ",
@@ -17442,7 +17442,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#DC2626",
         "accent": "#111827",
         "realPhoto": "assets/real-photos/clubs/sevilla/champ-1920-away.webp?v=20261229champ1",
-        "story": "Mẫu áo trắng Nike cổ chữ V viền đen-đỏ cùng nhà tài trợ MarathonBet mà Sevilla mặc trong trận chung kết UEFA Europa League 2019/20 tại Cologne, đánh bại Inter Milan 3–2 để giành danh hiệu thứ 6."
+        "collarLabel": "Cổ chữ V đỏ thẫm tối giản, phối bo tay đồng màu phiên bản chung kết Cologne 2020", "material": "Polyester Nike Dri-FIT VaporKnit thi đấu mùa giải 2019/20", "story": "Mẫu áo trắng Nike cổ chữ V viền đen-đỏ cùng nhà tài trợ MarathonBet mà Sevilla mặc trong trận chung kết UEFA Europa League 2019/20 tại Cologne, đánh bại Inter Milan 3–2 để giành danh hiệu thứ 6."
       },
       {
         "id": "club-sevilla-1516-home-champ",
@@ -19112,7 +19112,7 @@ window.CLUB_KITS_CLUBS = [
         "secondary": "#111827",
         "accent": "#FFFFFF",
         "realPhoto": "assets/real-photos/clubs/shakhtar-donetsk/champ-0809-home.webp?v=20261229champ1",
-        "story": "Chiếc áo cam cổ bẻ Nike với nhà tài trợ CKM mà Shakhtar Donetsk mặc trong trận chung kết UEFA Cup cuối cùng trong lịch sử (2009 tại Istanbul), đánh bại Werder Bremen 2–1 sau hiệp phụ."
+        "collarLabel": "Cổ tròn cam-đen, sọc dọc cam-đen truyền thống phiên bản vô địch UEFA Cup 2009", "material": "Polyester Nike Dri-FIT thi đấu mùa giải 2008/09", "story": "Chiếc áo cam cổ bẻ Nike với nhà tài trợ CKM mà Shakhtar Donetsk mặc trong trận chung kết UEFA Cup cuối cùng trong lịch sử (2009 tại Istanbul), đánh bại Werder Bremen 2–1 sau hiệp phụ."
       }
     ]
   },
