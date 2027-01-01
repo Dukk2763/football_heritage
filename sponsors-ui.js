@@ -667,43 +667,16 @@
   }
 
   function brandInitials(name) {
-    const words = String(name || '').replace(/[^A-Za-zÀ-ỹ0-9\s]/g, '').split(/\s+/).filter(Boolean);
-    return (words.length >= 2 ? words[0][0] + words[1][0] : String(name || 'SP').slice(0, 2)).toUpperCase();
+    const clean = String(name || '').replace(/\s*\([^)]*\)\s*/g, '').replace(/[^A-Za-zÀ-ỹ0-9\s]/g, ' ').trim();
+    const words = clean.split(/\s+/).filter(Boolean);
+    if (words.length >= 2) {
+      return (words[0][0] + words[1][0]).toUpperCase();
+    }
+    return (clean.slice(0, 2) || 'SP').toUpperCase();
   }
 
-  // Biểu tượng logo ngực áo thể thao (Jersey Chest Wordmark + Emblem) cho các hãng khu vực/cổ điển (100% 300+ hãng đều có logo sắc nét như trên áo)
-  function brandFallbackSvg(name, accent) {
-    const clean = String(name || 'SP').replace(/\s*\([^)]*\)\s*/g, '').trim();
-    const upper = clean.toUpperCase();
-    const shortWord = upper.length <= 9 ? upper : (upper.split(/\s+/)[0].slice(0, 8));
-    let hash = 0;
-    for (let i = 0; i < upper.length; i++) hash = ((hash << 5) - hash + upper.charCodeAt(i)) | 0;
-    const palettes = ['#0f172a', '#b91c1c', '#1d4ed8', '#15803d', '#c2410c', '#6d28d9', '#0e7490'];
-    const ink = accent && accent !== '#ffffff' && accent !== '#d4af37' ? accent : palettes[Math.abs(hash) % palettes.length];
-    const markType = Math.abs(hash) % 5;
-    let mark = '';
-    if (markType === 0) {
-      // Twin speed chevrons
-      mark = `<path d="M22 14 L32 23 L42 14 M22 21 L32 30 L42 21" fill="none" stroke="${esc(ink)}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
-    } else if (markType === 1) {
-      // Athletic winged slash
-      mark = `<path d="M16 26 L36 12 L48 16 L28 28 Z" fill="${esc(ink)}"/><path d="M24 29 L46 21 L42 27 Z" fill="#f59e0b"/>`;
-    } else if (markType === 2) {
-      // Double sport diamond
-      mark = `<polygon points="27,13 36,21 27,29 18,21" fill="none" stroke="${esc(ink)}" stroke-width="3.2"/><polygon points="37,13 46,21 37,29 28,21" fill="none" stroke="${esc(ink)}" stroke-width="3.2"/>`;
-    } else if (markType === 3) {
-      // Three dynamic stripes
-      mark = `<path d="M19 29 L27 13 H33 L25 29 Z M29 29 L37 13 H43 L35 29 Z M39 29 L45 17 H50 L44 29 Z" fill="${esc(ink)}"/>`;
-    } else {
-      // Crest star mark
-      mark = `<polygon points="32,11 35,19 44,19 37,24 40,32 32,27 24,32 27,24 20,19 29,19" fill="${esc(ink)}"/>`;
-    }
-    const fontSize = shortWord.length <= 4 ? 14 : shortWord.length <= 6 ? 11.5 : 9.5;
-    return `<svg class="sp-svg-emblem" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect width="64" height="64" rx="10" fill="#ffffff"/>
-      ${mark}
-      <text x="32" y="51" text-anchor="middle" fill="#0f172a" font-family="system-ui,-apple-system,sans-serif" font-weight="900" font-style="italic" font-size="${fontSize}" letter-spacing="0.4">${esc(shortWord)}</text>
-    </svg>`;
+  function brandInitialsMarkup(name) {
+    return `<span class="sp-logo-initials" aria-hidden="true">${esc(brandInitials(name))}</span>`;
   }
 
   const CLASSIC_NO_LOGO_IDS = new Set([
@@ -723,24 +696,18 @@
 
   function renderLogoBox(brand, large = false) {
     const cls = large ? 'sp-modal-logo-box' : 'sp-logo-box';
+    const initialsHtml = brandInitialsMarkup(brand.name);
     if (isClassicNoLogo(brand)) {
-      return `<div class="${cls} is-blank-white" title="Hãng cổ điển (không logo)"></div>`;
+      return `<div class="${cls} is-initials" title="${esc(brand.name)}">${initialsHtml}</div>`;
     }
-    const fb = brandFallbackSvg(brand.name, brand.accent);
-    const kit3D = brand.sampleKits?.[0]?.photo || '';
     if (brand.logo) {
+      const logoSrc = brand.logo.includes('?') ? brand.logo : `${brand.logo}?v=20270101ban1`;
       return `<div class="${cls} has-img">
-        <img src="${esc(brand.logo)}" alt="Logo ${esc(brand.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-        <span class="sp-logo-fb" style="display:none">${kit3D ? `<img src="${esc(kit3D)}" alt="Áo đấu ${esc(brand.name)}" class="sp-kit-fb-img" />` : fb}</span>
+        <img src="${esc(logoSrc)}" alt="Logo ${esc(brand.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <span class="sp-logo-fb" style="display:none">${initialsHtml}</span>
       </div>`;
     }
-    if (kit3D) {
-      return `<div class="${cls} is-kit-preview" title="Ảnh áo đấu 3D của ${esc(brand.name)}">
-        <img src="${esc(kit3D)}" alt="Áo đấu ${esc(brand.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-        <span class="sp-logo-fb" style="display:none">${fb}</span>
-      </div>`;
-    }
-    return `<div class="${cls} is-svg-only"><span class="sp-logo-fb">${fb}</span></div>`;
+    return `<div class="${cls} is-initials" title="${esc(brand.name)}">${initialsHtml}</div>`;
   }
 
   function getFilteredBrands() {

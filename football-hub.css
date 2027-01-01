@@ -9721,6 +9721,19 @@ button.mv-line-card.is-clickable.active small {
 .sp-logo-box img, .sp-modal-logo-box img {
   width: 100%; height: 100%; object-fit: contain; display: block;
 }
+.sp-logo-box.is-initials, .sp-modal-logo-box.is-initials {
+  background: #ffffff; border: 1px solid rgba(245, 196, 81, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+.sp-logo-initials {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-weight: 800; letter-spacing: 0.04em;
+  color: #0f172a; line-height: 1; user-select: none;
+}
+.sp-logo-box .sp-logo-initials { font-size: 1.15rem; }
+.sp-modal-logo-box .sp-logo-initials { font-size: 1.65rem; }
 .sp-logo-fb { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
 .sp-svg-emblem { width: 100%; height: 100%; display: block; }
 .sp-card-head { min-width: 0; flex: 1; display: flex; flex-direction: column; justify-content: center; }
