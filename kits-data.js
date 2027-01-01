@@ -1734,7 +1734,7 @@ const COUNTRIES_DATA = [
     federationCode: 'RFEF',
     federationName: "Liên đoàn Bóng đá Hoàng gia Tây Ban Nha • Real Federación Española de Fútbol (RFEF)",
     federationCrest: 'assets/crests/spain.png',
-    nickname: "La Furia Roja (Cơn thịnh nộ Đỏ)",
+    nickname: "La Roja (Đoàn quân Áo đỏ)",
     honors: '2× Vô địch World Cup (2010, 2026) • 4× Kỷ lục EURO (1964, 2008, 2012, 2024)',
     featured: true,
     desc: "Gia nhập FIFA năm 1904, Quốc huy Hoàng gia RFEF 2 sao vàng (cập nhật 12/2026) kết hợp sắc đỏ La Roja rực rỡ — chứng nhân cho thời đại Tiki-Taka 2010, chức vô địch toàn thắng EURO 2024 và ngôi vương World Cup 2026.",
