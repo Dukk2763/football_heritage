@@ -644,17 +644,17 @@
           b.countryCode = 'VIE';
         }
         const scopeText = b.sourcesArr.map((s) => SOURCE_LABELS[s] || s).join(', ');
-        const teamsPreview = b.allFamousTeams.slice(0, 4).join(', ') || 'các đội bóng trong kho lưu trữ';
+        const teamsPreview = b.allFamousTeams.slice(0, 4).join(', ') || 'nhiều đội bóng chuyên nghiệp';
         b.tagline = isVn
           ? `Thương hiệu đồng hành cùng ${teamsPreview} tại hệ thống bóng đá Việt Nam`
           : `Hãng trang phục thi đấu đồng hành cùng ${teamsPreview} (${span})`;
         b.origin = isVn
-          ? `${b.name} là thương hiệu trang phục thể thao góp mặt trong hệ thống bóng đá Việt Nam, cung cấp áo đấu thi đấu chính thức cho ${teamsPreview}.`
-          : `${b.name} là nhà sản xuất / tài trợ trang phục thi đấu xuất hiện trong kho lưu trữ Football Heritage ở mảng ${scopeText}, gắn liền với ${teamsPreview}.`;
-        b.evolution = `Trong giai đoạn ${span}, ${b.name} đã đóng góp ${b.count} mẫu áo đấu vào bức tranh di sản trang phục bóng đá trên Football Heritage. Thương hiệu ghi dấu ấn qua các thiết kế mang bản sắc riêng của ${teamsPreview}, phản ánh sự đa dạng phong phú của ngành công nghiệp áo đấu ngoài nhóm các ông lớn toàn cầu.`;
+          ? `${b.name} là thương hiệu trang phục thể thao tại Việt Nam, cung cấp áo đấu thi đấu chính thức cho ${teamsPreview}.`
+          : `${b.name} là thương hiệu sản xuất trang phục thi đấu bóng đá ở mảng ${scopeText}, gắn liền với ${teamsPreview}.`;
+        b.evolution = `Giai đoạn ${span}, ${b.name} ghi dấu ấn qua các thiết kế áo đấu mang bản sắc riêng cho ${teamsPreview}, góp phần tạo nên sự đa dạng của văn hóa trang phục bóng đá thế giới.`;
         b.iconic = b.allFamousTeams.slice(0, 6).join(', ');
         b.milestones = [
-          { year: span, text: `Xuất hiện ${b.count} mẫu áo đấu trong kho lưu trữ Football Heritage (${scopeText}).` }
+          { year: span, text: `Cung cấp trang phục thi đấu cho ${teamsPreview} (${scopeText}).` }
         ];
       }
       list.push(b);
@@ -789,34 +789,46 @@
       </button>
     `).join('');
 
+    const metaItems = [
+      brand.country ? `<span>${renderFlag(brand.countryCode, brand.country)} ${esc(brand.country)}</span>` : '',
+      brand.founder ? `<span>👤 Sáng lập: <strong>${esc(brand.founder)}</strong></span>` : '',
+      brand.hq ? `<span>📍 ${esc(brand.hq)}</span>` : ''
+    ].filter(Boolean).join('');
+
     const content = dlg.querySelector('#fhSpModalContent');
     if (content) {
       content.innerHTML = `
         <div class="sp-modal-head" style="--sp-acc:${esc(brand.accent || '#d4af37')}">
-          ${renderLogoBox(brand, true)}
-          <div class="sp-modal-head-info">
-            <div class="sp-modal-kicker">
-              <span>${esc(CAT_LABELS[brand.category] || 'Nhà tài trợ áo đấu')}</span>
-              ${brand.founded ? `<span>• Thành lập ${brand.founded}</span>` : ''}
-            </div>
-            <h3>${esc(brand.name)}</h3>
-            <p class="sp-modal-tagline">${esc(brand.tagline)}</p>
-            <div class="sp-modal-meta-row">
-              ${brand.country ? `<span>${renderFlag(brand.countryCode, brand.country)} ${esc(brand.country)}</span>` : ''}
-              ${brand.founder ? `<span>👤 Sáng lập: <strong>${esc(brand.founder)}</strong></span>` : ''}
-              ${brand.hq ? `<span>📍 ${esc(brand.hq)}</span>` : ''}
+          <div class="sp-modal-hero">
+            ${renderLogoBox(brand, true)}
+            <div class="sp-modal-head-info">
+              <div class="sp-modal-kicker">
+                <span>${esc(CAT_LABELS[brand.category] || 'Nhà tài trợ áo đấu')}</span>
+                ${brand.founded ? `<span>• Thành lập ${brand.founded}</span>` : ''}
+              </div>
+              <h3>${esc(brand.name)}</h3>
+              ${metaItems ? `<div class="sp-modal-meta-row">${metaItems}</div>` : ''}
             </div>
           </div>
-          <div class="sp-modal-stat-box">
-            <strong>${brand.count.toLocaleString('vi-VN')}</strong>
-            <small>mẫu áo trên web</small>
-            <span>${esc(brand.eraSpan)}</span>
+          ${brand.tagline ? `<p class="sp-modal-tagline">${esc(brand.tagline)}</p>` : ''}
+          <div class="sp-modal-stats-strip">
+            <div class="sp-stat-cell">
+              <strong>${brand.count.toLocaleString('vi-VN')}</strong>
+              <small>mẫu áo</small>
+            </div>
+            <div class="sp-stat-cell">
+              <strong>${esc(brand.eraSpan)}</strong>
+              <small>giai đoạn</small>
+            </div>
+            <div class="sp-stat-cell">
+              <strong>${brand.allFamousTeams.length}</strong>
+              <small>đội bóng</small>
+            </div>
           </div>
+          ${scopePills ? `<div class="sp-scope-row">${scopePills}</div>` : ''}
         </div>
 
         <div class="sp-modal-body">
-          ${scopePills ? `<div class="sp-scope-row">${scopePills}</div>` : ''}
-
           <div class="sp-story-grid">
             <section class="sp-story-block">
               <h4>📜 Sự ra đời</h4>
