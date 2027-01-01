@@ -31,6 +31,7 @@
     'tu san xuat',
     'tu san xuat (bff)',
     'retro',
+    'co dien',
     'cotton truyen thong',
     'custom 2-stripes',
     'apparel',
@@ -447,6 +448,15 @@
       }
     };
 
+    const seenPhotos = new Set();
+    const origIngest = ingestKit;
+    const trackIngest = (k, teamName, src, code, isCur) => {
+      if (!k || k.qualityHidden) return;
+      const p = resolveKit3DPhoto(k);
+      if (p) seenPhotos.add(String(p).split('?')[0]);
+      origIngest(k, teamName, src, code, isCur);
+    };
+
     try {
       const countries = typeof COUNTRIES_DATA !== 'undefined' ? COUNTRIES_DATA : (window.COUNTRIES_DATA || []);
       for (const c of countries) {
@@ -463,18 +473,29 @@
           const ym = String(k.year || '').match(/\d{4}/);
           const ky = ym ? Number(ym[0]) : 0;
           const isCur = latestY >= 2024 && ky >= latestY - 1;
-          ingestKit(k, c.name || c.vnName, src, c.fifaCode || k.fifaCode || '', isCur);
+          trackIngest(k, c.name || c.vnName, src, c.fifaCode || k.fifaCode || '', isCur);
         }
       }
     } catch (_) {}
     try {
       for (const c of (window.CLUB_KITS_CLUBS || [])) {
-        for (const k of (c.kits || [])) ingestKit(k, c.name || c.vnName, 'clubs', '', false);
+        for (const k of (c.kits || [])) trackIngest(k, c.name || c.vnName, 'clubs', '', false);
       }
     } catch (_) {}
     try {
       for (const c of (window.VN_CLUB_KITS_CLUBS || [])) {
-        for (const k of (c.kits || [])) ingestKit(k, c.name || c.vnName, 'vn-clubs', '', false);
+        for (const k of (c.kits || [])) trackIngest(k, c.name || c.vnName, 'vn-clubs', '', false);
+      }
+    } catch (_) {}
+    try {
+      for (const d of (window.DEFUNCT_NATIONS_DATA || [])) {
+        for (const k of (d.kits || [])) {
+          if (!k || k.qualityHidden) continue;
+          const kitObj = k.realPhoto ? k : { ...k, realPhoto: k.photo || '' };
+          const pClean = String(resolveKit3DPhoto(kitObj) || '').split('?')[0];
+          if (pClean && seenPhotos.has(pClean)) continue;
+          trackIngest(kitObj, d.name || d.enName || '', 'world', d.code || '', false);
+        }
       }
     } catch (_) {}
 
