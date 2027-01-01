@@ -669,6 +669,36 @@
     return `<img class="sp-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(country)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
+  function renderIconicList(raw) {
+    const clean = String(raw || '').trim().replace(/\.+$/, '');
+    if (!clean) return '';
+    const items = [];
+    let buf = '';
+    let depth = 0;
+    for (let i = 0; i < clean.length; i++) {
+      const ch = clean[i];
+      if (ch === '(') depth++;
+      else if (ch === ')' && depth > 0) depth--;
+      if ((ch === ',' || ch === ';' || ch === '\n') && depth === 0) {
+        const part = buf.trim().replace(/\.+$/, '');
+        if (part) items.push(part);
+        buf = '';
+      } else {
+        buf += ch;
+      }
+    }
+    const last = buf.trim().replace(/\.+$/, '');
+    if (last) items.push(last);
+    if (!items.length) return `<p>${esc(raw)}</p>`;
+    return `<ul class="sp-iconic-list">${items.map((item) => {
+      const m = item.match(/^(.+?)\s*\(([^)]+)\)\s*$/);
+      if (m) {
+        return `<li class="sp-iconic-item"><span class="sp-iconic-dot" aria-hidden="true"></span><div class="sp-iconic-text"><strong>${esc(m[1].trim())}</strong><span class="sp-iconic-note">${esc(m[2].trim())}</span></div></li>`;
+      }
+      return `<li class="sp-iconic-item"><span class="sp-iconic-dot" aria-hidden="true"></span><div class="sp-iconic-text"><strong>${esc(item)}</strong></div></li>`;
+    }).join('')}</ul>`;
+  }
+
   function brandInitials(name) {
     const clean = String(name || '').replace(/\s*\([^)]*\)\s*/g, '').replace(/[^A-Za-zÀ-ỹ0-9\s]/g, ' ').trim();
     const words = clean.split(/\s+/).filter(Boolean);
@@ -843,7 +873,7 @@
           ${brand.iconic ? `
             <section class="sp-story-block sp-story-full">
               <h4>🏆 Dấu ấn &amp; Các đội bóng tiêu biểu</h4>
-              <p>${esc(brand.iconic)}</p>
+              ${renderIconicList(brand.iconic)}
             </section>
           ` : ''}
 
@@ -853,8 +883,10 @@
               <div class="sp-timeline">
                 ${brand.milestones.map((m) => `
                   <div class="sp-tl-item">
-                    <span class="sp-tl-yr">${esc(m.year)}</span>
-                    <p>${esc(m.text)}</p>
+                    <div class="sp-tl-card">
+                      <span class="sp-tl-yr">${esc(m.year)}</span>
+                      <p>${esc(m.text)}</p>
+                    </div>
                   </div>
                 `).join('')}
               </div>
