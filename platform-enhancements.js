@@ -384,7 +384,7 @@
         <div>
           <span class="eyebrow">🏟 SÂN VẬN ĐỘNG BIỂU TƯỢNG • KHÁNH THÀNH ${s.opened}</span>
           <h2 style="font-family:var(--font-display);font-size:1.65rem;margin:4px 0 6px;">${esc(s.name)}</h2>
-          <div class="hr-meta" style="margin-bottom:10px;"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.png" alt="" /> ${esc(s.city)}</div>
+          <div class="hr-meta" style="margin-bottom:10px;"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
           <div class="hr-dm-specs">
             <div class="hr-dm-spec-box"><small>Sức chứa chính thức</small><strong>${esc(s.capacity)}</strong></div>
             <div class="hr-dm-spec-box"><small>Đội bóng chủ nhà</small><strong>${esc(s.homeTeams || '—')}</strong></div>
@@ -476,7 +476,7 @@
               <img src="${esc(s.img)}" alt="${esc(s.name)}" loading="lazy" />
             </div>
             <div class="hr-body">
-              <div class="hr-meta"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.png" alt="" /> ${esc(s.city)}</div>
+              <div class="hr-meta"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
               <h4>${esc(s.name)}</h4>
               <div class="hr-spec">👥 Sức chứa: <strong>${esc(s.capacity)}</strong></div>
               <ul class="hr-finals">

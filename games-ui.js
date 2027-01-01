@@ -305,7 +305,7 @@
     const thumbHtml = ev.clubLogo
       ? `<img class="fh-otd-thumb" src="${esc(ev.clubLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
       : ev.countryCode
-        ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />`
+        ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />`
         : '';
 
     host.innerHTML = `
@@ -469,7 +469,7 @@
 
   function renderFlagImg(code, natLabel) {
     if (!code) return '';
-    return `<img class="fh-cp-flag" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(natLabel || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="fh-cp-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(natLabel || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function mapPosShort(pos) {
@@ -725,7 +725,7 @@
     'toulon': 'https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/SC_Toulon_logo.svg/250px-SC_Toulon_logo.svg.png',
     'næstved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
     'naestved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
-    'binh phuoc': 'assets/club-crests/vn-dong-nai.png',
+    'binh phuoc': 'assets/club-crests/vn-dong-nai.webp',
     'molde fk': 'https://a.espncdn.com/i/teamlogos/soccer/500/955.png',
     'malmo ff': 'https://a.espncdn.com/i/teamlogos/soccer/500/980.png',
     'lech poznan': 'https://a.espncdn.com/i/teamlogos/soccer/500/2743.png',
@@ -745,7 +745,7 @@
     'emirates club': 'https://a.espncdn.com/i/teamlogos/soccer/500/11104.png',
     'clb ha noi': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
     'ha noi t&t': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
-    'phu dong ninh binh': 'assets/club-crests/vn-phu-dong-ninh-binh.png'
+    'phu dong ninh binh': 'assets/club-crests/vn-phu-dong-ninh-binh.webp'
   };
 
   function getCareerClubLogo(rawClub) {

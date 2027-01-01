@@ -1162,7 +1162,7 @@
           ? `<span class="fed-code-pill" style="background:rgba(59,130,246,.16);color:#93c5fd;border-color:rgba(59,130,246,.32);">FIFA #${country.fifaRank}</span>`
           : '';
       const flagHtml = country.fifaCode
-        ? `<img src="assets/fifa/flags/${country.fifaCode}.png" alt="" style="width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.5);" loading="lazy" />`
+        ? `<img src="assets/fifa/flags/${country.fifaCode}.webp" alt="" style="width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.5);" loading="lazy" />`
         : country.flag;
       const entityHeading = country.isClub
         ? `CLB ${country.name}`

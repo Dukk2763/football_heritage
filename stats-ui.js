@@ -16,7 +16,7 @@
 
   const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase().trim();
-  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/fifa/flags/${esc(code)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
+  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
   const clubHtml = (name) => (window.renderClubNamesWithLogos ? window.renderClubNamesWithLogos(name) : esc(name));
 
   // Hợp nhất toàn bộ kho hồ sơ cầu thủ (Legends + Ballon d'Or + Puskás + Extra Awards + Stats Profiles)

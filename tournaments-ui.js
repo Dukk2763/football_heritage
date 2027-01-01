@@ -984,7 +984,7 @@
 
   function flagImg(code, name) {
     if (!code) return '';
-    return `<img class="tm-cflag" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="tm-cflag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function clubLogo(url, name, cls) {
@@ -1006,7 +1006,7 @@
     }
     const fc = LEAGUE_FALLBACK_FLAG[l.id] || '';
     if (fc) {
-      return `<img class="${c} is-flag" src="assets/fifa/flags/${esc(fc)}.png" alt="" loading="lazy" onerror="this.style.display='none'" />`;
+      return `<img class="${c} is-flag" src="assets/fifa/flags/${esc(fc)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />`;
     }
     return `<span class="${c}-ph">🏆</span>`;
   }

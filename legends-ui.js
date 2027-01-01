@@ -37,7 +37,7 @@
 
   function flagImg(code, name, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   const POS_LABEL = { GK: '🧤 Thủ môn', DF: '🛡 Hậu vệ', MF: '⚙ Tiền vệ', FW: '⚡ Tiền đạo' };

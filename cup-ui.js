@@ -138,7 +138,7 @@
   const name = (c) => window.ClubCup.by[c]?.name || (s.year ? history(s.year).names[c] || c : by[c]?.name || c);
   const team = (c, coach = s.coach) =>
     window.ClubCup.by[c]?clubs.team(c):c
-      ? `<span data-squad="${esc(c)}" class="cp-team${coach === c ? ' cp-managed' : ''}"${coach === c ? ' title="Đội bạn dẫn dắt"' : ''}>${by[c] ? `<img loading="lazy" src="assets/fifa/flags/${c}.png" alt="">` : ''}${esc(name(c))}</span>`
+      ? `<span data-squad="${esc(c)}" class="cp-team${coach === c ? ' cp-managed' : ''}"${coach === c ? ' title="Đội bạn dẫn dắt"' : ''}>${by[c] ? `<img loading="lazy" src="assets/fifa/flags/${c}.webp" alt="">` : ''}${esc(name(c))}</span>`
       : '—';
   const score = (r) =>
     r ? `${r.x} – ${r.y}${r.p ? ' · LL ' + r.p.join('–') : r.ft != null ? ' HP' : ''}` : '– : –';
@@ -250,7 +250,7 @@
       <div class="cp-pool" data-filter="all">${eligible.map(t=>`
         <div class="cl-option" data-v="${t.code}" data-confed="${t.confed}" data-q="${esc(norm(t.name+' '+t.nameEn+' '+t.code))}">
           <button type="button" class="cl-pick" data-do="pick" data-v="${t.code}">
-            <img loading="lazy" src="assets/fifa/flags/${t.code}.png" alt="">
+            <img loading="lazy" src="assets/fifa/flags/${t.code}.webp" alt="">
             <span><strong>${esc(t.name)}</strong><small>#${t.rank} · ${t.code} · ${t.confed}${guest(t.code)?' · Khách mời':''}</small>${strengthStars(t.code)}</span>
           </button>
           <div>${btn('roster','Xem đội hình',t.code)}${btn('manage-team','Dẫn dắt',t.code)}</div>
@@ -474,7 +474,7 @@
         <h4>${esc(state.name)}</h4>
         <div class="cp-facts"><span><b>${state.codes.length}</b> đội</span><span><b>${count}</b> trận đã đấu</span></div>
         <p>${state.club?'CLB · '+window.ClubCup.formats[state.f]+(state.coach?' · HLV '+teamName(state.coach):''):state.coach ? 'Dẫn dắt · ' + teamName(state.coach) : state.host ? 'Chủ nhà · ' + teamName(state.host) : 'Sân trung lập'}</p>
-        ${champion ? `<div class="cp-saved-champion">🏆 Vô địch <span class="cp-team">${by[champion] ? `<img loading="lazy" src="assets/fifa/flags/${esc(champion)}.png" alt="">` : ''}${teamName(champion)}</span></div>` : ''}
+        ${champion ? `<div class="cp-saved-champion">🏆 Vô địch <span class="cp-team">${by[champion] ? `<img loading="lazy" src="assets/fifa/flags/${esc(champion)}.webp" alt="">` : ''}${teamName(champion)}</span></div>` : ''}
         <div class="cp-actions">${btn('load', 'Tiếp tục →', i)}${btn('remove', 'Xóa', i)}</div>
       </article>`;
     });

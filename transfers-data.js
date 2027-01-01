@@ -72,7 +72,7 @@ window.TRANSFERS_DATA = [
     "countryVi": "Brazil",
     "decade": "2010s",
     "photo": "/api/player-photo?name=Philippe%20Coutinho&cc=BRA",
-    "fromLogo": "assets/club-logos/liverpool.png",
+    "fromLogo": "assets/club-logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
   {
@@ -148,7 +148,7 @@ window.TRANSFERS_DATA = [
     "decade": "2020s",
     "photo": "/api/player-photo?name=Florian%20Wirtz&cc=GER",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-    "toLogo": "assets/club-logos/liverpool.png"
+    "toLogo": "assets/club-logos/liverpool.webp"
   },
   {
     "id": "tf-enzo-chelsea-2023",
@@ -548,7 +548,7 @@ window.TRANSFERS_DATA = [
     "decade": "2020s",
     "photo": "assets/legends/neymar.jpg",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "toLogo": "assets/club-crests/al-hilal.png"
+    "toLogo": "assets/club-crests/al-hilal.webp"
   },
   {
     "id": "tf-maguire-manutd-2019",
@@ -598,7 +598,7 @@ window.TRANSFERS_DATA = [
     "decade": "2010s",
     "photo": "assets/legends/van-dijk.jpg?v=8",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-    "toLogo": "assets/club-logos/liverpool.png"
+    "toLogo": "assets/club-logos/liverpool.webp"
   },
   {
     "id": "tf-suarez-barca-2014",
@@ -622,7 +622,7 @@ window.TRANSFERS_DATA = [
     "countryVi": "Uruguay",
     "decade": "2010s",
     "photo": "assets/legends/suarez.jpg",
-    "fromLogo": "assets/club-logos/liverpool.png",
+    "fromLogo": "assets/club-logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
   {
@@ -798,7 +798,7 @@ window.TRANSFERS_DATA = [
     "decade": "2010s",
     "photo": "/api/player-photo?name=Alisson%20Becker&cc=BRA",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "toLogo": "assets/club-logos/liverpool.png"
+    "toLogo": "assets/club-logos/liverpool.webp"
   },
   {
     "id": "tf-kepa-chelsea-2018",
@@ -897,7 +897,7 @@ window.TRANSFERS_DATA = [
     "countryVi": "Tây Ban Nha",
     "decade": "2010s",
     "photo": "assets/legends/torres.jpg",
-    "fromLogo": "assets/club-logos/liverpool.png",
+    "fromLogo": "assets/club-logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
   {
@@ -998,7 +998,7 @@ window.TRANSFERS_DATA = [
     "decade": "2010s",
     "photo": "assets/legends/salah.jpg",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "toLogo": "assets/club-logos/liverpool.png"
+    "toLogo": "assets/club-logos/liverpool.webp"
   },
   {
     "id": "tf-modric-real-2012",

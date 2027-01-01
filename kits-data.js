@@ -34,7 +34,7 @@ const COUNTRIES_DATA = [
     "confed": "AFC",
     "federationCode": "VFF",
     "federationName": "Liên đoàn Bóng đá Việt Nam • Vietnam Football Federation (VFF)",
-    "federationCrest": "assets/crests/vietnam.png",
+    "federationCrest": "assets/crests/vietnam.webp",
     "nickname": "Những Chiến Binh Sao Vàng",
     "honors": "3× Vô địch Đông Nam Á (2008, 2018, 2024) • Á quân Tiger Cup 1998 & AFF Cup 2022 • Tứ kết Asian Cup 2007, 2019 • Vòng loại thứ 3 World Cup 2022",
     "featured": true,
@@ -1128,7 +1128,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'CBF',
     federationName: "Liên đoàn Bóng đá Brazil • Confederação Brasileira de Futebol (CBF)",
-    federationCrest: 'assets/crests/brazil.png',
+    federationCrest: 'assets/crests/brazil.webp',
     nickname: "Seleção Canarinho (Binh đoàn Vàng Xanh)",
     honors: '5× Vô địch World Cup (1958, 1962, 1970, 1994, 2002)',
     featured: true,
@@ -1223,7 +1223,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'AFA',
     federationName: "Hiệp hội Bóng đá Argentina • Asociación del Fútbol Argentino (AFA)",
-    federationCrest: 'assets/crests/argentina_color.png',
+    federationCrest: 'assets/crests/argentina_color.webp',
     nickname: "La Albiceleste (Đoàn quân Xanh – Trắng)",
     honors: '3× Vô địch World Cup (1978, 1986, 2022) • 16× Copa América',
     featured: true,
@@ -1318,7 +1318,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'DFB',
     federationName: "Liên đoàn Bóng đá Đức • Deutscher Fußball-Bund (DFB)",
-    federationCrest: 'assets/crests/germany.png',
+    federationCrest: 'assets/crests/germany.webp',
     nickname: "Die Mannschaft (Cỗ xe tăng Đức)",
     honors: '4× Vô địch World Cup (1954, 1974, 1990, 2014) • 3× EURO',
     featured: true,
@@ -1413,7 +1413,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FFF',
     federationName: "Liên đoàn Bóng đá Pháp • Fédération Française de Football (FFF)",
-    federationCrest: 'assets/crests/france.png',
+    federationCrest: 'assets/crests/france.webp',
     nickname: "Les Bleus (Đoàn quân Áo Lam)",
     honors: '2× Vô địch World Cup (1998, 2018) • 2× EURO (1984, 2000)',
     featured: true,
@@ -1508,7 +1508,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FIGC',
     federationName: "Liên đoàn Bóng đá Ý • Federazione Italiana Giuoco Calcio (FIGC)",
-    federationCrest: 'assets/crests/italy.png',
+    federationCrest: 'assets/crests/italy.webp',
     nickname: "Gli Azzurri (Đoàn quân Thiên thanh)",
     honors: '4× Vô địch World Cup (1934, 1938, 1982, 2006) • 2× EURO',
     featured: false,
@@ -1583,7 +1583,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'The FA',
     federationName: "Hiệp hội Bóng đá Anh • The Football Association (The FA)",
-    federationCrest: 'assets/crests/england.png',
+    federationCrest: 'assets/crests/england.webp',
     nickname: "The Three Lions (Tam Sư)",
     honors: '1× Vô địch World Cup (1966)',
     featured: false,
@@ -1658,7 +1658,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'KNVB',
     federationName: "Hiệp hội Bóng đá Hoàng gia Hà Lan • Koninklijke Nederlandse Voetbalbond (KNVB)",
-    federationCrest: 'assets/crests/netherlands.png',
+    federationCrest: 'assets/crests/netherlands.webp',
     nickname: "Oranje (Cơn lốc màu da cam)",
     honors: 'Vô địch EURO 1988 • 3× Á quân World Cup (1974, 1978, 2010)',
     featured: true,
@@ -1733,7 +1733,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'RFEF',
     federationName: "Liên đoàn Bóng đá Hoàng gia Tây Ban Nha • Real Federación Española de Fútbol (RFEF)",
-    federationCrest: 'assets/crests/spain.png',
+    federationCrest: 'assets/crests/spain.webp',
     nickname: "La Roja (Đoàn quân Áo đỏ)",
     honors: '2× Vô địch World Cup (2010, 2026) • 4× Kỷ lục EURO (1964, 2008, 2012, 2024)',
     featured: true,
@@ -1828,7 +1828,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FPF',
     federationName: "Liên đoàn Bóng đá Bồ Đào Nha • Federação Portuguesa de Futebol (FPF)",
-    federationCrest: 'assets/crests/portugal.png',
+    federationCrest: 'assets/crests/portugal.webp',
     nickname: "A Seleção das Quinas (Đoàn quân Năm Tấm Khiên)",
     honors: 'Vô địch EURO 2016 • 2× Nations League (2019, 2025)',
     featured: false,
@@ -1903,7 +1903,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'HNS',
     federationName: "Liên đoàn Bóng đá Croatia • Hrvatski nogometni savez (HNS)",
-    federationCrest: 'assets/crests/croatia.png',
+    federationCrest: 'assets/crests/croatia.webp',
     nickname: "Vatreni (Những chiến binh lửa)",
     honors: 'Á quân World Cup 2018 • Hạng ba World Cup 1998, 2022',
     featured: true,
@@ -1958,7 +1958,7 @@ const COUNTRIES_DATA = [
     confed: 'AFC',
     federationCode: 'JFA',
     federationName: "Hiệp hội Bóng đá Nhật Bản • Japan Football Association (JFA)",
-    federationCrest: 'assets/crests/japan.png',
+    federationCrest: 'assets/crests/japan.webp',
     nickname: "Samurai Blue (Samurai Xanh)",
     honors: '4× Vô địch Asian Cup (1992, 2000, 2004, 2011)',
     featured: true,
@@ -2033,7 +2033,7 @@ const COUNTRIES_DATA = [
     confed: 'AFC',
     federationCode: 'KFA',
     federationName: "Hiệp hội Bóng đá Hàn Quốc • Korea Football Association (KFA)",
-    federationCrest: 'assets/crests/korea.png',
+    federationCrest: 'assets/crests/korea.webp',
     nickname: "Taegeuk Warriors (Chiến binh Taegeuk)",
     honors: 'Hạng tư World Cup 2002 • 2× Asian Cup',
     featured: false,
@@ -2088,7 +2088,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'AUF',
     federationName: "Hiệp hội Bóng đá Uruguay • Asociación Uruguaya de Fútbol (AUF)",
-    federationCrest: 'assets/crests/uruguay.png',
+    federationCrest: 'assets/crests/uruguay.webp',
     nickname: "La Celeste (Đoàn quân Xanh Thiên thanh)",
     honors: '4 Ngôi sao FIFA (1924, 1928, 1930, 1950) • 15× Copa América',
     featured: false,
@@ -2143,7 +2143,7 @@ const COUNTRIES_DATA = [
     confed: 'CONCACAF',
     federationCode: 'FMF',
     federationName: "Liên đoàn Bóng đá Mexico • Federación Mexicana de Fútbol (FMF)",
-    federationCrest: 'assets/crests/mexico.png',
+    federationCrest: 'assets/crests/mexico.webp',
     nickname: "El Tri (Đoàn quân Tam sắc)",
     honors: 'Vô địch Confederations Cup 1999 • 9× Gold Cup',
     featured: true,
@@ -2198,7 +2198,7 @@ const COUNTRIES_DATA = [
     confed: 'CAF',
     federationCode: 'NFF',
     federationName: "Liên đoàn Bóng đá Nigeria • Nigeria Football Federation (NFF)",
-    federationCrest: 'assets/crests/nigeria.png',
+    federationCrest: 'assets/crests/nigeria.webp',
     nickname: "Super Eagles (Siêu Đại bàng)",
     honors: '3× Vô địch AFCON (1980, 1994, 2013) • HCV Olympic 1996',
     featured: true,
@@ -4247,25 +4247,25 @@ function renderExactLogosAndCrests(kit) {
     case 'ger-2026-home':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/GER.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'fra-2026-home':
       return `
         ${swoosh(116, 82, '#E5A978')}
-        <image href="assets/fifa/team-crests/FRA.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'jpn-2026-home':
       return `
         ${adidasBars(160, 68, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/JPN.png" x="147" y="78" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/JPN.webp" x="147" y="78" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'arg-2026-home':
       return `
         ${adidasBars(122, 82, '#D4AF37', false)}
-        <image href="assets/fifa/team-crests/ARG.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'arg-2026-away':
@@ -4273,25 +4273,25 @@ function renderExactLogosAndCrests(kit) {
         ${trefoil(118, 82, '#FFFFFF')}
         <path d="M 150,67 H 170 V 83 C 170,90 160,94 160,94 C 160,94 150,90 150,83 Z" fill="#E6D28B" stroke="#FFFFFF" stroke-width="1.2"/>
         <circle cx="160" cy="76" r="3.5" fill="#B58B2A"/>
-        <image href="assets/fifa/team-crests/ARG.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ger-2026-away':
       return `
         ${trefoil(118, 82, '#FFFFFF')}
-        <image href="assets/fifa/team-crests/GER.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'esp-2026-away':
       return `
         ${trefoil(118, 82, '#6B1B2E')}
-        <image href="assets/fifa/team-crests/ESP.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/ESP.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'fra-2026-away':
       return `
         ${swoosh(118, 82, '#5C3A21')}
-        <image href="assets/fifa/team-crests/FRA.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'bra-2026-away':
@@ -4300,7 +4300,7 @@ function renderExactLogosAndCrests(kit) {
           <circle cx="0" cy="-6" r="2.2"/>
           <path d="M 0,-4 L -6,5 M 0,-4 L 6,5 M -7,-2 L 7,-5" stroke="#F4DF30" stroke-width="2" stroke-linecap="round"/>
         </g>
-        <image href="assets/fifa/team-crests/BRA.png" x="146" y="66" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/BRA.webp" x="146" y="66" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'rus-2020-home':
@@ -4313,7 +4313,7 @@ function renderExactLogosAndCrests(kit) {
         const lc = (id === 'rus-2016-home' || id === 'rus-2012-home') ? '#E5C158' : '#FFFFFF';
         return `
           ${adidasBars(id === 'rus-2010-home' ? 160 : 118, id === 'rus-2010-home' ? 68 : 82, lc, false)}
-          <image href="assets/fifa/team-crests/RUS.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+          <image href="assets/fifa/team-crests/RUS.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
         `;
       }
 
@@ -4327,7 +4327,7 @@ function renderExactLogosAndCrests(kit) {
         const sc = (id === 'rus-2008-home' || id === 'rus-2000-home') ? '#1D4ED8' : '#DC2626';
         return `
           ${swoosh(118, 82, sc)}
-          <image href="assets/fifa/team-crests/RUS.png" x="${id === 'rus-2004-home' ? 147 : 186}" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+          <image href="assets/fifa/team-crests/RUS.webp" x="${id === 'rus-2004-home' ? 147 : 186}" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
         `;
       }
 
@@ -4335,7 +4335,7 @@ function renderExactLogosAndCrests(kit) {
     case 'rus-1994-home':
       return `
         <text x="118" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#1D4ED8">Reebok</text>
-        <image href="assets/fifa/team-crests/RUS.png" x="186" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/RUS.webp" x="186" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'rus-1992-home':
@@ -4349,60 +4349,60 @@ function renderExactLogosAndCrests(kit) {
     case 'bra-2026-home':
       return `
         ${swoosh(118, 82, '#14532D')}
-        <image href="assets/fifa/team-crests/BRA.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/BRA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'eng-2026-home':
       return `
         ${swoosh(118, 82, '#14224A')}
-        <image href="assets/fifa/team-crests/ENG.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/ENG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ned-2026-home':
       return `
         ${swoosh(118, 76, '#121E42')}
-        <image href="assets/fifa/team-crests/NED.png" x="146" y="88" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/NED.webp" x="146" y="88" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'por-2026-home':
       return `
         <path d="M 106,84 Q 115,74 127,78 L 122,83 Q 115,81 109,86 Z" fill="#FFFFFF"/>
-        <image href="assets/fifa/team-crests/POR.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/POR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ita-2026-home':
       return `
         ${adidasBars(116, 82, '#F3DC86', false)}
-        <image href="assets/fifa/team-crests/ITA.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/ITA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'cro-2026-home':
       return `
-        <image href="assets/fifa/team-crests/CRO.png" x="147" y="66" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/CRO.webp" x="147" y="66" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
         ${swoosh(160, 108, '#1D4ED8')}
       `;
 
     case 'mex-2026-home':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/MEX.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/MEX.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'uru-2026-home':
       return `
         ${swoosh(118, 82, '#1E293B')}
-        <image href="assets/fifa/team-crests/URU.png" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/URU.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'kor-2026-home':
       return `
         ${swoosh(118, 82, '#FEF08A')}
-        <image href="assets/fifa/team-crests/KOR.png" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/KOR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'nga-2026-home':
       return `
-        <image href="assets/fifa/team-crests/NGA.png" x="146" y="66" width="28" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/fifa/team-crests/NGA.webp" x="146" y="66" width="28" height="30" preserveAspectRatio="xMidYMid meet"/>
         ${swoosh(160, 108, '#FFFFFF')}
       `;
 
@@ -4471,7 +4471,7 @@ function renderExactLogosAndCrests(kit) {
         <!-- Huy hiệu vàng FIFA World Cup 2022 giữa ngực -->
         <rect x="151" y="68" width="18" height="24" rx="3" fill="#CA8A04" stroke="#78350F" stroke-width="1"/>
         <circle cx="160" cy="76" r="4" fill="#FEF08A"/>
-        <image href="assets/crests/argentina_color.png" x="188" y="62" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/argentina_color.webp" x="188" y="62" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // ĐỨC
@@ -4518,12 +4518,12 @@ function renderExactLogosAndCrests(kit) {
     case 'fr-2006':
       return `
         ${adidasBars(160, 78, '#1D4ED8', true)}
-        <image href="assets/crests/france.png" x="188" y="64" width="24" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/france.webp" x="188" y="64" width="24" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'fr-2018':
       return `
         ${swoosh(118, 84, '#FFFFFF')}
-        <image href="assets/crests/france.png" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/france.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // Ý (Lưu ý it-2006 đặt CHÍNH GIỮA NGỰC!)
@@ -4552,18 +4552,18 @@ function renderExactLogosAndCrests(kit) {
 
     // ANH (Lưu ý en-1998 đặt CHÍNH GIỮA NGỰC!)
     case 'en-1966':
-      return `<image href="assets/crests/england.png" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>`;
+      return `<image href="assets/crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>`;
     case 'en-1990':
       return `
         <g transform="translate(118, 82)" fill="none" stroke="#1E3A8A" stroke-width="1.6">
           <polygon points="0,-6 11,0 0,6 -11,0"/><polygon points="0,-3 6,0 0,3 -6,0"/>
         </g>
-        <image href="assets/crests/england.png" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'en-1998':
       return `
         <text x="160" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9.5" letter-spacing="1" fill="#0F172A">UMBRO</text>
-        <image href="assets/crests/england.png" x="146" y="86" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/england.webp" x="146" y="86" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // HÀ LAN
@@ -4584,55 +4584,55 @@ function renderExactLogosAndCrests(kit) {
     case 'nl-2014':
       return `
         ${swoosh(118, 84, '#FF6B00')}
-        <image href="assets/crests/netherlands.png" x="188" y="68" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/netherlands.webp" x="188" y="68" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // TÂY BAN NHA
     case 'es-1994':
       return `
         <text x="160" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#FFFFFF">adidas</text>
-        <image href="assets/crests/spain_1star.svg" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2010':
       return `
         ${adidasBars(160, 76, '#FACC15', true)}
-        <image href="assets/crests/spain_1star.svg" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/spain_1star.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2024':
       return `
         ${adidasBars(116, 82, '#FDE047', false)}
-        <image href="assets/crests/spain_1star.svg" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2026':
       return `
         ${adidasBars(116, 82, '#FACC15', false)}
-        <image href="assets/crests/spain.png" x="186" y="60" width="28" height="36" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/spain.webp" x="186" y="60" width="28" height="36" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // BỒ ĐÀO NHA
     case 'pt-1966':
-      return `<image href="assets/crests/portugal.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>`;
+      return `<image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>`;
     case 'pt-2004':
       return `
         ${swoosh(118, 78, '#FACC15')}
-        <image href="assets/crests/portugal.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'pt-2016':
       return `
         ${swoosh(118, 82, '#FFFFFF')}
-        <image href="assets/crests/portugal.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // CROATIA (Lưu ý hr-1998 đặt CHÍNH GIỮA NGỰC!)
     case 'hr-1998':
       return `
         <text x="160" y="76" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="900" font-size="13" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="0.8">lotto</text>
-        <image href="assets/crests/croatia.png" x="147" y="80" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/croatia.webp" x="147" y="80" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'hr-2018':
       return `
         ${swoosh(118, 82, '#141B2D')}
-        <image href="assets/crests/croatia.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/croatia.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // NHẬT BẢN
@@ -4640,19 +4640,19 @@ function renderExactLogosAndCrests(kit) {
       return `
         <rect x="104" y="74" width="26" height="11" rx="2" fill="#0F172A" stroke="#FFFFFF" stroke-width="1"/>
         <text x="117" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="7" fill="#FFFFFF">asics</text>
-        <image href="assets/crests/japan.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'jp-2010':
       return `
         ${adidasBars(118, 66, '#FFFFFF', true)}
         <rect x="193" y="60" width="16" height="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
         <circle cx="201" cy="65" r="3" fill="#DC2626"/>
-        <image href="assets/crests/japan.png" x="188" y="74" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/japan.webp" x="188" y="74" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'jp-2022':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/crests/japan.png" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // HÀN QUỐC
@@ -4667,14 +4667,14 @@ function renderExactLogosAndCrests(kit) {
     case 'kr-2022':
       return `
         ${swoosh(118, 82, '#0F172A')}
-        <image href="assets/crests/korea.png" x="188" y="68" width="25" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/korea.webp" x="188" y="68" width="25" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // URUGUAY
     case 'uy-2010':
       return `
         <path d="M 110,84 Q 118,75 128,78 L 123,83 Q 117,81 112,86 Z" fill="#FFFFFF"/>
-        <image href="assets/crests/uruguay.png" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/uruguay.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // MEXICO
@@ -4682,12 +4682,12 @@ function renderExactLogosAndCrests(kit) {
       return `
         <text x="118" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9.5" fill="#FFFFFF">ABA</text>
         <text x="118" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="6.5" fill="#FFFFFF">SPORT</text>
-        <image href="assets/crests/mexico.png" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/mexico.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'mx-2022':
       return `
         ${adidasBars(116, 82, '#881337', false)}
-        <image href="assets/crests/mexico.png" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/mexico.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // NIGERIA
@@ -4695,17 +4695,17 @@ function renderExactLogosAndCrests(kit) {
       return `
         <rect x="102" y="76" width="32" height="11" fill="#111827"/>
         <text x="118" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#FFFFFF">adidas</text>
-        <image href="assets/crests/nigeria.png" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'ng-2018':
       return `
         ${swoosh(118, 82, '#111827')}
-        <image href="assets/crests/nigeria.png" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     default:
       {
-        const crestSrc = kit.federationCrest || (kit.fifaCode ? `assets/fifa/team-crests/${kit.fifaCode}.png` : '');
+        const crestSrc = kit.federationCrest || (kit.fifaCode ? `assets/fifa/team-crests/${kit.fifaCode}.webp` : '');
         const brandCol = (kit.worldKit && kit.worldKit.brandColor) || getContrastText(kit.primary || '#1D4ED8');
         let brandSvg = '';
         const bn = String(kit.brandName || '').toLowerCase();

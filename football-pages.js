@@ -1037,7 +1037,7 @@
         <div class="fh-map">
           ${controls}
           <div class="atlas-nation-pill">
-            <img src="assets/fifa/flags/${esc(doc.code)}.png" alt="" onerror="this.style.display='none'">
+            <img src="assets/fifa/flags/${esc(doc.code)}.webp" alt="" onerror="this.style.display='none'">
             <strong>${esc(doc.code === 'UAE' ? 'UAE' : doc.nameVi)}</strong>
           </div>
           <svg class="club-map-svg" viewBox="0 0 700 700" aria-label="Bản đồ CLB ${esc(doc.code === 'UAE' ? 'UAE' : doc.nameVi)}">

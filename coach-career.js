@@ -911,7 +911,7 @@
       )
       .join('')}</div>${t.url?`<a href="${esc(t.url)}" target="_blank" rel="noopener">Nguồn đội hình ↗</a>`:'World Cup '+y}`;
   }
-  const flag=c=>`<img loading="lazy" class="manager-flag" src="assets/fifa/flags/${c}.png" alt="">`;
+  const flag=c=>`<img loading="lazy" class="manager-flag" src="assets/fifa/flags/${c}.webp" alt="">`;
   const teamLabel=c=>`<span class="cp-team">${flag(c)} ${esc(name(c))}</span>`;
   const unknown=n=>!n||/^Vị trí \d+|^Chưa rõ tên/.test(n);
   function matchContext(r,day){

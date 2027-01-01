@@ -316,7 +316,7 @@
             <span class="h2h-p-num">#${esc(p.shirtNumber)}</span>
           </div>
           <h3>${esc(p.name)}</h3>
-          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.png" alt="" /> ${esc(p.countryVi)} · ${esc(p.posVi)}</div>
+          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.webp" alt="" /> ${esc(p.countryVi)} · ${esc(p.posVi)}</div>
           <small class="muted">${esc(p.nickname || '')}</small>
           <button type="button" class="btn-ghost btn-sm lg-open-cue" data-h2h-profile="${esc(p.id)}">Xem hồ sơ chi tiết</button>
           <div class="h2h-p-clubs">
@@ -434,8 +434,8 @@
         <div class="h2h-player-card h2h-nation-card">
           <button type="button" class="h2h-team-link" data-fifa-team="${esc(t.code)}" aria-label="Xem hồ sơ FIFA của ${esc(nm)}"></button>
           <div class="h2h-n-badges">
-            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(t.code)}.png" alt="" />
-            <img loading="lazy" class="h2h-n-crest" src="assets/fifa/team-crests/${esc(t.code)}.png" onerror="this.src='assets/fifa/crests/${esc(t.code)}.png'" alt="" />
+            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(t.code)}.webp" alt="" />
+            <img loading="lazy" class="h2h-n-crest" src="assets/fifa/team-crests/${esc(t.code)}.webp" onerror="this.src='assets/fifa/crests/${esc(t.code)}.webp'" alt="" />
           </div>
           <h3>${esc(nm)}</h3>
           <div class="h2h-p-sub">FIFA <strong>#${t.rank}</strong> · ${Number(t.points || 0).toFixed(1)} điểm · ${esc(t.confed)}</div>
@@ -536,7 +536,7 @@
         <div class="h2h-player-card h2h-nation-card">
           <div class="h2h-n-badges">
             ${c.logo ? `<img loading="lazy" class="h2h-n-crest" src="${esc(c.logo)}" alt="${esc(c.name)}" />` : ''}
-            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(c.countryCode)}.png" alt="" onerror="this.style.display='none'" />
+            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(c.countryCode)}.webp" alt="" onerror="this.style.display='none'" />
           </div>
           <h3>${esc(c.name)}</h3>
           <div class="h2h-p-sub">Hạng định giá <strong>#${c.rank}</strong> · ${esc(c.countryVi)}${c.leagueName ? ` · ${esc(c.leagueName)}` : ''}</div>
@@ -655,7 +655,7 @@
             <span class="h2h-p-num">${p.num ? '#' + esc(p.num) : esc(p.pos)}</span>
           </div>
           <h3>${esc(p.name)}</h3>
-          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.png" alt="" onerror="this.style.display='none'" /> ${esc(p.countryVi)} · ${p.age} tuổi · ${esc(p.pos)}</div>
+          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.webp" alt="" onerror="this.style.display='none'" /> ${esc(p.countryVi)} · ${p.age} tuổi · ${esc(p.pos)}</div>
           <div class="h2h-n-titles" style="margin-top:8px;">
             <span>CLB: <strong>${esc(p.clubName || 'Tự do')}</strong></span>
             <span>Định giá: <strong class="gold-text">${esc(fmtEur(p.valueKeur, false))}</strong></span>

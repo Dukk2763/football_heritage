@@ -43,7 +43,7 @@
 
   function flagImg(code, name, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function parseWinPct(str) {

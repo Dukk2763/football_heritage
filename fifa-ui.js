@@ -41,10 +41,10 @@
 
   const state = { gender: 'men', query: '', confed: 'ALL', data: window.FIFA_INITIAL_DATA || null, loading: false, offlineNote: '', activeCode: null, modalKitIdx: 0 };
 
-  const flagUrl = (c) => `assets/fifa/flags/${c}.png?v=20261228flag1`;
-  const crestUrl = (c) => `assets/fifa/team-crests/${c}.png?v=20261228crest2`;
+  const flagUrl = (c) => `assets/fifa/flags/${c}.webp?v=20261228flag1`;
+  const crestUrl = (c) => `assets/fifa/team-crests/${c}.webp?v=20261228crest2`;
   const flagFallback = (c) => `https://api.fifa.com/api/v3/picture/flags-sq-5/${c}`;
-  const crestFallback = (c) => `assets/fifa/crests/${c}.png?v=20261228crest2`;
+  const crestFallback = (c) => `assets/fifa/crests/${c}.webp?v=20261228crest2`;
 
   // Nếu ảnh cục bộ chưa có, tự dùng ảnh gốc từ FIFA; nếu vẫn lỗi thì ẩn
   window.__fifaImgErr = function (img, remote) {
@@ -446,7 +446,7 @@
       </div>
       <div class="fm-logos">
         <figure><img loading="lazy" src="${crestUrl(code)}" onerror="__fifaImgErr(this,'${crestFallback(code)}')" alt="" /><figcaption>Logo trên áo đấu ĐTQG (12/2026)</figcaption></figure>
-        <figure><img loading="lazy" src="assets/fifa/crests/${code}.png?v=20261228crest2" onerror="this.style.visibility='hidden'" alt="" /><figcaption>Logo Liên đoàn bóng đá (FIFA)</figcaption></figure>
+        <figure><img loading="lazy" src="assets/fifa/crests/${code}.webp?v=20261228crest2" onerror="this.style.visibility='hidden'" alt="" /><figcaption>Logo Liên đoàn bóng đá (FIFA)</figcaption></figure>
       </div>
       <div class="fm-ranks">
         ${rankBox('BXH FIFA Nam', men, mb.men.releaseDate)}

@@ -1112,7 +1112,7 @@ async function seedStep5(client, ctx, overwrite = false) {
       name: String(nt[2] || ''),
       confed_or_league: String(nt[3] || ''),
       country_code: String(nt[1] || ''),
-      logo: `assets/fifa/flags/${nt[1]}.png`,
+      logo: `assets/fifa/flags/${nt[1]}.webp`,
       player_count: squad.length,
       total_value_eur: Math.round((Number(nt[6]) || 0) * 1000),
       avg_value_eur: Math.round((Number(nt[7]) || 0) * 1000),

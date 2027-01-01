@@ -16,30 +16,30 @@
   const CODE_ALIAS = { SIN: 'SGP' };
   // Ưu tiên logo chính thức in trên ngực áo ĐTQG (không dùng logo doanh nghiệp liên đoàn)
   const NATIONAL_SHIRT_CRESTS = {
-    ARG: 'assets/crests/argentina_color.png',
-    BRA: 'assets/crests/brazil.png',
-    CRO: 'assets/crests/croatia.png',
-    ENG: 'assets/crests/england.png',
-    ESP: 'assets/crests/spain.png',
-    FRA: 'assets/crests/france.png',
-    GER: 'assets/crests/germany.png',
-    ITA: 'assets/crests/italy.png',
-    JPN: 'assets/crests/japan.png',
-    KOR: 'assets/crests/korea.png',
-    MEX: 'assets/crests/mexico.png',
-    NED: 'assets/crests/netherlands.png',
-    NGA: 'assets/crests/nigeria.png',
-    POR: 'assets/crests/portugal.png',
-    URU: 'assets/crests/uruguay.png',
-    AUS: 'assets/team-crests/AUS.png',
-    CHN: 'assets/team-crests/CHN.png',
-    IRN: 'assets/team-crests/IRN.png',
-    KSA: 'assets/team-crests/KSA.png',
-    NZL: 'assets/team-crests/NZL.png',
-    RUS: 'assets/team-crests/RUS.png',
-    SYR: 'assets/team-crests/SYR.png',
-    THA: 'assets/team-crests/THA.png',
-    VIE: 'assets/team-crests/VIE.png'
+    ARG: 'assets/crests/argentina_color.webp',
+    BRA: 'assets/crests/brazil.webp',
+    CRO: 'assets/crests/croatia.webp',
+    ENG: 'assets/crests/england.webp',
+    ESP: 'assets/crests/spain.webp',
+    FRA: 'assets/crests/france.webp',
+    GER: 'assets/crests/germany.webp',
+    ITA: 'assets/crests/italy.webp',
+    JPN: 'assets/crests/japan.webp',
+    KOR: 'assets/crests/korea.webp',
+    MEX: 'assets/crests/mexico.webp',
+    NED: 'assets/crests/netherlands.webp',
+    NGA: 'assets/crests/nigeria.webp',
+    POR: 'assets/crests/portugal.webp',
+    URU: 'assets/crests/uruguay.webp',
+    AUS: 'assets/team-crests/AUS.webp',
+    CHN: 'assets/team-crests/CHN.webp',
+    IRN: 'assets/team-crests/IRN.webp',
+    KSA: 'assets/team-crests/KSA.webp',
+    NZL: 'assets/team-crests/NZL.webp',
+    RUS: 'assets/team-crests/RUS.webp',
+    SYR: 'assets/team-crests/SYR.webp',
+    THA: 'assets/team-crests/THA.webp',
+    VIE: 'assets/team-crests/VIE.webp'
   };
 
   function normalizeFifaCode(code) {
@@ -50,7 +50,7 @@
   function nationCrestPath(code) {
     const c = normalizeFifaCode(code);
     if (!c) return '';
-    return NATIONAL_SHIRT_CRESTS[c] || `assets/fifa/crests/${c}.png`;
+    return NATIONAL_SHIRT_CRESTS[c] || `assets/fifa/crests/${c}.webp`;
   }
 
   const {rows,seasons,keys}=window.ChampionsTimeline;
@@ -109,7 +109,7 @@
 
   function flagImg(code, name) {
     if (!code) return '';
-    return `<img class="ch-flag" src="assets/fifa/flags/${esc(code)}.png" alt="${esc(name)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="ch-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function getChampionKit(editionId) {
@@ -161,8 +161,8 @@
         <div>${it.champVi.split(' · ').map((name,i)=>`<figure>${clubCrestImg(i?window.EarlierCrests[name]:it.clubLogo,name,'ch-shared-logo')}<figcaption>${esc(name)}</figcaption></figure>`).join('')}</div>Đồng vô địch</div>`;
     }
     const acc = t ? t.accent : '#f5c451';
-    const logoSrc = it.logoUrl || (it.champCode ? `assets/fifa/flags/${it.champCode}.png` : '');
-    const flagFallback = it.champCode ? `assets/fifa/flags/${it.champCode}.png` : '';
+    const logoSrc = it.logoUrl || (it.champCode ? `assets/fifa/flags/${it.champCode}.webp` : '');
+    const flagFallback = it.champCode ? `assets/fifa/flags/${it.champCode}.webp` : '';
     const onErrAttr = flagFallback && logoSrc !== flagFallback
       ? `onerror="this.onerror=null;this.src='${esc(flagFallback)}';this.classList.add('is-flag-fallback');"`
       : `onerror="this.style.display='none'"`;

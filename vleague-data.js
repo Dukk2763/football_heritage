@@ -415,7 +415,7 @@ function getVLeaguePayload(nowMs = Date.now()) {
     cat: 'dom-af-as',
     region: 'Việt Nam (AFC / AFF)',
     status: hasLive ? 'ĐANG TRỰC TIẾP • Vòng 12 (12/2026)' : 'Đang diễn ra • Vòng 12 (12/2026)',
-    logo: 'assets/team-crests/VIE.png',
+    logo: 'assets/team-crests/VIE.webp',
     groups: [{
       name: 'Bảng xếp hạng V.League 1 2026/27 (Vòng 12)',
       rows: teams.map((t) => ({

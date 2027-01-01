@@ -36,7 +36,7 @@
 
   function flagImg(code, cls) {
     if (!code) return '';
-    const src = HIST_FLAG_URI[code] || `assets/fifa/flags/${esc(code)}.png`;
+    const src = HIST_FLAG_URI[code] || `assets/fifa/flags/${esc(code)}.webp`;
     return `<img class="${cls || 'lg-flag'}" src="${src}" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
@@ -3499,37 +3499,37 @@
       HOL: 'NED', ROM: 'ROU'
     };
     const OTD_NATIONAL_SHIRT_CRESTS = {
-      ARG: 'assets/crests/argentina_color.png',
-      BRA: 'assets/crests/brazil.png',
-      CRO: 'assets/crests/croatia.png',
-      ENG: 'assets/crests/england.png',
-      ESP: 'assets/crests/spain.png',
-      FRA: 'assets/crests/france.png',
-      GER: 'assets/crests/germany.png',
-      ITA: 'assets/crests/italy.png',
-      JPN: 'assets/crests/japan.png',
-      KOR: 'assets/crests/korea.png',
-      MEX: 'assets/crests/mexico.png',
-      NED: 'assets/crests/netherlands.png',
-      NGA: 'assets/crests/nigeria.png',
-      POR: 'assets/crests/portugal.png',
-      URU: 'assets/crests/uruguay.png',
-      AUS: 'assets/team-crests/AUS.png',
-      CHN: 'assets/team-crests/CHN.png',
-      IRN: 'assets/team-crests/IRN.png',
-      KSA: 'assets/team-crests/KSA.png',
-      NZL: 'assets/team-crests/NZL.png',
-      RUS: 'assets/team-crests/RUS.png',
-      SYR: 'assets/team-crests/SYR.png',
-      THA: 'assets/team-crests/THA.png',
-      VIE: 'assets/team-crests/VIE.png'
+      ARG: 'assets/crests/argentina_color.webp',
+      BRA: 'assets/crests/brazil.webp',
+      CRO: 'assets/crests/croatia.webp',
+      ENG: 'assets/crests/england.webp',
+      ESP: 'assets/crests/spain.webp',
+      FRA: 'assets/crests/france.webp',
+      GER: 'assets/crests/germany.webp',
+      ITA: 'assets/crests/italy.webp',
+      JPN: 'assets/crests/japan.webp',
+      KOR: 'assets/crests/korea.webp',
+      MEX: 'assets/crests/mexico.webp',
+      NED: 'assets/crests/netherlands.webp',
+      NGA: 'assets/crests/nigeria.webp',
+      POR: 'assets/crests/portugal.webp',
+      URU: 'assets/crests/uruguay.webp',
+      AUS: 'assets/team-crests/AUS.webp',
+      CHN: 'assets/team-crests/CHN.webp',
+      IRN: 'assets/team-crests/IRN.webp',
+      KSA: 'assets/team-crests/KSA.webp',
+      NZL: 'assets/team-crests/NZL.webp',
+      RUS: 'assets/team-crests/RUS.webp',
+      SYR: 'assets/team-crests/SYR.webp',
+      THA: 'assets/team-crests/THA.webp',
+      VIE: 'assets/team-crests/VIE.webp'
     };
 
     function otdNationCrestPath(code) {
       const raw = String(code || '').toUpperCase().trim();
       if (!raw) return '';
       const c = OTD_CODE_ALIAS[raw] || raw;
-      return OTD_NATIONAL_SHIRT_CRESTS[c] || `assets/fifa/crests/${c}.png`;
+      return OTD_NATIONAL_SHIRT_CRESTS[c] || `assets/fifa/crests/${c}.webp`;
     }
 
     function hydrateWcSquadAndStats(wcId, md, details) {
@@ -3611,7 +3611,7 @@
         return `<img class="mc-sb-logo" src="${esc(logo)}" alt="${esc(name)}" loading="lazy" onerror="this.style.display='none'" />`;
       }
       if (code) {
-        return `<img class="mc-sb-logo" src="${esc(otdNationCrestPath(code))}" alt="${esc(name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(code)}.png'" />`;
+        return `<img class="mc-sb-logo" src="${esc(otdNationCrestPath(code))}" alt="${esc(name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(code)}.webp'" />`;
       }
       const abbr = String(name || '').split(/\s+/).map((w) => w[0] || '').join('').slice(0, 3).toUpperCase() || 'FC';
       return `<span class="tm-logo-fallback mc-sb-logo">${esc(abbr)}</span>`;
@@ -3827,7 +3827,7 @@
             ${ev.clubLogo
               ? `<img class="otd-md-clublogo" src="${esc(ev.clubLogo)}" alt="${esc(ev.clubName || '')}" loading="lazy" onerror="this.style.display='none'" />`
               : (!ev.matchDetail && ev.countryCode
-                ? `<img class="otd-md-clublogo" src="${esc(otdNationCrestPath(ev.countryCode))}" alt="${esc(info.nationName || '')}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(ev.countryCode)}.png'" />`
+                ? `<img class="otd-md-clublogo" src="${esc(otdNationCrestPath(ev.countryCode))}" alt="${esc(info.nationName || '')}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(ev.countryCode)}.webp'" />`
                 : '')}
             <div class="otd-md-titles">
               <div class="otd-ev-meta">
@@ -4005,7 +4005,7 @@
               const resolvedClub = logo ||
                 (md && (md.hLogo || md.aLogo) && ((window.CLUB_CHAMPION_LOGOS && window.CLUB_CHAMPION_LOGOS[tName]) || (window.CLUB_LOGOS_MAP && window.CLUB_LOGOS_MAP[tName]))) || '';
               if (resolvedClub) return `<img class="otd-cm-crest" src="${esc(resolvedClub)}" alt="" loading="lazy" onerror="this.style.display='none'" />`;
-              if (code) return `<img class="otd-cm-crest" src="${esc(otdNationCrestPath(code))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(code)}.png'" />`;
+              if (code) return `<img class="otd-cm-crest" src="${esc(otdNationCrestPath(code))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(code)}.webp'" />`;
               return '';
             };
             const metaClubLogo = ev.clubLogo || (md && (Number(md.hs) >= Number(md.as) ? (md.hLogo || md.aLogo) : (md.aLogo || md.hLogo))) || '';
@@ -4025,7 +4025,7 @@
                     ${metaClubLogo
                       ? `<img class="otd-club-crest" src="${esc(metaClubLogo)}" alt="${esc(ev.clubName || '')}" title="${esc(ev.clubName || '')}" loading="lazy" onerror="this.style.display='none'" />`
                       : (ev.countryCode
-                        ? `<img class="otd-club-crest" src="${esc(otdNationCrestPath(ev.countryCode))}" alt="${esc(ev.countryCode)}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(ev.countryCode)}.png'" />`
+                        ? `<img class="otd-club-crest" src="${esc(otdNationCrestPath(ev.countryCode))}" alt="${esc(ev.countryCode)}" loading="lazy" onerror="this.onerror=null;this.src='assets/fifa/flags/${esc(ev.countryCode)}.webp'" />`
                         : '')}
                     ${ev.countryCode ? flagImg(ev.countryCode) : ''}
                     ${ev.year ? `<span class="muted">Cách đây ${Math.max(0, 2026 - Number(ev.year))} năm</span>` : ''}

@@ -1421,7 +1421,18 @@
     return 2;                            // Áo nam lịch sử (< 2026)
   }
 
+  const WEBP_ASSET_RE = /^(assets\/(?:fifa\/(?:flags|crests|team-crests)|defunct-(?:flags|crests)|club-(?:crests|logos)|tour-logos|wc-logos|sponsor-logos|crests|team-crests)\/.+?)\.(?:png|jpg|jpeg|svg)(\?.*)?$/i;
+  const normalizeLogoFields = (obj) => {
+    if (!obj || typeof obj !== 'object') return;
+    for (const k of ['federationCrest', 'teamCrest', 'crest', 'flagImg', 'logo', 'clubLogo']) {
+      if (typeof obj[k] === 'string' && WEBP_ASSET_RE.test(obj[k])) {
+        obj[k] = obj[k].replace(WEBP_ASSET_RE, '$1.webp$2');
+      }
+    }
+  };
+
   for (const c of COUNTRIES_DATA) {
+    normalizeLogoFields(c);
     const code = c.fifaCode || c.federationCode;
     const meta = !c.isClub && code ? HISTORICAL_COUNTRY_META[code] : null;
     if (meta) {
@@ -1431,6 +1442,7 @@
     for (const item of (c.kits || [])) {
       if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
       if (CURATED_HIDDEN_110_211.has(item.id)) item.qualityHidden = true;
+      normalizeLogoFields(item);
       if (!c.isClub) decorateKitTitle(item, code, c.name);
     }
     if (!c.isClub && Array.isArray(c.kits) && c.kits.length > 1) {
@@ -1448,6 +1460,7 @@
   for (const item of ALL_KITS) {
     if (kitTextPatches[item.id]) Object.assign(item, kitTextPatches[item.id]);
     if (CURATED_HIDDEN_110_211.has(item.id)) item.qualityHidden = true;
+    normalizeLogoFields(item);
     const code = item.fifaCode || item.federationCode;
     if (!item.isClubKit) decorateKitTitle(item, code, item.countryName);
   }
