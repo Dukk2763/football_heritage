@@ -18,7 +18,7 @@ window.SPONSORS_ENCYCLOPEDIA = [
     accent: '#ffffff',
     origin: 'Khởi nguồn từ xưởng giày gia đình Gebrüder Dassler Schuhfabrik (thành lập năm 1924 bởi hai anh em Adolf và Rudolf Dassler tại Herzogenaurach, Đức). Sau khi hai anh em tách riêng vào năm 1948, Adolf "Adi" Dassler chính thức đăng ký thương hiệu Adidas ngày 18/08/1949 (ghép từ "Adi" và 3 chữ cái đầu họ "Dassler"), đồng thời mua lại biểu tượng Ba Sọc (Three Stripes) từ hãng giày Karhu của Phần Lan vào năm 1952 với giá tương đương 1.600 euro và hai chai rượu whisky.',
     evolution: 'Bước ngoặt đầu tiên đến tại World Cup 1954 ("Phép màu Bern") khi Adi Dassler thiết kế đôi giày đinh vặn giúp Tây Đức lội ngược dòng thắng Hungary dưới trời mưa. Từ thập niên 1970, Adidas mở rộng mạnh mẽ sang trang phục thi đấu và trái bóng World Cup (bắt đầu từ Telstar 1970). Logo Ba Lá (Trefoil) ra đời năm 1972 thống trị suốt kỷ nguyên vàng thập niên 70–80, trước khi logo Ba Sọc nghiêng (Equipment / Performance) xuất hiện năm 1991. Bước sang thế kỷ 21, Adidas dẫn đầu công nghệ vải ClimaCool, Formotion, Adizero, HEAT.RDY và vật liệu tái chế Parley Ocean Plastic, đồng thời hồi sinh logo Ba Lá trên dòng áo đấu thứ 3 và áo kỷ niệm.',
-    iconic: 'Tây Đức/Đức (1954–2026), Argentina (1974–nay, 3 chức vô địch World Cup), Tây Ban Nha (vô địch WC 2010 & EURO 2008/2012/2024), Pháp (WC 1998), Real Madrid (từ 1998), Bayern Munich, Manchester United, Arsenal, Juventus, Liverpool và ĐTQG Việt Nam (1996–2005).',
+    iconic: 'Tây Đức/Đức (1954–2026 · vô địch WC 1954, 1990 & 2014), Argentina (1974–nay · vô địch WC 1978 & 2022), Tây Ban Nha (vô địch WC 2010 · EURO 2008, 2012 & 2024), Pháp (vô địch WC 1998 · EURO 1984 & 2000), Real Madrid (từ 1998), Bayern Munich, Manchester United, Arsenal, Juventus, Liverpool, ĐTQG Việt Nam (1996–2005).',
     milestones: [
       { year: '1949', text: 'Adi Dassler chính thức thành lập Adidas tại Herzogenaurach.' },
       { year: '1970', text: 'Trở thành nhà cung cấp bóng thi đấu chính thức cho mọi kỳ FIFA World Cup.' },
@@ -41,7 +41,7 @@ window.SPONSORS_ENCYCLOPEDIA = [
     accent: '#f97316',
     origin: 'Thành lập ngày 25/01/1964 với tên ban đầu Blue Ribbon Sports bởi cựu VĐV điền kinh Phil Knight và HLV Bill Bowerman, chuyên nhập khẩu giày chạy bộ Onitsuka Tiger từ Nhật Bản. Năm 1971, công ty đổi tên thành Nike (theo tên nữ thần chiến thắng trong thần thoại Hy Lạp) và ra mắt biểu tượng dấu phẩy Swoosh do sinh viên thiết kế Carolyn Davidson sáng tạo với thù lao vỏn vẹn 35 USD.',
     evolution: 'Dù đi sau Adidas và Umbro hàng thập kỷ ở môn bóng đá, Nike tạo ra cú nổ lịch sử tại World Cup 1994 trên sân nhà Mỹ và ký hợp đồng kỷ lục với ĐT Brazil năm 1996 (160 triệu USD trong 10 năm). Đầu thập niên 2000, dòng thiết kế Total 90 (T90) với số áo đặt trong vòng tròn và mảng cắt bất đối xứng đã định hình thẩm mỹ của cả một thế hệ (EURO 2004, WC 2006). Nike liên tục cách mạng hóa công nghệ vải Dri-FIT, VaporKnit và Dri-FIT ADV, đồng thời đưa thương hiệu Jordan Brand lên sân cỏ chuyên nghiệp cùng Paris Saint-Germain từ năm 2018.',
-    iconic: 'Brazil (vô địch WC 2002), Pháp (vô địch WC 2018), Anh, Hà Lan, Bồ Đào Nha (EURO 2016), FC Barcelona (từ 1998), Inter Milan, Chelsea, Paris Saint-Germain, Liverpool (2020–2025) và ĐTQG Việt Nam (2009–2013).',
+    iconic: 'Brazil (vô địch WC 2002), Pháp (vô địch WC 2018), Anh, Hà Lan, Bồ Đào Nha (EURO 2016), FC Barcelona (từ 1998), Inter Milan, Chelsea, Paris Saint-Germain, Liverpool (2020–2025), ĐTQG Việt Nam (2009–2013).',
     milestones: [
       { year: '1964', text: 'Thành lập Blue Ribbon Sports; đổi tên thành Nike và ra mắt logo Swoosh năm 1971.' },
       { year: '1996', text: 'Ký hợp đồng bom tấn với ĐTQG Brazil, chính thức thách thức ngôi vương của Adidas.' },
@@ -87,7 +87,7 @@ window.SPONSORS_ENCYCLOPEDIA = [
     accent: '#38bdf8',
     origin: 'Thành lập năm 1924 tại Wilmslow, Cheshire (gần Manchester) bởi hai anh em Harold và Wallace Humphreys. Tên gọi "Umbro" là viết tắt từ "Humphreys Brothers". Đây là một trong những thương hiệu đầu tiên trên thế giới chuyên tâm hoàn toàn vào trang phục bóng đá.',
     evolution: 'Umbro làm nên lịch sử năm 1934 khi tài trợ trang phục cho cả hai đội vào chung kết FA Cup (Manchester City và Portsmouth). Đỉnh cao của Umbro là World Cup 1966 tại Anh khi hãng tài trợ tới 15 trên 16 đội tuyển tham dự, bao gồm nhà vô địch Anh! Suốt thập niên 1980–1990, Umbro thống trị sân cỏ Anh với chất vải jacquard dệt chìm hoa văn tinh xảo. Sau giai đoạn thuộc sở hữu của Nike (2008–2012) rồi chuyển sang Iconix Brand Group, Umbro vẫn giữ vị thế biểu tượng di sản văn hóa bóng đá Anh và được giới sưu tầm áo đấu vintage cực kỳ săn đón.',
-    iconic: 'Anh (vô địch WC 1966, EURO 96), Brazil (vô địch WC 1994), Manchester United (cú ăn ba 1999), Liverpool, Chelsea, Everton, Ajax (vô địch C1 1995), Celtic, và ĐTQG Việt Nam (thập niên 1990).',
+    iconic: 'Anh (vô địch WC 1966, EURO 1996), Brazil (vô địch WC 1994), Manchester United (cú ăn ba 1999), Liverpool, Chelsea, Everton, Ajax (vô địch C1 1995), Celtic, ĐTQG Việt Nam (thập niên 1990).',
     milestones: [
       { year: '1924', text: 'Anh em nhà Humphreys thành lập Umbro tại Cheshire, Anh.' },
       { year: '1966', text: 'Tài trợ 15/16 đội dự World Cup 1966, trong đó có nhà vô địch Anh.' },

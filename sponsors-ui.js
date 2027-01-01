@@ -443,7 +443,7 @@
         byKey.set(key, {
           id: key,
           name: cur ? cur.name : rawName.trim(),
-          logo: SPONSOR_LOGOS[key] || (cur && cur.logo) || '',
+          logo: SPONSOR_LOGOS[key] ? `${SPONSOR_LOGOS[key]}?v=20270101spon10` : ((cur && cur.logo) || ''),
           category: cur ? cur.category : 'other',
           country: cur ? cur.country : '',
           countryCode: cur ? cur.countryCode : '',
