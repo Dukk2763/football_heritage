@@ -29,6 +29,7 @@ assets/kit-studio/*
 !assets/kit-studio/sponsors/**
 !assets/kit-studio/world-clubs-catalog.json
 assets/clubs/cache/
+assets/players/cache/
 assets/cutouts/fka-studio/
 assets/cutouts/banana-v2/
 assets/cutouts/fit-v1/
@@ -71,7 +72,6 @@ assets/fka/
 !redis-cache.cjs
 !season-test.cjs
 !seed-heritage-db.cjs
-!song-links.cjs
 doi-chieu-*
 tu-lieu-*
 *-dims.json
