@@ -1185,8 +1185,8 @@
                 <div class="country-meta-badges">
                   <span class="fed-code-pill">${country.federationCode}</span>
                   ${rankBadge}
-                  ${country.nickname ? `<span class="nickname-tag">${country.nickname}</span>` : ''}
                 </div>
+                ${country.nickname ? `<div class="country-nickname-row"><span class="nickname-tag">${country.nickname}</span></div>` : ''}
                 <div class="fed-fullname">${entityMetaIcon} ${country.federationName}</div>
                 <p class="country-desc">${country.desc}</p>
               </div>
