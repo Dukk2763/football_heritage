@@ -10079,7 +10079,9 @@ button.mv-line-card.is-clickable.active small {
   color: #e2e8f0;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 4px;
+  min-height: 84px;
 }
 .dn-ach-box span {
   color: #f6d56f;
@@ -10087,7 +10089,7 @@ button.mv-line-card.is-clickable.active small {
 }
 
 .dn-succ-strip {
-  margin-top: auto;
+  margin-top: 2px;
   padding-top: 4px;
 }
 .dn-succ-label {
@@ -10551,8 +10553,9 @@ button.mv-line-card.is-clickable.active small {
 }
 .dn-card-title-row {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
+  min-height: 76px;
 }
 .dn-card-crest {
   width: 38px;

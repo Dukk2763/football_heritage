@@ -1695,7 +1695,7 @@ window.DEFUNCT_NATIONS_DATA = [
     "crest": "assets/defunct-crests/south-yemen.svg",
     "name": "Nam Yemen (CHDCND Yemen)",
     "nameEn": "South Yemen (PDR Yemen)",
-    "code": "YMD",
+    "code": "YMD","nickname":"Falcons of the South (Chim ưng Phương Nam)",
     "years": "1965 – 1990",
     "confed": "AFC",
     "region": "Tây Á (Trung Đông)",
