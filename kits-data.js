@@ -38,7 +38,7 @@ const COUNTRIES_DATA = [
     "nickname": "Những Chiến Binh Sao Vàng",
     "honors": "3× Vô địch Đông Nam Á (2008, 2018, 2024) • Á quân Tiger Cup 1998 & AFF Cup 2022 • Tứ kết Asian Cup 2007, 2019 • Vòng loại thứ 3 World Cup 2022",
     "featured": true,
-    "desc": "Đang hiển thị 52 mẫu áo • Mùa gần nhất 2026 • Mẫu sớm nhất 1991.",
+    "desc": "Gia nhập FIFA năm 1964, sắc đỏ cờ Tổ quốc cùng ngôi sao vàng năm cánh trên ngực trái là niềm tự hào của bóng đá Việt Nam — gắn liền với 3 chức vô địch Đông Nam Á (2008, 2018, 2024), hai lần vào Tứ kết Asian Cup và cột mốc Vòng loại thứ 3 World Cup 2022.",
     "kits": [
       {
         "id": "vn-2026-home",
@@ -1132,7 +1132,7 @@ const COUNTRIES_DATA = [
     nickname: 'Seleção Canarinho',
     honors: '5× Vô địch World Cup (1958, 1962, 1970, 1994, 2002)',
     featured: true,
-    desc: 'Từ chiếc áo trắng cổ xanh thời kỳ CBD năm 1950 đến sắc vàng Canarinho huyền thoại của Pelé, Romário và Ronaldo, huy hiệu chữ thập CBF cùng 5 ngôi sao xanh lá là đỉnh cao của bóng đá thế giới.',
+    desc: "Gia nhập FIFA năm 1923, từ chiếc áo trắng cổ xanh thời kỳ CBD năm 1950 đến sắc vàng Canarinho huyền thoại của Pelé, Romário và Ronaldo, huy hiệu chữ thập CBF cùng 5 ngôi sao xanh lá là đỉnh cao của bóng đá thế giới.",
     kits: [
       {
         id: 'br-1950',
@@ -1227,7 +1227,7 @@ const COUNTRIES_DATA = [
     nickname: 'La Albiceleste',
     honors: '3× Vô địch World Cup (1978, 1986, 2022) • 16× Copa América',
     featured: true,
-    desc: 'Những sọc dọc xanh da trời và trắng Albiceleste cùng huy hiệu vòng nguyệt quế vàng AFA đã chứng kiến Kempes, Maradona và Messi bước vào ngôi đền bất tử.',
+    desc: "Gia nhập FIFA năm 1912, những sọc dọc xanh da trời và trắng Albiceleste cùng huy hiệu vòng nguyệt quế vàng AFA với 3 ngôi sao vô địch đã chứng kiến Kempes, Maradona và Messi bước vào ngôi đền bất tử.",
     kits: [
       {
         id: 'ar-1978',
@@ -1322,7 +1322,7 @@ const COUNTRIES_DATA = [
     nickname: 'Die Mannschaft',
     honors: '4× Vô địch World Cup (1954, 1974, 1990, 2014) • 3× EURO',
     featured: true,
-    desc: 'Huy hiệu tròn Đại bàng đen Bundesadler của DFB trên nền áo trắng truyền thống luôn tạo ra những thiết kế đồ họa tam sắc Đen - Đỏ - Vàng mang tính biểu tượng toàn cầu.',
+    desc: "Gia nhập FIFA năm 1904, huy hiệu tròn Đại bàng đen Bundesadler của DFB trên nền áo trắng truyền thống cùng 4 ngôi sao vô địch World Cup luôn tạo nên những thiết kế đồ họa tam sắc Đen – Đỏ – Vàng mang tính biểu tượng toàn cầu.",
     kits: [
       {
         id: 'de-1954',
@@ -1417,7 +1417,7 @@ const COUNTRIES_DATA = [
     nickname: 'Les Bleus',
     honors: '2× Vô địch World Cup (1998, 2018) • 2× EURO (1984, 2000)',
     featured: true,
-    desc: 'Chú gà trống Gaulois của FFF trên nền xanh lam thanh lịch nổi tiếng với thiết kế 1 dải đỏ lớn phía trên và 3 đường kẻ trắng mảnh phía dưới ở hai cột mốc vinh quang 1984 và 1998.',
+    desc: "Gia nhập FIFA năm 1904, chú gà trống Gaulois của FFF trên nền xanh lam thanh lịch gắn liền với hai ngôi sao vô địch World Cup (1998, 2018) cùng di sản thiết kế dải đỏ – trắng kinh điển thời Platini và Zidane.",
     kits: [
       {
         id: 'fr-1984',
@@ -1512,7 +1512,7 @@ const COUNTRIES_DATA = [
     nickname: 'Gli Azzurri',
     honors: '4× Vô địch World Cup (1934, 1938, 1982, 2006) • 2× EURO',
     featured: false,
-    desc: 'Sắc xanh Azzurri Hoàng gia Savoy kết hợp tấm khiên quốc kỳ Scudetto Tricolore của FIGC mang vẻ đẹp tinh tế chuẩn mực thời trang Ý.',
+    desc: "Gia nhập FIFA năm 1905, sắc xanh Azzurri Hoàng gia Savoy kết hợp tấm khiên quốc kỳ Scudetto Tricolore 4 sao vàng của FIGC mang vẻ đẹp tinh tế chuẩn mực thời trang Ý qua bốn lần đăng quang World Cup.",
     kits: [
       {
         id: 'it-1982',
@@ -1587,7 +1587,7 @@ const COUNTRIES_DATA = [
     nickname: 'The Three Lions',
     honors: '1× Vô địch World Cup (1966)',
     featured: false,
-    desc: 'Huy hiệu Ba chú sư tử xanh và mười bông hồng Tudor đỏ của The FA hiện diện xuyên suốt từ chiếc áo đỏ Wembley 1966 tới kỷ nguyên Umbro thập niên 90.',
+    desc: "Gia nhập FIFA năm 1905, huy hiệu Ba chú sư tử xanh và mười bông hồng Tudor đỏ của The FA hiện diện xuyên suốt từ chiếc áo đỏ bất tử tại Wembley 1966 tới kỷ nguyên Umbro kinh điển thập niên 90.",
     kits: [
       {
         id: 'en-1966',
@@ -1662,7 +1662,7 @@ const COUNTRIES_DATA = [
     nickname: 'Oranje',
     honors: 'Vô địch EURO 1988 • 3× Á quân World Cup (1974, 1978, 2010)',
     featured: true,
-    desc: 'Chú sư tử vương miện KNVB trên nền cam rực rỡ gắn liền với Bóng đá Tổng lực của Johan Cruyff năm 1974 và kiệt tác đồ họa kỷ hà vô địch EURO 1988.',
+    desc: "Gia nhập FIFA năm 1904, chú sư tử vương miện KNVB trên nền cam rực rỡ gắn liền với Bóng đá Tổng lực của Johan Cruyff năm 1974 và kiệt tác đồ họa kỷ hà vô địch EURO 1988.",
     kits: [
       {
         id: 'nl-1974',
@@ -1737,7 +1737,7 @@ const COUNTRIES_DATA = [
     nickname: 'La Roja',
     honors: '2× Vô địch World Cup (2010, 2026) • 4× Kỷ lục EURO (1964, 2008, 2012, 2024)',
     featured: true,
-    desc: 'Quốc huy Hoàng gia RFEF 2 sao vàng (cập nhật 12/2026) kết hợp sắc đỏ La Roja rực rỡ — chứng nhân cho thời đại Tiki-Taka 2010, chức vô địch toàn thắng EURO 2024 và ngôi vương World Cup 2026.',
+    desc: "Gia nhập FIFA năm 1904, Quốc huy Hoàng gia RFEF 2 sao vàng (cập nhật 12/2026) kết hợp sắc đỏ La Roja rực rỡ — chứng nhân cho thời đại Tiki-Taka 2010, chức vô địch toàn thắng EURO 2024 và ngôi vương World Cup 2026.",
     kits: [
       {
         id: 'es-1994',
@@ -1832,7 +1832,7 @@ const COUNTRIES_DATA = [
     nickname: 'A Seleção das Quinas',
     honors: 'Vô địch EURO 2016 • 2× Nations League (2019, 2025)',
     featured: false,
-    desc: 'Tấm khiên chữ thập và 5 khiên xanh Quinas của FPF đồng hành cùng sắc đỏ Bồ Đào Nha từ thời Eusébio 1966 đến kỷ nguyên vinh quang của Cristiano Ronaldo.',
+    desc: "Gia nhập FIFA năm 1923, tấm khiên chữ thập và 5 khiên xanh Quinas của FPF đồng hành cùng sắc đỏ bordeaux Bồ Đào Nha từ thời Eusébio 1966 đến chức vô địch EURO 2016 của kỷ nguyên Cristiano Ronaldo.",
     kits: [
       {
         id: 'pt-1966',
@@ -1907,7 +1907,7 @@ const COUNTRIES_DATA = [
     nickname: 'Vatreni',
     honors: 'Á quân World Cup 2018 • Hạng ba World Cup 1998, 2022',
     featured: true,
-    desc: 'Huy hiệu HNS viền vàng cùng họa tiết bàn cờ Đỏ - Trắng Šahovnica tạo nên bộ nhận diện độc nhất vô nhị cho Croatia kể từ ngày độc lập.',
+    desc: "Gia nhập FIFA năm 1992, huy hiệu HNS viền vàng cùng họa tiết bàn cờ Đỏ – Trắng Šahovnica tạo nên bộ nhận diện độc nhất vô nhị cho Croatia từ hạng Ba World Cup 1998 tới chung kết 2018.",
     kits: [
       {
         id: 'hr-1998',
@@ -1962,7 +1962,7 @@ const COUNTRIES_DATA = [
     nickname: 'Samurai Blue',
     honors: '4× Vô địch Asian Cup (1992, 2000, 2004, 2011)',
     featured: true,
-    desc: 'Huy hiệu chim thần Quạ ba chân Yatagarasu của JFA trên nền xanh Samurai luôn đi đầu châu Á về sự sáng tạo mỹ thuật trên từng sợi vải.',
+    desc: "Gia nhập FIFA năm 1929, huy hiệu chim thần Quạ ba chân Yatagarasu của JFA trên nền xanh Samurai luôn đi đầu châu Á về sự sáng tạo mỹ thuật cùng kỷ lục 4 lần vô địch Asian Cup.",
     kits: [
       {
         id: 'jp-1998',
@@ -2037,7 +2037,7 @@ const COUNTRIES_DATA = [
     nickname: 'Chiến Binh Taegeuk',
     honors: 'Hạng tư World Cup 2002 • 2× Asian Cup',
     featured: false,
-    desc: 'Huy hiệu Hổ trắng Baekho của KFA gắn liền với sắc đỏ rực lửa từng làm nên kỳ tích bán kết World Cup 2002 trên sân nhà.',
+    desc: "Gia nhập FIFA năm 1948, huy hiệu Hổ trắng Baekho của KFA gắn liền với sắc đỏ rực lửa từng làm nên kỳ tích bán kết World Cup 2002 trên sân nhà và chuỗi góp mặt liên tiếp tại World Cup.",
     kits: [
       {
         id: 'kr-2002',
@@ -2092,7 +2092,7 @@ const COUNTRIES_DATA = [
     nickname: 'La Celeste',
     honors: '4 Ngôi sao FIFA (1924, 1928, 1930, 1950) • 15× Copa América',
     featured: false,
-    desc: 'Huy hiệu AUF đính 4 ngôi sao vàng tự hào tôn vinh quốc gia đầu tiên đăng cai và lên ngôi vô địch World Cup năm 1930 trong màu áo xanh Celeste.',
+    desc: "Gia nhập FIFA năm 1923, huy hiệu AUF đính 4 ngôi sao vàng tự hào tôn vinh quốc gia đầu tiên đăng cai và lên ngôi vô địch World Cup năm 1930 cùng kỳ tích Maracanazo 1950 trong sắc xanh Celeste.",
     kits: [
       {
         id: 'uy-1930',
@@ -2147,7 +2147,7 @@ const COUNTRIES_DATA = [
     nickname: 'El Tri',
     honors: 'Vô địch Confederations Cup 1999 • 9× Gold Cup',
     featured: true,
-    desc: 'Huy hiệu Đại bàng Mexico của FMF kết hợp di sản văn minh Aztec và Mixtec đã tạo ra những kiệt tác đồ họa bậc nhất lịch sử trang phục bóng đá.',
+    desc: "Gia nhập FIFA năm 1929, huy hiệu Đại bàng Mexico của FMF kết hợp di sản văn minh Aztec và Mixtec đã tạo nên những kiệt tác đồ họa bậc nhất lịch sử trang phục bóng đá thế giới.",
     kits: [
       {
         id: 'mx-1998',
@@ -2202,7 +2202,7 @@ const COUNTRIES_DATA = [
     nickname: 'Super Eagles',
     honors: '3× Vô địch AFCON (1980, 1994, 2013) • HCV Olympic 1996',
     featured: true,
-    desc: 'Huy hiệu Đại bàng xanh NFF cùng những họa tiết thổ cẩm và lông vũ táo bạo đã biến trang phục thi đấu của Nigeria thành biểu tượng thời trang toàn cầu.',
+    desc: "Gia nhập FIFA năm 1960, huy hiệu Đại bàng xanh NFF cùng những họa tiết thổ cẩm và lông vũ táo bạo trên nền xanh lá – trắng đã biến trang phục của Nigeria thành biểu tượng thời trang toàn cầu.",
     kits: [
       {
         id: 'ng-1994',
