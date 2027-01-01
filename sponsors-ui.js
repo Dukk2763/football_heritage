@@ -352,6 +352,127 @@
   const NATION_RANK = new Map(FAMOUS_NATIONS.map((n, i) => [norm(n), i]));
   const CLUB_RANK = new Map(FAMOUS_CLUBS.map((n, i) => [norm(n), i]));
 
+  const TOURNAMENT_WEIGHTS = {
+    worldcup: [1000, 250],
+    ucl: [550, 130],
+    euro: [420, 100],
+    copa: [320, 80],
+    libertadores: [320, 80],
+    fcwc: [220, 55],
+    intercontinental: [200, 50],
+    uel: [180, 45],
+    afcon: [170, 40],
+    asian: [170, 40],
+    concacaf: [150, 35],
+    sudamericana: [140, 35],
+    acl: [140, 35],
+    cafcl: [140, 35],
+    concacafcl: [130, 30],
+    uecl: [100, 25],
+    acl2: [90, 20],
+    ofc: [70, 15],
+    asean: [60, 15],
+    eaff: [45, 10],
+    waff: [45, 10],
+    saff: [45, 10],
+    cafa: [45, 10]
+  };
+
+  const NATION_TOUR_IDS = new Set([
+    'worldcup', 'euro', 'copa', 'asian', 'afcon', 'concacaf',
+    'asean', 'ofc', 'eaff', 'saff', 'waff', 'cafa'
+  ]);
+
+  const TEAM_NORM_ALIASES = {
+    'tay duc': 'duc',
+    'west germany': 'duc',
+    'germany': 'duc',
+    'barcelona': 'fc barcelona',
+    'inter': 'inter milan',
+    'internazionale': 'inter milan',
+    'porto': 'fc porto',
+    'benfica': 'sl benfica',
+    'celtic': 'celtic fc',
+    'rangers': 'rangers fc',
+    'ajax amsterdam': 'ajax',
+    'psg': 'paris saint germain',
+    'paris saint-germain': 'paris saint germain',
+    'man utd': 'manchester united',
+    'man city': 'manchester city',
+    'napoli': 'ssc napoli',
+    'marseille': 'olympique de marseille',
+    'corinthians': 'sc corinthians',
+    'sao paulo': 'sao paulo fc',
+    'santos': 'santos fc',
+    'my': 'hoa ky',
+    'ch sec': 'cong hoa sec',
+    'a rap xe ut': 'a rap xe-ut',
+    'al ahly': 'al ahly sc',
+    'zamalek': 'zamalek sc',
+    'al hilal': 'al-hilal sfc',
+    'al-hilal': 'al-hilal sfc',
+    'palmeiras': 'se palmeiras',
+    'cruzeiro': 'cruzeiro ec',
+    'colo-colo': 'csd colo-colo',
+    'san lorenzo': 'ca san lorenzo',
+    'lanus': 'ca lanus',
+    'pachuca': 'cf pachuca',
+    'tigres': 'tigres uanl'
+  };
+
+  const CODE_MERGE = { FRG: 'GER', GDR: 'GER' };
+
+  function canonicalTeamKey(name) {
+    const raw = norm(name).replace(/[^a-z0-9\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+    return TEAM_NORM_ALIASES[raw] || raw;
+  }
+
+  let cachedAchievementMap = null;
+  function getAllTimeAchievementMap() {
+    if (cachedAchievementMap) return cachedAchievementMap;
+    const byName = new Map();
+    const byCode = new Map();
+
+    const addPts = (tourId, winnerName, runnerUpName, winnerCode) => {
+      const wPair = TOURNAMENT_WEIGHTS[tourId];
+      if (!wPair) return;
+      const [winPts, ruPts] = wPair;
+      const isNationTour = NATION_TOUR_IDS.has(tourId);
+      if (winnerName) {
+        const wk = canonicalTeamKey(winnerName);
+        if (wk) byName.set(wk, (byName.get(wk) || 0) + winPts);
+      }
+      if (isNationTour && winnerCode) {
+        const rawCode = String(winnerCode).toUpperCase();
+        const code = CODE_MERGE[rawCode] || rawCode;
+        byCode.set(code, (byCode.get(code) || 0) + winPts);
+      }
+      if (runnerUpName) {
+        const rk = canonicalTeamKey(runnerUpName);
+        if (rk) byName.set(rk, (byName.get(rk) || 0) + ruPts);
+      }
+    };
+
+    try {
+      for (const row of (window.CHAMPIONS_HISTORY || [])) {
+        if (!Array.isArray(row)) continue;
+        // [id, tourId, year, host, code, winnerName, runnerUpName, ...]
+        addPts(row[1], row[5], row[6], row[4]);
+      }
+    } catch (_) {}
+
+    try {
+      for (const row of (window.EarlierChampions || [])) {
+        if (!Array.isArray(row)) continue;
+        // [tourId, season, year, code, winnerName, runnerUpName, ...]
+        addPts(row[0], row[4], row[5], row[3]);
+      }
+    } catch (_) {}
+
+    cachedAchievementMap = { byName, byCode };
+    return cachedAchievementMap;
+  }
+
   function getFifa2026RankMap() {
     const map = new Map();
     const teams = window.FIFA_INITIAL_DATA?.men?.teams || [];
@@ -364,18 +485,27 @@
   }
 
   function getTeamPrestige(teamName, isNation, fifaCode, fifaMap) {
+    const { byName, byCode } = getAllTimeAchievementMap();
+    const key = canonicalTeamKey(teamName);
+    let trophyScore = byName.get(key) || 0;
+    if (isNation && fifaCode) {
+      const rawCode = String(fifaCode).toUpperCase();
+      const code = CODE_MERGE[rawCode] || rawCode;
+      trophyScore = Math.max(trophyScore, byCode.get(code) || 0);
+    }
+    // Tie-breaker cho các đội chưa có danh hiệu quốc tế (BXH FIFA hoặc uy tín lịch sử)
+    let base = 0;
     if (isNation) {
       const code = String(fifaCode || '').toUpperCase();
       if (code && fifaMap && fifaMap.has(code)) {
-        return 2500 - fifaMap.get(code) * 10;
+        base = Math.max(1, 220 - fifaMap.get(code)) * 0.25;
+      } else if (NATION_RANK.has(norm(teamName))) {
+        base = Math.max(1, 70 - NATION_RANK.get(norm(teamName))) * 0.6;
       }
-      const key = norm(teamName);
-      if (NATION_RANK.has(key)) return 1000 - NATION_RANK.get(key) * 10;
-      return 120;
+    } else if (CLUB_RANK.has(norm(teamName))) {
+      base = Math.max(1, 60 - CLUB_RANK.get(norm(teamName))) * 0.8;
     }
-    const key = norm(teamName);
-    if (CLUB_RANK.has(key)) return 500 - CLUB_RANK.get(key) * 5;
-    return 40;
+    return trophyScore + base;
   }
 
   function resolveKit3DPhoto(kit) {
@@ -584,35 +714,35 @@
       // Loại bỏ hoàn toàn nhà tài trợ không có mẫu áo nào trên web
       if (b.count === 0) continue;
 
-      // Sắp xếp ĐTQG theo BXH FIFA 12/2026 (ưu tiên ĐTQG đang mặc hãng năm 2025–2026 trước, rồi theo thứ hạng FIFA 12/2026)
-      const sortedNations = [...b.nationTeams.entries()]
-        .sort((a, z) => {
-          const curDiff = (z[1].current2026 ? 1 : 0) - (a[1].current2026 ? 1 : 0);
-          if (curDiff !== 0) return curDiff;
-          const pa = getTeamPrestige(a[0], true, a[1].code, fifaMap);
-          const pz = getTeamPrestige(z[0], true, z[1].code, fifaMap);
-          return pz - pa || z[1].count - a[1].count || a[0].localeCompare(z[0], 'vi');
-        })
-        .map((x) => x[0]);
+      // Sắp xếp tất cả ĐTQG & CLB theo tổng thành tích từ quá khứ đến hiện tại
+      const scoredNations = [...b.nationTeams.entries()].map(([name, info]) => ({
+        name,
+        isNation: true,
+        count: info.count,
+        score: getTeamPrestige(name, true, info.code, fifaMap)
+      }));
+      const scoredClubs = [...b.clubTeams.entries()].map(([name, cnt]) => ({
+        name,
+        isNation: false,
+        count: cnt,
+        score: getTeamPrestige(name, false, '', fifaMap)
+      }));
+      const byAchievement = (a, z) => z.score - a.score || z.count - a.count || a.name.localeCompare(z.name, 'vi');
 
-      // Sắp xếp CLB theo độ nổi tiếng
-      const sortedClubs = [...b.clubTeams.entries()]
-        .sort((a, z) => {
-          const pa = getTeamPrestige(a[0], false, '', fifaMap);
-          const pz = getTeamPrestige(z[0], false, '', fifaMap);
-          return pz - pa || z[1] - a[1] || a[0].localeCompare(z[0], 'vi');
-        })
-        .map((x) => x[0]);
+      scoredNations.sort(byAchievement);
+      scoredClubs.sort(byAchievement);
 
-      // 3 thẻ nổi bật trên card: Ưu tiên 3 ĐTQG nổi tiếng nhất; nếu ít hơn 3 ĐTQG thì bổ sung CLB nổi tiếng
-      b.cardTopTeams = [...sortedNations.slice(0, 3)];
-      if (b.cardTopTeams.length < 3) {
-        for (const cl of sortedClubs) {
-          if (b.cardTopTeams.length >= 3) break;
-          b.cardTopTeams.push(cl);
-        }
+      const combinedAll = [...scoredNations, ...scoredClubs].sort(byAchievement);
+      const seenTop = new Set();
+      b.cardTopTeams = [];
+      for (const item of combinedAll) {
+        const ck = canonicalTeamKey(item.name);
+        if (seenTop.has(ck)) continue;
+        seenTop.add(ck);
+        b.cardTopTeams.push(item.name);
+        if (b.cardTopTeams.length >= 3) break;
       }
-      b.allFamousTeams = [...sortedNations, ...sortedClubs];
+      b.allFamousTeams = combinedAll.map((x) => x.name);
 
       // Mẫu áo tiêu biểu: Vòng 1 lấy mỗi đội 1 áo 3D đẹp nhất; nếu hãng có ít hơn 12 đội thì Vòng 2 lấy thêm nhiều mẫu áo khác của các đội đó cho đủ tối đa 12 mẫu
       const round1 = [...b.bestKitByTeam.values()]
