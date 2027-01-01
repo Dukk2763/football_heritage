@@ -9980,23 +9980,28 @@ button.mv-line-card.is-clickable.active small {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 12px 14px 8px;
+  flex-wrap: nowrap;
+  gap: 6px;
+  padding: 11px 13px 8px;
+  min-height: 44px;
 }
 .dn-card-meta {
   display: flex;
   align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
+  gap: 5px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
 }
 .dn-pill {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  padding: 3px 8px;
+  padding: 3px 7px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
   color: #dbe7f7;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .dn-pill-code {
   background: rgba(243, 198, 79, 0.16);
@@ -10010,6 +10015,11 @@ button.mv-line-card.is-clickable.active small {
 .dn-pill-cat {
   background: rgba(239, 68, 68, 0.14);
   color: #fca5a5;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .dn-kit-stage {
@@ -10555,7 +10565,7 @@ button.mv-line-card.is-clickable.active small {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  min-height: 76px;
+  min-height: 94px;
 }
 .dn-card-crest {
   width: 38px;

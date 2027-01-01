@@ -489,7 +489,7 @@
                 <span class="dn-pill dn-pill-code">${esc(it.code)}</span>
                 <span class="dn-pill dn-pill-era">${esc(it.years)}</span>
               </div>
-              <span class="dn-pill dn-pill-cat">${esc(it.categoryLabel)}</span>
+              <span class="dn-pill dn-pill-cat" title="${esc(it.categoryLabel)}">${esc(it.categoryLabel)}</span>
             </div>
 
             <div class="dn-kit-stage">
