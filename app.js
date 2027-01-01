@@ -2945,7 +2945,7 @@
       <div class="modal-fed-text">
         <strong>${fedPrimary}</strong>
         ${fedSecondary ? `<div class="modal-fed-intl" style="font-size:0.86rem;color:var(--gold);opacity:0.88;font-weight:600;line-height:1.35;margin-top:2px;">${fedSecondary}</div>` : ''}
-        <span>${country.isClub ? `CLB ${country.name} (${country.leagueBadge || country.fifaCode})` : `Đội tuyển ${country.name}${country.historicalAlias ? ` (${country.historicalAlias})` : ''}`} • Biệt danh: ${country.nickname}</span>
+        <span>${country.isClub ? `CLB ${country.name} (${country.leagueBadge || country.fifaCode})` : `Đội tuyển ${country.name}${country.historicalAlias ? ` (${country.historicalAlias})` : ''}`}${country.nickname ? ` • Biệt danh: ${country.nickname}` : ''}</span>
       </div>
     `;
 

@@ -204,7 +204,7 @@
         federationName: `${it.name} (${it.years})`,
         federationCrest: crestSrc,
         flag: it.flagBadge || '🏛',
-        nickname: `${it.nameEn} · ${it.region}`,
+        nickname: it.nickname || '',
         historicalAlias: it.years,
         kits: entityKits
       });
@@ -350,6 +350,7 @@
             <div>
               <h2>${esc(it.name)}</h2>
               <p class="dn-modal-sub">${esc(it.nameEn)} · Mốc giải thể: <strong>${esc(it.dissolutionDate)}</strong></p>
+              ${it.nickname ? `<div class="country-nickname-row"><span class="nickname-tag">${esc(it.nickname)}</span></div>` : ''}
             </div>
           </div>
         </div>
@@ -504,6 +505,7 @@
                 <div>
                   <h3>${esc(it.name)}</h3>
                   <div class="dn-card-en">${esc(it.nameEn)} · ${esc(it.region)}</div>
+                  ${it.nickname ? `<div class="country-nickname-row"><span class="nickname-tag">${esc(it.nickname)}</span></div>` : ''}
                 </div>
               </div>
 
