@@ -248,7 +248,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "yugoslavia",
-    "crest": "assets/defunct-crests/yugoslavia.svg",
+    "crest": "assets/defunct-crests/yugoslavia.webp",
     "name": "Nam Tư (SFR Yugoslavia)",
     "nameEn": "SFR Yugoslavia",
     "code": "YUG","nickname":"Plavi (Đoàn quân Áo Xanh)",
@@ -1692,7 +1692,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "south-yemen",
-    "crest": "assets/defunct-crests/south-yemen.svg",
+    "crest": "assets/defunct-crests/south-yemen.webp",
     "name": "Nam Yemen (CHDCND Yemen)",
     "nameEn": "South Yemen (PDR Yemen)",
     "code": "YMD","nickname":"Falcons of the South (Chim ưng Phương Nam)",
@@ -1754,7 +1754,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "ireland-ifa",
-    "crest": "assets/defunct-crests/ireland-ifa.svg",
+    "crest": "assets/defunct-crests/ireland-ifa.webp",
     "name": "Ireland Thống Nhất (IFA)",
     "nameEn": "Ireland (All-Ireland IFA Team)",
     "code": "EIR",
@@ -1835,7 +1835,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "rhodesia",
-    "crest": "assets/defunct-crests/rhodesia.svg",
+    "crest": "assets/defunct-crests/rhodesia.webp",
     "name": "Rhodesia",
     "nameEn": "Rhodesia",
     "code": "RHO",
@@ -1895,7 +1895,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "khmer-republic",
-    "crest": "assets/defunct-crests/khmer-republic.svg",
+    "crest": "assets/defunct-crests/khmer-republic.webp",
     "name": "Cộng Hòa Khmer (Khmer Republic)",
     "nameEn": "Khmer Republic",
     "code": "KHM",

@@ -162,7 +162,7 @@
     const allItems = [];
     items.forEach((it) => {
       const entityId = `defunct-${it.id}`;
-      const crestSrc = it.crest || `assets/defunct-crests/${it.id}.svg`;
+      const crestSrc = it.crest || `assets/defunct-crests/${it.id}.webp`;
       const entityKits = [];
       const sortedKits = sortDefunctKitsDesc(it.kits || []);
       it.kits = sortedKits;
