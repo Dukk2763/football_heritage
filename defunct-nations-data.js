@@ -1148,7 +1148,7 @@ window.DEFUNCT_NATIONS_DATA = [
       }
     ],
     "story": "Không có quốc gia riêng, không có quốc kỳ chính thức và hát nhạc Beethoven thay quốc ca — đội tuyển SNG (CIS) tại EURO 1992 là chương đặc biệt bậc nhất lịch sử bóng đá thế giới. Chỉ tồn tại vỏn vẹn 6 tháng với 10 trận đấu, tập thể gồm các ngôi sao Nga, Ukraina, Belarus và Gruzia đã chơi kiên cường trước Đức và Hà Lan trước khi tan rã ngay sau trận gặp Scotland.",
-    "flagImg": "assets/defunct-flags/cis.png?v=20261228dflag1"
+    "flagImg": "assets/defunct-flags/cis.png?v=20270101def1"
   },
   {
     "id": "saarland",
@@ -1216,7 +1216,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "dutch-east-indies",
-    "crest": "assets/defunct-crests/dutch-east-indies.webp",
+    "crest": "assets/defunct-crests/dutch-east-indies.webp?v=20270101def1",
     "name": "Đông Ấn Hà Lan",
     "nameEn": "Dutch East Indies",
     "code": "DEI",
@@ -1630,7 +1630,7 @@ window.DEFUNCT_NATIONS_DATA = [
   },
   {
     "id": "north-yemen",
-    "crest": "assets/defunct-crests/north-yemen.webp",
+    "crest": "assets/defunct-crests/north-yemen.webp?v=20270101def1",
     "name": "Bắc Yemen (CH Ả Rập Yemen)",
     "nameEn": "North Yemen (Yemen Arab Republic)",
     "code": "YAR",
@@ -2087,7 +2087,7 @@ window.DEFUNCT_NATIONS_DATA = [
       }
     ],
     "story": "Được thành lập dưới thời Ủy trị Anh năm 1928 và dự vòng loại World Cup từ rất sớm (1934, 1938), đội tuyển Palestine Ủy trị chỉ thi đấu đúng 5 trận chính thức trong lịch sử. Sau biến cố địa chính trị năm 1948, dòng lịch sử bóng đá vùng đất này phân tách thành hai đội tuyển độc lập thuộc hai liên đoàn châu lục khác nhau: Israel (UEFA) và Palestine (AFC).",
-    "flagImg": "assets/defunct-flags/mandatory-palestine.png?v=20261228dflag1"
+    "flagImg": "assets/defunct-flags/mandatory-palestine.png?v=20270101def1"
   },
   {
     "id": "malaya",
