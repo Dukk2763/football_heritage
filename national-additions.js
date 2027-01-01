@@ -1348,6 +1348,30 @@
       "material": "Polyester dệt Jacquard bóng cổ điển (Shammel)",
       "collarLabel": "Thiết kế cổ & họa tiết áo vô địch AFC Asian Cup 1996 • Shammel",
       "story": "Chiếc áo đấu lịch sử đồng hành cùng Đội tuyển Ả Rập Xê Út lên ngôi vô địch AFC Asian Cup 1996 (danh hiệu thứ 3) tại UAE, sau chiến thắng 0–0 (4–2 pen) trước UAE ở trận chung kết. Ả Rập Xê Út đánh bại chủ nhà UAE trên chấm luân lưu để lần thứ 3 đăng quang châu Á."
+    },
+    'h-alg-1996-home-46894': {
+      brandName: 'Umbro',
+      title: 'Algeria 1996 — Áo Sân nhà (Umbro)'
+    },
+    'h-syr-2009-home-6898': {
+      brandName: 'Diadora',
+      title: 'Syria 2010 — Áo Sân nhà (Diadora)'
+    },
+    'h-syr-2005-home-54794': {
+      brandName: 'Mizuno',
+      title: 'Syria 2004 — Áo Sân nhà (Mizuno)'
+    },
+    'h-tha-1998-home-20469': {
+      brandName: 'FBT',
+      title: 'Thái Lan 1998 — Áo Sân nhà (FBT)'
+    },
+    'h-slv-2003-home-5310': {
+      brandName: 'Atletica',
+      title: 'El Salvador 2003 — Áo Sân nhà (Atletica)'
+    },
+    'h-com-2016-away-72183': {
+      brandName: 'Maana Sport',
+      title: 'Comoros 2016 — Áo Sân khách (Maana Sport)'
     }
   };
   window.__FH_KIT_TEXT_PATCHES = kitTextPatches;
