@@ -120,6 +120,7 @@
     'demenino-sport': 'assets/sponsor-logos/demenino-sport.webp',
     'deportes-condor': 'assets/sponsor-logos/deportes-condor.webp',
     'descente': 'assets/sponsor-logos/descente.webp',
+    'desport': 'assets/sponsor-logos/desport.webp',
     'diadora': 'assets/sponsor-logos/diadora.webp',
     'domin': 'assets/sponsor-logos/domin.webp',
     'donexsport': 'assets/sponsor-logos/donexsport.webp',
@@ -209,6 +210,7 @@
     'maxumax': 'assets/sponsor-logos/maxumax.webp',
     'mercury': 'assets/sponsor-logos/mercury.webp',
     'merooj': 'assets/sponsor-logos/merooj.webp',
+    'meta': 'assets/sponsor-logos/meta.webp',
     'meyba': 'assets/sponsor-logos/meyba.webp',
     'mills': 'assets/sponsor-logos/mills.webp',
     'mira': 'assets/sponsor-logos/mira.webp',
@@ -282,6 +284,7 @@
     'sportama': 'assets/sponsor-logos/sportama.webp',
     'sportika': 'assets/sponsor-logos/sportika.webp',
     'squadra': 'assets/sponsor-logos/squadra.webp',
+    'st-margaret': 'assets/sponsor-logos/st-margaret.webp',
     'starter': 'assets/sponsor-logos/starter.webp',
     'stimulus': 'assets/sponsor-logos/stimulus.webp',
     'sudu': 'assets/sponsor-logos/sudu.webp',
@@ -701,7 +704,7 @@
       return `<div class="${cls} is-initials" title="${esc(brand.name)}">${initialsHtml}</div>`;
     }
     if (brand.logo) {
-      const logoSrc = brand.logo.includes('?') ? brand.logo : `${brand.logo}?v=20270101ban1`;
+      const logoSrc = brand.logo.includes('?') ? brand.logo : `${brand.logo}?v=20270101ban2`;
       return `<div class="${cls} has-img">
         <img src="${esc(logoSrc)}" alt="Logo ${esc(brand.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
         <span class="sp-logo-fb" style="display:none">${initialsHtml}</span>
