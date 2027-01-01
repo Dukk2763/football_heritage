@@ -2918,10 +2918,10 @@
       });
       const prevD = dailySec.querySelector('#tmDayPrevBtn');
       const nextD = dailySec.querySelector('#tmDayNextBtn');
-      if (prevD) prevD.addEventListener('click', () => { state.dailyDate = shiftDateKey(state.dailyDate, -1); state.dailyExpanded = true; render(); syncTourUrl(); });
-      if (nextD) nextD.addEventListener('click', () => { state.dailyDate = shiftDateKey(state.dailyDate, 1); state.dailyExpanded = true; render(); syncTourUrl(); });
+      if (prevD) prevD.addEventListener('click', () => { state.dailyDate = shiftDateKey(state.dailyDate, -1); state.dailyExpanded = true; render(); syncTourUrl(); pollLiveScores(); });
+      if (nextD) nextD.addEventListener('click', () => { state.dailyDate = shiftDateKey(state.dailyDate, 1); state.dailyExpanded = true; render(); syncTourUrl(); pollLiveScores(); });
       const dp = dailySec.querySelector('#tmDailyDatePicker');
-      if (dp) dp.addEventListener('change', (e) => { if (e.target.value) { state.dailyDate = e.target.value; state.dailyExpanded = true; render(); syncTourUrl(); } });
+      if (dp) dp.addEventListener('change', (e) => { if (e.target.value) { state.dailyDate = e.target.value; state.dailyExpanded = true; render(); syncTourUrl(); pollLiveScores(); } });
       const tzSel = dailySec.querySelector('#tmTzSelect');
       if (tzSel) tzSel.addEventListener('change', (e) => {
         state.tz = e.target.value;
@@ -3082,12 +3082,179 @@
     }
   }
 
+  let backendApiDown = false;
+  const espnLastDayFetch = new Map();
+
+  function espnExtractScoreClient(s) {
+    if (s === undefined || s === null) return '';
+    if (typeof s === 'object') {
+      if (s.displayValue !== undefined) return String(s.displayValue);
+      if (s.value !== undefined) return String(s.value);
+      return '';
+    }
+    return String(s);
+  }
+
+  function mapEspnEventClient(ev) {
+    const comp = ev && ev.competitions && ev.competitions[0];
+    if (!comp || !Array.isArray(comp.competitors) || comp.competitors.length < 2) return null;
+    const home = comp.competitors.find((c) => c.homeAway === 'home') || comp.competitors[0];
+    const away = comp.competitors.find((c) => c.homeAway === 'away') || comp.competitors[1];
+    if (!home || !away || !home.team || !away.team) return null;
+    const st = (comp.status && comp.status.type) || (ev.status && ev.status.type) || {};
+    const homeId = String(home.team.id || '');
+    const awayId = String(away.team.id || '');
+    const stState = st.state || 'pre';
+    const rawClock = (comp.status && comp.status.displayClock) || (ev.status && ev.status.displayClock) || '';
+    const period = (comp.status && comp.status.period) || (ev.status && ev.status.period) || 0;
+    const rawStatusText = st.shortDetail || st.description || '';
+    const isHalfTime = stState === 'in' && (st.name === 'STATUS_HALFTIME' || /^(ht|half|halftime)/i.test(rawStatusText));
+    let goals;
+    if (stState === 'post' || stState === 'in') {
+      const gh = [];
+      const ga = [];
+      for (const d of comp.details || []) {
+        if (!d.scoringPlay || d.shootout) continue;
+        const tid = String((d.team && d.team.id) || '');
+        const ath = d.athletesInvolved && d.athletesInvolved[0];
+        const player = (ath && (ath.displayName || ath.shortName)) || 'Ghi bàn';
+        const clock = (d.clock && d.clock.displayValue) || '';
+        const typeText = (d.type && d.type.text) || '';
+        const item = {
+          player,
+          clock,
+          pen: Boolean(d.penaltyKick || /penalty/i.test(typeText)),
+          og: Boolean(d.ownGoal || /own goal/i.test(typeText))
+        };
+        if (tid === homeId) gh.push(item);
+        else if (tid === awayId) ga.push(item);
+      }
+      if (gh.length || ga.length) goals = { home: gh, away: ga };
+    }
+    return {
+      id: String(ev.id || ''),
+      date: ev.date || '',
+      state: stState,
+      statusText: isHalfTime ? 'HT' : rawStatusText,
+      clock: isHalfTime ? '' : rawClock,
+      period,
+      clockAt: new Date().toISOString(),
+      venue: (comp.venue && comp.venue.fullName) || '',
+      home: {
+        teamId: homeId,
+        name: home.team.displayName || '',
+        short: home.team.abbreviation || home.team.shortDisplayName || '',
+        logo: home.team.logo || (home.team.logos && home.team.logos[0] && home.team.logos[0].href) || '',
+        score: espnExtractScoreClient(home.score),
+        winner: Boolean(home.winner)
+      },
+      away: {
+        teamId: awayId,
+        name: away.team.displayName || '',
+        short: away.team.abbreviation || away.team.shortDisplayName || '',
+        logo: away.team.logo || (away.team.logos && away.team.logos[0] && away.team.logos[0].href) || '',
+        score: espnExtractScoreClient(away.score),
+        winner: Boolean(away.winner)
+      },
+      ...(goals ? { goals } : {})
+    };
+  }
+
+  async function pollLiveScoresFromEspnDirect(forceDay) {
+    if (!state.data || !Array.isArray(state.data.leagues)) return;
+    const now = Date.now();
+    const dayKey = state.dailyDate || TODAY_VN;
+    const prevDay = shiftDateKey(dayKey, -1).replace(/-/g, '');
+    const nextDay = shiftDateKey(dayKey, 1).replace(/-/g, '');
+    const dateRange = `${prevDay}-${nextDay}`;
+
+    const targetIds = new Set();
+    for (const lg of state.data.leagues) {
+      if (!lg || !lg.id || lg.id === 'vnm.1') continue;
+      const allM = [...(lg.fixtures || []), ...(lg.results || [])];
+      const hasRelevant = allM.some((m) => {
+        if (!m || !m.date) return false;
+        if (m.state === 'in') return true;
+        const dk = fmtKickoff(m.date).dateKey;
+        if (dk === dayKey) return true;
+        const ts = Date.parse(m.date);
+        // Trận đã quá giờ khai cuộc mà vẫn ở trạng thái 'pre' ("Chờ cập nhật")
+        if (m.state === 'pre' && Number.isFinite(ts) && ts <= now + 60 * 60 * 1000 && now - ts <= 7 * 86400000) return true;
+        return false;
+      });
+      if (hasRelevant) targetIds.add(lg.id);
+    }
+    if (state.activeLeagueId && state.activeLeagueId !== 'vnm.1') targetIds.add(state.activeLeagueId);
+
+    const list = [...targetIds].filter((lid) => {
+      if (forceDay) return true;
+      const last = espnLastDayFetch.get(`${lid}|${dateRange}`) || 0;
+      const lg = state.data.leagues.find((l) => l.id === lid);
+      const hasLiveOrPending = lg && [...(lg.fixtures || []), ...(lg.results || [])].some((m) =>
+        m && (m.state === 'in' || (m.state === 'pre' && Date.parse(m.date) <= now + 15 * 60 * 1000))
+      );
+      return now - last >= (hasLiveOrPending ? 25 * 1000 : 3 * 60 * 1000);
+    });
+    if (!list.length) return;
+
+    let anyChanged = false;
+    let modalMatchUpdated = false;
+    const nowIso = new Date().toISOString();
+
+    for (let i = 0; i < list.length; i += 6) {
+      const chunk = list.slice(i, i + 6);
+      const results = await Promise.all(
+        chunk.map((lid) => {
+          espnLastDayFetch.set(`${lid}|${dateRange}`, now);
+          const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${encodeURIComponent(lid)}/scoreboard?dates=${dateRange}`;
+          return fetch(url, { signal: typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(10000) : undefined })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((sb) => ({ lid, sb }))
+            .catch(() => ({ lid, sb: null }));
+        })
+      );
+      for (const { lid, sb } of results) {
+        if (!sb || !Array.isArray(sb.events)) continue;
+        for (const ev of sb.events) {
+          const mapped = mapEspnEventClient(ev);
+          if (!mapped || !mapped.id) continue;
+          const ch = applyMatchUpdateToState(lid, mapped);
+          if (ch) {
+            anyChanged = true;
+            if (state.activeMatchModal && state.activeMatchModal.leagueId === lid && String(state.activeMatchModal.eventId) === String(mapped.id)) {
+              modalMatchUpdated = true;
+            }
+          }
+        }
+      }
+    }
+
+    if (anyChanged) {
+      state.data.syncedAt = nowIso;
+      buildLiveRankIndex();
+      render();
+    }
+    if (modalMatchUpdated && state.activeMatchModal && !detailModal.classList.contains('hidden')) {
+      openMatchModal(state.activeMatchModal.leagueId, state.activeMatchModal.eventId, true);
+    }
+  }
+
   async function loadFromServer(force, silent) {
     if (!location.protocol.startsWith('http') || state.loading) return;
+    if (backendApiDown) {
+      await pollLiveScoresFromEspnDirect(Boolean(force));
+      return;
+    }
     state.loading = true;
     if (!silent) render();
     try {
       const r = await fetch('/api/tournaments' + (force ? '?refresh=1' : ''));
+      if (!r.ok) {
+        backendApiDown = true;
+        state.loading = false;
+        await pollLiveScoresFromEspnDirect(true);
+        return;
+      }
       const j = await r.json();
       if (j.ok && j.data && Array.isArray(j.data.leagues)) {
         const incomingRows = j.data.leagues.reduce((s, l) => s + (l.groups || []).reduce((gs, g) => gs + (g.rows || []).length, 0), 0);
@@ -3114,6 +3281,10 @@
         }
       }
     } catch (_) {
+      backendApiDown = true;
+      state.loading = false;
+      await pollLiveScoresFromEspnDirect(true);
+      return;
     } finally {
       state.loading = false;
       render();
@@ -3147,6 +3318,7 @@
   const checks=new Map();
   function checkFinals(){
     if(!location.protocol.startsWith('http')||document.hidden||!document.getElementById('view-tournaments')?.classList.contains('active'))return;
+    if (backendApiDown) return;
     for(const lg of state.data?.leagues||[]){
       for(const m of [...(lg.results||[]),...(lg.fixtures||[])]){
         if((m.state!=='in' && !m._staleWasLive)||Date.now()-Date.parse(m.date)<110*60000)continue;
@@ -3154,7 +3326,8 @@
         if(Date.now()-(checks.get(key)||0)<30000)continue;
         checks.set(key,Date.now());
         fetch('/api/match-detail?league='+encodeURIComponent(lg.id)+'&eventId='+encodeURIComponent(m.id))
-          .then(r=>r.json()).then(({data:d})=>{
+          .then(r=>r.ok?r.json():null).then((res)=>{
+            const d=res?.data;
             if(d?.state!=='post'||!applyMatchUpdateToState(lg.id,{...d,id:m.id}))return;
             buildLiveRankIndex();
             render();
@@ -3178,13 +3351,22 @@
   new MutationObserver(refreshActive).observe(document.getElementById('view-tournaments'),{attributes:true,attributeFilter:['class']});
   document.addEventListener('visibilitychange',refreshActive);
   let polling=false;
-  async function pollLiveScores() {
+  async function pollLiveScores(forceEspnDay) {
     checkFinals();
     if(polling)return;
     if (!location.protocol.startsWith('http')) return;
     try {
       polling=true;
+      if (backendApiDown) {
+        await pollLiveScoresFromEspnDirect(Boolean(forceEspnDay));
+        return;
+      }
       const r = await fetch('/api/live-scores',{signal:AbortSignal.timeout(45000)});
+      if (!r.ok) {
+        backendApiDown = true;
+        await pollLiveScoresFromEspnDirect(true);
+        return;
+      }
       const j = await r.json();
       if (!j.ok || !j.data || !Array.isArray(j.data.updates) || !j.data.updates.length) return;
       let anyChanged = false;
@@ -3207,7 +3389,10 @@
       if (modalMatchUpdated && state.activeMatchModal && !detailModal.classList.contains('hidden')) {
         openMatchModal(state.activeMatchModal.leagueId, state.activeMatchModal.eventId, true);
       }
-    } catch (_) {} finally {polling=false;}
+    } catch (_) {
+      backendApiDown = true;
+      await pollLiveScoresFromEspnDirect(true);
+    } finally {polling=false;}
   }
 
   document.addEventListener('click', (e) => {
