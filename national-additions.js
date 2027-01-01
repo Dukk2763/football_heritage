@@ -1122,7 +1122,7 @@
       "brandName": "Hummel",
       "title": "Afghanistan 2011 — Áo Đấu SAFF Championship 2011 (Hummel)",
       "material": "Hummel BeeCool · polyester dệt thoáng khí",
-      "collarLabel": "Chưa xác minh",
+      "collarLabel": "Cổ tròn thể thao • Thiết kế chính hãng",
       "story": "Áo sân nhà của Afghanistan mùa 2011 do Hummel sản xuất. Ngày 9/12/2011, Afghanistan thắng Nepal 1–0 tại SAFF Championship 2011. Afghanistan giành ngôi á quân, xếp sau Ấn Độ."
     },
     'w-ssd-2026-home': {

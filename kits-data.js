@@ -1362,7 +1362,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/de-1990.png',
         collarLabel: 'Cổ tròn trắng, 3 sọc đen vai & dải Đen-Đỏ-Vàng lao xuống nhọn bên phải rồi vắt ngang ngực lên vai trái',
         material: 'Polyester dệt vân chìm Adidas 1988–1990',
-        story: 'Đối chiếu chính xác theo áo thật: dải băng tam sắc Đen - Đỏ - Vàng bắt đầu ngang từ tay phải người mặc, lao chéo xuống tạo đỉnh nhọn ngay dưới logo Trefoil đen, rồi bẻ ngang qua bụng ngực ngay dưới vòng tròn đại bàng DFB trước khi vút lên tay trái.'
+        story: 'Thiết kế mang tính biểu tượng năm 1990 với dải băng tam sắc Đen – Đỏ – Vàng bắt đầu ngang từ tay phải người mặc, lao chéo xuống tạo đỉnh nhọn ngay dưới logo Trefoil đen, rồi bẻ ngang qua bụng ngực ngay dưới vòng tròn đại bàng DFB trước khi vút lên tay trái.'
       },
       {
         id: 'de-1994',
@@ -1682,7 +1682,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/nl-1974-real.jpg',
         collarLabel: 'Cổ tim màu cam đồng màu thân áo, đúng 2 sọc đen dọc vai-tay & Sư tử đen lớn bên ngực trái',
         material: 'Cotton pha sợi tổng hợp co giãn',
-        story: 'Bản đối chiếu từ áo thật: viền cổ chữ V màu cam đồng bộ với thân áo (không phải cổ đen), trên vai và ống tay của riêng đội trưởng Cruyff chỉ chạy đúng 2 sọc đen thay vì 3 sọc, cùng Sư tử đen thêu lớn bên ngực trái.'
+        story: 'Thiết kế huyền thoại năm 1974 sở hữu cổ chữ V màu cam đồng bộ với thân áo, trên vai và ống tay của riêng đội trưởng Cruyff chỉ chạy đúng 2 sọc đen thay vì 3 sọc, cùng Sư tử đen thêu lớn bên ngực trái.'
       },
       {
         id: 'nl-1988',
@@ -1777,7 +1777,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/es-2010.png',
         collarLabel: 'Cổ V đỏ điểm sọc xanh dương, logo adidas vàng giữa ngực, 3 sọc vàng trên vai & 3 vạch vàng + viền xanh ở gấu tay',
         material: 'Adidas ClimaCool / TechFit',
-        story: 'Đối chiếu từ áo gốc năm 2010: ngoài 3 sọc vàng trên cầu vai, phần cuối hai ống tay còn có thêm 3 vạch sọc vàng ngắn kèm gấu tay xanh dương và logo Adidas vàng đặt chính giữa ngực.'
+        story: 'Thiết kế vô địch World Cup 2010 nổi bật khi ngoài 3 sọc vàng trên cầu vai, phần cuối hai ống tay còn có thêm 3 vạch sọc vàng ngắn kèm gấu tay xanh dương và logo Adidas vàng đặt chính giữa ngực.'
       },
       {
         id: 'es-2024',
@@ -1872,7 +1872,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/pt-2004-shirt.jpg',
         collarLabel: 'Cổ tròn xanh lá đậm, vạt xanh lá cửa tay & hai đường piping vàng chạy từ cổ dọc suốt xuống gấu áo',
         material: 'Nike Dri-FIT dệt ô chữ thập chìm toàn thân',
-        story: 'Đối chiếu từ áo thật năm 2004: cổ tròn màu xanh lá cây đậm, hai đường chỉ vàng chạy từ hai bên cổ vòng qua ngực rồi đổ thẳng xuống gấu áo trên nền vải đỏ dệt hoa văn chữ thập chìm.'
+        story: 'Thiết kế sân nhà EURO 2004 nổi bật với cổ tròn màu xanh lá cây đậm, hai đường chỉ vàng chạy từ hai bên cổ vòng qua ngực rồi đổ thẳng xuống gấu áo trên nền vải đỏ dệt hoa văn chữ thập chìm.'
       },
       {
         id: 'pt-2016',
@@ -1927,7 +1927,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/hr-1998.png',
         collarLabel: 'Cổ bẻ V trắng kẻ sọc xanh-đỏ, chữ lotto xanh & khiên HNS đặt chính giữa ngực đè lên cánh cờ caro bên phải',
         material: 'Lotto Polyester in chìm khiên HNS mờ khắp nền trắng',
-        story: 'Bản vẽ chuẩn 100% theo áo thực tế Lotto 1998: lá cờ caro đỏ-trắng uốn lượn phủ kín vai và tay phải người mặc rồi vắt chéo qua giữa ngực, nơi đặt chữ lotto màu xanh dương ngay phía trên tấm khiên HNS chính giữa!'
+        story: 'Thiết kế huyền thoại của Lotto tại World Cup 1998 với lá cờ caro đỏ – trắng uốn lượn phủ kín vai và tay phải người mặc rồi vắt chéo qua giữa ngực, nơi đặt chữ lotto màu xanh dương ngay phía trên tấm khiên HNS chính giữa!'
       },
       {
         id: 'hr-2018',
@@ -1982,7 +1982,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/jp-1998.png',
         collarLabel: 'Cổ Polo trắng kẻ chỉ đỏ-xanh, đường piping trắng vòng xuống nách & ngọn lửa đỏ viền trắng dọc mặt ngoài tay áo',
         material: 'Asics Jacquard dệt vân lửa chìm dọc thân xanh',
-        story: 'Đối chiếu từ áo gốc Asics 1998: cổ bẻ màu trắng có viền đỏ-xanh, hai đường chỉ trắng cong nối từ cổ xuống nách, khung chữ nhật asics bên ngực phải, khiên vàng JFA bên ngực trái và ngọn lửa đỏ viền trắng rực cháy dọc hai ống tay.'
+        story: 'Thiết kế kinh điển của Asics tại World Cup 1998 sở hữu cổ bẻ màu trắng viền đỏ – xanh, hai đường chỉ trắng cong nối từ cổ xuống nách, khung chữ nhật asics bên ngực phải, khiên vàng JFA bên ngực trái và ngọn lửa đỏ viền trắng rực cháy dọc hai ống tay.'
       },
       {
         id: 'jp-2010',
@@ -2022,7 +2022,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/jp-2022-real.png',
         collarLabel: 'Họa tiết hạc Origami kẻ sọc mảnh trắng-xanh khắp thân và tay, kèm dải đỏ dọc hai bên sườn & vạt gấu dưới',
         material: 'Adidas HEAT.RDY sợi nhựa đại dương tái chế',
-        story: 'Đối chiếu chính xác với áo thật Qatar 2022: các mảng tam giác gấp giấy Origami được tạo thành từ những đường sọc chéo mảnh màu trắng-xanh trải khắp mặt trước, kết hợp dải lưới màu đỏ chạy dọc hai mạn sườn và gấu áo sau.'
+        story: 'Thiết kế sân nhà World Cup 2022 nổi bật với các mảng tam giác gấp giấy Origami được tạo thành từ những đường sọc chéo mảnh màu trắng-xanh trải khắp mặt trước, kết hợp dải lưới màu đỏ chạy dọc hai mạn sườn và gấu áo sau.'
       }
     ]
   },
@@ -2057,7 +2057,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/kr-2002-shirt.jpg',
         collarLabel: 'Cổ bẻ Polo đỏ truyền thống • Lưới đường cong trắng & viền hông trắng',
         material: 'Nike Cool Motion 2 lớp siêu nhẹ',
-        story: 'Đối chiếu trực tiếp từ áo thật năm 2002: cổ bẻ đỏ kẹp hai mảng tam giác trắng ở đầu vai, hai mảng trắng lớn ôm dọc sườn, đặc biệt là chùm đường kẻ chỉ trắng chạy dọc từ ngực trái đan với các đường cong trắng vắt chéo bụng áo!'
+        story: 'Thiết kế sân nhà World Cup 2002 nổi bật với cổ bẻ đỏ kẹp hai mảng tam giác trắng ở đầu vai, hai mảng trắng lớn ôm dọc sườn, đặc biệt là chùm đường kẻ chỉ trắng chạy dọc từ ngực trái đan với các đường cong trắng vắt chéo bụng áo!'
       },
       {
         id: 'kr-2022',
@@ -2132,7 +2132,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/uy-2010-shirt.jpg',
         collarLabel: 'Cổ bẻ xanh lồng cổ V trắng, mảng trắng gấu tay, hai vạt vàng kim ở hông dưới & Mặt trời in chìm khắp thân',
         material: 'Puma PowerCat dệt chìm Mặt trời tháng Năm',
-        story: 'Đối chiếu từ áo thật Puma 2010: thân xanh Celeste in chìm hàng chục hình Mặt trời tháng Năm tỏa tia, cổ bẻ xanh kết hợp viền V trắng, đáp trắng ở cửa tay và hai mảng vàng đồng uốn cong phía dưới hông.'
+        story: 'Thiết kế sân nhà World Cup 2010 của PUMA mang nền xanh Celeste in chìm hàng chục hình Mặt trời tháng Năm tỏa tia, cổ bẻ xanh kết hợp viền V trắng, đáp trắng ở cửa tay và hai mảng vàng đồng uốn cong phía dưới hông.'
       }
     ]
   },
@@ -2167,7 +2167,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/mx-1998.png',
         collarLabel: 'Cổ Polo trắng viền đỏ, bo tay trắng viền đỏ & bức phù điêu gương mặt Thần Mặt Trời Tonatiuh chiếm trọn mặt trước',
         material: 'ABA Sport Polyester in chuyển nhiệt toàn phần',
-        story: 'Bản vẽ tái hiện 1:1 theo áo gốc ABA Sport 1998: cổ bẻ trắng viền chỉ đỏ đồng bộ với gấu tay trắng viền đỏ, chính giữa bụng áo là gương mặt Thần Mặt Trời Tonatiuh đeo khuyên tai tròn và thè lưỡi đá nghi lễ nằm trong vòng tròn lịch Aztec.'
+        story: 'Thiết kế huyền thoại của ABA Sport tại World Cup 1998 sở hữu cổ bẻ trắng viền chỉ đỏ đồng bộ với gấu tay trắng viền đỏ, chính giữa bụng áo là gương mặt Thần Mặt Trời Tonatiuh đeo khuyên tai tròn và thè lưỡi đá nghi lễ nằm trong vòng tròn lịch Aztec.'
       },
       {
         id: 'mx-2022',
@@ -2187,7 +2187,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/mx-2022-real.jpg',
         collarLabel: 'Cổ tròn đỏ rượu viền trong xanh lục đậm, 3 sọc đỏ rượu trên vai & họa tiết xoắn ốc Mixtec phủ kín thân và tay',
         material: 'Adidas HEAT.RDY siêu nhẹ',
-        story: 'Đối chiếu trực tiếp với áo thật Adidas 2022: nền vải kem ngà phủ kín các dải xoắn ốc và chùm lông vũ kẻ sọc mảnh màu đỏ rượu vang trên cả thân lẫn hai tay áo, đi cùng logo FMF đơn sắc đỏ rượu.'
+        story: 'Thiết kế sân khách World Cup 2022 của Adidas mang nền vải kem ngà phủ kín các dải xoắn ốc và chùm lông vũ kẻ sọc mảnh màu đỏ rượu vang trên cả thân lẫn hai tay áo, đi cùng logo FMF đơn sắc đỏ rượu.'
       }
     ]
   },
@@ -2222,7 +2222,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/ng-1994-shirt.jpg',
         collarLabel: 'Cổ bẻ V trắng và bo tay trắng đính dải tam giác răng cưa xanh lá, thân áo dệt bàn cờ thổ cẩm xanh-đen',
         material: 'Polyester dệt hoa văn truyền thống Tây Phi Adidas 1994',
-        story: 'Đối chiếu chính xác theo áo thật năm 1994: các khối chữ nhật họa tiết thổ cẩm sọc xanh lá - đen xếp so le như bàn cờ khắp thân và ống tay trắng, đặc biệt cổ áo và gấu tay điểm chuỗi răng cưa tam giác xanh lá cực kỳ độc đáo.'
+        story: 'Thiết kế kinh điển tại World Cup 1994 nổi bật với các khối chữ nhật họa tiết thổ cẩm sọc xanh lá - đen xếp so le như bàn cờ khắp thân và ống tay trắng, đặc biệt cổ áo và gấu tay điểm chuỗi răng cưa tam giác xanh lá cực kỳ độc đáo.'
       },
       {
         id: 'ng-2018',
@@ -2242,7 +2242,7 @@ const COUNTRIES_DATA = [
         realPhoto: 'assets/real-photos/ng-2018-shirt.jpg',
         collarLabel: 'Cổ V trắng đính 2 vạch xanh sau gáy, thân ziczac dọc xanh neon - trắng & hai tay raglan trắng ziczac đen sắc nhọn',
         material: 'Nike VaporKnit in họa tiết lông cánh đại bàng',
-        story: 'Bản vẽ 1:1 theo áo gốc Nike 2018: phần thân gồm các dải ziczac nhọn hướng dọc màu xanh cốm phát quang xen kẽ trắng, trong khi hai cánh tay raglan mang nền trắng in các dải ziczac lông vũ màu đen nghiêng chéo.'
+        story: 'Thiết kế đình đám của Nike tại World Cup 2018 với phần thân gồm các dải ziczac nhọn hướng dọc màu xanh cốm phát quang xen kẽ trắng, trong khi hai cánh tay raglan mang nền trắng in các dải ziczac lông vũ màu đen nghiêng chéo.'
       }
     ]
   }
