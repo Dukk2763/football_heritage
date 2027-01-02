@@ -590,7 +590,7 @@
           count: 0,
           sources: new Set(),
           nationTeams: new Map(), // ĐTQG -> { count, code, current2026 }
-          clubTeams: new Map(),   // CLB -> count
+          clubTeams: new Map(),   // CLB -> { count, current2026 }
           bestKitByTeam: new Map(), // teamKey -> { score, kitObj }
           allPhotoKits: [],         // toàn bộ áo có ảnh (dùng lấp đủ 12 mẫu cho hãng ít đội)
           minYear: 9999,
@@ -602,7 +602,47 @@
 
     for (const c of curated) ensureEntry(c.name);
 
-    const ingestKit = (k, teamName, src, countryFifaCode, isCurrent2026) => {
+    // Xác định mức ưu tiên năm 2026 của 1 mẫu áo: 2 = đúng 2026 hoặc 26/27, 1 = 25/26 hoặc 2025
+    const kit2026Priority = (k) => {
+      if (!k) return 0;
+      const s = `${k.season || ''} ${k.year || ''}`;
+      if (/\b2026\b|26\/27|2026\/27/.test(s)) return 2;
+      if (/25\/26|2025\/26|\b2025\b/.test(s)) return 1;
+      return 0;
+    };
+
+    // Ghi nhận hãng tài trợ năm 2026 của một đội (xét cả áo 26/27 đang qualityHidden nhưng không tăng count)
+    const mark2026Sponsors = (kits, teamName, isNation, fifaCode) => {
+      if (!teamName || !Array.isArray(kits) || !kits.length) return;
+      let bestPrio = 0;
+      const byPrio = { 1: [], 2: [] };
+      for (const k of kits) {
+        const p = kit2026Priority(k);
+        if (!p) continue;
+        const raw = String(k.brandName || k.brand || '').trim();
+        if (!raw) continue;
+        if (p > bestPrio) bestPrio = p;
+        const parts = raw.includes(' / ') ? raw.split(' / ').map((x) => x.trim()).filter(Boolean) : [raw];
+        for (const part of parts) byPrio[p].push(part);
+      }
+      if (!bestPrio) return;
+      for (const part of byPrio[bestPrio]) {
+        const entry = ensureEntry(part);
+        if (!entry) continue;
+        if (isNation) {
+          const curN = entry.nationTeams.get(teamName) || { count: 0, code: fifaCode, current2026: false };
+          if (fifaCode && !curN.code) curN.code = fifaCode;
+          curN.current2026 = true;
+          entry.nationTeams.set(teamName, curN);
+        } else {
+          const curC = entry.clubTeams.get(teamName) || { count: 0, current2026: false };
+          curC.current2026 = true;
+          entry.clubTeams.set(teamName, curC);
+        }
+      }
+    };
+
+    const ingestKit = (k, teamName, src, countryFifaCode) => {
       if (!k || k.qualityHidden) return;
       const raw = String(k.brandName || k.brand || '').trim();
       if (!raw) return;
@@ -622,10 +662,11 @@
             const curN = entry.nationTeams.get(tName) || { count: 0, code: fifaCode, current2026: false };
             curN.count += 1;
             if (fifaCode && !curN.code) curN.code = fifaCode;
-            if (isCurrent2026) curN.current2026 = true;
             entry.nationTeams.set(tName, curN);
           } else {
-            entry.clubTeams.set(tName, (entry.clubTeams.get(tName) || 0) + 1);
+            const curC = entry.clubTeams.get(tName) || { count: 0, current2026: false };
+            curC.count += 1;
+            entry.clubTeams.set(tName, curC);
           }
         }
         const ym = String(k.year || '').match(/\d{4}/);
@@ -660,11 +701,11 @@
 
     const seenPhotos = new Set();
     const origIngest = ingestKit;
-    const trackIngest = (k, teamName, src, code, isCur) => {
+    const trackIngest = (k, teamName, src, code) => {
       if (!k || k.qualityHidden) return;
       const p = resolveKit3DPhoto(k);
       if (p) seenPhotos.add(String(p).split('?')[0]);
-      origIngest(k, teamName, src, code, isCur);
+      origIngest(k, teamName, src, code);
     };
 
     try {
@@ -672,29 +713,28 @@
       for (const c of countries) {
         const src = c.id === 'vietnam' ? 'vn' : 'world';
         const cKits = c.kits || [];
-        // Xác định năm áo mới nhất của ĐTQG này (2025/2026) để biết hãng tài trợ 12/2026 hiện tại
-        let latestY = 0;
+        const tName = c.name || c.vnName;
+        const code = c.fifaCode || '';
+        mark2026Sponsors(cKits, tName, true, code);
         for (const k of cKits) {
-          if (k.qualityHidden) continue;
-          const ym = String(k.year || '').match(/\d{4}/);
-          if (ym && Number(ym[0]) > latestY) latestY = Number(ym[0]);
-        }
-        for (const k of cKits) {
-          const ym = String(k.year || '').match(/\d{4}/);
-          const ky = ym ? Number(ym[0]) : 0;
-          const isCur = latestY >= 2024 && ky >= latestY - 1;
-          trackIngest(k, c.name || c.vnName, src, c.fifaCode || k.fifaCode || '', isCur);
+          trackIngest(k, tName, src, code || k.fifaCode || '');
         }
       }
     } catch (_) {}
     try {
       for (const c of (window.CLUB_KITS_CLUBS || [])) {
-        for (const k of (c.kits || [])) trackIngest(k, c.name || c.vnName, 'clubs', '', false);
+        const tName = c.name || c.vnName;
+        const cKits = c.kits || [];
+        mark2026Sponsors(cKits, tName, false, '');
+        for (const k of cKits) trackIngest(k, tName, 'clubs', '');
       }
     } catch (_) {}
     try {
       for (const c of (window.VN_CLUB_KITS_CLUBS || [])) {
-        for (const k of (c.kits || [])) trackIngest(k, c.name || c.vnName, 'vn-clubs', '', false);
+        const tName = c.name || c.vnName;
+        const cKits = c.kits || [];
+        mark2026Sponsors(cKits, tName, false, '');
+        for (const k of cKits) trackIngest(k, tName, 'vn-clubs', '');
       }
     } catch (_) {}
     try {
@@ -704,7 +744,7 @@
           const kitObj = k.realPhoto ? k : { ...k, realPhoto: k.photo || '' };
           const pClean = String(resolveKit3DPhoto(kitObj) || '').split('?')[0];
           if (pClean && seenPhotos.has(pClean)) continue;
-          trackIngest(kitObj, d.name || d.enName || '', 'world', d.code || '', false);
+          trackIngest(kitObj, d.name || d.enName || '', 'world', d.code || '');
         }
       }
     } catch (_) {}
@@ -714,34 +754,43 @@
       // Loại bỏ hoàn toàn nhà tài trợ không có mẫu áo nào trên web
       if (b.count === 0) continue;
 
-      // Sắp xếp tất cả ĐTQG & CLB theo tổng thành tích từ quá khứ đến hiện tại
+      // Sắp xếp ĐTQG & CLB theo tổng thành tích từ quá khứ đến hiện tại
       const scoredNations = [...b.nationTeams.entries()].map(([name, info]) => ({
         name,
         isNation: true,
         count: info.count,
+        current2026: Boolean(info.current2026),
         score: getTeamPrestige(name, true, info.code, fifaMap)
       }));
-      const scoredClubs = [...b.clubTeams.entries()].map(([name, cnt]) => ({
+      const scoredClubs = [...b.clubTeams.entries()].map(([name, info]) => ({
         name,
         isNation: false,
-        count: cnt,
+        count: info.count,
+        current2026: Boolean(info.current2026),
         score: getTeamPrestige(name, false, '', fifaMap)
       }));
       const byAchievement = (a, z) => z.score - a.score || z.count - a.count || a.name.localeCompare(z.name, 'vi');
+      // Thẻ ngoài ưu tiên đội đang mặc hãng này năm 2026 (xếp theo tổng thành tích lịch sử), thiếu mới lấp từ lịch sử
+      const by2026ThenAchievement = (a, z) =>
+        (z.current2026 ? 1 : 0) - (a.current2026 ? 1 : 0) ||
+        z.score - a.score ||
+        z.count - a.count ||
+        a.name.localeCompare(z.name, 'vi');
 
       scoredNations.sort(byAchievement);
       scoredClubs.sort(byAchievement);
 
-      const combinedAll = [...scoredNations, ...scoredClubs].sort(byAchievement);
+      const combinedCard = [...scoredNations, ...scoredClubs].sort(by2026ThenAchievement);
       const seenTop = new Set();
       b.cardTopTeams = [];
-      for (const item of combinedAll) {
+      for (const item of combinedCard) {
         const ck = canonicalTeamKey(item.name);
         if (seenTop.has(ck)) continue;
         seenTop.add(ck);
         b.cardTopTeams.push(item.name);
         if (b.cardTopTeams.length >= 3) break;
       }
+      const combinedAll = [...scoredNations, ...scoredClubs].sort(byAchievement);
       b.allFamousTeams = combinedAll.map((x) => x.name);
 
       // Mẫu áo tiêu biểu: Vòng 1 lấy mỗi đội 1 áo 3D đẹp nhất; nếu hãng có ít hơn 12 đội thì Vòng 2 lấy thêm nhiều mẫu áo khác của các đội đó cho đủ tối đa 12 mẫu
