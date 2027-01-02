@@ -3222,7 +3222,99 @@ textarea {
 .tm-hint-pill { color: var(--gold-bright); font-weight: 600; }
 
 .tm-detail-modal { width: min(980px, 96vw); }
-.tm-loading-box { text-align: center; padding: 38px 20px; color: var(--gold-bright); font-size: 0.94rem; }
+.tm-loading-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding: 40px 24px;
+  margin: 16px auto;
+  max-width: 520px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(16, 23, 38, 0.86), rgba(10, 15, 26, 0.92));
+  border: 1px solid rgba(245, 196, 81, 0.2);
+  color: var(--gold-bright);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.fh-loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  min-height: 210px;
+  max-width: 480px;
+  margin: 28px auto;
+  padding: 32px 24px;
+  border-radius: 20px;
+  background: radial-gradient(circle at 50% 0%, rgba(245, 196, 81, 0.1), transparent 65%), linear-gradient(180deg, rgba(16, 23, 38, 0.9), rgba(9, 14, 24, 0.94));
+  border: 1px solid rgba(245, 196, 81, 0.22);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.36);
+}
+.fh-loading-state.is-error {
+  border-color: rgba(244, 63, 94, 0.35);
+  background: radial-gradient(circle at 50% 0%, rgba(244, 63, 94, 0.1), transparent 65%), linear-gradient(180deg, rgba(16, 23, 38, 0.9), rgba(9, 14, 24, 0.94));
+}
+.fh-load-spinner {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 4px;
+}
+.fh-load-spinner::before,
+.fh-load-spinner span {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid transparent;
+}
+.fh-load-spinner::before {
+  border-top-color: var(--gold-bright);
+  border-right-color: rgba(245, 196, 81, 0.45);
+  animation: fhSpin 0.9s linear infinite;
+}
+.fh-load-spinner span {
+  inset: 7px;
+  border-bottom-color: rgba(245, 196, 81, 0.7);
+  border-left-color: rgba(245, 196, 81, 0.25);
+  animation: fhSpinReverse 1.3s linear infinite;
+}
+.fh-load-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text-main);
+}
+.fh-load-sub {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.fh-load-retry-btn {
+  margin-top: 6px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 196, 81, 0.55);
+  background: rgba(245, 196, 81, 0.14);
+  color: var(--gold-bright);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+.fh-load-retry-btn:hover {
+  background: rgba(245, 196, 81, 0.25);
+  transform: translateY(-1px);
+}
+@keyframes fhSpin { to { transform: rotate(360deg); } }
+@keyframes fhSpinReverse { to { transform: rotate(-360deg); } }
 
 .tm-modal-head { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; padding-right: 40px; }
 .tm-modal-logo { width: 64px; height: 64px; object-fit: contain; background: rgba(255, 255, 255, 0.96); border-radius: 14px; padding: 6px; flex: none; }

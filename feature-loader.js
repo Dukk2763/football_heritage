@@ -43,17 +43,41 @@
     }
     if(id==='simulationData'&&!window.CupGame)throw Error('Không tải được giải đấu.');
   };
+  const PANEL_LOADING_SUBTITLES = {
+    simulationData: 'Đang chuẩn bị dữ liệu giải đấu & đội hình...',
+    clubData: 'Đang nạp dữ liệu câu lạc bộ...',
+    worldData: 'Đang nạp dữ liệu đội tuyển quốc gia...',
+    versus: 'Đang tổng hợp lịch sử đối đầu...',
+    careerData: 'Đang nạp dữ liệu sự nghiệp cầu thủ...'
+  };
   window.loadPanel=async (node,id,draw)=>{
-    node.textContent='Đang tải dữ liệu…';
+    const sub = PANEL_LOADING_SUBTITLES[id] || 'Vui lòng đợi trong giây lát...';
+    node.innerHTML =
+      '<div class="fh-loading-state" role="status" aria-live="polite">' +
+        '<div class="fh-load-spinner" aria-hidden="true"><span></span></div>' +
+        '<div class="fh-load-title">Đang tải dữ liệu</div>' +
+        '<div class="fh-load-sub">' + sub + '</div>' +
+      '</div>';
     try{
       await window.loadFeature(id);
       if(node.isConnected)draw();
     }catch(e){
       console.error(e);
-      const retry=document.createElement('button');
-      retry.textContent='Tải lại';
-      retry.onclick=()=>window.loadPanel(node,id,draw);
-      node.replaceChildren('Chưa tải được dữ liệu. ',retry);
+      const wrap = document.createElement('div');
+      wrap.className = 'fh-loading-state is-error';
+      const title = document.createElement('div');
+      title.className = 'fh-load-title';
+      title.textContent = 'Chưa tải được dữ liệu';
+      const msg = document.createElement('div');
+      msg.className = 'fh-load-sub';
+      msg.textContent = 'Kết nối bị gián đoạn. Hãy thử tải lại.';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'fh-load-retry-btn';
+      retry.textContent = '↻ Tải lại';
+      retry.onclick = () => window.loadPanel(node, id, draw);
+      wrap.append(title, msg, retry);
+      node.replaceChildren(wrap);
     }
   };
 

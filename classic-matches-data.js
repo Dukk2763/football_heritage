@@ -1,4 +1,4 @@
-// Cơ sở dữ liệu Sa Bàn Các Trận Cầu Bất Hủ Lịch Sử Bóng Đá Thế Giới & Việt Nam (88 trận kinh điển)
+// Cơ sở dữ liệu Sa Bàn Các Trận Cầu Bất Hủ Lịch Sử Bóng Đá Thế Giới & Việt Nam (100 trận kinh điển)
 window.CLASSIC_MATCHES_DATA = [
   {
     "id": "cm-wc2022-final",
@@ -24523,6 +24523,3465 @@ window.CLASSIC_MATCHES_DATA = [
         "type": "goal",
         "title": "SIÊU PHẨM ĐÁNH ĐẦU NGƯỢC PHÚT 83! U23 VIỆT NAM 1–0!",
         "note": "Phan Tuấn Tài tạt bóng như đặt từ biên trái để Nhâm Mạnh Dũng đánh đầu ngược găm góc chữ A bảo vệ HCV SEA Games!"
+      }
+    ]
+  },
+  {
+    "id": "cm-copa2004-final",
+    "title": "Brazil 2–2 Argentina (Pen 4–2) — Cú Xoay Người Phút 90+3 Của \"Hoàng Đế\" Adriano",
+    "competition": "Chung kết Copa América 2004",
+    "date": "25/07/2004",
+    "year": 2004,
+    "category": "copa",
+    "stadium": "Estadio Nacional, Lima (43.000 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "4-4-2 Kim cương (Parreira) vs 3-4-3 Pressing tổng lực (Bielsa)",
+    "home": {
+      "name": "Brazil",
+      "code": "BRA",
+      "score": 2,
+      "pen": 4,
+      "coach": "Carlos Alberto Parreira",
+      "formation": "4-4-2",
+      "color": "#facc15",
+      "textColor": "#0f172a",
+      "xi": [
+        {
+          "num": 1,
+          "name": "Júlio César",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 13,
+          "name": "Maicon",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "Luisão",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": "⚽"
+        },
+        {
+          "num": 4,
+          "name": "Juan",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "Gustavo Nery",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "Renato",
+          "pos": "CDM",
+          "x": 28,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "Kléberson",
+          "pos": "RCM",
+          "x": 32,
+          "y": 24,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "Edu",
+          "pos": "LCM",
+          "x": 32,
+          "y": 76,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "Alex (C)",
+          "pos": "CAM",
+          "x": 39,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "Adriano",
+          "pos": "ST",
+          "x": 46,
+          "y": 34,
+          "badge": "⚽"
+        },
+        {
+          "num": 9,
+          "name": "Luís Fabiano",
+          "pos": "ST",
+          "x": 46,
+          "y": 66,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Argentina",
+      "code": "ARG",
+      "score": 2,
+      "pen": 2,
+      "coach": "Marcelo Bielsa",
+      "formation": "3-4-3",
+      "color": "#38bdf8",
+      "textColor": "#09111f",
+      "xi": [
+        {
+          "num": 1,
+          "name": "R. Abbondanzieri",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "R. Ayala (C)",
+          "pos": "CB",
+          "x": 83,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "G. Heinze",
+          "pos": "CB",
+          "x": 83,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "F. Coloccini",
+          "pos": "CB",
+          "x": 83,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "J. Zanetti",
+          "pos": "RWB",
+          "x": 70,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "J. Mascherano",
+          "pos": "CDM",
+          "x": 71,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 16,
+          "name": "L. González",
+          "pos": "CM",
+          "x": 69,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "J. P. Sorín",
+          "pos": "LWB",
+          "x": 70,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 19,
+          "name": "M. Rosales",
+          "pos": "RW",
+          "x": 56,
+          "y": 82,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "C. Tevez",
+          "pos": "ST",
+          "x": 54,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "Kily González",
+          "pos": "LW",
+          "x": 56,
+          "y": 18,
+          "badge": "⚽"
+        }
+      ]
+    },
+    "summary": "Mang đội hình B không Ronaldo, Ronaldinho, Kaká đến Peru, Brazil bị Argentina của Marcelo Bielsa dồn ép suốt 90 phút và dẫn 2–1 ở phút 87. Nhưng đúng phút bù giờ 90+3, \"Hoàng đế\" Adriano đỡ bóng xoay người vô-lê chân trái cháy lưới Abbondanzieri, kéo trận đấu vào loạt luân lưu 4–2 đầy kịch tính.",
+    "tacticalAnalysis": [
+      [
+        "3-4-3 pressing nghẹt thở của Marcelo Bielsa",
+        "Argentina áp đặt hoàn toàn nhịp độ bằng hàng tiền vệ cơ động Mascherano – Lucho González và hai biên Zanetti – Sorín dâng cao liên tục. Khi César Delgado nâng tỷ số 2–1 phút 87, chức vô địch tưởng như đã nằm chắc trong tay Albiceleste."
+      ],
+      [
+        "Bản lĩnh sinh tồn và nhát kiếm 90+3 của Adriano",
+        "Brazil chơi thấp chịu trận, chờ các tình huống cố định (Luisão đánh đầu gỡ 1–1 phút 45+1) và sức càn lướt của Adriano. Pha xoay người dứt điểm trong vòng vây 3 hậu vệ ở phút 90+3 của Adriano đánh sập hoàn toàn tâm lý Argentina trước loạt 11m."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "0'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "both",
+        "actor": "Khai cuộc",
+        "type": "kickoff",
+        "title": "Siêu kinh điển Nam Mỹ tại Lima",
+        "note": "Argentina tung đội hình mạnh nhất đấu với đội hình B giàu khát khao của Brazil."
+      },
+      {
+        "min": "21'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Kily González",
+        "type": "goal",
+        "title": "Argentina mở tỷ số 1–0 trên chấm 11m",
+        "note": "Luisão phạm lỗi với Lucho González trong vòng cấm; Kily González sút phạt đền quyết đoán."
+      },
+      {
+        "min": "45+1'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Luisão",
+        "type": "goal",
+        "title": "Luisão đánh đầu gỡ hòa 1–1 ngay trước giờ nghỉ",
+        "note": "Từ quả đá phạt treo bóng chuẩn xác của đội trưởng Alex, trung vệ Luisão bật cao đánh đầu tung lưới."
+      },
+      {
+        "min": "87'",
+        "scoreH": 1,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "César Delgado",
+        "type": "goal",
+        "title": "Delgado nâng tỷ số 2–1 — Argentina chạm tay vào cúp!",
+        "note": "Bóng bật ra trong vòng cấm Brazil, cầu thủ vào sân thay người César Delgado tung cú sút chéo góc hiểm hóc."
+      },
+      {
+        "min": "90+3'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Adriano",
+        "type": "goal",
+        "title": "ĐỊA CHẤN PHÚT 90+3! \"Hoàng đế\" Adriano gỡ hòa 2–2!",
+        "note": "Giữa vòng vây hậu vệ Argentina, Adriano đỡ bóng trên không rồi xoay người vô-lê chân trái như búa bổ khiến cả sân Lima nổ tung!"
+      },
+      {
+        "min": "Pen",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Júlio César & Juan",
+        "type": "pen",
+        "title": "Brazil thắng luân lưu 4–2, bảo vệ ngai vàng Nam Mỹ",
+        "note": "Júlio César cản phá cú đá của D'Alessandro, Heinze sút vọt xà, còn cả 4 cầu thủ Brazil đều thực hiện thành công."
+      }
+    ]
+  },
+  {
+    "id": "cm-copa2016-final",
+    "title": "Argentina 0–0 Chile (Pen 2–4) — Đêm Bi Kịch MetLife & Chile Bảo Vệ Ngôi Vương",
+    "competition": "Chung kết Copa América Centenario 2016",
+    "date": "26/06/2016",
+    "year": 2016,
+    "category": "copa",
+    "stadium": "MetLife Stadium, New Jersey (82.026 khán giả)",
+    "stadiumId": "std-metlife",
+    "tacticalStyle": "4-3-3 Kiểm soát (Martino) vs 4-3-3 Pressing rát (Pizzi)",
+    "home": {
+      "name": "Argentina",
+      "code": "ARG",
+      "score": 0,
+      "pen": 2,
+      "coach": "Gerardo Martino",
+      "formation": "4-3-3",
+      "color": "#38bdf8",
+      "textColor": "#09111f",
+      "xi": [
+        {
+          "num": 1,
+          "name": "S. Romero",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "G. Mercado",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "N. Otamendi",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 13,
+          "name": "R. Funes Mori",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 16,
+          "name": "M. Rojo",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": "🟥"
+        },
+        {
+          "num": 6,
+          "name": "L. Biglia",
+          "pos": "CDM",
+          "x": 29,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "J. Mascherano",
+          "pos": "RCM",
+          "x": 32,
+          "y": 24,
+          "badge": ""
+        },
+        {
+          "num": 19,
+          "name": "É. Banega",
+          "pos": "LCM",
+          "x": 32,
+          "y": 76,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "L. Messi (C)",
+          "pos": "RW",
+          "x": 45,
+          "y": 16,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "G. Higuaín",
+          "pos": "ST",
+          "x": 46,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "Á. Di María",
+          "pos": "LW",
+          "x": 45,
+          "y": 84,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Chile",
+      "code": "CHI",
+      "score": 0,
+      "pen": 4,
+      "coach": "Juan Antonio Pizzi",
+      "formation": "4-3-3",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "C. Bravo (C)",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 4,
+          "name": "M. Isla",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "G. Medel",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "G. Jara",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "J. Beausejour",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 21,
+          "name": "M. Díaz",
+          "pos": "CDM",
+          "x": 71,
+          "y": 50,
+          "badge": "🟥"
+        },
+        {
+          "num": 20,
+          "name": "C. Aránguiz",
+          "pos": "RCM",
+          "x": 68,
+          "y": 76,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "A. Vidal",
+          "pos": "LCM",
+          "x": 68,
+          "y": 24,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "J. P. Fuenzalida",
+          "pos": "RW",
+          "x": 55,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "E. Vargas",
+          "pos": "ST",
+          "x": 54,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "A. Sánchez",
+          "pos": "LW",
+          "x": 55,
+          "y": 16,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Tái ngộ đúng 1 năm sau chung kết 2015, trận đấu kỷ niệm 100 năm Copa América tại Mỹ diễn ra căng thẳng tột độ với 2 chiếc thẻ đỏ trong hiệp 1 (Marcelo Díaz & Marcos Rojo). Claudio Bravo bay người cản phá cú đánh đầu thần sầu của Agüero trước khi đánh bại Argentina trên chấm luân lưu 4–2.",
+    "tacticalAnalysis": [
+      [
+        "Thế trận 10 đấu 10 nghẹt thở & cái bẫy cô lập Messi",
+        "Dù mất tiền vệ trụ Marcelo Díaz phút 28, Chile vẫn duy trì khối phòng ngự hai lớp cực rát với Medel – Vidal – Aránguiz cắt đứt mọi đường chuyền vào chân Messi. Sau khi Rojo nhận thẻ đỏ trực tiếp phút 43, tốc độ trận đấu bị kéo giãn cực mạnh."
+      ],
+      [
+        "Pha cứu thua thế kỷ của Claudio Bravo phút 100",
+        "Cú bay người đẩy bóng chạm xà sau pha đánh đầu lái bóng của Sergio Agüero ở phút 100 là bước ngoặt giúp Chile trụ vững đến loạt 11m — nơi Messi sút vọt xà và Bravo cản phá cú đá của Biglia."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "0'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "both",
+        "actor": "Khai cuộc",
+        "type": "kickoff",
+        "title": "Chung kết 100 năm Copa América tại MetLife",
+        "note": "Hơn 82.000 khán giả phủ kín sân MetLife chờ đợi màn phục hận của Argentina."
+      },
+      {
+        "min": "21'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Gonzalo Higuaín",
+        "type": "chance",
+        "title": "Higuaín bỏ lỡ cơ hội đối mặt mười mươi",
+        "note": "Cướp bóng từ Medel nhưng cú bấm bóng của Higuaín lại đi chệch cột dọc trong gang tấc."
+      },
+      {
+        "min": "28'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "away",
+        "actor": "Marcelo Díaz",
+        "type": "card",
+        "title": "Thẻ đỏ cho Marcelo Díaz — Chile chỉ còn 10 người!",
+        "note": "Nhận thẻ vàng thứ hai sau pha cản người không bóng với Lionel Messi."
+      },
+      {
+        "min": "43'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Marcos Rojo",
+        "type": "card",
+        "title": "Marcos Rojo lĩnh thẻ đỏ trực tiếp — 10 đấu 10!",
+        "note": "Pha vào bóng từ phía sau với Arturo Vidal khiến trọng tài rút thẻ đỏ trực tiếp, cân bằng quân số."
+      },
+      {
+        "min": "100'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "away",
+        "actor": "Claudio Bravo",
+        "type": "save",
+        "title": "PHA CỨU THUA KHÔNG TƯỞNG CỦA BRAVO!",
+        "note": "Agüero đánh đầu hiểm hóc từ quả phạt của Messi nhưng Bravo bay người hết cỡ đẩy bóng qua xà."
+      },
+      {
+        "min": "Pen",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "away",
+        "actor": "Francisco Silva",
+        "type": "pen",
+        "title": "Chile thắng luân lưu 4–2 — Bảo vệ thành công ngôi vương!",
+        "note": "Messi sút vọt xà ở lượt đầu, Bravo cản cú đá của Biglia, và Francisco Silva ấn định chiến thắng 4–2."
+      }
+    ]
+  },
+  {
+    "id": "cm-copa1999-arg-col",
+    "title": "Argentina 0–3 Colombia — Đêm Kỷ Lục Guinness 3 Quả Phạt Đền Hỏng Của Martín Palermo",
+    "competition": "Vòng bảng Copa América 1999",
+    "date": "04/07/1999",
+    "year": 1999,
+    "category": "copa",
+    "stadium": "Estadio Feliciano Cáceres, Luque (18.000 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "3-3-1-3 Tấn công tổng lực (Bielsa) vs 4-4-2 Phản công sắc lẹm (Álvarez)",
+    "home": {
+      "name": "Argentina",
+      "code": "ARG",
+      "score": 0,
+      "pen": null,
+      "coach": "Marcelo Bielsa",
+      "formation": "3-3-1-3",
+      "color": "#38bdf8",
+      "textColor": "#09111f",
+      "xi": [
+        {
+          "num": 1,
+          "name": "G. Burgos",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "R. Ayala (C)",
+          "pos": "CB",
+          "x": 17,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "W. Samuel",
+          "pos": "CB",
+          "x": 17,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "J. P. Sorín",
+          "pos": "CB",
+          "x": 17,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "J. Zanetti",
+          "pos": "RWB",
+          "x": 29,
+          "y": 16,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "D. Simeone",
+          "pos": "CDM",
+          "x": 29,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "Kily González",
+          "pos": "LWB",
+          "x": 29,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 22,
+          "name": "J. R. Riquelme",
+          "pos": "CAM",
+          "x": 37,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "A. Ortega",
+          "pos": "RW",
+          "x": 45,
+          "y": 18,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "M. Palermo",
+          "pos": "ST",
+          "x": 46,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "G. López",
+          "pos": "LW",
+          "x": 45,
+          "y": 82,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Colombia",
+      "code": "COL",
+      "score": 3,
+      "pen": null,
+      "coach": "Javier Álvarez",
+      "formation": "4-4-2",
+      "color": "#facc15",
+      "textColor": "#0f172a",
+      "xi": [
+        {
+          "num": 1,
+          "name": "M. Calero",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 4,
+          "name": "A. Viveros",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "J. Bermúdez (C)",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "I. Córdoba",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": "⚽"
+        },
+        {
+          "num": 18,
+          "name": "R. Quintana",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "J. C. Ramírez",
+          "pos": "RCM",
+          "x": 69,
+          "y": 70,
+          "badge": ""
+        },
+        {
+          "num": 13,
+          "name": "J. Bolaño",
+          "pos": "LCM",
+          "x": 69,
+          "y": 30,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "F. Grisales",
+          "pos": "RM",
+          "x": 67,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "J. Lozano",
+          "pos": "LM",
+          "x": 67,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "V. Bonilla",
+          "pos": "ST",
+          "x": 55,
+          "y": 65,
+          "badge": ""
+        },
+        {
+          "num": 19,
+          "name": "H. Ricard",
+          "pos": "ST",
+          "x": 55,
+          "y": 35,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Một trong những trận đấu kỳ lạ nhất lịch sử bóng đá thế giới: trọng tài thổi tới 5 quả phạt đền trong 90 phút, và tiền đạo Martín Palermo của Argentina sút hỏng cả 3 quả (1 trúng xà ngang, 1 bay lên khán đài, 1 bị Miguel Calero cản phá) — lập kỷ lục Guinness chưa từng bị phá vỡ.",
+    "tacticalAnalysis": [
+      [
+        "Kỷ lục khó tin 3 lần đá hỏng 11m của một cầu thủ",
+        "Dù Palermo liên tục đá hỏng phút 5 và 76, HLV Marcelo Bielsa vẫn giữ niềm tin để số 9 bước lên chấm 11m lần thứ ba ở phút 90 — và thủ môn Miguel Calero đã đổ người cản phá xuất sắc."
+      ],
+      [
+        "Bẫy phản công chết chóc của Colombia",
+        "Trong khi Argentina mải mê dâng cao đội hình 3-3-1-3 với hàng thủ trống trải, Colombia trừng phạt lạnh lùng bằng bàn phạt đền của Iván Córdoba (10') và hai pha phản công chớp nhoáng cuối trận của Edwin Congo (79') và Johnnier Montaño (87')."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "5'",
+        "scoreH": 0,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Martín Palermo",
+        "type": "chance",
+        "title": "Lần 1: Palermo sút phạt đền dội xà ngang!",
+        "note": "Argentina sớm có cơ hội mở tỷ số nhưng cú đá cực mạnh của Palermo đập xà ngang bật ra."
+      },
+      {
+        "min": "10'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Iván Córdoba",
+        "type": "goal",
+        "title": "Iván Córdoba mở tỷ số 1–0 cho Colombia trên chấm 11m",
+        "note": "Trung vệ đội tuyển Colombia thực hiện thành công quả phạt đền lạnh lùng."
+      },
+      {
+        "min": "76'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Martín Palermo",
+        "type": "chance",
+        "title": "Lần 2: Palermo lại đá hỏng phạt đền!",
+        "note": "Đứng trước cơ hội gỡ hòa quý giá, Palermo lại sút bóng vọt xà ngang đầy khó tin."
+      },
+      {
+        "min": "79'",
+        "scoreH": 0,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Edwin Congo",
+        "type": "goal",
+        "title": "Edwin Congo nhân đôi cách biệt 2–0",
+        "note": "Chỉ 3 phút sau pha đá hỏng của Palermo, Colombia phản công sắc lẹm nâng tỷ số."
+      },
+      {
+        "min": "87'",
+        "scoreH": 0,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Johnnier Montaño",
+        "type": "goal",
+        "title": "Tài năng trẻ 16 tuổi Montaño ấn định 3–0!",
+        "note": "Montaño đi bóng kỹ thuật hạ gục Burgos, chấm dứt hy vọng của Argentina."
+      },
+      {
+        "min": "90'",
+        "scoreH": 0,
+        "scoreA": 3,
+        "team": "home",
+        "actor": "Martín Palermo",
+        "type": "save",
+        "title": "Lần 3: KỶ LỤC GUINNESS! Calero cản phá cú 11m thứ 3 của Palermo!",
+        "note": "Palermo trở thành cầu thủ đầu tiên và duy nhất trong lịch sử bóng đá quốc tế đá hỏng 3 quả phạt đền trong một trận đấu."
+      }
+    ]
+  },
+  {
+    "id": "cm-euro2000-yug-esp",
+    "title": "Nam Tư 3–4 Tây Ban Nha — Phép Màu Phút 90+4 & 90+5 Điên Rồ Nhất Lịch Sử EURO",
+    "competition": "Vòng bảng UEFA EURO 2000 (Bảng C)",
+    "date": "21/06/2000",
+    "year": 2000,
+    "category": "euro",
+    "stadium": "Jan Breydel Stadium, Bruges (26.611 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "4-4-2 Kỹ thuật Balkan (Boškov) vs 4-4-2 Tấn công dồn dập (Camacho)",
+    "home": {
+      "name": "Nam Tư",
+      "code": "YUG",
+      "score": 3,
+      "pen": null,
+      "coach": "Vujadin Boškov",
+      "formation": "4-4-2",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 22,
+          "name": "I. Kralj",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 13,
+          "name": "S. Komljenović",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": "⚽"
+        },
+        {
+          "num": 5,
+          "name": "M. Đukić",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "S. Mihajlović",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "N. Saveljić",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "L. Drulović",
+          "pos": "RM",
+          "x": 32,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "V. Jugović",
+          "pos": "RCM",
+          "x": 31,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "S. Jokanović",
+          "pos": "LCM",
+          "x": 31,
+          "y": 62,
+          "badge": "🟥"
+        },
+        {
+          "num": 10,
+          "name": "D. Stojković (C)",
+          "pos": "LM",
+          "x": 32,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "P. Mijatović",
+          "pos": "ST",
+          "x": 45,
+          "y": 34,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "S. Milošević",
+          "pos": "ST",
+          "x": 45,
+          "y": 66,
+          "badge": "⚽"
+        }
+      ]
+    },
+    "away": {
+      "name": "Tây Ban Nha",
+      "code": "ESP",
+      "score": 4,
+      "pen": null,
+      "coach": "José Antonio Camacho",
+      "formation": "4-4-2",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "S. Cañizares",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "M. Salgado",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "Abelardo",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "Paco Jémez",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 12,
+          "name": "Sergi",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 16,
+          "name": "G. Mendieta",
+          "pos": "RM",
+          "x": 68,
+          "y": 86,
+          "badge": "⚽"
+        },
+        {
+          "num": 4,
+          "name": "P. Guardiola",
+          "pos": "RCM",
+          "x": 69,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "I. Helguera",
+          "pos": "LCM",
+          "x": 69,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "Fran",
+          "pos": "LM",
+          "x": 68,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "Raúl (C)",
+          "pos": "ST",
+          "x": 55,
+          "y": 66,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "Alfonso",
+          "pos": "ST",
+          "x": 55,
+          "y": 34,
+          "badge": "⚽⚽"
+        }
+      ]
+    },
+    "summary": "Bước vào phút bù giờ 90+4 trong thế bị Nam Tư dẫn 3–2 và đứng trước nguy cơ bị loại ngay từ vòng bảng, Tây Ban Nha đã tạo nên màn lội ngược dòng điên rồ nhất lịch sử vòng bảng EURO: Mendieta gỡ hòa 3–3 trên chấm 11m phút 90+4, và chỉ 40 giây sau Alfonso bắt vô-lê chân trái ấn định 4–3!",
+    "tacticalAnalysis": [
+      [
+        "Canh bạc dồn toàn lực hàng công của Camacho",
+        "Bị dẫn bàn liên tiếp, HLV Camacho tung cả Pedro Munitis lẫn trung phong cao lớn Ismael Urzáiz vào sân, chuyển sang lối đá tạt bóng trực diện vào vòng cấm Nam Tư sau khi Jokanović bị truất quyền thi đấu phút 63."
+      ],
+      [
+        "40 giây thần kỳ phút 90+4 & 90+5",
+        "Pha làm tường bằng đầu của Urzáiz ở phút 90+5 mở ra khoảng trống vàng để Alfonso tung cú vô-lê chân trái góc gần — đưa Tây Ban Nha từ cửa tử lên ngôi đầu bảng C trong khi Nam Tư vẫn may mắn đi tiếp."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "30'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Savo Milošević",
+        "type": "goal",
+        "title": "Milošević đánh đầu mở tỷ số 1–0 cho Nam Tư",
+        "note": "Ljubinko Drulović tạt bóng chuẩn xác từ biên trái để Milošević đánh đầu cận thành."
+      },
+      {
+        "min": "38'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Alfonso",
+        "type": "goal",
+        "title": "Alfonso gỡ hòa 1–1 cho Tây Ban Nha",
+        "note": "Raúl kiến tạo thông minh để Alfonso sút chéo góc san bằng tỷ số."
+      },
+      {
+        "min": "50'",
+        "scoreH": 2,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Dejan Govedarica",
+        "type": "goal",
+        "title": "Govedarica sút xa sấm sét nâng tỷ số 2–1",
+        "note": "Cầu thủ vào sân thay người tung cú sút xa như tên lửa găm nóc lưới Cañizares."
+      },
+      {
+        "min": "51'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Pedro Munitis",
+        "type": "goal",
+        "title": "Chỉ 1 phút sau! Munitis cứa lòng gỡ hòa 2–2",
+        "note": "Siêu phẩm cứa lòng chân phải từ ngoài vòng cấm của Pedro Munitis."
+      },
+      {
+        "min": "75'",
+        "scoreH": 3,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Slobodan Komljenović",
+        "type": "goal",
+        "title": "Chơi thiếu người nhưng Nam Tư vẫn dẫn 3–2!",
+        "note": "Dù Jokanović nhận thẻ đỏ phút 63, Komljenović vẫn đệm bóng cận thành đưa Nam Tư vượt lên."
+      },
+      {
+        "min": "90+4'",
+        "scoreH": 3,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Gaizka Mendieta",
+        "type": "goal",
+        "title": "Mendieta gỡ hòa 3–3 trên chấm phạt đền!",
+        "note": "Abelardo bị phạm lỗi trong vòng cấm; Mendieta lạnh lùng sút 11m thắp lại hy vọng."
+      },
+      {
+        "min": "90+5'",
+        "scoreH": 3,
+        "scoreA": 4,
+        "team": "away",
+        "actor": "Alfonso",
+        "type": "goal",
+        "title": "ĐIÊN RỒ PHÚT 90+5! Alfonso vô-lê ấn định 4–3!",
+        "note": "Pep Guardiola bấm bóng dài, Urzáiz đánh đầu nhả lại để Alfonso bắt vô-lê chân trái hoàn tất màn ngược dòng vĩ đại!"
+      }
+    ]
+  },
+  {
+    "id": "cm-euro2020-fra-sui",
+    "title": "Pháp 3–3 Thụy Sĩ (Pen 4–5) — Địa Chấn 10 Phút Cuối & Đôi Tay Yann Sommer",
+    "competition": "Vòng 1/8 UEFA EURO 2020",
+    "date": "28/06/2021",
+    "year": 2021,
+    "category": "euro",
+    "stadium": "Arena Națională, Bucharest (22.642 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "3-4-1-2 Thử nghiệm (Deschamps) vs 3-4-1-2 Kỷ luật thép (Petković)",
+    "home": {
+      "name": "Pháp",
+      "code": "FRA",
+      "score": 3,
+      "pen": 4,
+      "coach": "Didier Deschamps",
+      "formation": "3-4-1-2",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "H. Lloris (C)",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 4,
+          "name": "R. Varane",
+          "pos": "CB",
+          "x": 17,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "C. Lenglet",
+          "pos": "CB",
+          "x": 17,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "P. Kimpembe",
+          "pos": "CB",
+          "x": 17,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "B. Pavard",
+          "pos": "RWB",
+          "x": 30,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "P. Pogba",
+          "pos": "RCM",
+          "x": 31,
+          "y": 38,
+          "badge": "⚽"
+        },
+        {
+          "num": 13,
+          "name": "N. Kanté",
+          "pos": "LCM",
+          "x": 31,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "A. Rabiot",
+          "pos": "LWB",
+          "x": 30,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "A. Griezmann",
+          "pos": "CAM",
+          "x": 39,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 19,
+          "name": "K. Benzema",
+          "pos": "ST",
+          "x": 46,
+          "y": 34,
+          "badge": "⚽⚽"
+        },
+        {
+          "num": 10,
+          "name": "K. Mbappé",
+          "pos": "ST",
+          "x": 46,
+          "y": 66,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Thụy Sĩ",
+      "code": "SUI",
+      "score": 3,
+      "pen": 5,
+      "coach": "Vladimir Petković",
+      "formation": "3-4-1-2",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "Y. Sommer",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 4,
+          "name": "N. Elvedi",
+          "pos": "CB",
+          "x": 83,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "M. Akanji",
+          "pos": "CB",
+          "x": 83,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 13,
+          "name": "R. Rodríguez",
+          "pos": "CB",
+          "x": 83,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "S. Widmer",
+          "pos": "RWB",
+          "x": 70,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "R. Freuler",
+          "pos": "RCM",
+          "x": 69,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "G. Xhaka (C)",
+          "pos": "LCM",
+          "x": 69,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "S. Zuber",
+          "pos": "LWB",
+          "x": 70,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 23,
+          "name": "X. Shaqiri",
+          "pos": "CAM",
+          "x": 61,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "B. Embolo",
+          "pos": "ST",
+          "x": 54,
+          "y": 66,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "H. Seferović",
+          "pos": "ST",
+          "x": 54,
+          "y": 34,
+          "badge": "⚽⚽"
+        }
+      ]
+    },
+    "summary": "Nhà ĐKVĐ World Cup Pháp tưởng như đã kết liễu trận đấu khi dẫn 3–1 ở phút 75 sau cú đúp của Benzema và siêu phẩm cứa lòng của Paul Pogba. Nhưng dưới sự chỉ huy xuất thần của Granit Xhaka, Thụy Sĩ ghi liền 2 bàn phút 81 & 90 trước khi Yann Sommer cản phá quả luân lưu quyết định của Kylian Mbappé!",
+    "tacticalAnalysis": [
+      [
+        "Canh bạc 3 trung vệ hỏng của Deschamps & 20 phút bùng nổ",
+        "Thử nghiệm 3-4-1-2 với Lenglet khiến Pháp vỡ trận ở hiệp 1. Sang hiệp 2, Deschamps quay về 4-2-3-1, Lloris đẩy phạt đền của Rodríguez phút 55, rồi Benzema (57', 59') và Pogba (75') đưa Pháp dẫn 3–1."
+      ],
+      [
+        "Bản lĩnh sắt đá của Xhaka & Gavranović",
+        "Không bỏ cuộc khi bị dẫn 1–3, Xhaka kiểm soát hoàn toàn tuyến giữa bằng đường chọc khe xé toang hàng thủ Pháp ở phút 90 cho Gavranović gỡ hòa 3–3, đưa Thụy Sĩ tới chiến thắng knock-out EURO đầu tiên lịch sử."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "15'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Haris Seferović",
+        "type": "goal",
+        "title": "Seferović đánh đầu mở tỷ số 1–0 cho Thụy Sĩ",
+        "note": "Steven Zuber tạt bóng chuẩn xác để Seferović đè mặt Lenglet đánh đầu hiểm hóc."
+      },
+      {
+        "min": "55'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Hugo Lloris",
+        "type": "save",
+        "title": "Lloris cản phá phạt đền của Ricardo Rodríguez!",
+        "note": "Bước ngoặt cứu Pháp khỏi thua 0–2 và mở ra cơn bão 3 bàn thắng."
+      },
+      {
+        "min": "57'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Karim Benzema",
+        "type": "goal",
+        "title": "Benzema đỡ gót tinh tế gỡ hòa 1–1",
+        "note": "Pha khống chế bước một siêu hạng từ đường chuyền của Mbappé rồi dứt điểm tinh tế."
+      },
+      {
+        "min": "59'",
+        "scoreH": 2,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Karim Benzema",
+        "type": "goal",
+        "title": "Chỉ 105 giây sau! Benzema hoàn tất cú đúp 2–1",
+        "note": "Mbappé đánh gót cho Griezmann lốp bóng chạm Sommer, Benzema đánh đầu bồi cận thành."
+      },
+      {
+        "min": "75'",
+        "scoreH": 3,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Paul Pogba",
+        "type": "goal",
+        "title": "SIÊU PHẨM CỨA LÒNG! Pogba nâng tỷ số 3–1",
+        "note": "Cú đặt lòng chân phải từ 25m găm thẳng góc chữ A không thể cản phá."
+      },
+      {
+        "min": "81'",
+        "scoreH": 3,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Haris Seferović",
+        "type": "goal",
+        "title": "Seferović đánh đầu rút ngắn 2–3!",
+        "note": "Kevin Mbabu tạt bóng từ biên phải để Seferović thắp lại hy vọng cho Thụy Sĩ."
+      },
+      {
+        "min": "90'",
+        "scoreH": 3,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Mario Gavranović",
+        "type": "goal",
+        "title": "ĐỊA CHẤN PHÚT 90! Gavranović gỡ hòa 3–3!",
+        "note": "Xhaka cướp bóng từ Pogba và chọc khe mẫu mực để Gavranović ngoặt bóng loại Kimpembe sút tung lưới Lloris."
+      },
+      {
+        "min": "Pen",
+        "scoreH": 3,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Yann Sommer",
+        "type": "pen",
+        "title": "Sommer cản phá cú sút của Mbappé — Thụy Sĩ thắng 5–4!",
+        "note": "Cả 5 cầu thủ Thụy Sĩ đá thành công, và Yann Sommer đổ người xuất sắc cản cú sút thứ 5 của Mbappé."
+      }
+    ]
+  },
+  {
+    "id": "cm-wc1998-arg-eng",
+    "title": "Argentina 2–2 Anh (Pen 4–3) — Siêu Phẩm Michael Owen 18 Tuổi & Thẻ Đỏ Beckham",
+    "competition": "Vòng 1/8 FIFA World Cup 1998",
+    "date": "30/06/1998",
+    "year": 1998,
+    "category": "worldcup",
+    "stadium": "Stade Geoffroy-Guichard, Saint-Étienne (30.600 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "3-5-2 Biến hóa & bài đá phạt (Passarella) vs 3-5-2 Trực diện (Hoddle)",
+    "home": {
+      "name": "Argentina",
+      "code": "ARG",
+      "score": 2,
+      "pen": 4,
+      "coach": "Daniel Passarella",
+      "formation": "3-5-2",
+      "color": "#38bdf8",
+      "textColor": "#09111f",
+      "xi": [
+        {
+          "num": 1,
+          "name": "C. Roa",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 14,
+          "name": "N. Vivas",
+          "pos": "CB",
+          "x": 17,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "R. Ayala",
+          "pos": "CB",
+          "x": 17,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "J. Chamot",
+          "pos": "CB",
+          "x": 17,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 22,
+          "name": "J. Zanetti",
+          "pos": "RWB",
+          "x": 30,
+          "y": 14,
+          "badge": "⚽"
+        },
+        {
+          "num": 5,
+          "name": "M. Almeyda",
+          "pos": "CDM",
+          "x": 28,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "D. Simeone (C)",
+          "pos": "CM",
+          "x": 28,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "J. S. Verón",
+          "pos": "CAM",
+          "x": 36,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "A. Ortega",
+          "pos": "LWB",
+          "x": 35,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "G. Batistuta",
+          "pos": "ST",
+          "x": 46,
+          "y": 35,
+          "badge": "⚽"
+        },
+        {
+          "num": 7,
+          "name": "C. López",
+          "pos": "ST",
+          "x": 46,
+          "y": 65,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Anh",
+      "code": "ENG",
+      "score": 2,
+      "pen": 3,
+      "coach": "Glenn Hoddle",
+      "formation": "3-5-2",
+      "color": "#f8fafc",
+      "textColor": "#0f172a",
+      "xi": [
+        {
+          "num": 1,
+          "name": "D. Seaman",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 12,
+          "name": "G. Neville",
+          "pos": "CB",
+          "x": 83,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "T. Adams",
+          "pos": "CB",
+          "x": 83,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "S. Campbell",
+          "pos": "CB",
+          "x": 83,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "D. Anderton",
+          "pos": "RWB",
+          "x": 70,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "D. Beckham",
+          "pos": "RCM",
+          "x": 69,
+          "y": 66,
+          "badge": "🟥"
+        },
+        {
+          "num": 4,
+          "name": "P. Ince",
+          "pos": "CDM",
+          "x": 71,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 16,
+          "name": "P. Scholes",
+          "pos": "LCM",
+          "x": 69,
+          "y": 34,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "G. Le Saux",
+          "pos": "LWB",
+          "x": 70,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "A. Shearer (C)",
+          "pos": "ST",
+          "x": 54,
+          "y": 65,
+          "badge": "⚽"
+        },
+        {
+          "num": 20,
+          "name": "M. Owen",
+          "pos": "ST",
+          "x": 54,
+          "y": 35,
+          "badge": "⚽"
+        }
+      ]
+    },
+    "summary": "Một trận đấu hội tụ mọi cung bậc cảm xúc World Cup: 2 quả phạt đền trong 10 phút đầu, pha bứt tốc solo 50m chấn động thế giới của thần đồng 18 tuổi Michael Owen, bài đá phạt kinh điển Verón – Zanetti phút 45+1, chiếc thẻ đỏ tai tiếng của David Beckham và bàn tay vàng Carlos Roa ở loạt 11m.",
+    "tacticalAnalysis": [
+      [
+        "Bài đá phạt kinh điển nhất lịch sử World Cup (phút 45+1)",
+        "Tất cả cầu thủ Anh đều chờ Batistuta sút thẳng, nhưng Verón khẽ chuyền sệt vượt qua hàng rào để Javier Zanetti đứng tách riêng bên phải đỡ một nhịp rồi sút chân trái tung nóc lưới Seaman."
+      ],
+      [
+        "Thẻ đỏ phút 47 & 73 phút phòng ngự quả cảm của tuyển Anh",
+        "Sau pha đá nguội Simeone của Beckham đầu hiệp 2, tuyển Anh chơi 10 người kiên cường, thậm chí bị từ chối bàn thắng đánh đầu của Sol Campbell phút 81 trước khi gục ngã 3–4 trên chấm luân lưu."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "6'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Gabriel Batistuta",
+        "type": "goal",
+        "title": "Batistuta mở tỷ số 1–0 trên chấm phạt đền",
+        "note": "Seaman phạm lỗi với Simeone; \"Vua sư tử\" sút 11m quyết đoán."
+      },
+      {
+        "min": "10'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Alan Shearer",
+        "type": "goal",
+        "title": "Shearer gỡ hòa 1–1 cũng trên chấm 11m!",
+        "note": "Michael Owen kiếm phạt đền tốc độ và đội trưởng Shearer sút căng gỡ hòa."
+      },
+      {
+        "min": "16'",
+        "scoreH": 1,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Michael Owen",
+        "type": "goal",
+        "title": "SIÊU PHẨM SOLO CỦA THẦN ĐỒNG 18 TUỔI MICHAEL OWEN!",
+        "note": "Nhận bóng từ Beckham ở giữa sân, Owen tăng tốc vượt qua Chamot lẫn Ayala rồi sút cháy lưới góc cao!"
+      },
+      {
+        "min": "45+1'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Javier Zanetti",
+        "type": "goal",
+        "title": "Bài đá phạt thiên tài! Zanetti gỡ hòa 2–2",
+        "note": "Batistuta làm động tác giả, Verón chuyền sệt qua hàng rào để Zanetti xoay người sút tung nóc lưới."
+      },
+      {
+        "min": "47'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "David Beckham",
+        "type": "card",
+        "title": "Thẻ đỏ lịch sử của David Beckham!",
+        "note": "Beckham vẩy chân đá nguội Diego Simeone ngay trước mắt trọng tài Kim Milton Nielsen."
+      },
+      {
+        "min": "Pen",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Carlos Roa",
+        "type": "pen",
+        "title": "Carlos Roa cản phá 2 quả 11m — Argentina thắng 4–3!",
+        "note": "Roa xuất sắc chặn cú đá của Paul Ince và David Batty, đưa Argentina vào tứ kết."
+      }
+    ]
+  },
+  {
+    "id": "cm-wc1930-final",
+    "title": "Uruguay 4–2 Argentina — Trận Chung Kết World Cup Đầu Tiên & Câu Chuyện Hai Quả Bóng",
+    "competition": "Chung kết FIFA World Cup 1930",
+    "date": "30/07/1930",
+    "year": 1930,
+    "category": "worldcup",
+    "stadium": "Estadio Centenario, Montevideo (68.346 khán giả)",
+    "stadiumId": "std-centenario",
+    "tacticalStyle": "2-3-5 Kim tự tháp cổ điển (Suppici vs Olazar)",
+    "home": {
+      "name": "Uruguay",
+      "code": "URU",
+      "score": 4,
+      "pen": null,
+      "coach": "Alberto Suppici",
+      "formation": "2-3-5",
+      "color": "#38bdf8",
+      "textColor": "#09111f",
+      "xi": [
+        {
+          "num": 1,
+          "name": "E. Ballestrero",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "J. Nasazzi (C)",
+          "pos": "RB",
+          "x": 18,
+          "y": 30,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "E. Mascheroni",
+          "pos": "LB",
+          "x": 18,
+          "y": 70,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "J. L. Andrade",
+          "pos": "RH",
+          "x": 30,
+          "y": 20,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "L. Fernández",
+          "pos": "CH",
+          "x": 30,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "Á. Gestido",
+          "pos": "LH",
+          "x": 30,
+          "y": 80,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "P. Dorado",
+          "pos": "RW",
+          "x": 43,
+          "y": 12,
+          "badge": "⚽"
+        },
+        {
+          "num": 8,
+          "name": "H. Scarone",
+          "pos": "IR",
+          "x": 43,
+          "y": 31,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "H. Castro",
+          "pos": "CF",
+          "x": 46,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 10,
+          "name": "P. Cea",
+          "pos": "IL",
+          "x": 43,
+          "y": 69,
+          "badge": "⚽"
+        },
+        {
+          "num": 11,
+          "name": "S. Iriarte",
+          "pos": "LW",
+          "x": 43,
+          "y": 88,
+          "badge": "⚽"
+        }
+      ]
+    },
+    "away": {
+      "name": "Argentina",
+      "code": "ARG",
+      "score": 2,
+      "pen": null,
+      "coach": "Francisco Olazar",
+      "formation": "2-3-5",
+      "color": "#e0f2fe",
+      "textColor": "#0f172a",
+      "xi": [
+        {
+          "num": 1,
+          "name": "J. Botasso",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "J. Della Torre",
+          "pos": "RB",
+          "x": 82,
+          "y": 70,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "F. Paternoster",
+          "pos": "LB",
+          "x": 82,
+          "y": 30,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "J. Evaristo",
+          "pos": "RH",
+          "x": 70,
+          "y": 80,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "L. Monti",
+          "pos": "CH",
+          "x": 70,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "A. Suárez",
+          "pos": "LH",
+          "x": 70,
+          "y": 20,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "C. Peucelle",
+          "pos": "RW",
+          "x": 57,
+          "y": 88,
+          "badge": "⚽"
+        },
+        {
+          "num": 8,
+          "name": "F. Varallo",
+          "pos": "IR",
+          "x": 57,
+          "y": 69,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "G. Stábile",
+          "pos": "CF",
+          "x": 54,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 10,
+          "name": "M. Ferreira (C)",
+          "pos": "IL",
+          "x": 57,
+          "y": 31,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "M. Evaristo",
+          "pos": "LW",
+          "x": 57,
+          "y": 12,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Trận chung kết khai sinh lịch sử FIFA World Cup tại chảo lửa Centenario: hai đội tranh cãi về bóng thi đấu đến mức FIFA phải dùng bóng Argentina ở hiệp 1 (Argentina dẫn 2–1) và bóng Uruguay ở hiệp 2 — nơi Uruguay ghi liền 3 bàn để lên ngôi vô địch thế giới đầu tiên, ấn định bởi tiền đạo cụt một tay Héctor Castro.",
+    "tacticalAnalysis": [
+      [
+        "Giai thoại độc nhất vô nhị về 2 quả bóng thi đấu",
+        "Hiệp 1 dùng quả bóng \"Tiento\" của Argentina và đội khách chơi thanh thoát dẫn 2–1. Sang hiệp 2 dùng quả bóng \"T-Model\" nặng hơn của Uruguay, đội chủ nhà với thể lực vượt trội của José Leandro Andrade và Pedro Cea đã nghiền nát đối thủ."
+      ],
+      [
+        "Biểu tượng phi thường Héctor Castro",
+        "Bị mất cẳng tay phải từ năm 13 tuổi vì tai nạn cưa máy, trung phong Héctor Castro vẫn đánh đầu ấn định chiến thắng 4–2 ở phút 89 — khoảnh khắc bất tử của kỳ World Cup đầu tiên."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "12'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Pablo Dorado",
+        "type": "goal",
+        "title": "Pablo Dorado ghi bàn thắng đầu tiên lịch sử chung kết World Cup",
+        "note": "Cú sút chéo góc thấp xuyên qua hai chân thủ môn Botasso."
+      },
+      {
+        "min": "20'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Carlos Peucelle",
+        "type": "goal",
+        "title": "Peucelle gỡ hòa 1–1 cho Argentina",
+        "note": "Nhận đường chuyền của Ferreira, Peucelle dứt điểm cực mạnh."
+      },
+      {
+        "min": "37'",
+        "scoreH": 1,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Guillermo Stábile",
+        "type": "goal",
+        "title": "Vua phá lưới Stábile đưa Argentina dẫn 2–1",
+        "note": "Bàn thắng thứ 8 tại giải của Stábile giúp Argentina dẫn trước sau hiệp 1."
+      },
+      {
+        "min": "57'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Pedro Cea",
+        "type": "goal",
+        "title": "Đổi sang bóng Uruguay: Pedro Cea gỡ hòa 2–2!",
+        "note": "Scarone đánh gót tinh tế để Pedro Cea sút cận thành san bằng tỷ số."
+      },
+      {
+        "min": "68'",
+        "scoreH": 3,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Santos Iriarte",
+        "type": "goal",
+        "title": "Iriarte sút xa 25m đưa Uruguay dẫn 3–2!",
+        "note": "Cú sút uy lực từ ngoài vòng cấm khiến 68.000 khán giả Centenario vỡ òa."
+      },
+      {
+        "min": "89'",
+        "scoreH": 4,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "Héctor Castro",
+        "type": "goal",
+        "title": "Héctor Castro ấn định 4–2 — Uruguay vô địch World Cup đầu tiên!",
+        "note": "Cú đánh đầu dũng mãnh ở cột xa khép lại trận chung kết lịch sử."
+      }
+    ]
+  },
+  {
+    "id": "cm-ucl2025-inter-barca",
+    "title": "Inter Milan 4–3 FC Barcelona (HP, Chung Cuộc 7–6) — Đêm San Siro Điên Rồ Của Acerbi & Frattesi",
+    "competition": "Bán kết lượt về UEFA Champions League 2024/25",
+    "date": "06/05/2025",
+    "year": 2025,
+    "category": "ucl",
+    "stadium": "San Siro / Giuseppe Meazza, Milan (75.504 khán giả)",
+    "stadiumId": "std-sansiro",
+    "tacticalStyle": "3-5-2 Chuyển trạng thái (Inzaghi) vs 4-2-3-1 Bẫy việt vị dâng cao (Flick)",
+    "home": {
+      "name": "Inter Milan",
+      "code": "ITA",
+      "score": 4,
+      "pen": null,
+      "coach": "Simone Inzaghi",
+      "formation": "3-5-2",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "Y. Sommer",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 31,
+          "name": "Y. Bisseck",
+          "pos": "CB",
+          "x": 17,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "F. Acerbi",
+          "pos": "CB",
+          "x": 17,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 95,
+          "name": "A. Bastoni",
+          "pos": "CB",
+          "x": 17,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "D. Dumfries",
+          "pos": "RWB",
+          "x": 30,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 23,
+          "name": "N. Barella",
+          "pos": "RCM",
+          "x": 31,
+          "y": 34,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "H. Çalhanoğlu",
+          "pos": "CDM",
+          "x": 28,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 22,
+          "name": "H. Mkhitaryan",
+          "pos": "LCM",
+          "x": 31,
+          "y": 66,
+          "badge": ""
+        },
+        {
+          "num": 32,
+          "name": "F. Dimarco",
+          "pos": "LWB",
+          "x": 30,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "L. Martínez (C)",
+          "pos": "ST",
+          "x": 46,
+          "y": 35,
+          "badge": "⚽"
+        },
+        {
+          "num": 9,
+          "name": "M. Thuram",
+          "pos": "ST",
+          "x": 46,
+          "y": 65,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "FC Barcelona",
+      "code": "ESP",
+      "score": 3,
+      "pen": null,
+      "coach": "Hansi Flick",
+      "formation": "4-2-3-1",
+      "color": "#991b1b",
+      "textColor": "#facc15",
+      "xi": [
+        {
+          "num": 25,
+          "name": "W. Szczęsny",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 24,
+          "name": "E. García",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": "⚽"
+        },
+        {
+          "num": 2,
+          "name": "P. Cubarsí",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "Í. Martínez",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 35,
+          "name": "G. Martín",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 21,
+          "name": "F. de Jong (C)",
+          "pos": "CDM",
+          "x": 71,
+          "y": 65,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "Pedri",
+          "pos": "CDM",
+          "x": 71,
+          "y": 35,
+          "badge": ""
+        },
+        {
+          "num": 19,
+          "name": "L. Yamal",
+          "pos": "RW",
+          "x": 60,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "D. Olmo",
+          "pos": "CAM",
+          "x": 60,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 11,
+          "name": "Raphinha",
+          "pos": "LW",
+          "x": 60,
+          "y": 14,
+          "badge": "⚽"
+        },
+        {
+          "num": 7,
+          "name": "F. Torres",
+          "pos": "ST",
+          "x": 53,
+          "y": 50,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Sau trận lượt đi hòa 3–3 tại Montjuïc, trận lượt về tại San Siro trở thành cặp bán kết 13 bàn điên rồ bậc nhất lịch sử Champions League. Inter dẫn 2–0, Barca ngược dòng dẫn 3–2 phút 87, trung vệ 37 tuổi Francesco Acerbi lao lên đá tiền đạo gỡ hòa phút 90+3 trước khi Davide Frattesi ấn định 4–3 ở phút 99!",
+    "tacticalAnalysis": [
+      [
+        "Đánh vào sau lưng hàng thủ dâng cao của Hansi Flick",
+        "Hiệp 1 là bài học khai thác khoảng trống sau lưng bẫy việt vị của Inter: Dimarco – Dumfries liên tục phá bẫy giúp Lautaro Martínez (21') và Çalhanoğlu (45+1' pen) đưa Inter dẫn 2–0."
+      ],
+      [
+        "Màn ngược dòng rực lửa của Barca & cú chốt hạ hiệp phụ",
+        "Barca vùng lên ghi liền 3 bàn (Eric García 54', Dani Olmo 60', Raphinha 87'). Khi chỉ còn 2 phút bù giờ, trung vệ 37 tuổi Acerbi dâng lên như trung phong đệm bóng gỡ 3–3, và sự tỏa sáng của Yann Sommer trước Lamine Yamal + cú cứa lòng phút 99 của Frattesi đưa Inter vào chung kết!"
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "21'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Lautaro Martínez",
+        "type": "goal",
+        "title": "Lautaro Martínez mở tỷ số 1–0 cho Inter",
+        "note": "Dimarco cắt bóng chọc khe cho Dumfries căng ngang dọn cỗ cho đội trưởng Inter."
+      },
+      {
+        "min": "45+1'",
+        "scoreH": 2,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Hakan Çalhanoğlu",
+        "type": "goal",
+        "title": "Çalhanoğlu đá phạt đền nâng tỷ số 2–0",
+        "note": "Cubarsí phạm lỗi với Lautaro trong vòng cấm; Çalhanoğlu sút 11m lạnh lùng."
+      },
+      {
+        "min": "54'",
+        "scoreH": 2,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Eric García",
+        "type": "goal",
+        "title": "Eric García bắt vô-lê rút ngắn 1–2",
+        "note": "Gerard Martín tạt bóng từ biên trái để Eric García dứt điểm góc cao."
+      },
+      {
+        "min": "60'",
+        "scoreH": 2,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Dani Olmo",
+        "type": "goal",
+        "title": "Dani Olmo đánh đầu gỡ hòa 2–2!",
+        "note": "Lại là Gerard Martín kiến tạo mẫu mực giúp Barca san bằng tổng tỷ số 5–5."
+      },
+      {
+        "min": "87'",
+        "scoreH": 2,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Raphinha",
+        "type": "goal",
+        "title": "Raphinha đá bồi đưa Barca dẫn 3–2!",
+        "note": "Sommer cản cú sút đầu nhưng bất lực trước pha đá bồi chân phải của Raphinha."
+      },
+      {
+        "min": "90+3'",
+        "scoreH": 3,
+        "scoreA": 3,
+        "team": "home",
+        "actor": "Francesco Acerbi",
+        "type": "goal",
+        "title": "KHÔNG TƯỞNG PHÚT 90+3! Trung vệ 37 tuổi Acerbi gỡ hòa 3–3!",
+        "note": "Dumfries căng ngang từ biên phải để Acerbi dứt điểm một chạm góc gần như tiền đạo thực thụ!"
+      },
+      {
+        "min": "99'",
+        "scoreH": 4,
+        "scoreA": 3,
+        "team": "home",
+        "actor": "Davide Frattesi",
+        "type": "goal",
+        "title": "FRATTESI CỨA LÒNG PHÚT 99! Inter thắng 4–3 (Chung cuộc 7–6)!",
+        "note": "Thuram đi bóng kiến tạo cho Taremi nhả bóng để Frattesi cứa lòng chân trái khiến San Siro rung chuyển!"
+      }
+    ]
+  },
+  {
+    "id": "cm-ucl2025-final",
+    "title": "Paris Saint-Germain 5–0 Inter Milan — Chức Vô Địch C1 Lịch Sử & Kỷ Lục Cách Biệt Chung Kết",
+    "competition": "Chung kết UEFA Champions League 2024/25",
+    "date": "31/05/2025",
+    "year": 2025,
+    "category": "ucl",
+    "stadium": "Allianz Arena, Munich (64.327 khán giả)",
+    "stadiumId": "std-allianz",
+    "tacticalStyle": "4-3-3 Pressing tổng lực & hoán đổi vị trí (Luis Enrique) vs 3-5-2 (Inzaghi)",
+    "home": {
+      "name": "Paris Saint-Germain",
+      "code": "FRA",
+      "score": 5,
+      "pen": null,
+      "coach": "Luis Enrique",
+      "formation": "4-3-3",
+      "color": "#1e3a8a",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "G. Donnarumma",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "A. Hakimi",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": "⚽"
+        },
+        {
+          "num": 5,
+          "name": "Marquinhos (C)",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 51,
+          "name": "W. Pacho",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 25,
+          "name": "N. Mendes",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 87,
+          "name": "J. Neves",
+          "pos": "RCM",
+          "x": 31,
+          "y": 24,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "Vitinha",
+          "pos": "CDM",
+          "x": 29,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "F. Ruiz",
+          "pos": "LCM",
+          "x": 31,
+          "y": 76,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "D. Doué",
+          "pos": "RW",
+          "x": 45,
+          "y": 16,
+          "badge": "⚽⚽"
+        },
+        {
+          "num": 10,
+          "name": "O. Dembélé",
+          "pos": "ST",
+          "x": 46,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "K. Kvaratskhelia",
+          "pos": "LW",
+          "x": 45,
+          "y": 84,
+          "badge": "⚽"
+        }
+      ]
+    },
+    "away": {
+      "name": "Inter Milan",
+      "code": "ITA",
+      "score": 0,
+      "pen": null,
+      "coach": "Simone Inzaghi",
+      "formation": "3-5-2",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "Y. Sommer",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 28,
+          "name": "B. Pavard",
+          "pos": "CB",
+          "x": 83,
+          "y": 78,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "F. Acerbi",
+          "pos": "CB",
+          "x": 83,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 95,
+          "name": "A. Bastoni",
+          "pos": "CB",
+          "x": 83,
+          "y": 22,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "D. Dumfries",
+          "pos": "RWB",
+          "x": 70,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 23,
+          "name": "N. Barella",
+          "pos": "RCM",
+          "x": 69,
+          "y": 66,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "H. Çalhanoğlu",
+          "pos": "CDM",
+          "x": 72,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 22,
+          "name": "H. Mkhitaryan",
+          "pos": "LCM",
+          "x": 69,
+          "y": 34,
+          "badge": ""
+        },
+        {
+          "num": 32,
+          "name": "F. Dimarco",
+          "pos": "LWB",
+          "x": 70,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "L. Martínez (C)",
+          "pos": "ST",
+          "x": 54,
+          "y": 65,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "M. Thuram",
+          "pos": "ST",
+          "x": 54,
+          "y": 35,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Đêm lịch sử tại Munich khi Paris Saint-Germain đăng quang UEFA Champions League lần đầu tiên theo cách hủy diệt nhất mọi thời đại: thắng Inter Milan 5–0 — phá kỷ lục cách biệt lớn nhất lịch sử 70 năm chung kết Cúp C1/UCL, với màn trình diễn chói sáng 2 bàn + 1 kiến tạo của tài năng 19 tuổi Désiré Doué.",
+    "tacticalAnalysis": [
+      [
+        "Kiệt tác tập thể không siêu sao của Luis Enrique",
+        "Bộ ba tiền vệ Vitinha – João Neves – Fabián Ruiz bóp nghẹt hoàn toàn tuyến giữa Inter, trong khi Dembélé đá số 9 ảo kéo giãn bộ ba trung vệ để Hakimi, Doué và Kvaratskhelia liên tục đánh vào khoảng trống sau lưng wing-back."
+      ],
+      [
+        "Đêm đăng quang của thế hệ trẻ Paris",
+        "Tài năng 19 tuổi Désiré Doué kiến tạo cho Hakimi mở tỷ số phút 12 rồi tự mình lập cú đúp (20', 63'), trước khi Kvaratskhelia (73') và cầu thủ 19 tuổi Senny Mayulu (86') hoàn tất thắng lợi 5–0 vô tiền khoáng hậu."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "12'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Achraf Hakimi",
+        "type": "goal",
+        "title": "Hakimi mở tỷ số 1–0 vào lưới đội bóng cũ",
+        "note": "Vitinha chọc khe cho Doué căng ngang dọn cỗ để Hakimi đệm bóng cận thành."
+      },
+      {
+        "min": "20'",
+        "scoreH": 2,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Désiré Doué",
+        "type": "goal",
+        "title": "Désiré Doué nhân đôi cách biệt 2–0",
+        "note": "Dembélé chuyển cánh tốc độ cho Doué bắt vô-lê đập Dimarco đổi hướng bay vào lưới."
+      },
+      {
+        "min": "63'",
+        "scoreH": 3,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Désiré Doué",
+        "type": "goal",
+        "title": "Cú đúp lịch sử của tài năng 19 tuổi Doué (3–0)!",
+        "note": "Dembélé đánh gót cho Vitinha chọc khe tinh tế để Doué dứt điểm lạnh lùng góc gần."
+      },
+      {
+        "min": "73'",
+        "scoreH": 4,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Khvicha Kvaratskhelia",
+        "type": "goal",
+        "title": "Kvaratskhelia bứt tốc nâng tỷ số 4–0",
+        "note": "Dembélé chọc khe xuyên tuyến để ngôi sao người Gruzia đánh bại Sommer trong thế đối mặt."
+      },
+      {
+        "min": "86'",
+        "scoreH": 5,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Senny Mayulu",
+        "type": "goal",
+        "title": "Senny Mayulu ấn định 5–0 — Kỷ lục lịch sử chung kết C1!",
+        "note": "Barcola phối hợp bật tường để tài năng trẻ 19 tuổi Mayulu sút góc hẹp khép lại cú ăn ba vĩ đại của PSG."
+      }
+    ]
+  },
+  {
+    "id": "cm-ucl2005-chelsea-barca",
+    "title": "Chelsea 4–2 FC Barcelona (Chung Cuộc 5–4) — Cú Lắc Hông Ronaldinho & Đầu Đạn John Terry",
+    "competition": "Vòng 1/8 lượt về UEFA Champions League 2004/05",
+    "date": "08/03/2005",
+    "year": 2005,
+    "category": "ucl",
+    "stadium": "Stamford Bridge, London (42.450 khán giả)",
+    "stadiumId": "std-stamford-bridge",
+    "tacticalStyle": "4-3-3 Phản công tốc độ (Mourinho) vs 4-3-3 Nghệ thuật (Rijkaard)",
+    "home": {
+      "name": "Chelsea",
+      "code": "ENG",
+      "score": 4,
+      "pen": null,
+      "coach": "José Mourinho",
+      "formation": "4-3-3",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "P. Čech",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "P. Ferreira",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "R. Carvalho",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 26,
+          "name": "J. Terry (C)",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": "⚽"
+        },
+        {
+          "num": 13,
+          "name": "W. Gallas",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "C. Makélélé",
+          "pos": "CDM",
+          "x": 28,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 8,
+          "name": "F. Lampard",
+          "pos": "RCM",
+          "x": 32,
+          "y": 26,
+          "badge": "⚽"
+        },
+        {
+          "num": 10,
+          "name": "J. Cole",
+          "pos": "LCM",
+          "x": 32,
+          "y": 74,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "D. Duff",
+          "pos": "RW",
+          "x": 45,
+          "y": 16,
+          "badge": "⚽"
+        },
+        {
+          "num": 22,
+          "name": "E. Guðjohnsen",
+          "pos": "ST",
+          "x": 46,
+          "y": 50,
+          "badge": "⚽"
+        },
+        {
+          "num": 15,
+          "name": "M. Kežman",
+          "pos": "LW",
+          "x": 45,
+          "y": 84,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "FC Barcelona",
+      "code": "ESP",
+      "score": 2,
+      "pen": null,
+      "coach": "Frank Rijkaard",
+      "formation": "4-3-3",
+      "color": "#991b1b",
+      "textColor": "#facc15",
+      "xi": [
+        {
+          "num": 1,
+          "name": "V. Valdés",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "J. Belletti",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "C. Puyol (C)",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 23,
+          "name": "Oleguer",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 12,
+          "name": "G. van Bronckhorst",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "G. Gerard",
+          "pos": "CDM",
+          "x": 72,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "Xavi",
+          "pos": "RCM",
+          "x": 68,
+          "y": 74,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "Deco",
+          "pos": "LCM",
+          "x": 68,
+          "y": 26,
+          "badge": ""
+        },
+        {
+          "num": 24,
+          "name": "A. Iniesta",
+          "pos": "RW",
+          "x": 55,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 9,
+          "name": "S. Eto'o",
+          "pos": "ST",
+          "x": 54,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "Ronaldinho",
+          "pos": "LW",
+          "x": 55,
+          "y": 16,
+          "badge": "⚽⚽"
+        }
+      ]
+    },
+    "summary": "19 phút đầu là cơn cuồng phong 3–0 của Chelsea trước hàng thủ Barca; 20 phút tiếp theo là màn trình diễn ma thuật của Ronaldinho với cú lắc hông chích mũi giày đứng im bất tử gỡ 2–3 (Barca dẫn nhờ luật bàn thắng sân khách); trước khi đội trưởng John Terry đánh đầu quyết định phút 76 tại Stamford Bridge.",
+    "tacticalAnalysis": [
+      [
+        "19 phút phản công hủy diệt của José Mourinho",
+        "Thua 1–2 ở lượt đi tại Camp Nou, Mourinho cho Chelsea pressing phủ đầu cực rát, ghi liền 3 bàn chỉ trong 19 phút (Guðjohnsen 8', Lampard 17', Duff 19') nhờ tốc độ chuyển trạng thái chóng mặt."
+      ],
+      [
+        "Khoảnh khắc siêu thực của Ronaldinho & cú đánh đầu định mệnh",
+        "Cú lắc hông đứng yên tại chỗ rồi chích mũi giày vào góc chết của Ronaldinho phút 38 khiến Petr Čech chôn chân hoàn toàn. Nhưng bàn thắng đánh đầu từ quả phạt góc phút 76 của John Terry đã đưa Chelsea vào tứ kết trong trận cầu kinh điển nhất của cặp kỳ phùng địch thủ này."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "8'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Eiður Guðjohnsen",
+        "type": "goal",
+        "title": "Guðjohnsen mở tỷ số 1–0 sau pha phản công mẫu mực",
+        "note": "Mateja Kežman chọc khe để Guðjohnsen loại bỏ hậu vệ rồi sút tung lưới Valdés."
+      },
+      {
+        "min": "17'",
+        "scoreH": 2,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Frank Lampard",
+        "type": "goal",
+        "title": "Lampard đá bồi nâng tỷ số 2–0",
+        "note": "Valdés đẩy cú sút của Joe Cole đúng tầm băng vào của Lampard."
+      },
+      {
+        "min": "19'",
+        "scoreH": 3,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Damien Duff",
+        "type": "goal",
+        "title": "19 PHÚT 3–0! Damien Duff làm nổ tung Stamford Bridge!",
+        "note": "Joe Cole chọc khe xé toang hàng thủ Barca để Duff dứt điểm lạnh lùng."
+      },
+      {
+        "min": "27'",
+        "scoreH": 3,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Ronaldinho",
+        "type": "goal",
+        "title": "Ronaldinho rút ngắn 1–3 trên chấm phạt đền",
+        "note": "Ferreira để bóng chạm tay trong vòng cấm; Ronaldinho sút 11m chính xác."
+      },
+      {
+        "min": "38'",
+        "scoreH": 3,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Ronaldinho",
+        "type": "goal",
+        "title": "SIÊU PHẨM LẮC HÔNG BẤT TỬ CỦA RONALDINHO (3–2)!",
+        "note": "Đứng gần như bất động trước vòng cấm, Ronaldinho lắc hông hai nhịp rồi chích mũi giày đưa bóng đi thẳng vào góc chết khiến Čech đứng chôn chân!"
+      },
+      {
+        "min": "76'",
+        "scoreH": 4,
+        "scoreA": 2,
+        "team": "home",
+        "actor": "John Terry",
+        "type": "goal",
+        "title": "John Terry đánh đầu ấn định 4–2 (Chung cuộc 5–4)!",
+        "note": "Từ quả phạt góc của Damien Duff, đội trưởng John Terry bật cao đánh đầu hiểm hóc đưa Chelsea đi tiếp."
+      }
+    ]
+  },
+  {
+    "id": "cm-liverpool-alaves-2001",
+    "title": "Liverpool 5–4 Deportivo Alavés (Bàn Thắng Vàng) — Trận Chung Kết 9 Bàn Điên Rồ Nhất Thế Kỷ 21",
+    "competition": "Chung kết UEFA Cup 2001",
+    "date": "16/05/2001",
+    "year": 2001,
+    "category": "tactics",
+    "stadium": "Westfalenstadion, Dortmund (48.050 khán giả)",
+    "stadiumId": "std-signal-iduna",
+    "tacticalStyle": "4-4-2 Trực diện (Houllier) vs 5-3-2 Tấn công cảm tử (Mané)",
+    "home": {
+      "name": "Liverpool",
+      "code": "ENG",
+      "score": 5,
+      "pen": null,
+      "coach": "Gérard Houllier",
+      "formation": "4-4-2",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "S. Westerveld",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "M. Babbel",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": "⚽"
+        },
+        {
+          "num": 2,
+          "name": "S. Henchoz",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 12,
+          "name": "S. Hyypiä (C)",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 23,
+          "name": "J. Carragher",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "S. Gerrard",
+          "pos": "RM",
+          "x": 32,
+          "y": 16,
+          "badge": "⚽"
+        },
+        {
+          "num": 16,
+          "name": "D. Hamann",
+          "pos": "RCM",
+          "x": 31,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 21,
+          "name": "G. McAllister",
+          "pos": "LCM",
+          "x": 31,
+          "y": 62,
+          "badge": "⚽"
+        },
+        {
+          "num": 13,
+          "name": "D. Murphy",
+          "pos": "LM",
+          "x": 32,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "E. Heskey",
+          "pos": "ST",
+          "x": 46,
+          "y": 35,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "M. Owen",
+          "pos": "ST",
+          "x": 46,
+          "y": 65,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Deportivo Alavés",
+      "code": "ESP",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "score": 4,
+      "pen": null,
+      "coach": "José Manuel Esnal (Mané)",
+      "formation": "5-3-2",
+      "color": "#1d4ed8",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "M. Herrera",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "C. Contra",
+          "pos": "RWB",
+          "x": 76,
+          "y": 88,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "A. Karmona (C)",
+          "pos": "CB",
+          "x": 83,
+          "y": 70,
+          "badge": "🟥"
+        },
+        {
+          "num": 6,
+          "name": "Ó. Téllez",
+          "pos": "CB",
+          "x": 83,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "D. Eggen",
+          "pos": "CB",
+          "x": 83,
+          "y": 30,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "D. Geli",
+          "pos": "LWB",
+          "x": 76,
+          "y": 12,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "I. Tomić",
+          "pos": "RCM",
+          "x": 67,
+          "y": 72,
+          "badge": ""
+        },
+        {
+          "num": 16,
+          "name": "H. Desio",
+          "pos": "CDM",
+          "x": 69,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 18,
+          "name": "M. Astudillo",
+          "pos": "LCM",
+          "x": 67,
+          "y": 28,
+          "badge": ""
+        },
+        {
+          "num": 14,
+          "name": "J. Cruyff",
+          "pos": "ST",
+          "x": 54,
+          "y": 65,
+          "badge": "⚽"
+        },
+        {
+          "num": 9,
+          "name": "J. Moreno",
+          "pos": "ST",
+          "x": 54,
+          "y": 35,
+          "badge": "⚽⚽"
+        }
+      ]
+    },
+    "summary": "Hoàn tất cú ăn ba cúp (FA Cup, League Cup, UEFA Cup) mùa 2000/01, Liverpool và chú ngựa ô nhỏ bé Deportivo Alavés đã cống hiến trận chung kết cúp châu Âu điên rồ nhất thế kỷ 21 với 9 bàn thắng rượt đuổi nghẹt thở, 2 thẻ đỏ trong hiệp phụ và bàn thắng vàng phản lưới nhà ở phút 116 từ quả đá phạt của lão tướng Gary McAllister.",
+    "tacticalAnalysis": [
+      [
+        "Canh bạc tấn công cảm tử của Alavés",
+        "Bị dẫn 0–2 chỉ sau 16 phút, HLV Mané rút trung vệ Eggen ngay phút 22 để tung tiền đạo Iván Alonso — và ngay lập tức Alavés ghi bàn rút ngắn rồi gỡ hòa 3–3 chỉ trong 4 phút đầu hiệp 2 nhờ cú đúp của Javi Moreno."
+      ],
+      [
+        "Bậc thầy bóng chết 36 tuổi Gary McAllister",
+        "Khi tỷ số là 4–4 sau bàn đánh đầu phút 88 của Jordi Cruyff, lão tướng 36 tuổi Gary McAllister (cầu thủ hay nhất trận) tạo ra bước ngoặt bằng quả đá phạt xoáy khó chịu phút 116 buộc Delfí Geli đánh đầu phản lưới — Bàn Thắng Vàng!"
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "3'",
+        "scoreH": 1,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Markus Babbel",
+        "type": "goal",
+        "title": "Babbel đánh đầu mở tỷ số 1–0 ngay phút thứ 3",
+        "note": "Gary McAllister đá phạt chuẩn xác để Markus Babbel bật cao ghi bàn."
+      },
+      {
+        "min": "16'",
+        "scoreH": 2,
+        "scoreA": 0,
+        "team": "home",
+        "actor": "Steven Gerrard",
+        "type": "goal",
+        "title": "Gerrard nâng tỷ số 2–0",
+        "note": "Michael Owen chọc khe tinh tế để Gerrard băng xuống sút chéo góc."
+      },
+      {
+        "min": "26'",
+        "scoreH": 2,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Iván Alonso",
+        "type": "goal",
+        "title": "Alavés rút ngắn 1–2 ngay sau khi thay người mạo hiểm",
+        "note": "Iván Alonso vừa vào sân 4 phút đã đánh đầu tung lưới Westerveld."
+      },
+      {
+        "min": "40'",
+        "scoreH": 3,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Gary McAllister",
+        "type": "goal",
+        "title": "McAllister đá phạt đền nâng tỷ số 3–1",
+        "note": "Owen bị thủ môn Herrera phạm lỗi trong vòng cấm; McAllister dứt điểm gọn gàng."
+      },
+      {
+        "min": "47'",
+        "scoreH": 3,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Javi Moreno",
+        "type": "goal",
+        "title": "Javi Moreno đánh đầu rút ngắn 2–3",
+        "note": "Alavés khởi đầu hiệp 2 như vũ bão."
+      },
+      {
+        "min": "49'",
+        "scoreH": 3,
+        "scoreA": 3,
+        "team": "away",
+        "actor": "Javi Moreno",
+        "type": "goal",
+        "title": "2 PHÚT 2 BÀN! Javi Moreno đá phạt sệt gỡ hòa 3–3!",
+        "note": "Cú sút phạt chìm xuyên hàng rào san bằng cách biệt không tưởng."
+      },
+      {
+        "min": "72'",
+        "scoreH": 4,
+        "scoreA": 3,
+        "team": "home",
+        "actor": "Robbie Fowler",
+        "type": "goal",
+        "title": "Fowler cứa lòng đưa Liverpool dẫn 4–3",
+        "note": "Cầu thủ vào sân thay người đi bóng từ biên trái rồi cứa lòng góc xa."
+      },
+      {
+        "min": "88'",
+        "scoreH": 4,
+        "scoreA": 4,
+        "team": "away",
+        "actor": "Jordi Cruyff",
+        "type": "goal",
+        "title": "Jordi Cruyff đánh đầu gỡ hòa 4–4 phút 88!",
+        "note": "Con trai huyền thoại Johan Cruyff đánh đầu đưa trận chung kết vào hiệp phụ."
+      },
+      {
+        "min": "116'",
+        "scoreH": 5,
+        "scoreA": 4,
+        "team": "home",
+        "actor": "Delfí Geli (OG)",
+        "type": "goal",
+        "title": "BÀN THẮNG VÀNG PHÚT 116! Liverpool thắng 5–4!",
+        "note": "Quả đá phạt xoáy của Gary McAllister khiến Delfí Geli đánh đầu ngược phản lưới nhà, kết thúc trận chung kết vĩ đại!"
+      }
+    ]
+  },
+  {
+    "id": "cm-arsenal-manutd-1999",
+    "title": "Arsenal 1–2 Manchester United (HP) — Schmeichel Cản 11m & Pha Solo Bất Tử Của Ryan Giggs",
+    "competition": "Đá lại Bán kết FA Cup 1999",
+    "date": "14/04/1999",
+    "year": 1999,
+    "category": "tactics",
+    "stadium": "Villa Park, Birmingham (39.217 khán giả)",
+    "stadiumId": "",
+    "tacticalStyle": "4-4-2 Kỷ luật phòng ngự (Wenger) vs 4-4-2 Quả cảm 10 người (Ferguson)",
+    "home": {
+      "name": "Arsenal",
+      "code": "ENG",
+      "score": 1,
+      "pen": null,
+      "coach": "Arsène Wenger",
+      "formation": "4-4-2",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "D. Seaman",
+          "pos": "GK",
+          "x": 7,
+          "y": 50,
+          "badge": ""
+        },
+        {
+          "num": 2,
+          "name": "L. Dixon",
+          "pos": "RB",
+          "x": 17,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "M. Keown",
+          "pos": "CB",
+          "x": 17,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "T. Adams (C)",
+          "pos": "CB",
+          "x": 17,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 3,
+          "name": "N. Winterburn",
+          "pos": "LB",
+          "x": 17,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "R. Parlour",
+          "pos": "RM",
+          "x": 32,
+          "y": 16,
+          "badge": ""
+        },
+        {
+          "num": 4,
+          "name": "P. Vieira",
+          "pos": "RCM",
+          "x": 31,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 17,
+          "name": "E. Petit",
+          "pos": "LCM",
+          "x": 31,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 11,
+          "name": "M. Overmars",
+          "pos": "LM",
+          "x": 32,
+          "y": 84,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "D. Bergkamp",
+          "pos": "ST",
+          "x": 45,
+          "y": 35,
+          "badge": "⚽"
+        },
+        {
+          "num": 9,
+          "name": "N. Anelka",
+          "pos": "ST",
+          "x": 46,
+          "y": 65,
+          "badge": ""
+        }
+      ]
+    },
+    "away": {
+      "name": "Manchester United",
+      "code": "ENG",
+      "score": 2,
+      "pen": null,
+      "coach": "Sir Alex Ferguson",
+      "formation": "4-4-2",
+      "color": "#b91c1c",
+      "textColor": "#ffffff",
+      "xi": [
+        {
+          "num": 1,
+          "name": "P. Schmeichel",
+          "pos": "GK",
+          "x": 93,
+          "y": 50,
+          "badge": "🧤"
+        },
+        {
+          "num": 2,
+          "name": "G. Neville",
+          "pos": "RB",
+          "x": 83,
+          "y": 86,
+          "badge": ""
+        },
+        {
+          "num": 5,
+          "name": "R. Johnsen",
+          "pos": "CB",
+          "x": 83,
+          "y": 62,
+          "badge": ""
+        },
+        {
+          "num": 6,
+          "name": "J. Stam",
+          "pos": "CB",
+          "x": 83,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 12,
+          "name": "P. Neville",
+          "pos": "LB",
+          "x": 83,
+          "y": 14,
+          "badge": ""
+        },
+        {
+          "num": 7,
+          "name": "D. Beckham",
+          "pos": "RM",
+          "x": 68,
+          "y": 84,
+          "badge": "⚽"
+        },
+        {
+          "num": 16,
+          "name": "R. Keane (C)",
+          "pos": "RCM",
+          "x": 69,
+          "y": 62,
+          "badge": "🟥"
+        },
+        {
+          "num": 8,
+          "name": "N. Butt",
+          "pos": "LCM",
+          "x": 69,
+          "y": 38,
+          "badge": ""
+        },
+        {
+          "num": 15,
+          "name": "J. Blomqvist",
+          "pos": "LM",
+          "x": 68,
+          "y": 16,
+          "badge": ""
+        },
+        {
+          "num": 10,
+          "name": "T. Sheringham",
+          "pos": "ST",
+          "x": 55,
+          "y": 65,
+          "badge": ""
+        },
+        {
+          "num": 20,
+          "name": "O. G. Solskjær",
+          "pos": "ST",
+          "x": 54,
+          "y": 35,
+          "badge": ""
+        }
+      ]
+    },
+    "summary": "Trận đấu bản lề mở đường cho cú ăn ba lịch sử 1999 của Manchester United: sau khi Roy Keane bị truất quyền thi đấu phút 74, Peter Schmeichel bay người cản phá quả phạt đền phút 90 của Dennis Bergkamp, trước khi Ryan Giggs cướp bóng từ đường chuyền hỏng của Patrick Vieira rồi solo qua 5 hậu vệ Arsenal sút tung nóc lưới ở phút 109!",
+    "tacticalAnalysis": [
+      [
+        "Tinh thần không bao giờ đầu hàng khi chỉ còn 10 người",
+        "Mất đội trưởng Roy Keane phút 74 trước nhà ĐKVĐ cú đúp Arsenal, Man United co cụm phòng ngự thép với Jaap Stam – Ronny Johnsen và thủ thành Peter Schmeichel cản phá cú sút 11m phút 90 của Bergkamp."
+      ],
+      [
+        "Bàn thắng solo vĩ đại nhất lịch sử FA Cup (phút 109)",
+        "Phút 109 hiệp phụ, Ryan Giggs cắt đường chuyền ngang của Vieira từ vạch giữa sân, dốc bóng 60m vượt qua Lee Dixon (2 lần), Martin Keown và Tony Adams rồi nã đại bác chân trái vào nóc lưới Seaman — khoảnh khắc bất tử trong lịch sử bóng đá Anh."
+      ]
+    ],
+    "timeline": [
+      {
+        "min": "17'",
+        "scoreH": 0,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "David Beckham",
+        "type": "goal",
+        "title": "Beckham cứa lòng từ 25m mở tỷ số 1–0",
+        "note": "Sheringham nhả bóng để David Beckham tung cú cứa lòng chân phải hiểm hóc hạ gục Seaman."
+      },
+      {
+        "min": "69'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "home",
+        "actor": "Dennis Bergkamp",
+        "type": "goal",
+        "title": "Bergkamp sút xa chạm Stam gỡ hòa 1–1",
+        "note": "Cú sút xa của Bergkamp khẽ chạm chân Jaap Stam đổi hướng đánh bại Schmeichel."
+      },
+      {
+        "min": "74'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Roy Keane",
+        "type": "card",
+        "title": "Đội trưởng Roy Keane nhận thẻ đỏ!",
+        "note": "Nhận thẻ vàng thứ hai sau pha phạm lỗi với Marc Overmars, đẩy Man United vào thế 10 người."
+      },
+      {
+        "min": "90'",
+        "scoreH": 1,
+        "scoreA": 1,
+        "team": "away",
+        "actor": "Peter Schmeichel",
+        "type": "save",
+        "title": "SCHMEICHEL CẢN PHẠT ĐỀN PHÚT 90 CỦA BERGKAMP!",
+        "note": "Phil Neville phạm lỗi với Ray Parlour nhưng Schmeichel đổ người xuất sắc cứu cú ăn ba của Man United!"
+      },
+      {
+        "min": "109'",
+        "scoreH": 1,
+        "scoreA": 2,
+        "team": "away",
+        "actor": "Ryan Giggs",
+        "type": "goal",
+        "title": "SIÊU PHẨM SOLO QUA 5 HẬU VỆ CỦA RYAN GIGGS (2–1)!",
+        "note": "Cướp bóng từ Vieira ở giữa sân, Giggs dốc bóng 60m vượt qua toàn bộ hàng thủ Arsenal rồi sút cháy nóc lưới Seaman!"
       }
     ]
   }

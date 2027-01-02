@@ -2764,7 +2764,7 @@
 
     function cmTeamBadge(team, cls, matchComp) {
       if (!team) return '';
-      const isClubComp = /champions league|cúp c1|cúp c2|europa|la liga|ngoại hạng|premier league|serie a|bundesliga|ligue 1|libertadores|club world cup|intercontinental/i.test(matchComp || '');
+      const isClubComp = /champions league|cúp c1|cúp c2|uefa cup|europa|fa cup|la liga|ngoại hạng|premier league|serie a|bundesliga|ligue 1|libertadores|club world cup|intercontinental/i.test(matchComp || '');
       const clubLogo = team.logo || (isClubComp && (
         (window.CLUB_CHAMPION_LOGOS && window.CLUB_CHAMPION_LOGOS[team.name]) ||
         (window.CLUB_LOGOS_MAP && window.CLUB_LOGOS_MAP[team.name])
@@ -2955,20 +2955,23 @@
       const isPenEv = /^pen$/i.test(String(ev.min || '').trim()) && matchPens.length > 0;
 
       root.innerHTML = `
-        <div class="hc-toolbar">
-          <div class="chip-row">
+        <div class="hc-toolbar cm-toolbar">
+          <div class="cm-toolbar-top">
+            <div class="search-box cm-search-box">
+              <input type="text" id="cmClassicSearch" value="${esc(state.q)}" placeholder="Tìm Đêm Istanbul, Maracanazo, Bern 1954, Thường Châu..." autocomplete="off" />
+            </div>
+            <span class="cm-toolbar-count">Hiển thị <strong>${list.length}</strong> / ${items.length} trận</span>
+          </div>
+          <div class="chip-row cm-toolbar-chips">
             ${[
-              ['ALL', `Tất cả (${items.length} trận bất hủ)`],
+              ['ALL', `Tất cả (${items.length})`],
               ['worldcup', 'FIFA World Cup'],
               ['euro', 'UEFA EURO'],
               ['copa', 'Copa América'],
-              ['ucl', 'Cúp C1 / Champions League'],
+              ['ucl', 'Cúp C1 / UCL'],
               ['vietnam', 'Hùng Ca Việt Nam'],
-              ['tactics', 'Kiệt Tác Chiến Thuật & Kinh Điển CLB']
+              ['tactics', 'Chiến Thuật & Kinh Điển CLB']
             ].map(([id, lbl]) => `<button type="button" class="chip sm ${state.cat === id ? 'active' : ''}" data-cm-cat="${id}">${esc(lbl)}</button>`).join('')}
-          </div>
-          <div class="search-box" style="max-width:320px;">
-            <input type="text" id="cmClassicSearch" value="${esc(state.q)}" placeholder="Tìm Đêm Istanbul, Maracanazo, Bern 1954, Thường Châu..." autocomplete="off" />
           </div>
         </div>
 
