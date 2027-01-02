@@ -7567,9 +7567,84 @@ textarea {
 .tm-gcal-btn:hover { background: var(--gold); color: #090d16; }
 
 @media (max-width: 960px) {
-  .gm-guesser-grid, .sq-builder-grid, .h2h-arena, .evo-stage, .cm-rankings-grid { grid-template-columns: 1fr; }
+  .gm-guesser-grid, .sq-builder-grid, .evo-stage, .cm-rankings-grid { grid-template-columns: 1fr; }
   .sim-ko-grid { grid-template-columns: 1fr 1fr; }
   .cm-tier-row { grid-template-columns: 1fr; }
+
+  /* Mobile Side-by-Side H2H: Card A | Card B on row 1, Metrics full-width on row 2 */
+  .h2h-arena {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+    align-items: stretch;
+  }
+  .h2h-arena > .h2h-player-card:first-child { order: 1; }
+  .h2h-arena > .h2h-player-card:last-child { order: 2; }
+  .h2h-arena > .h2h-metrics { grid-column: 1 / -1; order: 3; padding: 14px 12px; }
+  .h2h-player-card { padding: 12px 10px; border-radius: 14px; }
+  .h2h-player-card h3 { font-size: 0.92rem; line-height: 1.3; margin: 6px 0 4px; }
+  .h2h-p-sub { font-size: 0.72rem; line-height: 1.35; }
+  .h2h-p-img { width: 78px; height: 78px; margin: 0 auto 8px; }
+  .h2h-n-titles { font-size: 0.74rem; gap: 4px; }
+  .h2h-n-kit img { max-height: 92px; }
+
+  /* Mobile Side-by-Side Kit Compare: Jersey A | Jersey B */
+  .compare-arena {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .compare-column {
+    padding: 10px 8px;
+    border-radius: 14px;
+  }
+  .compare-fed-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-bottom: 8px;
+  }
+  .compare-fed-left { gap: 6px; width: 100%; }
+  .compare-fed-left img { width: 28px; height: 28px; border-radius: 6px; padding: 2px; }
+  .compare-fed-left strong { font-size: 0.78rem; line-height: 1.25; }
+  .compare-fed-left small { display: none; }
+  .compare-fed-head .kit-type-pill { font-size: 0.66rem; padding: 2px 7px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .compare-kit-title {
+    font-size: 0.82rem;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    min-height: 2.6em;
+  }
+  .compare-visual-pair {
+    grid-template-columns: 1fr;
+    padding: 8px 4px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+  }
+  .compare-real-thumb,
+  .compare-visual-pair img {
+    height: 150px;
+    max-height: 150px;
+    padding: 4px;
+  }
+  .compare-detail-actions { margin: 0 0 8px; }
+  .compare-detail-actions button { font-size: 0.72rem; padding: 5px 10px; }
+  .compare-table tr {
+    display: flex;
+    flex-direction: column;
+    padding: 6px 0;
+  }
+  .compare-table th {
+    width: 100%;
+    padding: 0 0 2px;
+    font-size: 0.68rem;
+    color: var(--text-soft);
+  }
+  .compare-table td {
+    width: 100%;
+    padding: 0;
+    font-size: 0.76rem;
+    line-height: 1.38;
+    word-break: break-word;
+  }
 }
 
 /* ===== BIỂU ĐỒ ĐIỂM FIFA TRONG MODAL TỪNG QUỐC GIA + THÔNG BÁO MINI-GAME ===== */
