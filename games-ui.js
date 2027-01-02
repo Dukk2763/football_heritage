@@ -797,7 +797,7 @@
         <div class="fh-cp-head">
           <div class="fh-cp-title-wrap">
             <span class="eyebrow">CAREER PATH · 5 LƯỢT ĐOÁN</span>
-            <h3>🧭 Đoán Cầu Thủ Qua Hành Trình Sự Nghiệp</h3>
+            <h3>Đoán Cầu Thủ Qua Hành Trình Sự Nghiệp</h3>
             <p class="muted">Nhìn logo CLB &amp; mốc năm thi đấu theo thứ tự thời gian để tìm ra danh tính cầu thủ!</p>
           </div>
           <div class="fh-cp-stats">
@@ -810,8 +810,8 @@
 
         <div class="fh-cp-mode-bar">
           <div class="chip-row">
-            <button type="button" class="chip sm ${cpState.mode === 'daily' ? 'active' : ''}" data-cp-mode="daily">📅 Thử thách hôm nay (${todayKey()})</button>
-            <button type="button" class="chip sm ${cpState.mode === 'endless' ? 'active' : ''}" data-cp-mode="endless">♾ Chơi tự do (${CAREER_POOL.length} danh thủ)</button>
+            <button type="button" class="chip sm ${cpState.mode === 'daily' ? 'active' : ''}" data-cp-mode="daily">Thử thách hôm nay (${todayKey()})</button>
+            <button type="button" class="chip sm ${cpState.mode === 'endless' ? 'active' : ''}" data-cp-mode="endless">Chơi tự do (${CAREER_POOL.length} danh thủ)</button>
           </div>
           <div class="fh-cp-tries-box">
             <div class="fh-cp-dots">${lifeDots}</div>
@@ -917,7 +917,7 @@
               <p class="muted" style="margin:4px 0 12px;">${esc(target.hint)}</p>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button type="button" class="btn-gold btn-sm" id="fhCpNextBtn">▶ Câu tiếp theo (Ngẫu nhiên)</button>
-                <button type="button" class="btn-ghost btn-sm" id="fhCpShareBtn">📋 Copy kết quả</button>
+                <button type="button" class="btn-ghost btn-sm" id="fhCpShareBtn">Copy kết quả</button>
               </div>
             </div>
           </div>
@@ -1080,7 +1080,7 @@
     container.querySelector('#fhCpShareBtn')?.addEventListener('click', (e) => {
       const grid = cpState.guesses.map((g) => (g.ok ? '🟩' : '🟥')).join('');
       const msg = `Football Heritage · Career Path (${cpState.mode === 'daily' ? todayKey() : 'Tự do'})\n${grid} (${cpState.status === 'won' ? cpState.guesses.length + '/5' : 'X/5'})\nĐáp án: ${target.name}`;
-      navigator.clipboard?.writeText(msg).then(() => { e.target.textContent = '✅ Đã copy!'; }).catch(() => {});
+      navigator.clipboard?.writeText(msg).then(() => { e.target.textContent = 'Đã copy!'; }).catch(() => {});
     });
   }
 
@@ -1179,7 +1179,7 @@
             <div class="fh-prof-bar"><div class="fh-prof-bar-fill" style="width:${m.pct}%"></div></div>
           </div>
           <div class="fh-prof-actions">
-            <button type="button" class="btn-gold btn-xs" onclick="window.__kitRouter?.go('quiz');window.__showGame?.('career')">🧭 Chơi Career Path</button>
+            <button type="button" class="btn-gold btn-xs" onclick="window.__kitRouter?.go('quiz');window.__showGame?.('career')">Chơi Career Path</button>
             <button type="button" class="btn-ghost btn-xs" onclick="window.__openBookmarksModal?.()">★ Mục Yêu Thích (${m.bookmarks.length})</button>
           </div>
         </div>
@@ -1194,7 +1194,7 @@
         </div>
 
         <div class="fh-prof-badges-head">
-          <h4>🏅 Bộ Huy Hiệu Thành Tích (${unlocked}/${m.badges.length} đã mở khóa)</h4>
+          <h4>Bộ Huy Hiệu Thành Tích (${unlocked}/${m.badges.length} đã mở khóa)</h4>
         </div>
         <div class="fh-prof-badges-grid">
           ${m.badges.map((b) => `
@@ -1650,7 +1650,7 @@
         <div class="gm-head">
           <div>
             <span class="eyebrow">CHẾ ĐỘ VÔ TẬN • ÁO ĐẤU CLB 5 CHÂU LỤC (9X – 26/27)</span>
-            <h3>🏟️ Đoán Câu Lạc Bộ &amp; Mùa Giải Qua Áo Đấu Thực Tế</h3>
+            <h3>Đoán Câu Lạc Bộ &amp; Mùa Giải Qua Áo Đấu Thực Tế</h3>
             <p class="muted">Logo CLB, hãng áo và nhà tài trợ ngực đã bị <strong>làm mờ</strong>! Bạn có <strong>${cgState.maxTries} lượt đoán</strong> tên CLB và mùa giải (sai số ±1 mùa giải vẫn tính thắng).</p>
           </div>
           <div class="gm-stat-pills">
@@ -1664,8 +1664,8 @@
         <div class="gm-sub-bar">
           <strong>♾️ Chế độ luyện tập Áo CLB không giới hạn lượt chơi mỗi ngày</strong>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${!revealed ? `<button class="btn-ghost btn-sm" id="gmClubHintBtn" ${cgState.hintLevel >= 2 ? 'disabled' : ''}>💡 Gợi ý (${cgState.hintLevel}/2) · Miễn phí</button>` : ''}
-            <button class="btn-gold btn-sm" id="gmNewClubRoundBtn">🔄 Ván CLB mới</button>
+            ${!revealed ? `<button class="btn-ghost btn-sm" id="gmClubHintBtn" ${cgState.hintLevel >= 2 ? 'disabled' : ''}>Gợi ý (${cgState.hintLevel}/2) · Miễn phí</button>` : ''}
+            <button class="btn-gold btn-sm" id="gmNewClubRoundBtn">Ván CLB mới</button>
           </div>
         </div>
 
@@ -1701,16 +1701,16 @@
                     <input type="text" id="gmClubYearInp" value="${esc(curSeasonLbl)}" placeholder="vd: 98/99, 25/26, 26/27" style="width:92px;text-align:center;" required />
                   </div>
                 </div>
-                <button type="submit" class="btn-gold">🚀 Kiểm tra đáp án CLB (Lượt ${cgState.guesses.length + 1}/${cgState.maxTries})</button>
+                <button type="submit" class="btn-gold">Kiểm tra đáp án CLB (Lượt ${cgState.guesses.length + 1}/${cgState.maxTries})</button>
                 ${cgState.errMsg ? `<div class="gm-err-msg">⚠️ ${esc(cgState.errMsg)}</div>` : ''}
               </form>` : `
               <div class="gm-result-banner ${cgState.status}">
-                <h4>${cgState.status === 'won' ? '🎉 XUẤT SẮC! BẠN ĐÃ ĐOÁN ĐÚNG ÁO CLB!' : '💔 HẾT LƯỢT! ĐÁP ÁN CHÍNH XÁC LÀ:'}</h4>
+                <h4>${cgState.status === 'won' ? 'XUẤT SẮC! BẠN ĐÃ ĐOÁN ĐÚNG ÁO CLB!' : 'HẾT LƯỢT! ĐÁP ÁN CHÍNH XÁC LÀ:'}</h4>
                 <p><strong>🏟️ CLB ${esc(t.countryName)} — Mùa ${esc(targetSeason)} (${esc(t.type)})</strong> · Hãng ${esc(t.brandName)}</p>
                 <p class="muted" style="font-size:.84rem;margin-top:4px;">${esc(t.tournament)}</p>
                 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
-                  <button class="btn-ghost btn-sm" data-open-kit="${esc(t.id)}">🔍 Xem chi tiết mẫu áo</button>
-                  <button class="btn-gold btn-sm" id="gmPlayNextClubBtn">🔄 Đoán tiếp áo CLB khác →</button>
+                  <button class="btn-ghost btn-sm" data-open-kit="${esc(t.id)}">Xem chi tiết mẫu áo</button>
+                  <button class="btn-gold btn-sm" id="gmPlayNextClubBtn">Đoán tiếp áo CLB khác →</button>
                 </div>
               </div>`}
 
@@ -1739,10 +1739,10 @@
   function renderKitGuesser() {
     const scopeTabsHtml = `
       <div class="gm-scope-switch" id="gmGuesserScopeBar" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
-        <button type="button" class="chip ${guesserScope === 'nations' ? 'active' : ''}" data-gscope="nations">🌐 Đoán Áo ĐTQG (Thử thách Ngày)</button>
-        <button type="button" class="chip ${guesserScope === 'clubs' ? 'active' : ''}" data-gscope="clubs">🔥 Tất Cả CLB (${getClubGuesserPool('clubs').length} áo)</button>
-        <button type="button" class="chip ${guesserScope === 'world-clubs' ? 'active' : ''}" data-gscope="world-clubs">🏟️ CLB Thế Giới (${getClubGuesserPool('world-clubs').length} áo)</button>
-        <button type="button" class="chip ${guesserScope === 'vn-clubs' ? 'active' : ''}" data-gscope="vn-clubs">🇻🇳 CLB Việt Nam (${getClubGuesserPool('vn-clubs').length} áo)</button>
+        <button type="button" class="chip ${guesserScope === 'nations' ? 'active' : ''}" data-gscope="nations">Đoán Áo ĐTQG (Thử thách Ngày)</button>
+        <button type="button" class="chip ${guesserScope === 'clubs' ? 'active' : ''}" data-gscope="clubs">Tất Cả CLB (${getClubGuesserPool('clubs').length} áo)</button>
+        <button type="button" class="chip ${guesserScope === 'world-clubs' ? 'active' : ''}" data-gscope="world-clubs">CLB Thế Giới (${getClubGuesserPool('world-clubs').length} áo)</button>
+        <button type="button" class="chip ${guesserScope === 'vn-clubs' ? 'active' : ''}" data-gscope="vn-clubs">CLB Việt Nam (${getClubGuesserPool('vn-clubs').length} áo)</button>
       </div>`;
     if (isClubGuesserScope(guesserScope)) return renderClubKitGuesser(scopeTabsHtml);
     const t = gState.target;
@@ -1757,7 +1757,7 @@
         <div class="gm-head">
           <div>
             <span class="eyebrow">WORDLE BÓNG ĐÁ • MỖI NGÀY 1 CHIẾC ÁO</span>
-            <h3>👕 Đoán Đội Tuyển &amp; Năm Phát Hành Qua Áo Đấu</h3>
+            <h3>Đoán Đội Tuyển &amp; Năm Phát Hành Qua Áo Đấu</h3>
             <p class="muted">Logo đội tuyển và logo hãng sản xuất đã bị <strong>làm mờ</strong>! Bạn có <strong>${gState.maxTries} lượt đoán</strong> tên ĐTQG và năm phát hành (sai số ±1 năm vẫn tính thắng).</p>
           </div>
           <div class="gm-stat-pills">
@@ -1771,7 +1771,7 @@
         <div class="gm-sub-bar">
           <strong>📅 Thử thách ${TODAY_KEY.slice(8)}/${TODAY_KEY.slice(5,7)} · 1 ván mỗi ngày</strong>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${!revealed ? `<button class="btn-ghost btn-sm" id="gmHintBtn" ${gState.hintLevel >= 2 ? 'disabled' : ''}>💡 Gợi ý (${gState.hintLevel}/2) · −3 điểm</button>` : ''}
+            ${!revealed ? `<button class="btn-ghost btn-sm" id="gmHintBtn" ${gState.hintLevel >= 2 ? 'disabled' : ''}>Gợi ý (${gState.hintLevel}/2) · −3 điểm</button>` : ''}
 
           </div>
         </div>
@@ -1808,15 +1808,15 @@
                     <input type="number" id="gmYearInp" min="1930" max="2026" value="${esc(gState.yearInput)}" required />
                   </div>
                 </div>
-                <button type="submit" class="btn-gold">🚀 Kiểm tra đáp án (Lượt ${gState.guesses.length + 1}/${gState.maxTries}) · +${kitReward(gState.guesses.length+1)} điểm</button>
+                <button type="submit" class="btn-gold">Kiểm tra đáp án (Lượt ${gState.guesses.length + 1}/${gState.maxTries}) · +${kitReward(gState.guesses.length+1)} điểm</button>
                 ${gState.errMsg ? `<div class="gm-err-msg">⚠️ ${esc(gState.errMsg)}</div>` : ''}
               </form>` : `
               <div class="gm-result-banner ${gState.status}">
-                <h4>${gState.status === 'won' ? '🎉 XUẤT SẮC! BẠN ĐÃ ĐOÁN ĐÚNG!' : '💔 HẾT LƯỢT! ĐÁP ÁN CHÍNH XÁC LÀ:'}</h4>
+                <h4>${gState.status === 'won' ? 'XUẤT SẮC! BẠN ĐÃ ĐOÁN ĐÚNG!' : 'HẾT LƯỢT! ĐÁP ÁN CHÍNH XÁC LÀ:'}</h4>
                 <p>Thưởng <strong>+${gState.reward} điểm</strong> · Gợi ý −${gState.hintLevel*hintCost} điểm</p>
                 <p><strong>${esc(t.countryFlag)} ${esc(answer)} — ${t.year} (${esc(t.type)})</strong> · Hãng ${esc(t.brandName)}</p>
                 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
-                  <button class="btn-ghost btn-sm" data-open-kit="${esc(t.id)}">🔍 Xem chi tiết mẫu áo</button>
+                  <button class="btn-ghost btn-sm" data-open-kit="${esc(t.id)}">Xem chi tiết mẫu áo</button>
                   <span>Quay lại ngày mai để đoán áo mới.</span>
                 </div>
               </div>`}
@@ -2172,15 +2172,15 @@
         <div class="gm-head">
           <div>
             <span class="eyebrow">XÂY DỰNG ĐỘI HÌNH TRONG MƠ • XUẤT ẢNH PNG</span>
-            <h3>⚽ Dream Squad Builder — ${allPlayers.length} cầu thủ</h3>
+            <h3>Dream Squad Builder — ${allPlayers.length} cầu thủ</h3>
             <p class="muted">Kéo thả cầu thủ từ cột bên phải vào sân (hoặc bấm chọn vị trí rồi bấm cầu thủ), chọn mẫu áo thi đấu và xuất file ảnh PNG có watermark <strong>FootballHeritage</strong> để chia sẻ Facebook/TikTok!</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn-ghost btn-sm" id="sqAutoBtn">⚡ Gợi ý Đội hình</button>
+            <button class="btn-ghost btn-sm" id="sqAutoBtn">Gợi ý Đội hình</button>
             <button class="btn-ghost btn-sm" id="sqSave">Lưu XI</button>
             <button class="btn-ghost btn-sm" id="sqRestore">Tải XI</button>
-            <button class="btn-ghost btn-sm" id="sqClearBtn">🗑 Xóa sân</button>
-            <button class="btn-gold btn-sm" id="sqExportBtn">📸 Xuất Ảnh PNG Chia Sẻ</button>
+            <button class="btn-ghost btn-sm" id="sqClearBtn">Xóa sân</button>
+            <button class="btn-gold btn-sm" id="sqExportBtn">Xuất Ảnh PNG Chia Sẻ</button>
           </div>
         </div>
 
@@ -2303,12 +2303,12 @@
 
     root.innerHTML = `
       <div class="gm-mode-tabs" id="gmModeTabs">
-        <button class="seg-btn ${activeMode === 'guesser' ? 'active' : ''}" data-gmode="guesser">👕 Đoán Áo Đấu (ĐTQG &amp; CLB)</button>
-        <button class="seg-btn ${activeMode === 'career' ? 'active' : ''}" data-gmode="career">🧭 Đoán Cầu Thủ (Career Path)</button>
-        <button class="seg-btn ${activeMode === 'squad' ? 'active' : ''}" data-gmode="squad">⚽ Đội Hình Trong Mơ</button>
-        <button class="seg-btn ${activeMode === 'simulator' ? 'active' : ''}" data-gmode="simulator">🏆 Giả Lập Nhánh Đấu</button>
-        <button class="seg-btn ${activeMode === 'classic' ? 'active' : ''}" data-gmode="classic">🎯 Trắc Nghiệm 4 Đáp Án</button>
-        <button class="seg-btn ${activeMode === 'album' ? 'active' : ''}" data-gmode="album">🎁 Mở pack & Album</button>
+        <button class="seg-btn ${activeMode === 'guesser' ? 'active' : ''}" data-gmode="guesser">Đoán Áo Đấu (ĐTQG &amp; CLB)</button>
+        <button class="seg-btn ${activeMode === 'career' ? 'active' : ''}" data-gmode="career">Đoán Cầu Thủ (Career Path)</button>
+        <button class="seg-btn ${activeMode === 'squad' ? 'active' : ''}" data-gmode="squad">Đội Hình Trong Mơ</button>
+        <button class="seg-btn ${activeMode === 'simulator' ? 'active' : ''}" data-gmode="simulator">Giả Lập Nhánh Đấu</button>
+        <button class="seg-btn ${activeMode === 'classic' ? 'active' : ''}" data-gmode="classic">Trắc Nghiệm 4 Đáp Án</button>
+        <button class="seg-btn ${activeMode === 'album' ? 'active' : ''}" data-gmode="album">Mở pack & Album</button>
       </div>
       <div id="gmModeBody">
         ${activeMode === 'guesser' ? renderKitGuesser() : activeMode === 'career' ? (window.FHCareerPathGame ? window.FHCareerPathGame.render() : '<div class="muted">Đang tải Career Path...</div>') : activeMode === 'squad' ? renderSquadBuilder() : activeMode === 'simulator' ? '<div class="cup" id="cup-game"></div>' : ''}

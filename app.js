@@ -920,10 +920,10 @@
     if (els.nationSelect) {
       const opts = [
         isVnClubs
-          ? `<option value="ALL">🇻🇳 Tất cả ${activeList.length} Câu lạc bộ Bóng đá Việt Nam</option>`
+          ? `<option value="ALL">Tất cả ${activeList.length} Câu lạc bộ Bóng đá Việt Nam</option>`
           : isClubs
-            ? `<option value="ALL">🏟️ Tất cả ${activeList.length} Câu lạc bộ${confedSuffix || ' hàng đầu thế giới'}</option>`
-            : `<option value="ALL">🌍 Tất cả ${activeList.length} Quốc gia &amp; Vùng lãnh thổ${confedSuffix}</option>`,
+            ? `<option value="ALL">Tất cả ${activeList.length} Câu lạc bộ${confedSuffix || ' hàng đầu thế giới'}</option>`
+            : `<option value="ALL">Tất cả ${activeList.length} Quốc gia &amp; Vùng lãnh thổ${confedSuffix}</option>`,
         ...activeList.map((c) => {
           const rk = c.fifaRank ? `#${c.fifaRank} ` : '';
           const sub = c.isVnClub ? c.leagueBadge : c.isClub ? `${c.leagueBadge} · ${c.fifaCode}` : (c.fifaCode || c.federationCode);
@@ -1195,8 +1195,8 @@
               <div>${country.honors}</div>
               <div class="country-extra-actions">
                 ${hiddenCount > 0 ? `<button class="btn-gold btn-sm country-expand-btn" data-expand-country="${country.id}">+ Xem trọn bộ ${filteredKits.length} mốc lịch sử</button>` : ''}
-                <button class="btn-ghost btn-sm country-evo-btn" data-evo-country="${country.id}" title="Mở thanh trượt tiến hóa áo đấu qua các thập kỷ">🎞 Tiến hóa áo đấu</button>
-                <button class="btn-ghost btn-sm country-tl-btn" data-tl-country="${country.id}">🕰 Dòng thời gian (${country.kits.length})</button>
+                <button class="btn-ghost btn-sm country-evo-btn" data-evo-country="${country.id}" title="Mở thanh trượt tiến hóa áo đấu qua các thập kỷ">Tiến hóa áo đấu</button>
+                <button class="btn-ghost btn-sm country-tl-btn" data-tl-country="${country.id}">Dòng thời gian (${country.kits.length})</button>
               </div>
             </div>
           </div>
@@ -1374,7 +1374,7 @@
         : COUNTRIES_DATA;
       if (state.tlCountry !== 'ALL' && !nations.some((c) => c.id === state.tlCountry)) state.tlCountry = 'ALL';
       els.tlCountrySelect.innerHTML = [
-        `<option value="ALL">🌍 ${state.tlConfed !== 'ALL' ? `Tất cả ${nations.length} ĐTQG${confedSuffix}` : `Toàn thế giới (${nations.length} quốc gia &amp; vùng lãnh thổ)`}</option>`,
+        `<option value="ALL">${state.tlConfed !== 'ALL' ? `Tất cả ${nations.length} ĐTQG${confedSuffix}` : `Toàn thế giới (${nations.length} quốc gia &amp; vùng lãnh thổ)`}</option>`,
         ...nations.map((c) => {
           const rk = c.fifaRank ? `#${c.fifaRank} ` : '';
           const yrs = c.kits.map((k) => k.year);
@@ -1564,17 +1564,17 @@
     const sc = state.compareScope || 'all';
     els.kitCompareToolbar.innerHTML = `
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-        <button type="button" class="chip sm ${sc === 'all' ? 'active' : ''}" data-cscope="all">🔥 Tất cả (${totalCnt.toLocaleString('vi-VN')})</button>
-        <button type="button" class="chip sm ${sc === 'vn-clubs' ? 'active' : ''}" data-cscope="vn-clubs">🇻🇳 CLB Việt Nam (${vnCnt.toLocaleString('vi-VN')})</button>
-        <button type="button" class="chip sm ${sc === 'world-clubs' ? 'active' : ''}" data-cscope="world-clubs">🏟️ CLB Thế Giới (${wcCnt.toLocaleString('vi-VN')})</button>
-        <button type="button" class="chip sm ${sc === 'nations' ? 'active' : ''}" data-cscope="nations">🌐 ĐTQG (${ntCnt.toLocaleString('vi-VN')})</button>
+        <button type="button" class="chip sm ${sc === 'all' ? 'active' : ''}" data-cscope="all">Tất cả (${totalCnt.toLocaleString('vi-VN')})</button>
+        <button type="button" class="chip sm ${sc === 'vn-clubs' ? 'active' : ''}" data-cscope="vn-clubs">CLB Việt Nam (${vnCnt.toLocaleString('vi-VN')})</button>
+        <button type="button" class="chip sm ${sc === 'world-clubs' ? 'active' : ''}" data-cscope="world-clubs">CLB Thế Giới (${wcCnt.toLocaleString('vi-VN')})</button>
+        <button type="button" class="chip sm ${sc === 'nations' ? 'active' : ''}" data-cscope="nations">ĐTQG (${ntCnt.toLocaleString('vi-VN')})</button>
       </div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-        <button type="button" class="btn-gold btn-sm" id="btnRandomCompareH2H">🎲 Ngẫu nhiên H2H</button>
-        <button type="button" class="btn-ghost btn-sm" data-cpreset="vn-club-hanoi-fc-ha-noi-2026-27-home|vn-club-the-cong-viettel-the-cong-viettel-2026-27-home">🇻🇳 Derby Thủ Đô 26/27</button>
-        <button type="button" class="btn-ghost btn-sm" data-cpreset="vn-club-nam-dinh-thep-xanh-nam-dinh-2026-27-home|vn-club-cahn-cong-an-ha-noi-2026-27-home">🇻🇳 V.League 26/27</button>
-        <button type="button" class="btn-ghost btn-sm" data-cpreset="club-real-madrid-2627-home|club-barcelona-2627-home">⚔️ El Clásico 26/27</button>
-        <button type="button" class="btn-ghost btn-sm" data-cpreset="club-liverpool-2627-home|club-man-utd-2627-home">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby Nước Anh 26/27</button>
+        <button type="button" class="btn-gold btn-sm" id="btnRandomCompareH2H">Ngẫu nhiên H2H</button>
+        <button type="button" class="btn-ghost btn-sm" data-cpreset="vn-club-hanoi-fc-ha-noi-2026-27-home|vn-club-the-cong-viettel-the-cong-viettel-2026-27-home">Derby Thủ Đô 26/27</button>
+        <button type="button" class="btn-ghost btn-sm" data-cpreset="vn-club-nam-dinh-thep-xanh-nam-dinh-2026-27-home|vn-club-cahn-cong-an-ha-noi-2026-27-home">V.League 26/27</button>
+        <button type="button" class="btn-ghost btn-sm" data-cpreset="club-real-madrid-2627-home|club-barcelona-2627-home">El Clásico 26/27</button>
+        <button type="button" class="btn-ghost btn-sm" data-cpreset="club-liverpool-2627-home|club-man-utd-2627-home">󠁧󠁢󠁥󠁮󠁧󠁿 Derby Nước Anh 26/27</button>
       </div>
     `;
   }
@@ -1589,13 +1589,13 @@
     }).join('') : '';
     const clubOpts = (sc === 'all' || sc === 'world-clubs') ? (window.CLUB_KITS_CLUBS || []).map((c) => {
       const opts = c.kits
-        .map((k) => `<option value="${k.id}">🏟️ ${c.name} (${kitEraLabel(k)}) — ${k.title}</option>`)
+        .map((k) => `<option value="${k.id}">${c.name} (${kitEraLabel(k)}) — ${k.title}</option>`)
         .join('');
       return `<optgroup label="CLB Thế Giới · ${c.name} (${c.leagueBadge})">${opts}</optgroup>`;
     }).join('') : '';
     const vnClubOpts = (sc === 'all' || sc === 'vn-clubs') ? (window.VN_CLUB_KITS_CLUBS || []).map((c) => {
       const opts = c.kits
-        .map((k) => `<option value="${k.id}">🇻🇳 ${c.name} (${kitEraLabel(k)}) — ${k.title}</option>`)
+        .map((k) => `<option value="${k.id}">${c.name} (${kitEraLabel(k)}) — ${k.title}</option>`)
         .join('');
       return `<optgroup label="CLB Việt Nam · ${c.name} (${c.leagueBadge})">${opts}</optgroup>`;
     }).join('') : '';
@@ -1806,10 +1806,10 @@
     els.quizStage.innerHTML = `
       <div class="quiz-top-bar">
         <div class="quiz-scope-bar">
-          <button type="button" class="chip sm ${state.quizScope === 'all' ? 'active' : ''}" data-qscope="all">🔥 Tất cả (${(ALL_KITS.length + allClubKits.length).toLocaleString('vi-VN')} áo)</button>
-          <button type="button" class="chip sm ${state.quizScope === 'nations' ? 'active' : ''}" data-qscope="nations">🌐 Áo ĐTQG (${ALL_KITS.length.toLocaleString('vi-VN')})</button>
-          <button type="button" class="chip sm ${state.quizScope === 'clubs' ? 'active' : ''}" data-qscope="clubs">🏟️ CLB Thế Giới (${worldClubKits.length.toLocaleString('vi-VN')})</button>
-          <button type="button" class="chip sm ${state.quizScope === 'vn-clubs' ? 'active' : ''}" data-qscope="vn-clubs">🇻🇳 CLB Việt Nam (${vnClubKits.length.toLocaleString('vi-VN')})</button>
+          <button type="button" class="chip sm ${state.quizScope === 'all' ? 'active' : ''}" data-qscope="all">Tất cả (${(ALL_KITS.length + allClubKits.length).toLocaleString('vi-VN')} áo)</button>
+          <button type="button" class="chip sm ${state.quizScope === 'nations' ? 'active' : ''}" data-qscope="nations">Áo ĐTQG (${ALL_KITS.length.toLocaleString('vi-VN')})</button>
+          <button type="button" class="chip sm ${state.quizScope === 'clubs' ? 'active' : ''}" data-qscope="clubs">CLB Thế Giới (${worldClubKits.length.toLocaleString('vi-VN')})</button>
+          <button type="button" class="chip sm ${state.quizScope === 'vn-clubs' ? 'active' : ''}" data-qscope="vn-clubs">CLB Việt Nam (${vnClubKits.length.toLocaleString('vi-VN')})</button>
         </div>
       </div>
       <div class="quiz-svg-box" id="quizMysterySvg">
@@ -2920,7 +2920,7 @@
     if (els.photoPendingBanner) {
       const pend = state.pendingPhotoRequests[kit.id];
       if (pend) {
-        els.photoPendingBanner.textContent = '⏳ Bạn đang có 1 ảnh đề xuất chờ Admin xét duyệt áp dụng toàn server cho mẫu áo này.';
+        els.photoPendingBanner.textContent = 'Bạn đang có 1 ảnh đề xuất chờ Admin xét duyệt áp dụng toàn server cho mẫu áo này.';
         els.photoPendingBanner.classList.remove('hidden');
       } else {
         els.photoPendingBanner.textContent = '';

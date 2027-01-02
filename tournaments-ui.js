@@ -390,7 +390,7 @@
       const on = isMatchFollowed(btn.dataset.leagueId, btn.dataset.followMatch);
       btn.classList.toggle('is-following', on);
       btn.setAttribute('aria-pressed', String(on));
-      btn.innerHTML = on ? '🔔 Đang theo dõi bàn thắng' : '☆ Theo dõi để nhận thông báo bàn thắng';
+      btn.innerHTML = on ? 'Đang theo dõi bàn thắng' : '☆ Theo dõi để nhận thông báo bàn thắng';
     });
   }
 
@@ -1578,7 +1578,7 @@
           ${m.venue ? `<span>🏟 ${esc(m.venue)}</span>` : ''}
           ${done ? '' : renderBetBadgeHtml(league.id, m.id)}
           ${done ? '' : renderFollowBtnHtml(league.id, m.id, false)}
-          <span class="tm-hint-pill">${done ? '📊 Thông số & đội hình' : '🎯 Tỉ lệ & đội hình'}</span>
+          <span class="tm-hint-pill">${done ? 'Thông số & đội hình' : 'Tỉ lệ & đội hình'}</span>
         </div>
       </article>`;
   }
@@ -1811,10 +1811,10 @@
         };
 
     const groupsMeta = [
-      ['GK', '🧤 Thủ môn'],
-      ['DF', '🛡 Hậu vệ'],
-      ['MF', '⚙ Tiền vệ'],
-      ['FW', '⚡ Tiền đạo']
+      ['GK', 'Thủ môn'],
+      ['DF', 'Hậu vệ'],
+      ['MF', 'Tiền vệ'],
+      ['FW', 'Tiền đạo']
     ];
     const squadHtml = d.squad && d.squad.length
       ? `<div class="tm-squad-sections">
@@ -1896,16 +1896,16 @@
 
       <div class="tm-two-col">
         <div>
-          <h3 class="fm-title">📅 Lịch thi đấu sắp tới</h3>
+          <h3 class="fm-title">Lịch thi đấu sắp tới</h3>
           ${miniMatchList(d.upcomingMatches, 'Chưa có lịch sắp tới.')}
         </div>
         <div>
-          <h3 class="fm-title">✅ Kết quả 5 trận gần nhất</h3>
+          <h3 class="fm-title">Kết quả 5 trận gần nhất</h3>
           ${miniMatchList(d.recentMatches, 'Chưa có kết quả gần đây.')}
         </div>
       </div>
 
-      <h3 class="fm-title" style="margin-top:16px;">👥 Đội hình &amp; Cầu thủ tham dự (${d.squad ? d.squad.length : 0})</h3>
+      <h3 class="fm-title" style="margin-top:16px;">Đội hình &amp; Cầu thủ tham dự (${d.squad ? d.squad.length : 0})</h3>
       ${squadHtml}`;
   }
 
@@ -2064,7 +2064,7 @@
     // 2. Diễn biến bàn thắng & thẻ phạt (cho trận đã/đang đá)
     const eventsHtml = isCompleted && d.events && d.events.length ? `
       <div class="mc-section">
-        <div class="mc-sec-head"><h3>⚡ Diễn biến chính (Bàn thắng &amp; Thẻ phạt)</h3></div>
+        <div class="mc-sec-head"><h3>Diễn biến chính (Bàn thắng &amp; Thẻ phạt)</h3></div>
         <div class="mc-events-list">
           ${d.events.map((ev) => {
             const icon = ev.kind === 'goal' ? '⚽' : ev.kind === 'red' ? '🟥' : '🟨';
@@ -2237,7 +2237,7 @@
     const probHtml = (!isCompleted && d.winProb) ? `
       <div class="mc-section">
         <div class="mc-sec-head">
-          <h3>🎯 Tỉ lệ dự đoán kết quả (Win Probability)</h3>
+          <h3>Tỉ lệ dự đoán kết quả (Win Probability)</h3>
           <small class="muted">Nguồn: ${esc(d.winProb.source)}</small>
         </div>
         <div class="mc-prob-labels">
@@ -2617,7 +2617,7 @@
       <section class="tm-daily-box" id="tmDailySection">
         <div class="tm-daily-header">
           <div class="tm-daily-title-wrap">
-            <h3>📅 Lịch Thi Đấu &amp; Kết Quả Theo Từng Ngày</h3>
+            <h3>Lịch Thi Đấu &amp; Kết Quả Theo Từng Ngày</h3>
             <div class="tm-daily-sub">
               <strong>${esc(selLabel)}</strong>
               <span>· Tổng <strong>${filtered.length}</strong> trận trên <strong>${grouped.size}</strong> giải đấu</span>
@@ -2631,7 +2631,7 @@
             <select id="tmTzSelect" class="tm-tz-select" aria-label="Chọn múi giờ hiển thị" title="Chuyển đổi múi giờ thi đấu">
               ${TZ_OPTIONS.map((t) => `<option value="${esc(t.id)}" ${state.tz === t.id ? 'selected' : ''}>${esc(t.label)}</option>`).join('')}
             </select>
-            <button class="btn-ghost btn-sm" data-daily-date="${esc(TODAY_VN)}" title="Về ngày hôm nay">📍 Hôm nay</button>
+            <button class="btn-ghost btn-sm" data-daily-date="${esc(TODAY_VN)}" title="Về ngày hôm nay">Hôm nay</button>
             <input type="date" id="tmDailyDatePicker" class="tm-date-input" value="${esc(selKey)}" aria-label="Chọn ngày xem lịch thi đấu" />
             <button class="btn-ghost btn-sm" id="tmDailyToggleBtn">${state.dailyExpanded ? '▲ Thu gọn' : '▼ Mở xem ' + allDayItems.length + ' trận'}</button>
           </div>
@@ -2658,12 +2658,12 @@
         ${state.dailyExpanded ? `
           <div class="tm-daily-filter-bar">
             <div class="filter-group" id="tmDailyCatFilters">
-              <button class="chip ${state.dailyCat === 'ALL' ? 'active' : ''}" data-dcat="ALL">🌍 Tất cả (${allDayItems.length})</button>
-              <button class="chip ${state.dailyCat === 'followed' ? 'active' : ''}" data-dcat="followed">🔔 Đang theo dõi (${getFollowedCount()})</button>
-              <button class="chip ${state.dailyCat === 'intl-club' ? 'active' : ''}" data-dcat="intl-club">⭐ Cúp Châu lục</button>
-              <button class="chip ${state.dailyCat === 'domestic' ? 'active' : ''}" data-dcat="domestic">🏟 VĐQG</button>
-              <button class="chip ${state.dailyCat === 'domestic-cup' ? 'active' : ''}" data-dcat="domestic-cup">🏆 Cúp QG</button>
-              <button class="chip ${state.dailyCat === 'national' ? 'active' : ''}" data-dcat="national">🏳 ĐTQG</button>
+              <button class="chip ${state.dailyCat === 'ALL' ? 'active' : ''}" data-dcat="ALL">Tất cả (${allDayItems.length})</button>
+              <button class="chip ${state.dailyCat === 'followed' ? 'active' : ''}" data-dcat="followed">Đang theo dõi (${getFollowedCount()})</button>
+              <button class="chip ${state.dailyCat === 'intl-club' ? 'active' : ''}" data-dcat="intl-club">Cúp Châu lục</button>
+              <button class="chip ${state.dailyCat === 'domestic' ? 'active' : ''}" data-dcat="domestic">VĐQG</button>
+              <button class="chip ${state.dailyCat === 'domestic-cup' ? 'active' : ''}" data-dcat="domestic-cup">Cúp QG</button>
+              <button class="chip ${state.dailyCat === 'national' ? 'active' : ''}" data-dcat="national">ĐTQG</button>
             </div>
             <div class="search-box tm-daily-search">
               <span class="search-icon">🔍</span>
@@ -2758,13 +2758,13 @@
       ${dailyHtml}
       <div class="tm-toolbar">
         <div class="filter-group" id="tmCatFilters">
-          <button class="chip ${state.cat === 'ALL' ? 'active' : ''}" data-tcat="ALL">🌍 Tất cả (${state.data.leagues.length})</button>
-          <button class="chip ${state.cat === 'intl-club' ? 'active' : ''}" data-tcat="intl-club">⭐ Cúp Châu lục CLB (${catCount('intl-club')})</button>
-          <button class="chip ${state.cat === 'dom-eu' ? 'active' : ''}" data-tcat="dom-eu">🇪🇺 VĐQG Châu Âu (${catCount('dom-eu')})</button>
-          <button class="chip ${state.cat === 'dom-am' ? 'active' : ''}" data-tcat="dom-am">🌎 VĐQG Châu Mỹ (${catCount('dom-am')})</button>
-          <button class="chip ${state.cat === 'dom-af-as' ? 'active' : ''}" data-tcat="dom-af-as">🌏 VĐQG Châu Á / Phi / Úc (${catCount('dom-af-as')})</button>
-          <button class="chip ${state.cat === 'domestic-cup' ? 'active' : ''}" data-tcat="domestic-cup">🏆 Cúp QG &amp; Cúp Liên đoàn (${catCount('domestic-cup')})</button>
-          <button class="chip ${state.cat === 'national' ? 'active' : ''}" data-tcat="national">🏳 Giải ĐTQG (${catCount('national')})</button>
+          <button class="chip ${state.cat === 'ALL' ? 'active' : ''}" data-tcat="ALL">Tất cả (${state.data.leagues.length})</button>
+          <button class="chip ${state.cat === 'intl-club' ? 'active' : ''}" data-tcat="intl-club">Cúp Châu lục CLB (${catCount('intl-club')})</button>
+          <button class="chip ${state.cat === 'dom-eu' ? 'active' : ''}" data-tcat="dom-eu">VĐQG Châu Âu (${catCount('dom-eu')})</button>
+          <button class="chip ${state.cat === 'dom-am' ? 'active' : ''}" data-tcat="dom-am">VĐQG Châu Mỹ (${catCount('dom-am')})</button>
+          <button class="chip ${state.cat === 'dom-af-as' ? 'active' : ''}" data-tcat="dom-af-as">VĐQG Châu Á / Phi / Úc (${catCount('dom-af-as')})</button>
+          <button class="chip ${state.cat === 'domestic-cup' ? 'active' : ''}" data-tcat="domestic-cup">Cúp QG &amp; Cúp Liên đoàn (${catCount('domestic-cup')})</button>
+          <button class="chip ${state.cat === 'national' ? 'active' : ''}" data-tcat="national">Giải ĐTQG (${catCount('national')})</button>
         </div>
 
         <div class="tm-league-select-row">
@@ -2808,15 +2808,15 @@
 
         <div class="tm-action-row">
           <div class="mode-seg" id="tmSubTabs">
-            ${totalTeams > 0 ? `<button class="seg-btn ${state.subTab === 'standings' ? 'active' : ''}" data-stab="standings">📊 Bảng Xếp Hạng (${totalTeams})</button>` : ''}
-            <button class="seg-btn ${state.subTab === 'fixtures' ? 'active' : ''}" data-stab="fixtures">📅 Lịch Thi Đấu (${fixCount})</button>
-            <button class="seg-btn ${state.subTab === 'results' ? 'active' : ''}" data-stab="results">✅ Kết Quả (${resCount})</button>
+            ${totalTeams > 0 ? `<button class="seg-btn ${state.subTab === 'standings' ? 'active' : ''}" data-stab="standings">Bảng Xếp Hạng (${totalTeams})</button>` : ''}
+            <button class="seg-btn ${state.subTab === 'fixtures' ? 'active' : ''}" data-stab="fixtures">Lịch Thi Đấu (${fixCount})</button>
+            <button class="seg-btn ${state.subTab === 'results' ? 'active' : ''}" data-stab="results">Kết Quả (${resCount})</button>
           </div>
           <div class="search-box tm-search">
             <span class="search-icon">🔍</span>
             <input type="text" id="tmSearchInput" value="${esc(state.query)}" placeholder="Tìm CLB, đội tuyển hoặc quốc gia (Real Madrid, Arsenal, Công An Hà Nội...)" autocomplete="off" />
           </div>
-          <button class="btn-gold btn-sm" id="tmRefreshBtn" ${state.loading ? 'disabled' : ''}>${state.loading ? '⏳ Đang tải...' : '↻ Cập nhật ngay'}</button>
+          <button class="btn-gold btn-sm" id="tmRefreshBtn" ${state.loading ? 'disabled' : ''}>${state.loading ? 'Đang tải...' : '↻ Cập nhật ngay'}</button>
         </div>
       </div>
 

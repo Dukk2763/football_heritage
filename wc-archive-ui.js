@@ -490,7 +490,7 @@
       return `
         <div class="wca-section">
           <div class="wca-sec-head">
-            <h3>🏆 Vòng Bảng Chung Kết — ${esc(tour.name)} ${esc(ed.label)}</h3>
+            <h3>Vòng Bảng Chung Kết — ${esc(tour.name)} ${esc(ed.label)}</h3>
             <small class="muted">${esc(ed.formatNote)} · Bấm vào bất kỳ trận nào xem chi tiết</small>
           </div>
           ${renderStageGroups(tour, ed, ed.stageGroups)}
@@ -521,7 +521,7 @@
     return `
       <div class="wca-section">
         <div class="wca-sec-head">
-          <h3>🗺 Nhánh Đấu Loại Trực Tiếp (Bracket) — ${esc(tour.name)} ${esc(ed.label)}</h3>
+          <h3>Nhánh Đấu Loại Trực Tiếp (Bracket) — ${esc(tour.name)} ${esc(ed.label)}</h3>
           <small class="muted">${esc(ed.formatNote)} · Bấm vào bất kỳ trận đấu nào xem chi tiết &amp; cầu thủ ghi bàn</small>
         </div>
         ${ed.stageGroups ? renderStageGroups(tour, ed, ed.stageGroups) : ''}
@@ -561,7 +561,7 @@
     return `
       <div class="wca-section">
         <div class="wca-sec-head">
-          <h3>⭐ Đội Hình Xuất Sắc Nhất ${esc(tour.name)} ${esc(ed.label)}</h3>
+          <h3>Đội Hình Xuất Sắc Nhất ${esc(tour.name)} ${esc(ed.label)}</h3>
           <small class="muted">${esc(xi.source)} · Sơ đồ ${esc(xi.formation)}</small>
         </div>
         <div class="wca-pitch">
@@ -587,7 +587,7 @@
         </div>
         ${xi.extras && xi.extras.length ? `
           <div class="wca-extras-box">
-            <h4>📋 Các cầu thủ khác trong Danh sách Tiêu biểu (${xi.starters.length + xi.extras.length} cầu thủ)</h4>
+            <h4>Các cầu thủ khác trong Danh sách Tiêu biểu (${xi.starters.length + xi.extras.length} cầu thủ)</h4>
             <div class="wca-extras-grid">
               ${xi.extras.map(([name, code, pos]) => `
                 <button type="button" class="wca-extra-chip" ${HonoursUI.attrs(profile(name,code,pos))}>
@@ -1346,9 +1346,9 @@
 
       ${(groupCount > 0 && hasBracket) ? `
         <div class="wca-stage-tabs" id="wcaStageTabs">
-          <button class="chip ${state.stageView === 'all' ? 'active' : ''}" data-wca-view="all">🌐 Tất cả (Vòng bảng &amp; Bracket)</button>
-          <button class="chip ${state.stageView === 'groups' ? 'active' : ''}" data-wca-view="groups">📊 Vòng bảng (${groupCount} bảng)</button>
-          <button class="chip ${state.stageView === 'bracket' ? 'active' : ''}" data-wca-view="bracket">🗺 Nhánh Knock-out</button>
+          <button class="chip ${state.stageView === 'all' ? 'active' : ''}" data-wca-view="all">Tất cả (Vòng bảng &amp; Bracket)</button>
+          <button class="chip ${state.stageView === 'groups' ? 'active' : ''}" data-wca-view="groups">Vòng bảng (${groupCount} bảng)</button>
+          <button class="chip ${state.stageView === 'bracket' ? 'active' : ''}" data-wca-view="bracket">Nhánh Knock-out</button>
           <span class="wca-click-hint">💡 Ấn vào bất kỳ trận đấu nào để xem chi tiết &amp; cầu thủ ghi bàn</span>
         </div>` : `
         <div class="wca-stage-tabs">

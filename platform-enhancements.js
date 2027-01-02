@@ -458,7 +458,7 @@
     galStadiumsWrap.innerHTML = `
       <div class="hr-toolbar">
         <div>
-          <h3>🏟 Các Sân Vận Động Biểu Tượng Của Bóng Đá Thế Giới (${ICONIC_STADIUMS.length} Thánh Địa)</h3>
+          <h3>Các Sân Vận Động Biểu Tượng Của Bóng Đá Thế Giới (${ICONIC_STADIUMS.length} Thánh Địa)</h3>
           <p class="muted">Thông tin sức chứa, năm khánh thành, kiến trúc và những trận chung kết kinh điển. Bấm vào từng SVĐ để xem hồ sơ chi tiết!</p>
         </div>
         <div class="search-box" style="max-width:320px;">
@@ -1131,10 +1131,10 @@
           <div class="dq-banner">
             <div>
               <span class="eyebrow">📅 THỬ THÁCH HÔM NAY (${TODAY.slice(8, 10)}/${TODAY.slice(5, 7)}) • 5 CÂU CỐ ĐỊNH</span>
-              <h4>🔥 Chuỗi ngày chơi liên tiếp (Daily Streak): <strong class="gold-text">${dqStats.streak} ngày</strong> (Kỷ lục: ${dqStats.best})</h4>
+              <h4>Chuỗi ngày chơi liên tiếp (Daily Streak): <strong class="gold-text">${dqStats.streak} ngày</strong> (Kỷ lục: ${dqStats.best})</h4>
               <p class="muted">${freshDone && freshScore !== null ? `Bạn đã hoàn thành thử thách hôm nay với điểm số <strong>${freshScore}/5</strong>! Quay lại ngày mai để giữ chuỗi streak.` : 'Giải bộ 5 câu đố áo đấu cố định trong ngày (giống Wordle) để tích lũy chuỗi ngày chơi liên tiếp!'}</p>
             </div>
-            <button type="button" class="btn-gold btn-sm" id="dqStartBtn">${freshDone ? '🔁 Xem / Chơi lại bộ 5 câu hôm nay' : '🚀 Bắt đầu Thử thách Hôm Nay (5 câu)'}</button>
+            <button type="button" class="btn-gold btn-sm" id="dqStartBtn">${freshDone ? 'Xem / Chơi lại bộ 5 câu hôm nay' : 'Bắt đầu Thử thách Hôm Nay (5 câu)'}</button>
           </div>`;
         dqBox.querySelector('#dqStartBtn')?.addEventListener('click', async (ev) => {
           const button=ev.currentTarget;
@@ -1180,7 +1180,7 @@
         dqBox.innerHTML = `
           <div class="dq-banner done">
             <div>
-              <h4>🎉 HOÀN THÀNH THỬ THÁCH HÔM NAY: <strong class="gold-text">${dqScore} / 5 câu đúng!</strong></h4>
+              <h4>HOÀN THÀNH THỬ THÁCH HÔM NAY: <strong class="gold-text">${dqScore} / 5 câu đúng!</strong></h4>
               <p>🪙 <span id="dailyAward">${alreadyClaimed ? 'Đã nhận thưởng thử thách hôm nay' : 'Đang tính điểm…'}</span> · <button class="btn-ghost btn-sm" id="dqAlbum">Mở album →</button></p>
               <p>⏱ Tổng thời gian trả lời: <strong class="gold-text">${(dqAnswerMs / 1000).toFixed(2).replace('.', ',')} giây</strong></p>
               <p class="muted">🔥 Chuỗi Daily Streak hiện tại của bạn: <strong>${dqStats.streak} ngày liên tiếp</strong>.</p>
@@ -1343,7 +1343,7 @@
     navigator.clipboard?.writeText(urlStr).catch(() => {});
     const btn = e.currentTarget;
     const old = btn.textContent;
-    btn.textContent = '✅ Đã chép link!';
+    btn.textContent = 'Đã chép link!';
     setTimeout(() => { btn.textContent = old; }, 2200);
   });
 
@@ -1359,7 +1359,7 @@
       <div class="modal-panel fb-modal">
         <div class="fb-head">
           <span class="eyebrow">CỘNG ĐỒNG FOOTBALL HERITAGE</span>
-          <h3>🛠 Báo Lỗi / Đóng Góp Dữ Liệu Lịch Sử</h3>
+          <h3>Báo Lỗi / Đóng Góp Dữ Liệu Lịch Sử</h3>
           <p class="muted">Phát hiện nhầm năm áo đấu, thiếu danh hiệu, lệch chỉ số hay muốn gửi nguồn ảnh chuẩn? Gửi ngay tại đây — hệ thống tự lưu &amp; chuyển về kênh quản trị!</p>
         </div>
         <form id="fbForm" class="fb-form">
@@ -1382,7 +1382,7 @@
             <input type="text" id="fbSource" placeholder="Link Wikipedia / FootballKitArchive hoặc tên / email..." />
           </label>
           <div class="fb-actions">
-            <button type="submit" class="btn-gold">🚀 Gửi báo cáo</button>
+            <button type="submit" class="btn-gold">Gửi báo cáo</button>
             <span id="fbStatus" class="fb-status"></span>
           </div>
         </form>
@@ -1414,7 +1414,7 @@
         createdAt: new Date().toISOString()
       };
       if (!payload.message) return;
-      status.textContent = '⏳ Đang gửi...';
+      status.textContent = 'Đang gửi...';
       try {
         if (location.protocol.startsWith('http')) {
           const r = await fetch('/api/feedback', {
@@ -1425,7 +1425,7 @@
           if (!r.ok) throw new Error('HTTP ' + r.status);
           localStorage.setItem('fh.feedback.pending','1');
           window.dispatchEvent(new Event('feedback-sent'));
-          status.textContent = '✅ Đã ghi nhận. Bạn sẽ nhận thông báo khi góp ý được xử lý.';
+          status.textContent = 'Đã ghi nhận. Bạn sẽ nhận thông báo khi góp ý được xử lý.';
         } else {
           throw new Error('offline');
         }
@@ -1436,7 +1436,7 @@
           prev.push(payload);
           localStorage.setItem('fh_feedback_queue', JSON.stringify(prev.slice(-50)));
         } catch (__) {}
-        status.textContent = '✅ Đã lưu báo cáo trên thiết bị. Báo cáo sẽ được gửi khi có kết nối.';
+        status.textContent = 'Đã lưu báo cáo trên thiết bị. Báo cáo sẽ được gửi khi có kết nối.';
       }
       fbModal.querySelector('#fbMessage').value = '';
       fbModal.querySelector('#fbSource').value = '';

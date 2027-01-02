@@ -161,7 +161,7 @@
     if (state.loading) return;
     state.loading = true;
     els.refresh.disabled = true;
-    els.refresh.textContent = '⏳ Đang cập nhật...';
+    els.refresh.textContent = 'Đang cập nhật...';
     try {
       const r = await fetch('/api/fifa-rankings' + (force ? '?refresh=1' : ''));
       const j = await r.json();
@@ -412,7 +412,7 @@
 
       kitPreviewHtml = `
         <div class="fm-kit-carousel-bar">
-          <h3 class="fm-title" style="margin:0;">👕 Áo đấu ĐTQG ${esc(vi)} (2026: ${esc(brand2026)})</h3>
+          <h3 class="fm-title" style="margin:0;">Áo đấu ĐTQG ${esc(vi)} (2026: ${esc(brand2026)})</h3>
           ${teamKits.length > 1 ? `
             <div class="fm-kit-nav-controls">
               <button class="fm-kit-nav-btn" id="fmKitPrev" title="Mẫu áo trước" aria-label="Mẫu áo trước">‹</button>
@@ -453,7 +453,7 @@
         ${rankBox('BXH FIFA Nữ', women, mb.women.releaseDate)}
       </div>
       <div class="fm-pts-chart-box" id="fmPtsChartBox"></div>
-      <h3 class="fm-title">📋 Hồ sơ bóng đá &amp; Thành tích (cập nhật 12/2026)</h3>
+      <h3 class="fm-title">Hồ sơ bóng đá &amp; Thành tích (cập nhật 12/2026)</h3>
       <div class="fm-facts-grid">
         <div class="fm-fact"><span>🏛 Liên đoàn quản lý</span><strong>${esc(info.association || `Liên đoàn bóng đá ${vi}`)}</strong></div>
         <div class="fm-fact"><span>📅 Năm thành lập / FIFA</span><strong>Thành lập ${esc(info.founded || '—')} · Gia nhập FIFA ${esc(info.fifaAffiliation || '—')}</strong>${info.confedAffiliation ? `<small class="muted">Gia nhập ${esc(t.confed)}: ${esc(info.confedAffiliation)}</small>` : ''}</div>
@@ -463,14 +463,14 @@
         <div class="fm-fact fm-fact-wide"><span>🏆 Thành tích Khu vực (${esc(t.confed || 'Châu lục')})</span><div>${regText}</div></div>
       </div>
       ${kitPreviewHtml}
-      <h3 class="fm-title">📖 Tổng quan lịch sử — ${esc(vi)}</h3>
+      <h3 class="fm-title">Tổng quan lịch sử — ${esc(vi)}</h3>
       <div class="fm-text">${text ? paragraphs(text) : '<p class="muted">Chưa có mô tả cho đội tuyển này.</p>'}</div>
       <div class="fm-foot">
         ${text ? `<small class="muted">Nguồn: FIFA &amp; Wikipedia (${lang === 'vi' ? 'tiếng Việt' : 'tiếng Anh'})</small>` : ''}
-        ${info.enTitle ? `<a class="btn-ghost btn-sm" href="${wiki}" target="_blank" rel="noopener">📖 Wikipedia</a>` : ''}
-        <a class="btn-ghost btn-sm" href="https://inside.fifa.com/fifa-world-ranking/${code}" target="_blank" rel="noopener">🏆 Trang FIFA</a>
-        ${museum ? '<button class="btn-ghost btn-sm" id="fmEvoBtn">🎞 Thanh trượt Tiến hóa áo</button>' : ''}
-        ${museum ? '<button class="btn-gold btn-sm" id="fmMuseumBtn">👕 Mở trong Bộ Sưu Tập Áo Đấu</button>' : ''}
+        ${info.enTitle ? `<a class="btn-ghost btn-sm" href="${wiki}" target="_blank" rel="noopener">Wikipedia</a>` : ''}
+        <a class="btn-ghost btn-sm" href="https://inside.fifa.com/fifa-world-ranking/${code}" target="_blank" rel="noopener">Trang FIFA</a>
+        ${museum ? '<button class="btn-ghost btn-sm" id="fmEvoBtn">Thanh trượt Tiến hóa áo</button>' : ''}
+        ${museum ? '<button class="btn-gold btn-sm" id="fmMuseumBtn">Mở trong Bộ Sưu Tập Áo Đấu</button>' : ''}
       </div>`;
 
     const bindKitCardClicks = () => {
@@ -544,8 +544,8 @@
               <small class="muted">Chu kỳ hệ thống điểm FIFA (2018 – 12/2026) · Hạng hiện tại #${entry.rank}</small>
             </div>
             <div class="fm-pts-tabs">
-              ${men ? `<button type="button" class="chip sm ${chartGender === 'men' ? 'active' : ''}" data-pts-g="men">⚽ ĐT Nam</button>` : ''}
-              ${women ? `<button type="button" class="chip sm ${chartGender === 'women' ? 'active' : ''}" data-pts-g="women">⚽ ĐT Nữ</button>` : ''}
+              ${men ? `<button type="button" class="chip sm ${chartGender === 'men' ? 'active' : ''}" data-pts-g="men">ĐT Nam</button>` : ''}
+              ${women ? `<button type="button" class="chip sm ${chartGender === 'women' ? 'active' : ''}" data-pts-g="women">ĐT Nữ</button>` : ''}
             </div>
           </div>
           <svg viewBox="0 0 ${W} ${H}" class="fm-pts-svg" role="img" aria-label="Biểu đồ điểm FIFA ${esc(vi)}">

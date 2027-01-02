@@ -570,7 +570,7 @@
               <strong>${esc(ck.kit.title)}</strong>
               <small class="muted">Hãng sản xuất: ${esc(ck.kit.brandName || 'Đang cập nhật')} • ${ck.kit.season ? 'Mùa ' + esc(ck.kit.season) : 'Năm ' + ck.kit.year}</small>
             </div>
-            <button type="button" class="btn-gold btn-sm ch-kit-open-btn" data-open-kit="${esc(ck.kit.id)}">🔍 Xem &amp; Zoom áo</button>
+            <button type="button" class="btn-gold btn-sm ch-kit-open-btn" data-open-kit="${esc(ck.kit.id)}">Xem &amp; Zoom áo</button>
           </div>` : ''}
       </div>`;
     lb.classList.remove('hidden');

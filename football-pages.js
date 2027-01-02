@@ -674,7 +674,7 @@
       <svg class="world" viewBox="-182 -86 364 148" aria-label="Bản đồ FIFA">${areas.join('')}<g class="vn-archipelago-world" pointer-events="none"><text x="112.1" y="-17.15">QĐ. Hoàng Sa (VN)</text><text x="113.8" y="-11.75">QĐ. Trường Sa (VN)</text></g><circle data-pin r="0" visibility="hidden"/></svg>
       <div class="geo-bar-actions">
         <button type="button" class="geo-name" aria-live="polite" disabled>Chọn quốc gia để xem hồ sơ FIFA</button>
-        <button type="button" class="geo-club-btn" hidden>🏟️ Xem bản đồ CLB quốc gia này ↗</button>
+        <button type="button" class="geo-club-btn" hidden>Xem bản đồ CLB quốc gia này ↗</button>
       </div></div>
       <div class="fh-clubs">${nations.map((t) => `<button data-nation="${t.code}"><i style="background:${palette[t.confed]}"></i><span>${esc(nationLabels.get(t.code))} <small>${t.code}</small></span><b>#${t.rank}</b></button>`).join('')}</div></div>
       <small>Kéo để di chuyển, cuộn để thu phóng. Màu vùng theo liên đoàn. Dữ liệu địa lý minh họa · <a href="https://www.naturalearthdata.com/">Natural Earth</a></small></div>`;
@@ -693,7 +693,7 @@
       label.textContent = code ? nationLabels.get(code) + ' · ' + code + ' · Hồ sơ FIFA ↗' : 'Chọn quốc gia để xem hồ sơ FIFA';
       if (clubJumpBtn) {
         clubJumpBtn.hidden = !code;
-        if (code) clubJumpBtn.textContent = `🏟️ Bản đồ CLB ${nationLabels.get(code)} ↗`;
+        if (code) clubJumpBtn.textContent = `Bản đồ CLB ${nationLabels.get(code)} ↗`;
       }
       pin.setAttribute('visibility', 'hidden');
       if (code && centers.has(code)) {
@@ -1027,7 +1027,7 @@
               .join('')}
           </div>
           <div class="cp-line atlas-admin-row">
-            <button type="button" class="on" data-admin-reset="1">🗺️ Địa giới Tỉnh/Bang (${doc.regions.length})</button>
+            <button type="button" class="on" data-admin-reset="1">Địa giới Tỉnh/Bang (${doc.regions.length})</button>
           </div>
         </div>
         ${doc.specialNote ? `<div class="atlas-special-note">ℹ️ ${esc(doc.specialNote)}</div>` : ''}
@@ -1063,7 +1063,7 @@
         <div class="fh-clubs">
           <div class="atlas-club-filter">
             <input type="search" id="atlasClubSearch" value="${esc(atlasState.clubQuery)}" placeholder="Tìm trong ${currentTeams.length} CLB, giải đấu, sân nhà…" aria-label="Lọc câu lạc bộ">
-            ${atlasState.regionFilter ? `<button type="button" id="atlasClearRegion" class="atlas-reg-chip" title="Bỏ lọc vùng">📍 ${esc(atlasState.regionFilter)} ✕</button>` : ''}
+            ${atlasState.regionFilter ? `<button type="button" id="atlasClearRegion" class="atlas-reg-chip" title="Bỏ lọc vùng">${esc(atlasState.regionFilter)} ✕</button>` : ''}
           </div>
           ${currentTeams.map((t, i) => {
             const crest = resolveClubCrestUrl(t) || monogramCrest(t.name, t.tierNo);
@@ -1500,7 +1500,7 @@
           chip.type = 'button';
           chip.id = 'atlasClearRegion';
           chip.className = 'atlas-reg-chip';
-          chip.textContent = `📍 ${atlasState.regionFilter} ✕`;
+          chip.textContent = `${atlasState.regionFilter} ✕`;
           chip.onclick = (ev) => {
             ev.stopPropagation();
             atlasState.regionFilter = '';

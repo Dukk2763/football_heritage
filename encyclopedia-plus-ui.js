@@ -1441,12 +1441,12 @@
       const allBtn = root.querySelector('#cmPlayAllGoalsBtn');
       if (allBtn) {
         allBtn.classList.toggle('is-running', state.playAllActive);
-        allBtn.textContent = state.playAllActive ? '⏹ Dừng phát chuỗi bàn' : `▶ Phát tất cả (${gs.length} bàn)`;
+        allBtn.textContent = state.playAllActive ? 'Dừng phát chuỗi bàn' : `▶ Phát tất cả (${gs.length} bàn)`;
       }
       const dockAllBtn = root.querySelector('#cmDockPlayAllGoalsBtn');
       if (dockAllBtn) {
         dockAllBtn.classList.toggle('is-running', state.playAllActive);
-        dockAllBtn.textContent = state.playAllActive ? '⏹ Dừng' : `▶ ${gs.length} bàn`;
+        dockAllBtn.textContent = state.playAllActive ? 'Dừng' : `▶ ${gs.length} bàn`;
       }
       const pens = getMatchPens(state.activeMatchId);
       root.querySelectorAll('[data-cm-play-all-pen]').forEach((btn) => {
@@ -2791,7 +2791,7 @@
             <div class="cm-grb-actions">
               ${goals.length ? `<button type="button" class="btn-gold btn-xs" id="cmPlayAllGoalsBtn">▶ Phát tất cả (${goals.length} bàn)</button>` : ''}
               ${pens.length ? `<button type="button" class="btn-gold btn-xs is-pen-trigger" data-cm-play-all-pen="1">▶ Phát trọn loạt luân lưu (${pens.length} lượt)</button>` : ''}
-              <button type="button" class="btn-ghost btn-xs" id="cmPauseGoalBtn" disabled>⏸ Tạm dừng</button>
+              <button type="button" class="btn-ghost btn-xs" id="cmPauseGoalBtn" disabled>Tạm dừng</button>
               <div class="cm-gspeed-seg" aria-label="Tốc độ mô phỏng bàn thắng">
                 ${[[0.75, '0.75x'], [1, '1x'], [1.4, '1.4x']].map(([spd, lbl]) => `
                   <button type="button" class="cm-gspeed-btn ${state.goalSpeed === spd ? 'active' : ''}" data-cm-gspeed="${spd}">${lbl}</button>`).join('')}

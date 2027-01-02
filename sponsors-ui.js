@@ -1086,25 +1086,25 @@
         <div class="sp-modal-body">
           <div class="sp-story-grid">
             <section class="sp-story-block">
-              <h4>📜 Sự ra đời</h4>
+              <h4>Sự ra đời</h4>
               <p>${esc(brand.origin)}</p>
             </section>
             <section class="sp-story-block">
-              <h4>📈 Quá trình hình thành &amp; phát triển</h4>
+              <h4>Quá trình hình thành &amp; phát triển</h4>
               <p>${esc(brand.evolution)}</p>
             </section>
           </div>
 
           ${brand.iconic ? `
             <section class="sp-story-block sp-story-full">
-              <h4>🏆 Dấu ấn &amp; Các đội bóng tiêu biểu</h4>
+              <h4>Dấu ấn &amp; Các đội bóng tiêu biểu</h4>
               ${renderIconicList(brand.iconic)}
             </section>
           ` : ''}
 
           ${brand.milestones && brand.milestones.length ? `
             <section class="sp-story-block sp-story-full">
-              <h4>⏳ Các cột mốc lịch sử nổi bật</h4>
+              <h4>Các cột mốc lịch sử nổi bật</h4>
               <div class="sp-timeline">
                 ${brand.milestones.map((m) => `
                   <div class="sp-tl-item">

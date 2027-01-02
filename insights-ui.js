@@ -288,10 +288,10 @@
 
     function buildGroupedPlayerOptions(selectedId) {
       const groups = [
-        ['FW', '⚡ Tiền đạo (FW)'],
-        ['MF', '⚙ Tiền vệ (MF)'],
-        ['DF', '🛡 Hậu vệ (DF)'],
-        ['GK', '🧤 Thủ môn (GK)']
+        ['FW', 'Tiền đạo (FW)'],
+        ['MF', 'Tiền vệ (MF)'],
+        ['DF', 'Hậu vệ (DF)'],
+        ['GK', 'Thủ môn (GK)']
       ];
       return groups.map(([posKey, gLabel]) => {
         const list = players.filter((p) => p.pos === posKey);
@@ -365,7 +365,7 @@
         <div class="h2h-arena">
           ${card(a)}
           <div class="h2h-metrics">
-            <h4>⚔ Chỉ Số Đối Đầu Trực Diện</h4>
+            <h4>Chỉ Số Đối Đầu Trực Diện</h4>
             ${statCompareBar('🏆 Quả Bóng Vàng', a.ballonDor || 0, b.ballonDor || 0, '')}
             ${(uclA > 0 || uclB > 0) ? statCompareBar('🌟 Cúp C1 / Champions League & Libertadores', uclA, uclB, '') : ''}
             ${statCompareBar('🏅 Danh hiệu cá nhân tiêu biểu', (a.individualHonors || []).length, (b.individualHonors || []).length, '')}
@@ -475,7 +475,7 @@
         <div class="h2h-arena">
           ${nCard(tA, nameA, titA, kA)}
           <div class="h2h-metrics">
-            <h4>⚔ Lịch sử đối đầu${matches.length ? ` · ${matches.length} trận từ năm ${first}` : ''}</h4>
+            <h4>Lịch sử đối đầu${matches.length ? ` · ${matches.length} trận từ năm ${first}` : ''}</h4>
             ${matches.length ? `
               <div class="h2h-wdl-box">
                 <div class="h2h-wdl a"><strong>${winsA}</strong><span>${esc(nameA)} thắng</span></div>
@@ -1011,7 +1011,7 @@
             </div>
           </div>
           <div style="display:flex;gap:8px;align-items:center;">
-            <button class="btn-gold btn-sm" id="evoPlayBtn">${evoTimer ? '⏸ Tạm dừng' : '▶ Tự chạy tiến hóa'}</button>
+            <button class="btn-gold btn-sm" id="evoPlayBtn">${evoTimer ? 'Tạm dừng' : '▶ Tự chạy tiến hóa'}</button>
           </div>
         </div>
 
@@ -1034,7 +1034,7 @@
               <span class="swatch"><i class="swatch-dot" style="background:${esc(k.secondary)}"></i>Phối ${esc(k.secondary)}</span>
             </div>
             <div style="margin-top:14px;">
-              <button class="btn-ghost btn-sm" id="evoOpenFullBtn">🔍 Mở chi tiết &amp; Zoom áo này</button>
+              <button class="btn-ghost btn-sm" id="evoOpenFullBtn">Mở chi tiết &amp; Zoom áo này</button>
             </div>
           </div>
         </div>
@@ -1358,10 +1358,10 @@
           </div>
         </div>
         <div class="kit-closet-row">
-          <button type="button" class="btn-ghost btn-sm ${owned ? 'is-owned' : ''}" id="kitOwnedBtn">${owned ? '✅ Đã có trong Tủ Áo' : '➕ Đánh dấu Đã sở hữu'}</button>
-          <button type="button" class="btn-ghost btn-sm ${wish ? 'is-wish' : ''}" id="kitWishBtn">${wish ? '❤️ Trong Wishlist' : '🤍 Muốn mua'}</button>
-          <button type="button" class="btn-ghost btn-sm" id="kitOpenEvoBtn">🎞 Thanh trượt Tiến hóa (${country.kits.length} mẫu)</button>
-          <button type="button" class="btn-ghost btn-sm" id="kitCommunityBtn">🏅 Cộng đồng &amp; Tủ áo ↗</button>
+          <button type="button" class="btn-ghost btn-sm ${owned ? 'is-owned' : ''}" id="kitOwnedBtn">${owned ? 'Đã có trong Tủ Áo' : 'Đánh dấu Đã sở hữu'}</button>
+          <button type="button" class="btn-ghost btn-sm ${wish ? 'is-wish' : ''}" id="kitWishBtn">${wish ? 'Trong Wishlist' : 'Muốn mua'}</button>
+          <button type="button" class="btn-ghost btn-sm" id="kitOpenEvoBtn">Thanh trượt Tiến hóa (${country.kits.length} mẫu)</button>
+          <button type="button" class="btn-ghost btn-sm" id="kitCommunityBtn">Cộng đồng &amp; Tủ áo ↗</button>
         </div>
       </div>` : '';
 
@@ -1396,7 +1396,7 @@
 
     const crossHtml = (iconsToShow.length || bdYear || tourHits.length) ? `
       <div class="kit-cross-box">
-        <h4>🔗 Khám Phá Chéo Dữ Liệu Lịch Sử (${esc(country.name)} • ${yr})</h4>
+        <h4>Khám Phá Chéo Dữ Liệu Lịch Sử (${esc(country.name)} • ${yr})</h4>
         ${iconsToShow.length ? `
           <div class="kit-cross-sec">
             <span class="kit-cross-lbl">⭐ ${matchingIcons.length ? `Huyền thoại gắn liền với chiếc áo ${yr}:` : `Huyền thoại tiêu biểu của ĐTQG ${esc(country.name)}:`}</span>

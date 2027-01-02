@@ -362,7 +362,7 @@
           </div>
 
           <section class="dn-section">
-            <h3>📊 Thống kê thành tích lịch sử</h3>
+            <h3>Thống kê thành tích lịch sử</h3>
             <div class="dn-stats-grid">
               <div class="dn-stat-item"><span>Số trận &amp; thành tích</span><strong>${esc(it.stats.matches)}</strong><small>${esc(it.stats.record)}</small></div>
               <div class="dn-stat-item"><span>FIFA World Cup</span><strong>${esc(it.stats.worldCups)}</strong></div>
@@ -374,19 +374,19 @@
           </section>
 
           <section class="dn-section">
-            <h3>👕 Bộ sưu tập áo đấu tiêu biểu (${(it.kits || []).length} mẫu)</h3>
+            <h3>Bộ sưu tập áo đấu tiêu biểu (${(it.kits || []).length} mẫu)</h3>
             <p class="dn-section-hint">Nhấn vào từng mẫu áo để mở chế độ xem chi tiết, phóng to soi vải &amp; thông số như tủ áo đấu.</p>
             <div class="dn-modal-kits-grid">${kitsHtml}</div>
           </section>
 
           <section class="dn-section">
-            <h3>🗺️ Tách / Hợp nhất thành các Đội tuyển Quốc gia (${(it.successors || []).length} quốc gia)</h3>
+            <h3>Tách / Hợp nhất thành các Đội tuyển Quốc gia (${(it.successors || []).length} quốc gia)</h3>
             <p class="dn-section-hint">Ấn vào từng đội tuyển kế thừa để mở thẳng bộ sưu tập áo đấu của đội tuyển đó trên FootballHeritage.</p>
             <div class="dn-succ-grid">${succHtml}</div>
           </section>
 
           <section class="dn-section">
-            <h3>📜 Hồ sơ lịch sử &amp; Dấu ấn bất tử</h3>
+            <h3>Hồ sơ lịch sử &amp; Dấu ấn bất tử</h3>
             <p class="dn-story">${esc(it.story)}</p>
             <ul class="dn-highlights">
               ${(it.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('')}

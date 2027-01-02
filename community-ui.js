@@ -59,7 +59,7 @@
       <div class="cm-rankings-grid">
         <div class="cm-board">
           <div class="cm-board-head best">
-            <h3>🔥 Top 10 Áo Đấu Đẹp Nhất Lịch Sử</h3>
+            <h3>Top 10 Áo Đấu Đẹp Nhất Lịch Sử</h3>
             <p>Tổng hợp điểm chấm 1–5 sao từ cộng đồng FootballHeritage (bấm vào bất kỳ mẫu áo nào để chấm điểm thêm!)</p>
           </div>
           <div class="cm-rank-list">
@@ -69,7 +69,7 @@
 
         <div class="cm-board">
           <div class="cm-board-head worst">
-            <h3>💀 Top 10 Áo Đấu Gây Tranh Cãi / Xấu Nhất</h3>
+            <h3>Top 10 Áo Đấu Gây Tranh Cãi / Xấu Nhất</h3>
             <p>Những thiết kế táo bạo, dị biệt hoặc nhận nhiều đánh giá trái chiều nhất lịch sử các kỳ giải lớn</p>
           </div>
           <div class="cm-rank-list">
@@ -171,10 +171,10 @@
             : `<form id="cmLoginForm" class="cm-login-form">
                  <input type="text" id="cmLoginInput" placeholder="Tên nhà sưu tầm (vd: MinhKits99)..." maxlength="28" required />
                  <input type="email" id="cmEmailInput" placeholder="Email (không bắt buộc)..." maxlength="64" />
-                 <button type="submit" class="btn-gold btn-sm">🔐 Đăng nhập</button>
+                 <button type="submit" class="btn-gold btn-sm">Đăng nhập</button>
                </form>`}
           <div class="cm-backup-row">
-            <button type="button" class="btn-ghost btn-xs" id="cmExportJsonBtn" title="Tải xuống toàn bộ Tủ áo, đánh giá & chuỗi Streak">⬇ Xuất bản sao lưu</button>
+            <button type="button" class="btn-ghost btn-xs" id="cmExportJsonBtn" title="Tải xuống toàn bộ Tủ áo, đánh giá & chuỗi Streak">Xuất bản sao lưu</button>
             <label class="btn-ghost btn-xs cm-import-lbl" title="Khôi phục dữ liệu từ bản sao lưu">
               ⬆ Nhập bản sao lưu
               <input type="file" id="cmImportJsonInput" accept="application/json,.json" hidden />
@@ -193,7 +193,7 @@
 
       ${progress.length ? `
         <div class="cm-progress-sec">
-          <h4>📊 Tiến độ sưu tầm theo từng Đội tuyển Quốc gia</h4>
+          <h4>Tiến độ sưu tầm theo từng Đội tuyển Quốc gia</h4>
           <div class="cm-progress-grid">
             ${progress.map((p) => `
               <div class="cm-prog-card">
@@ -209,8 +209,8 @@
 
       <div class="cm-closet-bar">
         <div class="mode-seg" id="cmClosetSeg">
-          <button class="seg-btn ${state.closetFilter === 'owned' ? 'active' : ''}" data-cfilt="owned">✅ Đã sở hữu (${closet.owned.length})</button>
-          <button class="seg-btn ${state.closetFilter === 'wishlist' ? 'active' : ''}" data-cfilt="wishlist">❤️ Muốn mua (${closet.wishlist.length})</button>
+          <button class="seg-btn ${state.closetFilter === 'owned' ? 'active' : ''}" data-cfilt="owned">Đã sở hữu (${closet.owned.length})</button>
+          <button class="seg-btn ${state.closetFilter === 'wishlist' ? 'active' : ''}" data-cfilt="wishlist">Muốn mua (${closet.wishlist.length})</button>
         </div>
       </div>
 
@@ -227,8 +227,8 @@
                   <div class="cm-ci-meta">${esc(k.countryFlag || '')} ${esc(k.countryName)} · ${esc(k.season || k.year)}</div>
                   <strong data-open-kit="${esc(k.id)}">${esc(k.title)}</strong>
                   <div class="cm-ci-btns">
-                    <button class="btn-ghost btn-xs" data-toggle-owned="${esc(k.id)}">${C.isOwned(k.id) ? '✅ Đã có' : '+ Đã có'}</button>
-                    <button class="btn-ghost btn-xs" data-toggle-wish="${esc(k.id)}">${C.isWishlisted(k.id) ? '❤️ Đã thích' : '+ Muốn mua'}</button>
+                    <button class="btn-ghost btn-xs" data-toggle-owned="${esc(k.id)}">${C.isOwned(k.id) ? 'Đã có' : '+ Đã có'}</button>
+                    <button class="btn-ghost btn-xs" data-toggle-wish="${esc(k.id)}">${C.isWishlisted(k.id) ? 'Đã thích' : '+ Muốn mua'}</button>
                   </div>
                 </div>
               </article>`;
@@ -308,7 +308,7 @@
         <button class="seg-btn ${state.tab === 'tierlist' ? 'active' : ''}" data-cm-tab="tierlist">Bảng Tier List S / A / B / C</button>
         <button class="seg-btn ${state.tab === 'studio' ? 'active' : ''}" data-cm-tab="studio">Áo Thiết Kế &amp; Bình Chọn Tuần</button>
         <button class="seg-btn ${state.tab === 'closet' ? 'active' : ''}" data-cm-tab="closet">Tủ Áo Cá Nhân (${C.getCloset().owned.length})</button>
-        <button class="seg-btn ${state.tab === 'profile' ? 'active' : ''}" data-cm-tab="profile">🏅 Hồ Sơ &amp; Huy Hiệu</button>
+        <button class="seg-btn ${state.tab === 'profile' ? 'active' : ''}" data-cm-tab="profile">Hồ Sơ &amp; Huy Hiệu</button>
       </div>
       <div class="cm-panel">
         ${state.tab === 'rankings'
@@ -363,7 +363,7 @@
       a.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
       const msg = root.querySelector('#cmBackupMsg');
-      if (msg) msg.textContent = '✅ Đã xuất bản sao lưu thành công!';
+      if (msg) msg.textContent = 'Đã xuất bản sao lưu thành công!';
     });
 
     root.querySelector('#cmImportJsonInput')?.addEventListener('change', (e) => {
@@ -375,7 +375,7 @@
           C.importBackupJson(reader.result);
           render();
           const msg = root.querySelector('#cmBackupMsg');
-          if (msg) msg.textContent = '✅ Đã khôi phục toàn bộ Tủ áo, đánh giá & Streak từ Backup!';
+          if (msg) msg.textContent = 'Đã khôi phục toàn bộ Tủ áo, đánh giá & Streak từ Backup!';
         } catch (err) {
           const msg = root.querySelector('#cmBackupMsg');
           if (msg) msg.textContent = '⚠️ ' + (err.message || 'File Backup không hợp lệ.');
