@@ -1459,13 +1459,33 @@
     return 2;                            // Áo nam lịch sử (< 2026)
   }
 
-  const WEBP_ASSET_RE = /^(assets\/(?:fifa\/(?:flags|crests|team-crests)|defunct-(?:flags|crests)|club-(?:crests|logos)|tour-logos|wc-logos|sponsor-logos|crests|team-crests)\/.+?)\.(?:png|jpg|jpeg|svg)(\?.*)?$/i;
+  const LEGACY_LOGO_PREFIXES = [
+    ['assets/fifa/flags/', 'assets/nations/flags/'],
+    ['assets/fifa/crests/', 'assets/nations/crests/'],
+    ['assets/fifa/team-crests/', 'assets/nations/kit-crests/'],
+    ['assets/defunct-flags/', 'assets/nations/defunct-flags/'],
+    ['assets/defunct-crests/', 'assets/nations/defunct-crests/'],
+    ['assets/crests/', 'assets/nations/legacy-crests/'],
+    ['assets/team-crests/', 'assets/nations/legacy-kit-crests/'],
+    ['assets/club-crests/', 'assets/clubs/crests/'],
+    ['assets/club-logos/', 'assets/clubs/logos/'],
+    ['assets/tour-logos/', 'assets/tournaments/logos/'],
+    ['assets/wc-logos/', 'assets/tournaments/wc-logos/'],
+    ['assets/sponsor-logos/', 'assets/sponsors/']
+  ];
+  const WEBP_ASSET_RE = /^(assets\/(?:nations|clubs|tournaments|sponsors)\/.+?)\.(?:png|jpg|jpeg|svg)(\?.*)?$/i;
   const normalizeLogoFields = (obj) => {
     if (!obj || typeof obj !== 'object') return;
     for (const k of ['federationCrest', 'teamCrest', 'crest', 'flagImg', 'logo', 'clubLogo']) {
-      if (typeof obj[k] === 'string' && WEBP_ASSET_RE.test(obj[k])) {
-        obj[k] = obj[k].replace(WEBP_ASSET_RE, '$1.webp$2');
+      if (typeof obj[k] !== 'string') continue;
+      let val = obj[k];
+      for (const [oldP, newP] of LEGACY_LOGO_PREFIXES) {
+        if (val.startsWith(oldP)) { val = newP + val.slice(oldP.length); break; }
       }
+      if (WEBP_ASSET_RE.test(val)) {
+        val = val.replace(WEBP_ASSET_RE, '$1.webp$2');
+      }
+      obj[k] = val;
     }
   };
 
