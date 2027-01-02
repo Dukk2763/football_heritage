@@ -6171,7 +6171,8 @@ button.mv-line-card.is-clickable.active small {
 .otd-ev-body p { font-size: 0.85rem; color: var(--text-soft); margin: 0; line-height: 1.55; }
 
 /* 6. H2H Dual 5-Year Chart & Fast Active Player Picker */
-.h2h-dual-chart-box { padding: 10px 12px; border-radius: 12px; background: rgba(9, 14, 26, 0.65); border: 1px solid var(--border-subtle); margin-bottom: 12px; }
+.h2h-dual-chart-box { padding: 10px 12px; border-radius: 12px; background: rgba(9, 14, 26, 0.65); border: 1px solid var(--border-subtle); margin-bottom: 12px; overflow: hidden; max-width: 100%; }
+.h2h-dual-chart-box .mv-chart-svg { min-width: 0; width: 100%; max-width: 100%; height: auto; display: block; }
 .h2h-dc-legend { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; font-size: 0.76rem; font-weight: 700; margin-bottom: 4px; }
 .h2h-dc-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .h2h-dc-legend i { display: inline-block; width: 12px; height: 4px; border-radius: 2px; }

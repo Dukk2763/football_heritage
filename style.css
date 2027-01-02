@@ -7579,12 +7579,75 @@ textarea {
   }
   .h2h-arena > .h2h-player-card:first-child { order: 1; }
   .h2h-arena > .h2h-player-card:last-child { order: 2; }
-  .h2h-arena > .h2h-metrics { grid-column: 1 / -1; order: 3; padding: 14px 12px; }
-  .h2h-player-card { padding: 12px 10px; border-radius: 14px; }
-  .h2h-player-card h3 { font-size: 0.92rem; line-height: 1.3; margin: 6px 0 4px; }
-  .h2h-p-sub { font-size: 0.72rem; line-height: 1.35; }
-  .h2h-p-img { width: 78px; height: 78px; margin: 0 auto 8px; }
-  .h2h-n-titles { font-size: 0.74rem; gap: 4px; }
+  .h2h-arena > .h2h-metrics { grid-column: 1 / -1; order: 3; padding: 14px 12px; overflow: hidden; }
+  .h2h-player-card {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 10px;
+    border-radius: 14px;
+    min-width: 0;
+  }
+  .h2h-player-card h3 {
+    font-size: 0.9rem;
+    line-height: 1.28;
+    margin: 6px 0 4px;
+    min-height: calc(1.28em * 2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .h2h-p-sub {
+    font-size: 0.72rem;
+    line-height: 1.35;
+    min-height: calc(1.35em * 2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .h2h-player-card > small.muted {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 0.71rem;
+    line-height: 1.35;
+    min-height: calc(1.35em * 2);
+    margin-bottom: 8px;
+  }
+  .h2h-p-img { width: 76px; height: 76px; margin: 0 auto 6px; }
+  .h2h-n-titles {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+    font-size: 0.73rem;
+    gap: 5px;
+    margin: 8px 0 10px;
+    flex: 1;
+  }
+  .h2h-n-titles > span {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .h2h-n-titles > span:last-child { border-bottom: none; padding-bottom: 0; }
+  .h2h-n-titles > span strong { text-align: right; }
+  .h2h-player-card > button[data-h2h-mv-player],
+  .h2h-player-card > button[data-h2h-club] {
+    margin-top: auto !important;
+    width: 100%;
+  }
+  .h2h-p-club-line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    font-size: 0.74rem;
+  }
   .h2h-n-kit img { max-height: 92px; }
 
   /* Mobile Side-by-Side Kit Compare: Jersey A | Jersey B */
@@ -7602,16 +7665,27 @@ textarea {
     gap: 5px;
     margin-bottom: 8px;
   }
-  .compare-fed-left { gap: 6px; width: 100%; }
+  .compare-fed-left { gap: 6px; width: 100%; min-height: 30px; }
   .compare-fed-left img { width: 28px; height: 28px; border-radius: 6px; padding: 2px; }
-  .compare-fed-left strong { font-size: 0.78rem; line-height: 1.25; }
+  .compare-fed-left strong {
+    font-size: 0.76rem;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
   .compare-fed-left small { display: none; }
   .compare-fed-head .kit-type-pill { font-size: 0.66rem; padding: 2px 7px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
   .compare-kit-title {
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     line-height: 1.3;
     margin: 0 0 8px;
-    min-height: 2.6em;
+    min-height: calc(1.3em * 3);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .compare-visual-pair {
     grid-template-columns: 1fr;
@@ -7630,20 +7704,30 @@ textarea {
   .compare-table tr {
     display: flex;
     flex-direction: column;
-    padding: 6px 0;
+    padding: 7px 0;
+    min-height: 68px;
   }
+  .compare-table tr:nth-child(1) { min-height: 78px; }
+  .compare-table tr:nth-child(2),
+  .compare-table tr:nth-child(3) { min-height: 54px; }
+  .compare-table tr:nth-child(4),
+  .compare-table tr:nth-child(5) { min-height: 78px; }
   .compare-table th {
     width: 100%;
     padding: 0 0 2px;
-    font-size: 0.68rem;
+    font-size: 0.67rem;
     color: var(--text-soft);
   }
   .compare-table td {
     width: 100%;
     padding: 0;
-    font-size: 0.76rem;
-    line-height: 1.38;
+    font-size: 0.75rem;
+    line-height: 1.35;
     word-break: break-word;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 }
 

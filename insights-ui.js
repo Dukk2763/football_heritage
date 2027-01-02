@@ -659,7 +659,8 @@
           <div class="h2h-n-titles" style="margin-top:8px;">
             <span>CLB: <strong>${esc(p.clubName || 'Tự do')}</strong></span>
             <span>Định giá: <strong class="gold-text">${esc(fmtEur(p.valueKeur, false))}</strong></span>
-            <span>Hạng TG: <strong>#${p.rank.toLocaleString('vi-VN')}</strong> · Quốc tịch: <strong>#${p.countryRank}</strong></span>
+            <span>Hạng TG: <strong>#${p.rank.toLocaleString('vi-VN')}</strong></span>
+            <span>Hạng tại ${esc(p.countryVi)}: <strong>#${p.countryRank}</strong></span>
           </div>
           <button type="button" class="btn-ghost btn-xs" style="margin-top:10px;" data-h2h-mv-player="${esc(p.id)}">Xem hồ sơ định giá →</button>
         </div>`;
