@@ -782,7 +782,9 @@
       scoredNations.sort(byAchievement);
       scoredClubs.sort(byAchievement);
 
-      const combinedCard = [...scoredNations, ...scoredClubs].sort(by2026ThenAchievement);
+      const combinedCard = [...scoredNations, ...scoredClubs]
+        .filter((item) => item.count > 0)
+        .sort(by2026ThenAchievement);
       const seenTop = new Set();
       b.cardTopTeams = [];
       for (const item of combinedCard) {
@@ -792,10 +794,10 @@
         b.cardTopTeams.push(item.name);
         if (b.cardTopTeams.length >= 3) break;
       }
-      const combinedAll = [...scoredNations, ...scoredClubs].sort(byAchievement);
+      const combinedAll = [...scoredNations, ...scoredClubs].filter((item) => item.count > 0).sort(byAchievement);
       b.allFamousTeams = combinedAll.map((x) => x.name);
 
-      // Mẫu áo tiêu biểu: Vòng 1 lấy mỗi đội 1 áo 3D đẹp nhất (từ 2026 đổ về); nếu hãng có ít hơn 12 đội thì Vòng 2 lấy thêm mẫu áo khác cho đủ tối đa 12 mẫu
+      // Mẫu áo tiêu biểu: 3 áo đầu luôn là của 3 đội hiển thị ngoài thẻ (cardTopTeams); các áo còn lại xếp từ 2026 đổ về
       const kitYearNum = (x) => {
         const m = String(x.year || '').match(/\d{4}/);
         return m ? Number(m[0]) : 0;
@@ -807,30 +809,48 @@
         const zOk = yz <= 2026 ? 1 : 0;
         return zOk - aOk || z.score - a.score;
       };
-      const round1 = [...b.bestKitByTeam.values()]
+
+      const pinnedKits = [];
+      const pinnedTeamKeys = new Set();
+      const pickedIds = new Set();
+      for (const tName of b.cardTopTeams) {
+        const tk = norm(tName);
+        const kItem = b.bestKitByTeam.get(tk);
+        if (kItem && !pickedIds.has(kItem.id)) {
+          pinnedKits.push(kItem);
+          pinnedTeamKeys.add(tk);
+          pickedIds.add(kItem.id);
+        }
+      }
+
+      const restKits = [...b.bestKitByTeam.entries()]
+        .filter(([tk, item]) => !pinnedTeamKeys.has(tk) && !pickedIds.has(item.id))
+        .map(([, item]) => item)
         .sort(upTo2026First)
-        .slice(0, 12);
-      if (round1.length < 12 && b.allPhotoKits.length > round1.length) {
-        const pickedIds = new Set(round1.map((x) => x.id));
+        .slice(0, Math.max(0, 12 - pinnedKits.length));
+      for (const item of restKits) pickedIds.add(item.id);
+
+      if (pinnedKits.length + restKits.length < 12 && b.allPhotoKits.length > pickedIds.size) {
         const extras = b.allPhotoKits
           .filter((x) => !pickedIds.has(x.id))
           .sort((a, z) => upTo2026First(a, z) || kitYearNum(z) - kitYearNum(a));
         for (const ex of extras) {
-          if (round1.length >= 12) break;
+          if (pinnedKits.length + restKits.length >= 12) break;
           if (pickedIds.has(ex.id)) continue;
           pickedIds.add(ex.id);
-          round1.push(ex);
+          restKits.push(ex);
         }
       }
-      // Sắp xếp 12 áo tiêu biểu từ 2026 đổ về (cùng năm ưu tiên đội giàu thành tích hơn)
-      round1.sort((a, z) => {
+
+      // Sắp xếp các áo còn lại từ 2026 đổ về (cùng năm ưu tiên đội giàu thành tích hơn)
+      restKits.sort((a, z) => {
         const ya = kitYearNum(a);
         const yz = kitYearNum(z);
         const aOk = ya <= 2026 ? 1 : 0;
         const zOk = yz <= 2026 ? 1 : 0;
         return zOk - aOk || yz - ya || z.score - a.score;
       });
-      b.sampleKits = round1;
+      b.sampleKits = [...pinnedKits, ...restKits];
 
       b.sourcesArr = [...b.sources];
       const span = b.minYear <= b.maxYear ? `${b.minYear}–${b.maxYear}` : 'Đang cập nhật';
