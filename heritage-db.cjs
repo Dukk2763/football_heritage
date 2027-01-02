@@ -1869,11 +1869,18 @@ async function getPaginatedNations({ page = 1, limit = 50, confed = '', q = '' }
 async function getClubAtlasByCountry(code) {
   const c = String(code || '').toUpperCase().trim();
   if (!/^[A-Z]{3}$/.test(c)) return null;
-  const key = `clubs:atlas:${c}`;
+  const key = `clubs:atlas:v2:${c}`;
   return redisCache.remember(key, 3600, async () => {
     const atlasPath = path.join(__dirname, 'assets', 'data', 'club-atlas', `${c}.json`);
     if (!fs.existsSync(atlasPath)) return null;
     const base = JSON.parse(fs.readFileSync(atlasPath, 'utf8'));
+    const normAtlasLogo = (u) => {
+      if (!u || typeof u !== 'string') return u;
+      return u
+        .replace(/^assets\/club-crests\//, 'assets/clubs/crests/')
+        .replace(/^assets\/club-logos\//, 'assets/clubs/logos/')
+        .replace(/^assets\/clubs\/([^/]+)\.png$/i, 'assets/clubs/badges/$1.webp');
+    };
     try {
       const { rows } = await query(`SELECT * FROM clubs WHERE country_code = $1`, [c]);
       if (rows.length) {
@@ -1883,7 +1890,7 @@ async function getClubAtlasByCountry(code) {
             const dbRow = dbById.get(String(t.teamId));
             if (!dbRow) continue;
             if (dbRow.name) t.name = dbRow.name;
-            if (dbRow.logo) t.logo = dbRow.logo;
+            if (dbRow.logo) t.logo = normAtlasLogo(dbRow.logo);
             if (dbRow.ground) t.ground = dbRow.ground;
             if (dbRow.founded) t.founded = dbRow.founded;
             if (Array.isArray(dbRow.extra?.ll) && dbRow.extra.ll.length === 2) t.ll = dbRow.extra.ll;
