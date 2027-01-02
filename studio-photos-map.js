@@ -15432,5 +15432,8 @@ window.STUDIO_DARK_MAP = {
   "assets/cutouts/vietnam-nt/viet-nam-1991-1992-home.webp": "assets/kits/national/vietnam/viet-nam-1991-1992-home.webp",
   "assets/kits/national/vietnam/viet-nam-1991-1992-home.webp": "assets/kits/national/vietnam/viet-nam-1991-1992-home.webp",
   "assets/cutouts/vietnam-nt/viet-nam-1991-1992-away.webp": "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp",
-  "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp": "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp"
+  "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp": "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp",
+  "assets/kits/national/vietnam/viet-nam-2014-2015-home.webp": "assets/kits/national/vietnam/viet-nam-2014-2015-home.webp",
+  "assets/kits/national/vietnam/viet-nam-2009-home.webp": "assets/kits/national/vietnam/viet-nam-2009-home.webp",
+  "assets/kits/national/vietnam/viet-nam-1998-away.webp": "assets/kits/national/vietnam/viet-nam-1998-away.webp"
 };

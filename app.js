@@ -304,18 +304,25 @@
     if (window.STUDIO_DARK_MAP && kit.id && window.STUDIO_DARK_MAP['id:' + kit.id]) {
       return window.STUDIO_DARK_MAP['id:' + kit.id];
     }
-    if (state.globalCustomPhotos[kit.id]) return state.globalCustomPhotos[kit.id];
     const raw = kit.realPhoto || null;
     const rawClean = raw ? String(raw).split('?')[0] : null;
     const mappedCutout = rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean] ? window.STUDIO_DARK_MAP[rawClean] : null;
-    if (kit.customPhoto) {
-      const customClean = String(kit.customPhoto).split('?')[0];
-      if (window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[customClean]) {
-        return window.STUDIO_DARK_MAP[customClean];
+
+    const resolveCustomPhoto = (val) => {
+      if (!val) return null;
+      const clean = String(val).split('?')[0];
+      if (window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[clean]) {
+        return window.STUDIO_DARK_MAP[clean];
       }
-      const isLegacyLocalUpload = /^assets\/real-photos\/user-/i.test(String(kit.customPhoto));
-      if (!isLegacyLocalUpload || !mappedCutout) return kit.customPhoto;
-    }
+      const isLegacyPath = /^assets\/(?:real-photos|cutouts)\//i.test(clean);
+      if (isLegacyPath && mappedCutout) return null;
+      return val;
+    };
+
+    const gcp = resolveCustomPhoto(state.globalCustomPhotos[kit.id]);
+    if (gcp) return gcp;
+    const kcp = resolveCustomPhoto(kit.customPhoto);
+    if (kcp) return kcp;
     if (mappedCutout) return mappedCutout;
     if (raw && raw === kit.sourcePhotoPath) return raw;
     if (raw && window.location.protocol.startsWith('http') && raw.startsWith('assets/') && !raw.includes('?')) {

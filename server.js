@@ -1053,7 +1053,7 @@ const server = http.createServer(async (req, res) => {
       const hostBase = `http://${req.headers.host || 'localhost:' + PORT}`;
 
       let ogTitle = 'FootballHeritage — Bách Khoa Bóng Đá Thế Giới (1916–2026)';
-      let ogDesc = 'Khám phá 4.465 áo đấu 211 ĐTQG & các CLB, Lịch & BXH live 111 giải đấu, Bracket 6 giải lớn, Huyền thoại, Quả Bóng Vàng, Giày Vàng, Găng Tay Vàng & Cậu Bé Vàng.';
+      let ogDesc = 'Khám phá 4.468 áo đấu 211 ĐTQG & các CLB, Lịch & BXH live 111 giải đấu, Bracket 6 giải lớn, Huyền thoại, Quả Bóng Vàng, Giày Vàng, Găng Tay Vàng & Cậu Bé Vàng.';
       let ogImg = `${hostBase}/assets/kits/national/world/ESP-home.webp`;
 
       if (kitId) {

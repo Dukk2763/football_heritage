@@ -357,6 +357,25 @@ const COUNTRIES_DATA = [
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
       },
       {
+        "id": "vn-adv-viet-nam-2014-2015-home",
+        "year": 2014,
+        "season": "2014-2015",
+        "title": "AFF Cup 2014 · Vòng loại World Cup 2018 · Vòng loại Asian Cup 2019 — Áo Sân nhà ĐTQG Việt Nam (Grand Sport)",
+        "type": "Sân nhà",
+        "tournament": "AFF Suzuki Cup 2014 (Bán kết) · Vòng loại World Cup 2018 & Asian Cup 2019",
+        "brandName": "Grand Sport",
+        "cut": "raglan",
+        "specId": "vn-2018",
+        "primary": "#C8102E",
+        "secondary": "#F5C400",
+        "accent": "#FFD700",
+        "shorts": "#C8102E",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2014-2015-home.webp?v=20270102vn3",
+        "collarLabel": "Cổ chữ V viền gân đỏ • Bo tay vàng tươi, họa tiết hàng nghìn ngôi sao 5 cánh in chìm toàn thân (Grand Sport)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · 100% polyester vi sợi thoáng khí, thấm hút mồ hôi nhanh",
+        "story": "Mẫu áo đấu sân nhà đầu tiên đánh dấu sự hợp tác chính thức giữa VFF và hãng Grand Sport (Thái Lan) từ cuối năm 2014. Trên nền đỏ truyền thống điểm bo tay vàng rực rỡ và cổ chữ V bo gân tinh tế, toàn bộ thân trước áo nổi bật với họa tiết hàng trăm ngôi sao 5 cánh in chìm tượng trưng cho tinh thần Chiến binh Sao Vàng, đồng hành cùng thầy trò HLV Toshiya Miura tại AFF Cup 2014 và khởi đầu Vòng loại World Cup 2018."
+      },
+      {
         "id": "vn-adv-viet-nam-2014-2015-away",
         "year": 2014,
         "season": "2014-2015",
@@ -450,6 +469,24 @@ const COUNTRIES_DATA = [
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Trắng – Đỏ)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2010-2013 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2010 · Vòng loại World Cup 2014 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
+      },
+      {
+        "id": "vn-adv-viet-nam-2009-home",
+        "year": 2009,
+        "title": "Vòng loại Asian Cup 2011 · SEA Games 25 — Áo Sân nhà ĐTQG Việt Nam (Nike)",
+        "type": "Sân nhà",
+        "tournament": "Vòng loại AFC Asian Cup 2011 · SEA Games 25 (2009)",
+        "brandName": "Nike",
+        "cut": "athletic",
+        "specId": "vn-2018",
+        "primary": "#D11E27",
+        "secondary": "#FACC15",
+        "accent": "#FFD700",
+        "shorts": "#D11E27",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2009-home.webp?v=20270102vn3",
+        "collarLabel": "Cổ chữ V viền vàng nổi bật • Hai đường chỉ vàng uốn cong chạy dọc sườn áo, dấu Swoosh vàng (Nike)",
+        "material": "Nike Dri-FIT / Sphere Dry · 100% polyester vi sợi thấm hút mồ hôi, dệt thoáng khí",
+        "story": "Mẫu áo đấu sân nhà mở màn kỷ nguyên tài trợ lịch sử của Nike với bóng đá Việt Nam năm 2009 ngay sau chức vô địch AFF Cup 2008. Thiết kế gọn gàng, sắc nét với sắc đỏ rực phối viền cổ chữ V màu vàng, dấu Swoosh vàng ở ngực phải và hai đường viền vàng mảnh uốn dọc eo — đồng hành cùng ĐTQG Việt Nam của HLV Henrique Calisto tại Vòng loại Asian Cup 2011 và U23 Việt Nam tại SEA Games 25."
       },
       {
         "id": "vn-adv-viet-nam-2009-away",
@@ -782,6 +819,24 @@ const COUNTRIES_DATA = [
         "collarLabel": "Cổ bẻ Polo đỏ cài 1 cúc đen, chữ adidas vàng giữa ngực & 3 sọc trắng vòng quanh bắp tay",
         "material": "Polyester Adidas dệt sọc dọc đậm nhạt toàn thân",
         "story": "Mẫu áo thực tế tại Tiger Cup 1998 có nền đỏ dệt các dải sọc dọc đồng màu đậm-nhạt, cổ bẻ đỏ 1 cúc đen, chữ adidas màu vàng thêu chính giữa dưới nẹp cổ, Quốc kỳ viền vàng kèm dòng chữ VIỆT NAM bên ngực trái và 3 sọc trắng lớn quấn chéo quanh ống tay dưới."
+      },
+      {
+        "id": "vn-adv-viet-nam-1998-away",
+        "year": 1998,
+        "title": "Tiger Cup 1998 — Áo Sân khách ĐTQG Việt Nam (Adidas)",
+        "type": "Sân khách",
+        "tournament": "Tiger Cup 1998 tại Việt Nam (Á quân — Thế hệ Vàng)",
+        "brandName": "Adidas",
+        "cut": "boxy",
+        "specId": "vn-1998",
+        "primary": "#F2CC1B",
+        "secondary": "#C8102E",
+        "accent": "#1E1E1E",
+        "shorts": "#F2CC1B",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1998-away.webp?v=20270102vn3",
+        "collarLabel": "Cổ bẻ polo đỏ 1 khuy đen • Thân vàng sọc dọc dệt chìm, 3 sọc đỏ ngang tay & huy hiệu VFF cổ điển (Adidas)",
+        "material": "Adidas Equipment · polyester dệt Jacquard bóng vân sọc dọc cổ điển thập niên 1990",
+        "story": "Mẫu áo sân khách màu vàng cực kỳ hiếm gặp và giàu giá trị sưu tầm của Đội tuyển Quốc gia Việt Nam do Adidas sản xuất năm 1998 trong kỳ Tiger Cup tổ chức trên sân nhà. Nổi bật với sắc vàng tươi dệt sọc dọc Jacquard chìm, cổ bẻ polo đỏ cài khuy đen, 3 sọc đỏ quấn ngang ống tay cùng huy hiệu Liên đoàn Bóng đá Việt Nam (VFF) hình tròn cổ điển trên ngực trái — dấu ấn khó quên của Thế hệ Vàng Hồng Sơn, Huỳnh Đức, Văn Sỹ Hùng."
       },
       {
         "id": "vn-adv-viet-nam-1998-1999-home-mau-1",
