@@ -176,7 +176,7 @@
           <div class="cm-backup-row">
             <button type="button" class="btn-ghost btn-xs" id="cmExportJsonBtn" title="Tải xuống toàn bộ Tủ áo, đánh giá & chuỗi Streak">Xuất bản sao lưu</button>
             <label class="btn-ghost btn-xs cm-import-lbl" title="Khôi phục dữ liệu từ bản sao lưu">
-              ⬆ Nhập bản sao lưu
+              Nhập bản sao lưu
               <input type="file" id="cmImportJsonInput" accept="application/json,.json" hidden />
             </label>
           </div>
