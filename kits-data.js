@@ -179,7 +179,7 @@ const COUNTRIES_DATA = [
         "year": 2020,
         "title": "2020 — Áo Sân nhà ĐTQG Việt Nam (Grand Sport)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (2020)",
+        "tournament": "Vòng loại World Cup 2022 khu vực châu Á & giao hữu ĐTQG 2020",
         "brandName": "Grand Sport",
         "cut": "raglan",
         "specId": "vn-2018",
@@ -188,18 +188,16 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#C8102E",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-2020-home.webp?v=20261231fix1",
-        "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Đỏ – Vàng đồng)",
-        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
-        "story": "Mẫu áo thi đấu sân nhà giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ tròn viền vàng đồng • Bo tay vàng đồng, họa tiết chìm bông sen & tia sáng trên nền đỏ thẫm (Grand Sport)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · 100% polyester vi sợi siêu nhẹ, dệt vân thoáng khí thấm hút mồ hôi",
+        "story": "Mẫu áo đấu sân nhà năm 2020 của Đội tuyển Quốc gia Việt Nam do Grand Sport (Thái Lan) thiết kế cho chiến dịch Vòng loại World Cup 2022 khu vực châu Á và AFF Cup 2020 (sau dời sang 2021 vì đại dịch COVID-19). Trên nền đỏ truyền thống, áo nổi bật với hoa văn bông sen cách điệu kết hợp dải tia sáng in chìm chéo thân trước cùng viền cổ và bo tay màu vàng đồng sang trọng."
       },
       {
         "id": "vn-adv-viet-nam-2020-away",
         "year": 2020,
         "title": "2020 — Áo Sân khách ĐTQG Việt Nam (Grand Sport)",
         "type": "Sân khách",
-        "tournament": "ĐTQG Việt Nam (2020)",
+        "tournament": "Vòng loại World Cup 2022 khu vực châu Á & giao hữu ĐTQG 2020",
         "brandName": "Grand Sport",
         "cut": "raglan",
         "specId": "vn-2008-away",
@@ -208,11 +206,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-2020-away.webp?v=20261231fix1",
-        "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Trắng – Đỏ)",
-        "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
-        "story": "Mẫu áo thi đấu sân khách giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ tròn trắng viền đỏ mảnh • Bo tay đỏ, họa tiết chìm bông sen & tia sáng xám bạc (Grand Sport)",
+        "material": "Grand Sport Geo-Lite / Micro-Lite · 100% polyester vi sợi siêu nhẹ, dệt vân thoáng khí thấm hút mồ hôi",
+        "story": "Phiên bản sân khách năm 2020 của Đội tuyển Quốc gia Việt Nam do Grand Sport sản xuất song hành cùng mẫu sân nhà đỏ. Thiết kế lấy sắc trắng chủ đạo điểm xuyết viền cổ và bo tay đỏ, kết hợp họa tiết hoa sen cùng các tia sáng in chìm màu xám bạc chạy chéo ngực áo, gắn với giai đoạn chuẩn bị cho Vòng loại World Cup 2022 của thầy trò HLV Park Hang-seo."
       },
       {
         "id": "vn-adv-viet-nam-2019-home",
@@ -536,7 +532,7 @@ const COUNTRIES_DATA = [
         "year": 2006,
         "title": "2006 — Áo tạm thời ĐTQG Việt Nam (Li-Ning)",
         "type": "Áo tạm thời",
-        "tournament": "ĐTQG Việt Nam (2006)",
+        "tournament": "Vòng loại Asian Cup 2007 & Agribank Cup / King's Cup 2006",
         "brandName": "Li-Ning",
         "cut": "athletic",
         "specId": "vn-2018",
@@ -545,18 +541,16 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#E65656",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-dtqg-2006-home.webp?v=20261231fix1",
-        "collarLabel": "Cổ tim thể thao phối viền tương phản Li-Ning (Đỏ hồng)",
-        "material": "Li-Ning AT DRY · polyester siêu nhẹ thoát ẩm nhanh",
-        "story": "Phiên bản áo đầu tiên của Li-Ning cung cấp cho đội tuyển Việt Nam, sử dụng tại VTV - T&T Cup 2006",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ tròn viền gân đỏ đậm • Thiết kế trơn tối giản, logo Li-Ning trắng & Quốc kỳ kèm chữ VIỆT NAM",
+        "material": "Li-Ning AT Dry · polyester dệt mịn thoáng khí, thoát ẩm nhanh",
+        "story": "Mẫu áo đấu sân nhà giai đoạn chuyển giao năm 2006 của Đội tuyển Quốc gia Việt Nam do thương hiệu Li-Ning (Trung Quốc) cung cấp trước khi VFF ký hợp đồng dài hạn với đối tác mới. Chiếc áo mang phong cách tối giản với toàn thân đỏ trơn, cổ tròn bo đỏ đậm cùng logo Li-Ning trắng ở ngực phải — ghi dấu hành trình chuẩn bị của tuyển Việt Nam hướng tới VCK Asian Cup 2007 trên sân nhà."
       },
       {
         "id": "vn-adv-viet-nam-2005-home",
         "year": 2005,
         "title": "2005 — Áo Sân nhà ĐTQG Việt Nam (Tự sản xuất)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (2005)",
+        "tournament": "Giao hữu quốc tế & chuẩn bị SEA Games 23 (2005)",
         "brandName": "Tự sản xuất",
         "cut": "athletic",
         "specId": "vn-2018",
@@ -565,18 +559,16 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#C8102E",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-2005-home.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng)",
-        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
-        "story": "Mẫu áo thi đấu sân nhà giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ chữ V viền trắng • Mảng phối trắng chạy dọc vai và tay áo, Quốc kỳ kèm chữ VIỆT NAM",
+        "material": "Polyester dệt mịn thoáng khí sản xuất trong nước (giai đoạn chuyển giao sau Adidas)",
+        "story": "Mẫu áo đấu sân nhà năm 2005 của Đội tuyển Quốc gia Việt Nam được đơn vị trong nước tự sản xuất trong giai đoạn chuyển giao sau khi kết thúc hợp đồng tài trợ kéo dài gần một thập kỷ với Adidas. Áo mang sắc đỏ tươi phối cổ tim trắng và mảng vai – tay trắng nổi bật, không gắn logo thương hiệu ngoại, chỉ đặt trang trọng Quốc kỳ cùng dòng chữ VIỆT NAM trên ngực trái."
       },
       {
         "id": "vn-adv-viet-nam-2005-away",
         "year": 2005,
         "title": "2005 — Áo Sân khách ĐTQG Việt Nam (Tự sản xuất)",
         "type": "Sân khách",
-        "tournament": "ĐTQG Việt Nam (2005)",
+        "tournament": "Giao hữu quốc tế & chuẩn bị SEA Games 23 (2005)",
         "brandName": "Tự sản xuất",
         "cut": "athletic",
         "specId": "vn-2008-away",
@@ -585,11 +577,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-2005-away.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Trắng – Xanh dương)",
-        "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
-        "story": "Mẫu áo thi đấu sân khách giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ tròn viền xanh dương • Mảng phối xanh dương dọc vai và tay áo trên nền trắng",
+        "material": "Polyester dệt mịn thoáng khí sản xuất trong nước (giai đoạn chuyển giao sau Adidas)",
+        "story": "Phiên bản sân khách năm 2005 của Đội tuyển Quốc gia Việt Nam cùng bộ thiết kế nội địa giai đoạn hậu Adidas. Khác với sắc trắng – đỏ quen thuộc, chiếc áo sử dụng phối màu trắng kết hợp viền cổ và dải cầu vai xanh dương đầy mới lạ, không in logo nhà tài trợ mà giữ trọn sự mộc mạc với Quốc kỳ Đỏ Sao Vàng trên ngực trái."
       },
       {
         "id": "vn-adv-viet-nam-2004-home-mau-2",
@@ -686,7 +676,7 @@ const COUNTRIES_DATA = [
         "year": 2002,
         "title": "2002 — Áo Sân nhà (Mẫu 1) ĐTQG Việt Nam (Adidas)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (2002)",
+        "tournament": "Tiger Cup 2002 (Huy chương Đồng) & giao hữu quốc tế 2002",
         "brandName": "Adidas",
         "cut": "boxy",
         "specId": "vn-1998",
@@ -695,11 +685,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#C8102E",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-2002-home-mau-1.webp?v=20261231fix1",
-        "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Đỏ – Trắng)",
-        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
-        "story": "Mẫu áo thi đấu sân nhà (Mẫu 1) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ bẻ chữ V đỏ viền trắng • Tay áo và mảng sườn trắng bản rộng đặc trưng form Adidas 2002",
+        "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới 2 lớp thoáng khí",
+        "story": "Mẫu áo đấu sân nhà (Mẫu 1) năm 2002 của Đội tuyển Quốc gia Việt Nam do Adidas thiết kế theo phom chuẩn World Cup 2002 với thân đỏ kết hợp mảng vai, tay áo và hai bên sườn trắng bản rộng. Giai đoạn này gắn liền với hành trình HLV Henrique Calisto dẫn dắt thế hệ Huỳnh Đức, Hồng Sơn, Minh Phương, Tài Em giành Huy chương Đồng Tiger Cup 2002."
       },
       {
         "id": "vn-adv-viet-nam-2002-home-mau-2",
@@ -820,7 +808,7 @@ const COUNTRIES_DATA = [
         "season": "1998-1999",
         "title": "1998-1999 — Áo Sân nhà (Mẫu 2) ĐTQG Việt Nam (Adidas)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (1998-1999)",
+        "tournament": "Giao hữu quốc tế 1998 & chuẩn bị Tiger Cup 1998 / SEA Games 20",
         "brandName": "Adidas",
         "cut": "boxy",
         "specId": "vn-1998",
@@ -829,11 +817,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#C8102E",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-1998-1999-home-mau-2.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Vàng)",
-        "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
-        "story": "Mẫu áo được sử dụng tại các trận đấu giao hữu với các CLB nước ngoài đầu năm 1998",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ bẻ polo đỏ cổ điển • Sọc dọc dệt chìm thân áo & 3 sọc trắng Adidas quấn ngang tay áo",
+        "material": "Adidas Equipment · polyester dệt Jacquard bóng vân sọc dọc thập niên 1990",
+        "story": "Mẫu áo sân nhà thứ 2 giai đoạn 1998–1999 của Đội tuyển Quốc gia Việt Nam do Adidas cung cấp, được sử dụng trong loạt trận giao hữu với các CLB nước ngoài đầu năm 1998 nhằm chuẩn bị cho Tiger Cup 1998 tại Hà Nội và TP.HCM. Thiết kế đậm chất retro cuối thập niên 1990 với cổ bẻ polo đỏ, vải Jacquard sọc dọc chìm bóng nhẹ cùng 3 sọc trắng bản lớn chạy vòng ngang tay áo."
       },
       {
         "id": "vn-adv-viet-nam-1997-home",
@@ -914,7 +900,7 @@ const COUNTRIES_DATA = [
         "year": 1995,
         "title": "1995 — Áo Sân nhà ĐTQG Việt Nam (Diadora)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (1995)",
+        "tournament": "SEA Games 18 tại Chiang Mai 1995 (Huy chương Bạc lịch sử)",
         "brandName": "Diadora",
         "cut": "boxy",
         "specId": "vn-1998",
@@ -923,11 +909,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#E2481F",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-1995-home.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ dệt kim phối sọc vai cổ điển Diadora (Đỏ cam – Vàng)",
-        "material": "Polyester dệt Jacquard bóng Diadora",
-        "story": "Mẫu áo thi đấu sân nhà giai đoạn 1995 của Đội tuyển Quốc gia Việt Nam do hãng Diadora tài trợ trang phục. Phối màu chủ đạo: Đỏ cam – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ bẻ polo đỏ viền chấm vàng • Sọc dọc đỏ – vàng phối hiệu ứng chuyển sắc cổ điển Diadora",
+        "material": "Diadora Polyester Jacquard · vải dệt bóng cổ điển thập niên 1990",
+        "story": "Một trong những thiết kế phá cách và hiếm gặp nhất lịch sử áo đấu ĐTQG Việt Nam giai đoạn 1993–1995 do hãng Diadora (Ý) sản xuất. Áo gây ấn tượng mạnh với họa tiết sọc dọc đỏ – vàng rực rỡ cùng hiệu ứng chuyển sắc đặc trưng thập niên 1990, gắn liền với kỷ nguyên HLV Karl-Heinz Weigang đưa Thế hệ Vàng Huỳnh Đức, Hồng Sơn, Hoàng Bửu, Công Minh giành tấm Huy chương Bạc SEA Games 18 năm 1995 đầy cảm xúc."
       },
       {
         "id": "vn-adv-viet-nam-1995-home",
@@ -1045,7 +1029,7 @@ const COUNTRIES_DATA = [
         "season": "1991-1992",
         "title": "1991-1992 — Áo Sân nhà ĐTQG Việt Nam (Tự sản xuất)",
         "type": "Sân nhà",
-        "tournament": "ĐTQG Việt Nam (1991-1992)",
+        "tournament": "SEA Games 16 tại Manila 1991 (Lần đầu ĐTQG Việt Nam thống nhất dự SEA Games)",
         "brandName": "Tự sản xuất",
         "cut": "boxy",
         "specId": "vn-1998",
@@ -1054,11 +1038,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#C8102E",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-home.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng)",
-        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
-        "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ chữ V viền trắng bản dày • Sọc vai và bo tay trắng, in chữ COLUSA MILIKET vàng giữa ngực",
+        "material": "Polyester dệt thun cổ điển sản xuất trong nước đầu thập niên 1990",
+        "story": "Chiếc áo đấu sân nhà đầu tiên trong lịch sử Đội tuyển Quốc gia Việt Nam thống nhất khi trở lại đấu trường khu vực tại SEA Games 16 năm 1991 (Manila, Philippines). Mang đậm dấu ấn mộc mạc của thuở sơ khai hội nhập: áo chưa có logo Liên đoàn hay Quốc kỳ trên ngực, mà in nổi bật tên nhà tài trợ Colusa – Miliket màu vàng cỡ lớn ngay chính giữa ngực áo."
       },
       {
         "id": "vn-adv-viet-nam-1991-1992-home-sea-games",
@@ -1085,7 +1067,7 @@ const COUNTRIES_DATA = [
         "season": "1991-1992",
         "title": "1991-1992 — Áo Sân khách ĐTQG Việt Nam (Tự sản xuất)",
         "type": "Sân khách",
-        "tournament": "ĐTQG Việt Nam (1991-1992)",
+        "tournament": "SEA Games 16 tại Manila 1991 (Lần đầu ĐTQG Việt Nam thống nhất dự SEA Games)",
         "brandName": "Tự sản xuất",
         "cut": "boxy",
         "specId": "vn-2008-away",
@@ -1094,11 +1076,9 @@ const COUNTRIES_DATA = [
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
         "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp?v=20261231fix1",
-        "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Trắng – Xanh dương)",
-        "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
-        "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
-        "qualityHidden": true,
-        "qualityHiddenReason": "Chờ xác minh giải đấu #99–211"
+        "collarLabel": "Cổ chữ V viền xanh dương • Mảng vai xanh dương trên nền trắng, in chữ COLUSA MILIKET xanh giữa ngực",
+        "material": "Polyester dệt thun cổ điển sản xuất trong nước đầu thập niên 1990",
+        "story": "Phiên bản sân khách đầu tiên của Đội tuyển Quốc gia Việt Nam thống nhất giai đoạn 1991–1992, sử dụng song song với mẫu áo đỏ trong hành trình trở lại đấu trường Đông Nam Á tại SEA Games 16 (Manila 1991). Trên nền trắng phối cổ tim và vai xanh dương, áo giữ nguyên dấu ấn lịch sử độc đáo với dòng chữ nhà tài trợ Colusa – Miliket màu xanh in giữa ngực thay vì Quốc kỳ hay logo VFF."
       },
       {
         "id": "vn-adv-viet-nam-1991-1992-away-sea-games",
