@@ -802,6 +802,23 @@
         </div>
       `;
       syncH2HToUrl();
+      requestAnimationFrame(() => {
+        const cards = h2hRoot.querySelectorAll('.h2h-arena > .h2h-player-card');
+        if (cards.length < 2) return;
+        const [cardA, cardB] = cards;
+        ['h3', '.h2h-p-sub', ':scope > small.muted', '.h2h-n-titles'].forEach((sel) => {
+          const a = cardA.querySelector(sel);
+          const b = cardB.querySelector(sel);
+          if (!a || !b) return;
+          a.style.minHeight = '';
+          b.style.minHeight = '';
+          const h = Math.max(a.getBoundingClientRect().height, b.getBoundingClientRect().height);
+          if (h > 0) {
+            a.style.minHeight = Math.ceil(h) + 'px';
+            b.style.minHeight = Math.ceil(h) + 'px';
+          }
+        });
+      });
 
       h2hRoot.querySelector('#h2hCopyLinkBtn')?.addEventListener('click', (e) => {
         const u = new URL(location.href);

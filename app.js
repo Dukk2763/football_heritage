@@ -305,10 +305,14 @@
       return window.STUDIO_DARK_MAP['id:' + kit.id];
     }
     if (state.globalCustomPhotos[kit.id]) return state.globalCustomPhotos[kit.id];
-    if (kit.customPhoto) return kit.customPhoto;
     const raw = kit.realPhoto || null;
     const rawClean = raw ? String(raw).split('?')[0] : null;
-    if (rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean]) return window.STUDIO_DARK_MAP[rawClean];
+    const mappedCutout = rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean] ? window.STUDIO_DARK_MAP[rawClean] : null;
+    if (kit.customPhoto) {
+      const isLegacyLocalUpload = /^assets\/real-photos\/user-/i.test(String(kit.customPhoto));
+      if (!isLegacyLocalUpload || !mappedCutout) return kit.customPhoto;
+    }
+    if (mappedCutout) return mappedCutout;
     if (raw && raw === kit.sourcePhotoPath) return raw;
     if (raw && window.location.protocol.startsWith('http') && raw.startsWith('assets/') && !raw.includes('?')) {
       const version = raw.endsWith('-user105.svg') ? '20261220q107' : '20261216c5';
@@ -1684,8 +1688,6 @@
     });
     resetRows(colA);
     resetRows(colB);
-
-    if (window.innerWidth <= 940) return;
 
     ['.compare-fed-head', '.compare-kit-title'].forEach((sel) => {
       const a = colA.querySelector(sel);
