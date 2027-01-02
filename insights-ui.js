@@ -1161,7 +1161,7 @@
           desc: 'Ngày 14/12/2022 tại sân Al Bayt, Theo Hernández (5\') và Randal Kolo Muani (79\') đưa Les Bleus vào trận Chung kết World Cup lần thứ 2 liên tiếp, khép lại hành trình cổ tích của Sư tử Atlas.',
           detail: 'Ngày 14/12/2022 tại sân vận động Al Bayt (Qatar), ĐKVĐ Pháp đánh bại hiện tượng Ma-rốc — đội bóng châu Phi đầu tiên trong lịch sử lọt tới Bán kết World Cup — với tỉ số 2–0. Theo Hernández tung cú vô-lê mở tỷ số ngay phút thứ 5 trước khi Randal Kolo Muani ấn định chiến thắng ở phút 79 chỉ 44 giây sau khi vào sân từ ghế dự bị.',
           facts: [['Giải đấu', 'Bán kết FIFA World Cup 2022'], ['Tỉ số', 'Pháp 2–0 Ma-rốc'], ['Ghi bàn', 'T. Hernández (5\'), Kolo Muani (79\')'], ['Địa điểm', 'Al Bayt Stadium, Al Khor (Qatar)']],
-          img: 'assets/real-photos/world/FRA-home.jpg',
+          img: 'assets/cutouts/world/FRA-home.webp',
           actionLabel: 'Xem chi tiết trận Bán kết WC 2022 ›',
           jumpLabel: '🗺 Mở toàn bộ Bracket World Cup 2022 →',
           onJump: () => {

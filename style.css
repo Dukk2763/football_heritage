@@ -9863,6 +9863,9 @@ button, a, input, select, textarea, summary, label, [role="button"], .card, .kit
   .player-nav .fm-nav-meta { order: -1; width: 100%; text-align: center; }
   .player-nav .fm-nav-btn { max-width: calc(50% - 5px); }
 }
+@media (max-width: 768px) {
+  .modal-backdrop.player-profile .fifa-side-nav { display: none !important; }
+}
 
 /* Light Mode Overrides for #view-stats */
 :root[data-theme="light"] .st-comp-groups,

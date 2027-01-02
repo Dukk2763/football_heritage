@@ -1998,7 +1998,7 @@
       u.searchParams.set('kit', kit.id);
       history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString());
       if (window.__updatePageSeo) {
-        const ph = getEffectiveRealPhoto(kit) || 'assets/real-photos/world/ESP-home.jpg';
+        const ph = getEffectiveRealPhoto(kit) || 'assets/cutouts/world/ESP-home.webp';
         window.__updatePageSeo(`${kit.countryName} ${kitEraLabel(kit)} — ${kit.title} | FootballHeritage`, kit.story || kit.title, ph);
       }
     } catch (_) {}

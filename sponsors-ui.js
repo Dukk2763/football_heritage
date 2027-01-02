@@ -937,17 +937,22 @@
     const navList = getFilteredBrands();
     const curIdx = navList.findIndex((b) => b.id === brand.id);
     const scopePills = brand.sourcesArr.map((s) => `<span class="sp-scope-pill">${esc(SOURCE_LABELS[s] || s)}</span>`).join('');
-    const kitCards = brand.sampleKits.slice(0, 12).map((k, idx) => `
+    const kitCards = brand.sampleKits.slice(0, 12).map((k, idx) => {
+      const rawClean = String((k.rawKit && k.rawKit.realPhoto) || '').split('?')[0];
+      const mapFb = (rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean]) || rawClean.replace(/^assets\/real-photos\//, 'assets/cutouts/');
+      const fbAttr = mapFb && mapFb !== k.photo ? ` onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${esc(mapFb)}';}"` : '';
+      return `
       <button type="button" class="sp-kit-mini" data-sp-kit-idx="${idx}" title="${esc(k.title)}">
         <div class="sp-kit-thumb">
-          <img src="${esc(k.photo)}" alt="${esc(k.title)}" loading="lazy" />
+          <img src="${esc(k.photo)}" alt="${esc(k.title)}" loading="lazy"${fbAttr} />
         </div>
         <div class="sp-kit-cap">
           <strong>${esc(k.team)}</strong>
           <span>${esc(k.year)}</span>
         </div>
       </button>
-    `).join('');
+    `;
+    }).join('');
 
     const metaItems = [
       brand.country ? `<span>${renderFlag(brand.countryCode, brand.country)} ${esc(brand.country)}</span>` : '',
