@@ -802,9 +802,9 @@
           </div>
           <div class="fh-cp-stats">
             <div><small>Thắng</small><strong>${stats.won}/${stats.played}</strong></div>
-            <div><small>Streak</small><strong>🔥 ${stats.streak}</strong></div>
-            <div><small>Kỷ lục</small><strong>🏆 ${stats.best}</strong></div>
-            ${window.FHWallet?.read ? `<div><small>Ví mở pack</small><strong id="fhCpWalletPts">💰 ${(window.FHWallet.read()?.points || 0).toLocaleString('vi-VN')}</strong></div>` : ''}
+            <div><small>Streak</small><strong>${stats.streak}</strong></div>
+            <div><small>Kỷ lục</small><strong>${stats.best}</strong></div>
+            ${window.FHWallet?.read ? `<div><small>Ví mở pack</small><strong id="fhCpWalletPts">${(window.FHWallet.read()?.points || 0).toLocaleString('vi-VN')}</strong></div>` : ''}
           </div>
         </div>
 
@@ -865,16 +865,16 @@
 
         <div class="fh-cp-clues">
           <div class="fh-cp-clue ${showNat ? 'is-open' : ''}">
-            <small>🌍 QUỐC TỊCH &amp; ĐTQG</small>
-            <strong class="fh-cp-nat-line">${showNat ? `${renderFlagImg(target.countryCode, target.nat)}<span>${esc(target.nat)}${target.ntInfo && target.ntInfo !== 'ĐTQG ' + target.nat ? ` · ${esc(target.ntInfo)}` : ''}</span>` : '🔒 Mở sau lượt 1'}</strong>
+            <small>QUỐC TỊCH &amp; ĐTQG</small>
+            <strong class="fh-cp-nat-line">${showNat ? `${renderFlagImg(target.countryCode, target.nat)}<span>${esc(target.nat)}${target.ntInfo && target.ntInfo !== 'ĐTQG ' + target.nat ? ` · ${esc(target.ntInfo)}` : ''}</span>` : 'Mở sau lượt 1'}</strong>
           </div>
           <div class="fh-cp-clue ${showPos ? 'is-open' : ''}">
-            <small>📌 VỊ TRÍ</small>
-            <strong>${showPos ? esc(target.pos) : '🔒 Mở sau lượt 2'}</strong>
+            <small>VỊ TRÍ</small>
+            <strong>${showPos ? esc(target.pos) : 'Mở sau lượt 2'}</strong>
           </div>
           <div class="fh-cp-clue ${showHint ? 'is-open' : ''}">
-            <small>💡 DẤU ẤN SỰ NGHIỆP</small>
-            <strong>${showHint ? esc(target.hint) : '🔒 Mở sau lượt 3'}</strong>
+            <small>DẤU ẤN SỰ NGHIỆP</small>
+            <strong>${showHint ? esc(target.hint) : 'Mở sau lượt 3'}</strong>
           </div>
         </div>
 
@@ -1789,7 +1789,7 @@
             <div class="gm-hints-strip">
               ${gState.hintLevel >= 1 ? `<span class="modal-tag">🌍 Châu lục: <strong>${esc(t.confed)}</strong></span>` : ''}
               ${gState.hintLevel >= 2 ? `<span class="modal-tag">🏷 Hãng: <strong>${esc(t.brandName)}</strong> · Kiểu: ${esc(t.type)}</span>` : ''}
-              ${revealed ? `<span class="modal-tag" style="border-color:var(--gold);color:var(--gold-bright);">🎯 Đáp án: ${esc(t.countryFlag)} ${esc(answer)} · ${t.year} (${esc(t.brandName)})</span>` : ''}
+              ${revealed ? `<span class="modal-tag" style="border-color:var(--gold);color:var(--gold-bright);">Đáp án: ${esc(answer)} · ${t.year} (${esc(t.brandName)})</span>` : ''}
             </div>
           </div>
 
@@ -1814,7 +1814,7 @@
               <div class="gm-result-banner ${gState.status}">
                 <h4>${gState.status === 'won' ? 'XUẤT SẮC! BẠN ĐÃ ĐOÁN ĐÚNG!' : 'HẾT LƯỢT! ĐÁP ÁN CHÍNH XÁC LÀ:'}</h4>
                 <p>Thưởng <strong>+${gState.reward} điểm</strong> · Gợi ý −${gState.hintLevel*hintCost} điểm</p>
-                <p><strong>${esc(t.countryFlag)} ${esc(answer)} — ${t.year} (${esc(t.type)})</strong> · Hãng ${esc(t.brandName)}</p>
+                <p><strong>${esc(answer)} — ${t.year} (${esc(t.type)})</strong> · Hãng ${esc(t.brandName)}</p>
                 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
                   <button class="btn-ghost btn-sm" data-open-kit="${esc(t.id)}">Xem chi tiết mẫu áo</button>
                   <span>Quay lại ngày mai để đoán áo mới.</span>
@@ -1830,7 +1830,7 @@
                 return `
                   <div class="gm-att-row">
                     <span class="gm-att-idx">#${i + 1}</span>
-                    <span class="gm-cell ${cCls}"><span class="gm-cell-main">${esc(g.countryFlag)} <span>${esc(g.countryName)}</span></span> <small>(${esc(g.confed)})</small></span>
+                    <span class="gm-cell ${cCls}"><span class="gm-cell-main"><span>${esc(g.countryName)}</span></span> <small>(${esc(g.confed)})</small></span>
                     <span class="gm-cell ${yCls}"><strong>${g.year}</strong> <small>${yArrow}</small></span>
                   </div>`;
               }).join('')}
@@ -2231,9 +2231,9 @@
             <div class="sq-kit-picker-box">
               <div class="sq-kp-head">
                 <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;width:100%;">
-                  <strong>👕 Chọn mẫu áo đấu ĐTQG &amp; CLB cho đội hình (${allSquadKits.length.toLocaleString('vi-VN')} mẫu):</strong>
+                  <strong>Chọn mẫu áo đấu ĐTQG &amp; CLB cho đội hình (${allSquadKits.length.toLocaleString('vi-VN')} mẫu):</strong>
                   <div style="display:flex;gap:5px;flex-wrap:wrap;" id="sqKitCatBar">
-                    ${[['ALL', '🔥 Nổi bật'], ['VN', '🇻🇳 CLB Việt Nam'], ['CLUB', '🏟️ CLB Thế giới'], ['NT', '🌐 ĐTQG']].map(([code, lbl]) =>
+                    ${[['ALL', 'Nổi bật'], ['VN', 'CLB Việt Nam'], ['CLUB', 'CLB Thế giới'], ['NT', 'ĐTQG']].map(([code, lbl]) =>
                       `<button type="button" class="chip sm ${sqState.kitCat === code ? 'active' : ''}" data-sq-kcat="${code}">${lbl}</button>`
                     ).join('')}
                   </div>

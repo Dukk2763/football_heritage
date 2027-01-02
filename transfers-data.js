@@ -71,7 +71,7 @@ window.TRANSFERS_DATA = [
     "rank": 3,
     "countryVi": "Brazil",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Philippe%20Coutinho&cc=BRA",
+    "photo": "assets/people/stats/philippe-coutinho.webp",
     "fromLogo": "assets/clubs/logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
@@ -121,7 +121,7 @@ window.TRANSFERS_DATA = [
     "rank": 5,
     "countryVi": "Bồ Đào Nha",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Jo%C3%A3o%20F%C3%A9lix&cc=POR",
+    "photo": "assets/people/awards/joao-felix.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
   },
@@ -146,7 +146,7 @@ window.TRANSFERS_DATA = [
     "rank": 6,
     "countryVi": "Đức",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Florian%20Wirtz&cc=GER",
+    "photo": "assets/people/stats/florian-wirtz.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
     "toLogo": "assets/clubs/logos/liverpool.webp"
   },
@@ -171,7 +171,7 @@ window.TRANSFERS_DATA = [
     "rank": 7,
     "countryVi": "Argentina",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Enzo%20Fern%C3%A1ndez&cc=ARG",
+    "photo": "assets/people/stats/enzo-fernandez.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -196,7 +196,7 @@ window.TRANSFERS_DATA = [
     "rank": 8,
     "countryVi": "Bỉ",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Eden%20Hazard&cc=BEL",
+    "photo": "assets/people/legends/eden-hazard.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -221,7 +221,7 @@ window.TRANSFERS_DATA = [
     "rank": 9,
     "countryVi": "Pháp",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Antoine%20Griezmann&cc=FRA",
+    "photo": "assets/people/legends/antoine-griezmann.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
@@ -246,7 +246,7 @@ window.TRANSFERS_DATA = [
     "rank": 10,
     "countryVi": "Anh",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Jack%20Grealish&cc=ENG",
+    "photo": "assets/people/stats/jack-grealish.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -296,7 +296,7 @@ window.TRANSFERS_DATA = [
     "rank": 12,
     "countryVi": "Anh",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Declan%20Rice&cc=ENG",
+    "photo": "assets/people/stats/declan-rice.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
   },
@@ -321,7 +321,7 @@ window.TRANSFERS_DATA = [
     "rank": 13,
     "countryVi": "Ecuador",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Mois%C3%A9s%20Caicedo&cc=ECU",
+    "photo": "assets/people/stats/moises-caicedo.webp",
     "fromLogo": "",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -346,7 +346,7 @@ window.TRANSFERS_DATA = [
     "rank": 14,
     "countryVi": "Anh",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Jude%20Bellingham&cc=ENG",
+    "photo": "assets/people/awards/jude-bellingham.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -371,7 +371,7 @@ window.TRANSFERS_DATA = [
     "rank": 15,
     "countryVi": "Bỉ",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Romelu%20Lukaku&cc=BEL",
+    "photo": "assets/people/stats/romelu-lukaku.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -396,7 +396,7 @@ window.TRANSFERS_DATA = [
     "rank": 16,
     "countryVi": "Pháp",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Paul%20Pogba&cc=FRA",
+    "photo": "assets/people/awards/paul-pogba.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
   },
@@ -471,7 +471,7 @@ window.TRANSFERS_DATA = [
     "rank": 19,
     "countryVi": "Brazil",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Antony&cc=BRA",
+    "photo": "assets/people/stats/antony-dos-santos.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
   },
@@ -521,7 +521,7 @@ window.TRANSFERS_DATA = [
     "rank": 21,
     "countryVi": "Croatia",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Jo%C5%A1ko%20Gvardiol&cc=CRO",
+    "photo": "assets/people/stats/josko-gvardiol.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -571,7 +571,7 @@ window.TRANSFERS_DATA = [
     "rank": 23,
     "countryVi": "Anh",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Harry%20Maguire&cc=ENG",
+    "photo": "assets/people/stats/harry-maguire.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
   },
@@ -696,7 +696,7 @@ window.TRANSFERS_DATA = [
     "rank": 28,
     "countryVi": "Argentina",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Juli%C3%A1n%20%C3%81lvarez&cc=ARG",
+    "photo": "assets/people/stats/julian-alvarez.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
   },
@@ -796,7 +796,7 @@ window.TRANSFERS_DATA = [
     "rank": 32,
     "countryVi": "Brazil",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Alisson%20Becker&cc=BRA",
+    "photo": "assets/people/legends/alisson-becker.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "toLogo": "assets/clubs/logos/liverpool.webp"
   },
@@ -821,7 +821,7 @@ window.TRANSFERS_DATA = [
     "rank": 33,
     "countryVi": "Tây Ban Nha",
     "decade": "2010s",
-    "photo": "/api/player-photo?name=Kepa%20Arrizabalaga&cc=ESP",
+    "photo": "assets/people/stats/kepa-arrizabalaga.webp",
     "fromLogo": "",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -921,7 +921,7 @@ window.TRANSFERS_DATA = [
     "rank": 37,
     "countryVi": "Bồ Đào Nha",
     "decade": "2020s",
-    "photo": "/api/player-photo?name=Bruno%20Fernandes&cc=POR",
+    "photo": "assets/people/stats/bruno-fernandes.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
   },
@@ -946,7 +946,7 @@ window.TRANSFERS_DATA = [
     "rank": 38,
     "countryVi": "Argentina",
     "decade": "2000s",
-    "photo": "/api/player-photo?name=Hern%C3%A1n%20Crespo&cc=ARG",
+    "photo": "assets/people/stats/hernan-crespo.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
   },

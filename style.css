@@ -7361,7 +7361,7 @@ textarea {
 /* 3. COMMUNITY RATINGS, TIER LIST & KIT CLOSET */
 .cm-rankings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .cm-board { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; overflow: hidden; }
-.cm-board-head { padding: 14px 16px; border-bottom: 1px solid var(--border-subtle); }
+.cm-board-head { padding: 14px 16px; border-bottom: 1px solid var(--border-subtle); min-height: 92px; display: flex; flex-direction: column; justify-content: center; }
 .cm-board-head.best { background: linear-gradient(135deg, rgba(245, 196, 81, 0.14), transparent); }
 .cm-board-head.worst { background: linear-gradient(135deg, rgba(239, 68, 68, 0.14), transparent); }
 .cm-board-head h3 { font-size: 1.05rem; margin-bottom: 3px; }
@@ -7373,6 +7373,7 @@ textarea {
   gap: 10px;
   align-items: center;
   padding: 10px 14px;
+  min-height: 96px;
   border-bottom: 1px solid var(--border-subtle);
   cursor: pointer;
   transition: background 0.15s;

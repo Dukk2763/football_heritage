@@ -38,7 +38,7 @@
   }
 
   function winnerGrid(list, type, source) {
-    const icon = { shoe: '👟', yashin: '🧤', boy: '🌟' }[type];
+    const icon = '';
     return `<div class="lg-grid aw-bd-grid">${list.map((r, idx) => {
       const profile = findProfile(r.id, r.name, r.img);
       const shirt = profile?.shirtNumber;
@@ -48,7 +48,7 @@
       const badge = type === 'shoe' ? `${r.goals} bàn thắng`
         : type === 'boy' ? `${r.age} tuổi` : `Lần thứ ${wins}`;
       const detail = type === 'shoe' ? `⚽ ${r.pts} điểm hệ số`
-        : type === 'boy' ? `🌟 Golden Boy ${r.year}`
+        : type === 'boy' ? `Golden Boy ${r.year}`
         : r.runner ? `🥈 Á quân · ${esc(r.runner)}` : `📍 World Cup · ${esc(r.host)}`;
       return `<article class="lg-card aw-bd-card" data-ea-${type}="${idx}" tabindex="0" role="button" title="Xem hồ sơ chi tiết · ${esc(r.name)}">
         <div class="lg-card-media">
@@ -380,9 +380,9 @@
       });
       shoeRoot.innerHTML = `
         <div class="ea-leaders">
-          <div class="ea-leader-chip"><strong>Lionel Messi</strong> <span>6× (Kỷ lục)</span></div>
-          <div class="ea-leader-chip"><strong>Cristiano Ronaldo</strong> <span>4×</span></div>
-          <div class="ea-leader-chip"><strong>Eusébio · Gerd Müller · Thierry Henry · Diego Forlán · Luis Suárez · Lewandowski · Harry Kane</strong> <span>2×</span></div>
+          <div class="ea-leader-chip"><strong>Lionel Messi</strong> <span>x6 (Kỷ lục)</span></div>
+          <div class="ea-leader-chip"><strong>Cristiano Ronaldo</strong> <span>x4</span></div>
+          <div class="ea-leader-chip"><strong>Eusébio · Gerd Müller · Thierry Henry · Diego Forlán · Luis Suárez · Lewandowski · Harry Kane</strong> <span>x2</span></div>
         </div>
         <div class="ea-toolbar">
           <div class="mode-seg" id="shoeDecSeg">
@@ -435,7 +435,7 @@
           </div>
         </div>
         <div class="ea-leaders">
-          <div class="ea-leader-chip"><strong>Kỷ lục Yashin Trophy:</strong> <span>Emiliano Martínez (2×) · Gianluigi Donnarumma (2×)</span></div>
+          <div class="ea-leader-chip"><strong>Kỷ lục Yashin Trophy:</strong> <span>Emiliano Martínez (x2) · Gianluigi Donnarumma (x2)</span></div>
           <div class="ea-leader-chip"><strong>Thủ môn huyền thoại WC:</strong> <span>Oliver Kahn · Buffon · Casillas · Neuer · E. Martínez · Unai Simón</span></div>
         </div>
         ${winnerGrid(list, 'yashin', tab === 'yashin' ? YASHIN_DATA : WC_GLOVE_DATA)}`;
@@ -463,7 +463,7 @@
       const list = GOLDEN_BOY_DATA.filter((r) => !nq || norm(`${r.name} ${r.club} ${r.nation} ${r.year} ${r.note}`).includes(nq));
       boyRoot.innerHTML = `
         <div class="ea-leaders">
-          <div class="ea-leader-chip"><strong>CLB nhiều Golden Boy nhất:</strong> <span>FC Barcelona (4×: Messi, Pedri, Gavi, Yamal) · Man United (3×)</span></div>
+          <div class="ea-leader-chip"><strong>CLB nhiều Golden Boy nhất:</strong> <span>FC Barcelona (x4: Messi, Pedri, Gavi, Yamal) · Man United (x3)</span></div>
           <div class="ea-leader-chip"><strong>Trẻ nhất lịch sử:</strong> <span>Lamine Yamal (17 tuổi — 2024)</span></div>
         </div>
         <div class="ea-toolbar">

@@ -256,7 +256,7 @@
       kitsTabBtn.textContent = isVnClubs
         ? `🇻🇳 Áo Đấu ${vnTotal} CLB Việt Nam`
         : isClubs
-          ? `🏟️ Áo Đấu ${clubTotal} CLB Hàng Đầu`
+          ? `Áo Đấu ${clubTotal} CLB Hàng Đầu`
           : '👕 Áo Đấu 211 ĐTQG';
     }
     const resTitle = document.getElementById('resultsTitle');
@@ -899,7 +899,7 @@
     els.heroEraBadge.textContent = `${kit.federationCode} • MẪU LỊCH SỬ ${kit.year}`;
     els.heroFedCrest.src = kit.federationCrest;
     els.heroFedCrest.alt = kit.federationName;
-    els.heroCountryName.textContent = `${kit.countryFlag} Đội tuyển ${kit.countryName} (${kit.brandName})`;
+    els.heroCountryName.textContent = `Đội tuyển ${kit.countryName} (${kit.brandName})`;
     els.heroKitTitle.textContent = kit.title;
     els.heroSvgContainer.innerHTML = photoUrl
       ? `<img loading="lazy" class="hero-real-photo" src="${photoUrl}" alt="${kit.title}" />`
@@ -959,7 +959,7 @@
 
     let html = `
       <button class="nation-pill ${state.selectedCountry === 'ALL' ? 'active' : ''}" data-country="ALL">
-        <span>${isVnClubs ? '🇻🇳' : isClubs ? '🏟️' : '🌍'}</span> Tất cả ${activeList.length} ${isVnClubs ? 'CLB Việt Nam' : isClubs ? 'CLB' : 'Quốc gia'}
+        Tất cả ${activeList.length} ${isVnClubs ? 'CLB Việt Nam' : isClubs ? 'CLB' : 'Quốc gia'}
       </button>
     `;
     quickList.forEach((c) => {
@@ -1370,10 +1370,9 @@
     const confedSuffix = (!isVnClubs && state.tlConfed !== 'ALL') ? ` ${CONFED_DISPLAY_NAMES[state.tlConfed] || state.tlConfed}` : '';
     if (isVnClubs || isClubs) {
       if (state.tlCountry !== 'ALL' && !clubs.some((c) => c.id === state.tlCountry)) state.tlCountry = 'ALL';
-      const icon = isVnClubs ? '🇻🇳' : '🏟️';
       const allLbl = isVnClubs
-        ? `${icon} Tất cả ${clubs.length} Câu lạc bộ Bóng đá Việt Nam`
-        : `${icon} Tất cả ${clubs.length} Câu lạc bộ${confedSuffix || ' hàng đầu thế giới'}`;
+        ? `Tất cả ${clubs.length} Câu lạc bộ Bóng đá Việt Nam`
+        : `Tất cả ${clubs.length} Câu lạc bộ${confedSuffix || ' hàng đầu thế giới'}`;
       els.tlCountrySelect.innerHTML = [
         `<option value="ALL">${allLbl}</option>`,
         ...clubs.map((c) => {
@@ -1516,7 +1515,7 @@
                 : `<div class="no-photo-placeholder" style="width:96px;height:110px;"><span>📷</span></div>`}
             </div>
             <div class="tl-body">
-              <div class="tl-meta">${kit.countryFlag} <strong>${kit.isClubKit ? `CLB ${kit.countryName}` : kit.countryName}</strong> (${kit.isClubKit ? `${kit.federationCode} · ${kit.fifaCode}` : (kit.fifaCode || kit.federationCode)}) • ${kitTypeLabel(kit)} • ${kit.brandName} • ${kit.tournament}</div>
+              <div class="tl-meta"><strong>${kit.isClubKit ? `CLB ${kit.countryName}` : kit.countryName}</strong> (${kit.isClubKit ? `${kit.federationCode} · ${kit.fifaCode}` : (kit.fifaCode || kit.federationCode)}) • ${kitTypeLabel(kit)} • ${kit.brandName} • ${String(kit.tournament || '').replace(/^🏆\s*/, '')}</div>
               <h3>${kit.title}</h3>
               <p>${kit.story}</p>
             </div>
@@ -1639,7 +1638,7 @@
           <div class="compare-fed-left">
             <img loading="lazy" src="${kit.federationCrest}" alt="${kit.federationCode}" />
             <div>
-              <strong style="color:var(--gold);display:block;font-size:0.9rem;">${kit.countryFlag} ${kit.countryName} (${kit.federationCode})</strong>
+              <strong style="color:var(--gold);display:block;font-size:0.9rem;">${kit.countryName} (${kit.federationCode})</strong>
               <span style="font-size:0.75rem;color:var(--text-muted);">${kit.federationName}</span>
             </div>
           </div>

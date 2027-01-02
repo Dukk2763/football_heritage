@@ -320,7 +320,7 @@ async function seedStep2(client, ctx, overwrite = false) {
     if (!c.name) c.name = `Club #${id}`;
   }
   // Merge all 211-country Club Atlas teams (Tier 1, Tier 2, Tier 3/4 + exact 16/12/2026 Admin-1 regions)
-  const atlasDir = path.join(ROOT, 'assets', 'club-atlas');
+  const atlasDir = path.join(ROOT, 'assets', 'data', 'club-atlas');
   if (fs.existsSync(atlasDir)) {
     for (const fn of fs.readdirSync(atlasDir)) {
       if (!fn.endsWith('.json')) continue;

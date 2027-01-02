@@ -22,7 +22,8 @@ function publicPath(name){
   if(/^references-dtqg\/[A-Za-z0-9_-]+\.(?:webp|jpe?g|png)$/.test(name))return true;
   if(publicFiles.has(name))return true;
   if(/^historical-teams\/[A-Z]{3}\d{4}\.json$/.test(name))return true;
-  if(/^assets\/club-atlas\/[A-Z]{3}\.json$/.test(name))return true;
+  if(/^assets\/(?:data\/)?club-atlas\/[A-Z]{3}\.json$/.test(name))return true;
+  if(name==='assets/data/kit-studio/world-clubs-catalog.json')return true;
   return name.startsWith('assets/') && !/[\\:\x00-\x1f]/.test(name) &&
     !name.split('/').some(part=>!part||part.startsWith('.')||/[. ]$/.test(part)) &&
     /\.(png|webp|gif|jpe?g|ico|svg|woff2?|ttf|avif)$/i.test(name);

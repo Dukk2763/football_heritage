@@ -10558,6 +10558,104 @@ button.mv-line-card.is-clickable.active small {
   color: #475569;
 }
 
+/* Căn giữa tuyệt đối avatar trong modal chi tiết cầu thủ Album (không bị nút Đóng đẩy lệch) */
+.fh-profile.cp-dialog {
+  position: relative;
+}
+.fh-profile.cp-dialog > button:first-child,
+.fh-profile.cp-dialog > button.fh-dlg-close,
+.fh-profile.cp-dialog > .dlg-close,
+.fh-profile.cp-dialog > .cp-close,
+.fh-profile.cp-dialog > button[data-close],
+.fh-profile.cp-dialog > button[aria-label*="Đóng"] {
+  position: absolute !important;
+  top: 14px !important;
+  right: 14px !important;
+  float: none !important;
+  margin: 0 !important;
+  z-index: 3;
+}
+.fh-profile .fh-portrait {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 8px;
+}
+.fh-profile .fh-portrait .fh-face {
+  margin: 0 auto 12px !important;
+}
+
+/* Light theme: sửa chữ mờ ở nút ★ Lưu, Career Path, Album Mở pack & Thẻ cầu thủ */
+:root[data-theme="light"] .fh-bm-pin {
+  background: #f1f5f9 !important;
+  color: #334155 !important;
+  border-color: rgba(15, 23, 42, 0.16) !important;
+}
+:root[data-theme="light"] .fh-bm-pin:hover {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+:root[data-theme="light"] .fh-bm-pin.is-saved {
+  background: rgba(245, 196, 81, 0.22) !important;
+  color: #92400e !important;
+  border-color: rgba(217, 119, 6, 0.45) !important;
+}
+
+:root[data-theme="light"] .fh-cp-stats > div {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.14) !important;
+}
+:root[data-theme="light"] .fh-cp-stats small {
+  color: #475569 !important;
+}
+:root[data-theme="light"] .fh-cp-stats strong {
+  color: #b45309 !important;
+}
+:root[data-theme="light"] .fh-cp-clue {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.14) !important;
+}
+:root[data-theme="light"] .fh-cp-clue small {
+  color: #475569 !important;
+}
+:root[data-theme="light"] .fh-cp-clue strong {
+  color: #1e293b !important;
+}
+:root[data-theme="light"] .fh-cp-clue.is-open {
+  background: #eff6ff !important;
+  border-color: rgba(37, 99, 235, 0.35) !important;
+}
+:root[data-theme="light"] .fh-cp-clue.is-open strong {
+  color: #0f172a !important;
+}
+
+:root[data-theme="light"] #fhAlbum .album-links button {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #f8fafc !important;
+  border-color: rgba(248, 250, 252, 0.28) !important;
+}
+:root[data-theme="light"] #fhAlbum .album-links button:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+}
+:root[data-theme="light"] #fhAlbum .fh-card header {
+  color: #b45309 !important;
+}
+:root[data-theme="light"] #fhAlbum .fh-card header span,
+:root[data-theme="light"] #fhAlbum .fh-card header b {
+  color: #b45309 !important;
+}
+:root[data-theme="light"] #fhAlbum .fh-card p,
+:root[data-theme="light"] #fhAlbum .fh-card .fh-sub,
+:root[data-theme="light"] #fhAlbum .fh-card .fh-club {
+  color: #475569 !important;
+}
+:root[data-theme="light"] #fhAlbum .fh-card small {
+  color: #b45309 !important;
+  font-weight: 600;
+}
+
 .dn-succ-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));

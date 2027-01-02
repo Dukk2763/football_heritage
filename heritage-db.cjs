@@ -1871,7 +1871,7 @@ async function getClubAtlasByCountry(code) {
   if (!/^[A-Z]{3}$/.test(c)) return null;
   const key = `clubs:atlas:${c}`;
   return redisCache.remember(key, 3600, async () => {
-    const atlasPath = path.join(__dirname, 'assets', 'club-atlas', `${c}.json`);
+    const atlasPath = path.join(__dirname, 'assets', 'data', 'club-atlas', `${c}.json`);
     if (!fs.existsSync(atlasPath)) return null;
     const base = JSON.parse(fs.readFileSync(atlasPath, 'utf8'));
     try {
@@ -2494,7 +2494,7 @@ async function warmRedisCache(ttlSeconds = 3600) {
       return { total: c.rows[0].total, sample: rows };
     }],
     ['clubs:atlas:VIE', ttlSeconds, async () => {
-      const p = path.join(__dirname, 'assets', 'club-atlas', 'VIE.json');
+      const p = path.join(__dirname, 'assets', 'data', 'club-atlas', 'VIE.json');
       return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : null;
     }],
     ['players:legends', ttlSeconds, async () => {

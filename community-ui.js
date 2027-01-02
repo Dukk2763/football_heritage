@@ -40,7 +40,7 @@
           ${photo ? `<img src="${esc(photo)}" alt="${esc(k.title)}" loading="lazy" />` : '<span>👕</span>'}
         </div>
         <div class="cm-rank-info">
-          <div class="cm-rank-country">${esc(k.countryFlag || '')} ${esc(k.countryName)} · <strong>${esc(k.season || k.year)}</strong> · ${esc(k.brandName || '')}</div>
+          <div class="cm-rank-country">${esc(k.countryName)} · <strong>${esc(k.season || k.year)}</strong> · ${esc(k.brandName || '')}</div>
           <h4>${esc(k.title)}</h4>
           <div class="cm-rank-score">
             <span class="cm-stars">${stars}</span>
@@ -96,7 +96,7 @@
     return `
       <div class="cm-tier-adder">
         <div class="cm-tier-adder-top">
-          <strong>⚡ Xếp hạng bất kỳ mẫu áo nào vào Tier List của bạn:</strong>
+          <strong>Xếp hạng bất kỳ mẫu áo nào vào Tier List của bạn:</strong>
           <div class="cm-tier-pick-row">
             ${['S', 'A', 'B', 'C'].map((t) => `<button class="cm-tier-btn t-${t} ${state.selectedTierTarget === t ? 'active' : ''}" data-tier-target="${t}">Đưa vào Tier ${t}</button>`).join('')}
           </div>
@@ -224,7 +224,7 @@
                   ${ph ? `<img src="${esc(ph)}" alt="${esc(k.title)}" loading="lazy" />` : '<span>👕</span>'}
                 </div>
                 <div class="cm-ci-body">
-                  <div class="cm-ci-meta">${esc(k.countryFlag || '')} ${esc(k.countryName)} · ${esc(k.season || k.year)}</div>
+                  <div class="cm-ci-meta">${esc(k.countryName)} · ${esc(k.season || k.year)}</div>
                   <strong data-open-kit="${esc(k.id)}">${esc(k.title)}</strong>
                   <div class="cm-ci-btns">
                     <button class="btn-ghost btn-xs" data-toggle-owned="${esc(k.id)}">${C.isOwned(k.id) ? 'Đã có' : '+ Đã có'}</button>

@@ -1337,10 +1337,10 @@
           ${ed.story ? `<p class="wca-hero-story">${esc(ed.story)}</p>` : ''}
 
           <div class="wca-awards-row">
-            ${aw.goldenBall ? `<div class="wca-aw-chip">🏅 <span>Cầu thủ xuất sắc nhất:</span> <strong>${esc(aw.goldenBall)}</strong></div>` : ''}
-            ${aw.goldenBoot ? `<div class="wca-aw-chip">👟 <span>Vua phá lưới:</span> <strong>${esc(aw.goldenBoot)}</strong></div>` : ''}
-            ${aw.goldenGlove ? `<div class="wca-aw-chip">🧤 <span>Thủ môn xuất sắc nhất:</span> <strong>${esc(aw.goldenGlove)}</strong></div>` : ''}
-            ${aw.young ? `<div class="wca-aw-chip">🌟 <span>Cầu thủ trẻ:</span> <strong>${esc(aw.young)}</strong></div>` : ''}
+            ${aw.goldenBall ? `<div class="wca-aw-chip"><span>Cầu thủ xuất sắc nhất:</span> <strong>${esc(aw.goldenBall)}</strong></div>` : ''}
+            ${aw.goldenBoot ? `<div class="wca-aw-chip"><span>Vua phá lưới:</span> <strong>${esc(aw.goldenBoot)}</strong></div>` : ''}
+            ${aw.goldenGlove ? `<div class="wca-aw-chip"><span>Thủ môn xuất sắc nhất:</span> <strong>${esc(aw.goldenGlove)}</strong></div>` : ''}
+            ${aw.young ? `<div class="wca-aw-chip"><span>Cầu thủ trẻ:</span> <strong>${esc(aw.young)}</strong></div>` : ''}
           </div>
         </div>
       </div>

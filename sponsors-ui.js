@@ -53,12 +53,12 @@
 
   const CAT_LABELS = {
     all: 'Tất cả',
-    global: '🌍 Ông lớn toàn cầu',
-    europe: '🇪🇺 Di sản Châu Âu',
-    asia: '🌏 Châu Á',
-    regional: '🌎 Châu Mỹ & Châu Phi',
-    vietnam: '🇻🇳 Thương hiệu Việt Nam',
-    other: '⚽ Hãng khu vực khác'
+    global: 'Ông lớn toàn cầu',
+    europe: 'Di sản Châu Âu',
+    asia: 'Châu Á',
+    regional: 'Châu Mỹ & Châu Phi',
+    vietnam: 'Thương hiệu Việt Nam',
+    other: 'Hãng khu vực khác'
   };
 
   const SOURCE_LABELS = {
@@ -1046,8 +1046,8 @@
 
     const metaItems = [
       brand.country ? `<span>${renderFlag(brand.countryCode, brand.country)} ${esc(brand.country)}</span>` : '',
-      brand.founder ? `<span>👤 Sáng lập: <strong>${esc(brand.founder)}</strong></span>` : '',
-      brand.hq ? `<span>📍 ${esc(brand.hq)}</span>` : ''
+      brand.founder ? `<span>Sáng lập: <strong>${esc(brand.founder)}</strong></span>` : '',
+      brand.hq ? `<span>${esc(brand.hq)}</span>` : ''
     ].filter(Boolean).join('');
 
     const content = dlg.querySelector('#fhSpModalContent');
@@ -1277,7 +1277,7 @@
                   ${(b.cardTopTeams || []).slice(0, 3).map((t) => `<span class="sp-team-tag">${esc(t)}</span>`).join('')}
                 </div>
                 <div class="sp-card-foot">
-                  <span class="sp-kit-count">👕 <strong>${b.count.toLocaleString('vi-VN')}</strong> mẫu áo</span>
+                  <span class="sp-kit-count"><strong>${b.count.toLocaleString('vi-VN')}</strong> mẫu áo</span>
                   <span class="sp-open-cta">Xem lịch sử →</span>
                 </div>
               </article>

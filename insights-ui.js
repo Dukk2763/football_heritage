@@ -762,6 +762,7 @@
           }).catch(() => { mvLoading = false; });
         }
       }
+      if (kitComparePanel) kitComparePanel.classList.toggle('hidden', h2hState.mode !== 'kits');
       if (h2hState.mode === 'nations') {
         const pairKey = [h2hState.nA, h2hState.nB].sort().join('|');
         const hasPair = window.NATION_H2H && (!window.NATION_H2H._partial || Object.prototype.hasOwnProperty.call(window.NATION_H2H.pairs || {}, pairKey));
@@ -779,7 +780,6 @@
           return;
         }
       }
-      if (kitComparePanel) kitComparePanel.classList.toggle('hidden', h2hState.mode !== 'kits');
       h2hRoot.innerHTML = `
         <div class="h2h-top-bar">
           <div class="gm-mode-tabs" id="h2hModeTabs">
