@@ -741,9 +741,10 @@
     const query = new URLSearchParams({date:m.d,h:m.hc,a:m.ac,hs:m.hs,as:m.as,tour:m.tour});
     const url = record ? '/api/match-detail?league='+encodeURIComponent(league)+'&eventId='+eventId
                        : '/api/international-match?'+query;
-    const loading = document.createElement('p');
-    loading.className = 'muted';
-    loading.textContent = 'Đang tải thêm dữ liệu trận đấu…';
+    const loading = document.createElement('div');
+    loading.innerHTML = window.fhLoadingHtml
+      ? window.fhLoadingHtml('Đang tải thêm dữ liệu trận đấu...', 'Đang tải dữ liệu', true)
+      : '<div class="fh-loading-state is-compact"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải thêm dữ liệu trận đấu...</div></div>';
     target.prepend(loading);
     try {
       const response = await fetch(url,{signal:AbortSignal.timeout(22000)});

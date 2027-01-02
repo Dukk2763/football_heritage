@@ -482,7 +482,7 @@
                 <div class="h2h-wdl d"><strong>${draws}</strong><span>Hòa</span></div>
                 <div class="h2h-wdl b"><strong>${winsB}</strong><span>${esc(nameB)} thắng</span></div>
               </div>
-              ${statCompareBar('⚽ Tổng số bàn thắng đối đầu', goalsA, goalsB, ' bàn')}
+              ${statCompareBar('Tổng số bàn thắng đối đầu', goalsA, goalsB, ' bàn')}
               <div class="h2h-match-list" tabindex="0" aria-label="Kết quả đối đầu từ mới đến cũ">
                 ${matches.map(([date,home,h,a,t,pen],index) => {
                   const homeA = home === tA.code;
@@ -514,7 +514,7 @@
     }
 
     function renderClubsH2H() {
-      if (!mvDbCache) return '<div class="empty-state"><p class="muted">Đang nạp cơ sở dữ liệu 1.140 Câu lạc bộ...</p></div>';
+      if (!mvDbCache) return window.fhLoadingHtml ? window.fhLoadingHtml('Đang nạp cơ sở dữ liệu 1.140 Câu lạc bộ...') : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang nạp cơ sở dữ liệu 1.140 Câu lạc bộ...</div></div>';
       const clubs = mvDbCache.clubs;
       if (!h2hState.cA || !mvDbCache.clubById.has(h2hState.cA)) {
         h2hState.cA = findClubByKeyword(clubs, 'real madrid')?.id || clubs[0]?.id;
@@ -635,7 +635,7 @@
     }
 
     function renderMvPlayersH2H() {
-      if (!mvDbCache) return '<div class="empty-state"><p class="muted">Đang nạp cơ sở dữ liệu 33.960 Cầu thủ đương đại...</p></div>';
+      if (!mvDbCache) return window.fhLoadingHtml ? window.fhLoadingHtml('Đang nạp cơ sở dữ liệu 33.960 Cầu thủ đương đại...') : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang nạp cơ sở dữ liệu 33.960 Cầu thủ đương đại...</div></div>';
       const allP = mvDbCache.players;
       if (!h2hState.mpA || !mvDbCache.playerById.has(h2hState.mpA)) {
         h2hState.mpA = findMvPlayerByKeyword(allP, 'lamine yamal')?.id || allP[0]?.id;
@@ -767,7 +767,9 @@
         const hasPair = window.NATION_H2H && (!window.NATION_H2H._partial || Object.prototype.hasOwnProperty.call(window.NATION_H2H.pairs || {}, pairKey));
         if (h2hState.nA !== h2hState.nB && !hasPair) {
           if (window.FHDatabase?.isHttp) {
-            h2hRoot.textContent = 'Đang tải lịch sử đối đầu…';
+            h2hRoot.innerHTML = window.fhLoadingHtml
+              ? window.fhLoadingHtml('Đang tổng hợp lịch sử đối đầu...')
+              : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tổng hợp lịch sử đối đầu...</div></div>';
             window.FHDatabase.ensureH2HPair(h2hState.nA, h2hState.nB).then(() => {
               if (h2hRoot.isConnected) renderH2H();
             });

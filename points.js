@@ -119,7 +119,9 @@
     const a = read();
     const myStats = computeWalletStats(a);
     const curAlias = a.alias || window.KitCommunity?.getUser?.()?.name || '';
-    body.innerHTML = '<div class="tm-loading-box">Đang tải Bảng Xếp Hạng Cao Thủ Dự Đoán...</div>';
+    body.innerHTML = window.fhLoadingHtml
+      ? window.fhLoadingHtml('Đang tải Bảng Xếp Hạng Cao Thủ Dự Đoán...', 'Đang tải dữ liệu', true)
+      : '<div class="fh-loading-state is-compact"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải Bảng Xếp Hạng Cao Thủ Dự Đoán...</div></div>';
     lbModal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
 

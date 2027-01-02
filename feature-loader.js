@@ -50,14 +50,18 @@
     versus: 'Đang tổng hợp lịch sử đối đầu...',
     careerData: 'Đang nạp dữ liệu sự nghiệp cầu thủ...'
   };
+  window.fhLoadingHtml = function (sub, title, compact) {
+    return (
+      '<div class="fh-loading-state' + (compact ? ' is-compact' : '') + '" role="status" aria-live="polite">' +
+        '<div class="fh-load-spinner" aria-hidden="true"><span></span></div>' +
+        '<div class="fh-load-title">' + (title || 'Đang tải dữ liệu') + '</div>' +
+        (sub ? '<div class="fh-load-sub">' + sub + '</div>' : '') +
+      '</div>'
+    );
+  };
   window.loadPanel=async (node,id,draw)=>{
     const sub = PANEL_LOADING_SUBTITLES[id] || 'Vui lòng đợi trong giây lát...';
-    node.innerHTML =
-      '<div class="fh-loading-state" role="status" aria-live="polite">' +
-        '<div class="fh-load-spinner" aria-hidden="true"><span></span></div>' +
-        '<div class="fh-load-title">Đang tải dữ liệu</div>' +
-        '<div class="fh-load-sub">' + sub + '</div>' +
-      '</div>';
+    node.innerHTML = window.fhLoadingHtml(sub);
     try{
       await window.loadFeature(id);
       if(node.isConnected)draw();

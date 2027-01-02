@@ -1285,7 +1285,9 @@
   }
   function mount(box,openLive) {
     if(!window.CareerSquads){
-      box.textContent='Đang tải đội hình theo năm…';
+      box.innerHTML = window.fhLoadingHtml
+        ? window.fhLoadingHtml('Đang nạp đội hình theo năm...')
+        : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang nạp đội hình theo năm...</div></div>';
       loadingSquads??=(window.FHDatabase?.isHttp
         ? (()=>{
             let saved=null;

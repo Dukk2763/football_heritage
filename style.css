@@ -3272,10 +3272,27 @@ textarea {
   border: 1px solid rgba(245, 196, 81, 0.22);
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.36);
 }
+.fh-loading-state.is-compact {
+  min-height: 132px;
+  margin: 14px auto;
+  padding: 20px 18px;
+  border-radius: 16px;
+}
+.fh-loading-state.is-compact .fh-load-spinner {
+  width: 34px;
+  height: 34px;
+}
 .fh-loading-state.is-error {
   border-color: rgba(244, 63, 94, 0.35);
   background: radial-gradient(circle at 50% 0%, rgba(244, 63, 94, 0.1), transparent 65%), linear-gradient(180deg, rgba(16, 23, 38, 0.9), rgba(9, 14, 24, 0.94));
 }
+:root[data-theme="light"] .fh-loading-state {
+  background: radial-gradient(circle at 50% 0%, rgba(217, 119, 6, 0.08), transparent 68%), #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+:root[data-theme="light"] .fh-load-title { color: #0f172a; }
+:root[data-theme="light"] .fh-load-sub { color: #475569; }
 .fh-load-spinner {
   position: relative;
   width: 46px;
@@ -7250,7 +7267,7 @@ textarea {
   border: 1px solid transparent;
   flex-shrink: 0;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-columns: 92px minmax(0, 1fr);
   gap: 3px 12px;
   align-items: baseline;
   padding: 9px 10px;
@@ -7259,7 +7276,7 @@ textarea {
 .h2h-match-list button.h2h-m-item:is(:hover,:focus-visible) { border-color: var(--gold); background: rgba(245,196,81,.09); }
 .h2h-match-list button.h2h-m-item strong::after { content: '  ›'; color: var(--gold); }
 .h2h-m-item small { grid-column: 2; font-size: .75rem; color: var(--text-muted); }
-.h2h-m-yr { font-variant-numeric: tabular-nums; }
+.h2h-m-yr { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .h2h-metrics small a { color: inherit; text-decoration: underline; }
 
 /* 2B. FIFA RANKING HISTORY CHART */

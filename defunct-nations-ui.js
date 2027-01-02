@@ -309,7 +309,7 @@
             </div>
             <strong>${esc(k.label)}</strong>
             <p>${esc(k.desc || '')}</p>
-            <span class="dn-kit-zoom-cta">🔍 Xem chi tiết áo →</span>
+            <span class="dn-kit-zoom-cta">Xem chi tiết áo →</span>
           </div>
         </div>
       `;

@@ -10498,6 +10498,66 @@ button.mv-line-card.is-clickable.active small {
   overflow: hidden;
 }
 
+/* Light theme: đồng bộ nền trắng thẻ áo như áo ĐTQG & chữ tương phản rõ nét */
+:root[data-theme="light"] .dn-kit-stage,
+:root[data-theme="light"] .dn-modal-kit-stage {
+  background: #ffffff !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+:root[data-theme="light"] .dn-kit-stage .dn-kit-img,
+:root[data-theme="light"] .dn-modal-kit-stage .dn-kit-img {
+  filter: drop-shadow(0 10px 18px rgba(15, 23, 42, 0.16));
+}
+:root[data-theme="light"] .dn-kit-count {
+  background: rgba(15, 23, 42, 0.82);
+  color: #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+}
+:root[data-theme="light"] .dn-cause-box {
+  background: #fef2f2;
+  border-left-color: #dc2626;
+  color: #1e293b;
+}
+:root[data-theme="light"] .dn-cause-box strong {
+  color: #991b1b;
+}
+:root[data-theme="light"] .dn-section h3 {
+  color: #b45309;
+}
+:root[data-theme="light"] .dn-section-hint {
+  color: #475569;
+}
+:root[data-theme="light"] .dn-modal-kit-card {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+:root[data-theme="light"] .dn-modal-kit-info strong {
+  color: #0f172a;
+}
+:root[data-theme="light"] .dn-modal-kit-info p {
+  color: #475569;
+}
+:root[data-theme="light"] .dn-kit-year,
+:root[data-theme="light"] .dn-kit-zoom-cta {
+  color: #b45309;
+}
+:root[data-theme="light"] .dn-kit-brand {
+  color: #475569;
+}
+:root[data-theme="light"] .dn-succ-card {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+:root[data-theme="light"] .dn-succ-card strong {
+  color: #0f172a;
+}
+:root[data-theme="light"] .dn-succ-card p,
+:root[data-theme="light"] .dn-succ-card small {
+  color: #475569;
+}
+
 .dn-succ-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));

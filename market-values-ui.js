@@ -1155,12 +1155,9 @@
 
   function render() {
     if (state.loading || !db) {
-      root.innerHTML = `
-        <div class="mv-loading-card">
-          <strong>Đang nạp cơ sở dữ liệu định giá toàn cầu...</strong>
-          <p class="muted">211 Đội tuyển Quốc gia · 1.140 Câu lạc bộ · 33.960 Cầu thủ chuyên nghiệp</p>
-        </div>
-      `;
+      root.innerHTML = window.fhLoadingHtml
+        ? window.fhLoadingHtml('211 Đội tuyển Quốc gia · 1.140 Câu lạc bộ · 33.960 Cầu thủ chuyên nghiệp', 'Đang nạp cơ sở dữ liệu định giá toàn cầu')
+        : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang nạp cơ sở dữ liệu định giá toàn cầu</div><div class="fh-load-sub">211 Đội tuyển Quốc gia · 1.140 Câu lạc bộ · 33.960 Cầu thủ chuyên nghiệp</div></div>';
       return;
     }
 

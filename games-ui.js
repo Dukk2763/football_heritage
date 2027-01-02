@@ -1636,7 +1636,7 @@
   function renderClubKitGuesser(scopeTabsHtml) {
     if (!cgState.target) cgState.target = pickRandomClubKit();
     const t = cgState.target;
-    if (!t) return `${scopeTabsHtml}<div class="empty-state"><h3>Đang tải kho áo đấu CLB...</h3></div>`;
+    if (!t) return `${scopeTabsHtml}${window.fhLoadingHtml ? window.fhLoadingHtml('Đang tải kho áo đấu CLB...') : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải kho áo đấu CLB...</div></div>'}`;
     const ph = kitPhoto(t);
     const revealed = cgState.status !== 'playing';
     const clubObj = getClubEntities().find((c) => c.id === t.countryId);
@@ -1746,7 +1746,7 @@
       </div>`;
     if (isClubGuesserScope(guesserScope)) return renderClubKitGuesser(scopeTabsHtml);
     const t = gState.target;
-    if (!t) return '<div class="empty-state"><h3>Đang tải kho áo đấu...</h3></div>';
+    if (!t) return window.fhLoadingHtml ? window.fhLoadingHtml('Đang tải kho áo đấu...') : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải kho áo đấu...</div></div>';
     const ph = kitPhoto(t);
     const revealed = gState.status !== 'playing';
     const answer=kitCountries.find(c=>c.id===t.countryId)?.name||t.countryName;
@@ -2311,7 +2311,7 @@
         <button class="seg-btn ${activeMode === 'album' ? 'active' : ''}" data-gmode="album">Mở pack & Album</button>
       </div>
       <div id="gmModeBody">
-        ${activeMode === 'guesser' ? renderKitGuesser() : activeMode === 'career' ? (window.FHCareerPathGame ? window.FHCareerPathGame.render() : '<div class="muted">Đang tải Career Path...</div>') : activeMode === 'squad' ? renderSquadBuilder() : activeMode === 'simulator' ? '<div class="cup" id="cup-game"></div>' : ''}
+        ${activeMode === 'guesser' ? renderKitGuesser() : activeMode === 'career' ? (window.FHCareerPathGame ? window.FHCareerPathGame.render() : (window.fhLoadingHtml ? window.fhLoadingHtml('Đang nạp dữ liệu Career Path...') : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang nạp dữ liệu Career Path...</div></div>')) : activeMode === 'squad' ? renderSquadBuilder() : activeMode === 'simulator' ? '<div class="cup" id="cup-game"></div>' : ''}
       </div>
     `;
 

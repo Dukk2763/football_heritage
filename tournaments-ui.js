@@ -1744,7 +1744,7 @@
           </div>
         </div>
       </div>
-      <div class="tm-loading-box">⏳ Đang tải hồ sơ, phong độ &amp; danh sách cầu thủ mới nhất...</div>`;
+      ${window.fhLoadingHtml ? window.fhLoadingHtml('Đang tải hồ sơ, phong độ & danh sách cầu thủ mới nhất...', 'Đang tải dữ liệu', true) : '<div class="fh-loading-state is-compact"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải hồ sơ, phong độ &amp; danh sách cầu thủ mới nhất...</div></div>'}`;
     const wasClosed = detailModal.classList.contains('hidden');
     if (wasClosed) {
       savedModalScroll = captureScrollSnapshot();
@@ -2356,7 +2356,9 @@
       paintMatchModalContent(leagueId, eventId, league, localMatch, preview, false);
     } else if (!isSilentRefresh) {
       syncBetMatchesToFollow();
-    detailBody.innerHTML = `<div class="tm-loading-box">⏳ Đang tải chi tiết trận đấu...</div>`;
+    detailBody.innerHTML = window.fhLoadingHtml
+      ? window.fhLoadingHtml('Đang tải chi tiết trận đấu...', 'Đang tải dữ liệu', true)
+      : '<div class="fh-loading-state is-compact"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang tải chi tiết trận đấu...</div></div>';
     }
 
     if (isSilentRefresh) matchDetailMemo.delete(`${leagueId}|${eventId}`);

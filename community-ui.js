@@ -263,7 +263,9 @@
 
   function renderStudioShowcaseTab() {
     const KS = window.KitStudio;
-    if (!KS) return '<div class="empty-state"><p class="muted">Đang tải Phòng Thiết Kế Áo Đấu...</p></div>';
+    if (!KS) return window.fhLoadingHtml
+      ? window.fhLoadingHtml('Đang chuẩn bị Phòng Thiết Kế Áo Đấu...')
+      : '<div class="fh-loading-state"><div class="fh-load-spinner"><span></span></div><div class="fh-load-title">Đang tải dữ liệu</div><div class="fh-load-sub">Đang chuẩn bị Phòng Thiết Kế Áo Đấu...</div></div>';
     const list = [...KS.getCommunityDesigns()].sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0));
     return `
       <div class="ks-comm-banner">
