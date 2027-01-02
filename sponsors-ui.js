@@ -536,7 +536,8 @@
     const ym = String(kit.year || '').match(/\d{4}/);
     if (ym) {
       const y = Number(ym[0]);
-      if (y >= 2024) score += 200;
+      if (y > 2026) score -= 50;
+      else if (y >= 2024) score += 200;
       else if (y >= 2020) score += 120;
       else if (y >= 2010) score += 50;
     }
@@ -794,15 +795,26 @@
       const combinedAll = [...scoredNations, ...scoredClubs].sort(byAchievement);
       b.allFamousTeams = combinedAll.map((x) => x.name);
 
-      // Mẫu áo tiêu biểu: Vòng 1 lấy mỗi đội 1 áo 3D đẹp nhất; nếu hãng có ít hơn 12 đội thì Vòng 2 lấy thêm nhiều mẫu áo khác của các đội đó cho đủ tối đa 12 mẫu
+      // Mẫu áo tiêu biểu: Vòng 1 lấy mỗi đội 1 áo 3D đẹp nhất (từ 2026 đổ về); nếu hãng có ít hơn 12 đội thì Vòng 2 lấy thêm mẫu áo khác cho đủ tối đa 12 mẫu
+      const kitYearNum = (x) => {
+        const m = String(x.year || '').match(/\d{4}/);
+        return m ? Number(m[0]) : 0;
+      };
+      const upTo2026First = (a, z) => {
+        const ya = kitYearNum(a);
+        const yz = kitYearNum(z);
+        const aOk = ya <= 2026 ? 1 : 0;
+        const zOk = yz <= 2026 ? 1 : 0;
+        return zOk - aOk || z.score - a.score;
+      };
       const round1 = [...b.bestKitByTeam.values()]
-        .sort((a, z) => z.score - a.score)
+        .sort(upTo2026First)
         .slice(0, 12);
       if (round1.length < 12 && b.allPhotoKits.length > round1.length) {
         const pickedIds = new Set(round1.map((x) => x.id));
         const extras = b.allPhotoKits
           .filter((x) => !pickedIds.has(x.id))
-          .sort((a, z) => z.score - a.score || Number(z.year || 0) - Number(a.year || 0));
+          .sort((a, z) => upTo2026First(a, z) || kitYearNum(z) - kitYearNum(a));
         for (const ex of extras) {
           if (round1.length >= 12) break;
           if (pickedIds.has(ex.id)) continue;
@@ -810,6 +822,14 @@
           round1.push(ex);
         }
       }
+      // Sắp xếp 12 áo tiêu biểu từ 2026 đổ về (cùng năm ưu tiên đội giàu thành tích hơn)
+      round1.sort((a, z) => {
+        const ya = kitYearNum(a);
+        const yz = kitYearNum(z);
+        const aOk = ya <= 2026 ? 1 : 0;
+        const zOk = yz <= 2026 ? 1 : 0;
+        return zOk - aOk || yz - ya || z.score - a.score;
+      });
       b.sampleKits = round1;
 
       b.sourcesArr = [...b.sources];
@@ -1080,7 +1100,7 @@
 
           ${kitCards ? `
             <section class="sp-story-block sp-story-full">
-              <h4>👕 Mẫu áo 3D tiêu biểu của ${esc(brand.name)} (mỗi đội nổi tiếng 1 áo · bấm vào áo để xem chi tiết)</h4>
+              <h4>Các mẫu áo tiêu biểu của ${esc(brand.name)}</h4>
               <div class="sp-kit-grid">${kitCards}</div>
             </section>
           ` : ''}
