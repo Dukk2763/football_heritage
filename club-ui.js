@@ -145,7 +145,7 @@
     <div class="cp-line cl-filters"><label>Tìm CLB<input type="search" data-field="q" placeholder="Tên, quốc gia, giải đấu…" value="${esc(filter.q)}"></label>
     ${select('conf', 'Liên đoàn', [['', 'Tất cả'], ...options(confs)], presets[k][1] || filter.conf, !!presets[k][1])}
     ${select('country', 'Quốc gia', [['', 'Tất cả'], ...countries], filter.country)}
-    ${btn('picked', 'Đã chọn', '', filter.picked ? 'on' : '')}${btn('random-fill', '🎲 Bổ sung ngẫu nhiên')}${btn('default', 'Chọn lại mặc định')}${btn('clear', 'Bỏ chọn tất cả')}</div>
+    ${btn('picked', 'Đã chọn', '', filter.picked ? 'on' : '')}${btn('random-fill', 'Bổ sung ngẫu nhiên')}${btn('default', 'Chọn lại mặc định')}${btn('clear', 'Bỏ chọn tất cả')}</div>
     <div id="cl-grid"></div>`;
   }
   function list(root, keep = false) {
@@ -320,7 +320,7 @@
       ${btn('manage', 'Chọn chiến thuật & thi đấu →', '', 'gold')}
     </div>`
         : s.champion
-          ? `<button class="cp-cup" data-do="tab" data-v="end">🏆 ${team(s.champion)} · Xem tổng kết →</button>`
+          ? `<button class="cp-cup" data-do="tab" data-v="end">${team(s.champion)} · Xem tổng kết →</button>`
           : bye
             ? `<div class="cp-line">${team(s.coach)} Đã vào thẳng vòng tiếp theo ${btn('next', 'Mô phỏng ' + next, '', 'gold')}</div>`
             : `<div class="cp-line">${s.coach ? team(s.coach) + ' · Đã dừng bước' : ''}${btn('next', 'Mô phỏng ' + next)}${!phaseDone ? btn('phase', 'Mô phỏng ' + phase(s)) : ''}${btn('all', '⚡ Mô phỏng cả giải', '', 'gold')}</div>`

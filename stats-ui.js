@@ -74,7 +74,7 @@
     window.__kitRouter.setSubParams('stats', params, replace);
   }
 
-  const POS_LABEL = { GK: '🧤 Thủ môn', DF: '🛡 Hậu vệ', MF: '⚙ Tiền vệ', FW: '⚡ Tiền đạo' };
+  const POS_LABEL = { GK: 'Thủ môn', DF: 'Hậu vệ', MF: 'Tiền vệ', FW: 'Tiền đạo' };
   const ERA_LABEL = { '1930-1959': '1930 – 1959', '1950-1979': '1950 – 1979', '1980-1999': '1980 – 1999', '2000-2014': '2000 – 2014', '2015-2026': '2015 – 2026' };
 
   function ensureModal() {
@@ -156,7 +156,7 @@
             <img loading="lazy" class="lg-md-photo" src="${esc(photo)}" alt="${esc(entry.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge" title="Số áo biểu tượng"><span>#</span><strong>${esc(shirtNum)}</strong></div>
             <span class="lg-md-pos-pill pos-${esc(posCode)}">${esc(POS_LABEL[posCode] || (p && p.posVi) || '')}</span>
-            ${p && p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">🏆 ${p.ballonDor} Quả bóng Vàng</span>` : ''}
+            ${p && p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">${p.ballonDor} Quả bóng Vàng</span>` : ''}
           </div>
 
           <div class="lg-md-shirt-box">
@@ -171,7 +171,7 @@
           </div>
 
           <div class="lg-md-info-card">
-            <h4>📋 Thông tin cá nhân</h4>
+            <h4>Thông tin cá nhân</h4>
             <dl class="lg-dl">
               <div><dt>Tên đầy đủ</dt><dd>${esc((p && p.fullName) || entry.name)}</dd></div>
               <div><dt>Quốc tịch</dt><dd>${flagImg(code)} <strong>${esc(nation)}</strong></dd></div>
@@ -188,25 +188,25 @@
           <div class="lg-md-header">
             <div class="lg-md-eyebrow">${flagImg(code)} <span>${esc(nation.toUpperCase())}</span>${eraText ? ` · <span>${esc(eraText)}</span>` : ''}</div>
             <h2>${esc(entry.name)}</h2>
-            ${p && p.nickname ? `<div class="lg-md-nick">✨ ${esc(p.nickname)}</div>` : ''}
+            ${p && p.nickname ? `<div class="lg-md-nick">${esc(p.nickname)}</div>` : ''}
           </div>
 
           ${p && p.quote ? `<blockquote class="lg-md-quote">${esc(p.quote)}</blockquote>` : ''}
 
           <div class="lg-md-sec">
-            <h3>📖 Tiểu sử &amp; Di sản sân cỏ</h3>
+            <h3>Tiểu sử &amp; Di sản sân cỏ</h3>
             <p class="lg-md-bio">${esc((p && p.bio) || entry.extra || '')}</p>
           </div>
 
           ${p && p.individualHonors && p.individualHonors.length ? `
             <div class="lg-md-sec">
-              <h3>🏅 Thành tích cá nhân nổi bật</h3>
+              <h3>Thành tích cá nhân nổi bật</h3>
               <ul class="lg-honors-list">${window.playerHonorLines(p.individualHonors).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
             </div>` : ''}
 
           ${p && p.clubs && p.clubs.length ? `
             <div class="lg-md-sec">
-              <h3>🏟 Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
+              <h3>Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
               <div class="lg-clubs-list">
                 ${p.clubs.map((cl) => `
                   <div class="lg-club-item">
@@ -214,15 +214,15 @@
                       <span class="lg-club-names">${clubHtml(cl.name)}</span>
                       <span class="lg-club-period">${esc(cl.period)}</span>
                     </div>
-                    ${cl.stats ? `<div class="lg-club-stats">📊 ${esc(cl.stats)}</div>` : ''}
-                    ${window.playerHonorLines(cl.honors, 'club').map(h => `<div class="lg-club-honors">🏆 ${esc(h)}</div>`).join('')}
+                    ${cl.stats ? `<div class="lg-club-stats">${esc(cl.stats)}</div>` : ''}
+                    ${window.playerHonorLines(cl.honors, 'club').map(h => `<div class="lg-club-honors">${esc(h)}</div>`).join('')}
                   </div>`).join('')}
               </div>
             </div>` : ''}
 
           ${p?.nationalTeam ? `
             <div class="lg-md-sec st-national">
-              <h3>🏳 Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
+              <h3>Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
               <div class="lg-nt-card">
                 <div class="lg-nt-top">
                   <div class="lg-nt-name">
@@ -370,11 +370,11 @@
       }));
       clickRegistry.seasonGoals = filteredSeasons.map((row) => ({
         entry: row.scorer, period: row.s,
-        ctx: { badge: `⚽ Vua Phá Lưới · ${comp.short} ${row.s}`, metric: `⚽ ${row.scorer.val} bàn thắng · ${row.scorer.team}`, note: row.scorer.extra }
+        ctx: { badge: `Vua Phá Lưới · ${comp.short} ${row.s}`, metric: `⚽ ${row.scorer.val} bàn thắng · ${row.scorer.team}`, note: row.scorer.extra }
       }));
       clickRegistry.seasonAssists = filteredSeasons.map((row) => ({
         entry: row.assister, period: row.s,
-        ctx: { badge: `🎯 Vua Kiến Tạo · ${comp.short} ${row.s}`, metric: `🎯 ${row.assister.val} kiến tạo · ${row.assister.team}`, note: row.assister.extra }
+        ctx: { badge: `Vua Kiến Tạo · ${comp.short} ${row.s}`, metric: `🎯 ${row.assister.val} kiến tạo · ${row.assister.team}`, note: row.assister.extra }
       }));
 
       const showG = st.metric === 'both' || st.metric === 'goals';
@@ -383,15 +383,15 @@
       bodyHtml = `
         <div class="st-comp-groups">
           <div class="st-comp-row">
-            <span class="st-group-lbl">🌍 Giải ĐTQG:</span>
+            <span class="st-group-lbl">Giải ĐTQG:</span>
             <div class="st-pill-bar">
-              ${ntComps.map((c) => `<button type="button" class="st-comp-pill ${c.id === comp.id ? 'active' : ''}" data-st-comp="${esc(c.id)}">${c.icon} ${esc(c.short)}</button>`).join('')}
+              ${ntComps.map((c) => `<button type="button" class="st-comp-pill ${c.id === comp.id ? 'active' : ''}" data-st-comp="${esc(c.id)}">${esc(c.short)}</button>`).join('')}
             </div>
           </div>
           <div class="st-comp-row">
-            <span class="st-group-lbl">🏟 Giải CLB (Live 26/27):</span>
+            <span class="st-group-lbl">Giải CLB (Live 26/27):</span>
             <div class="st-pill-bar">
-              ${clubComps.map((c) => `<button type="button" class="st-comp-pill ${c.id === comp.id ? 'active' : ''}" data-st-comp="${esc(c.id)}">${c.icon} ${esc(c.short)}</button>`).join('')}
+              ${clubComps.map((c) => `<button type="button" class="st-comp-pill ${c.id === comp.id ? 'active' : ''}" data-st-comp="${esc(c.id)}">${esc(c.short)}</button>`).join('')}
             </div>
           </div>
         </div>
@@ -399,15 +399,15 @@
         <div class="st-comp-banner">
           <div>
             <div class="st-banner-head">
-              <h3>${comp.icon} ${esc(comp.name)}</h3>
+              <h3>${esc(comp.name)}</h3>
               <span class="st-badge-pill">${esc(comp.badge)}</span>
             </div>
             <p class="muted">${esc(comp.desc)}</p>
           </div>
           <div class="mode-seg" id="stMetricSeg">
-            <button type="button" class="seg-btn ${st.metric === 'both' ? 'active' : ''}" data-st-metric="both">⚡ Cả 2</button>
-            <button type="button" class="seg-btn ${st.metric === 'goals' ? 'active' : ''}" data-st-metric="goals">⚽ Phá lưới</button>
-            <button type="button" class="seg-btn ${st.metric === 'assists' ? 'active' : ''}" data-st-metric="assists">🎯 Kiến tạo</button>
+            <button type="button" class="seg-btn ${st.metric === 'both' ? 'active' : ''}" data-st-metric="both">Cả 2</button>
+            <button type="button" class="seg-btn ${st.metric === 'goals' ? 'active' : ''}" data-st-metric="goals">Phá lưới</button>
+            <button type="button" class="seg-btn ${st.metric === 'assists' ? 'active' : ''}" data-st-metric="assists">Kiến tạo</button>
           </div>
         </div>
 
@@ -419,28 +419,28 @@
               <span class="st-live-sub">Cập nhật dữ liệu mới nhất tháng 12/2026 · Nhấn vào cầu thủ để xem hồ sơ chi tiết</span>
             </div>
             <div class="st-dual-cols ${st.metric !== 'both' ? 'single' : ''}">
-              ${showG ? `<div class="st-col-card"><h4 class="st-col-title goal">⚽ Top Ghi Bàn ${esc(comp.liveSeason)}</h4>${renderRankList(liveScorers, 'goals', 'liveGoals', false)}</div>` : ''}
-              ${showA ? `<div class="st-col-card"><h4 class="st-col-title assist">🎯 Top Kiến Tạo ${esc(comp.liveSeason)}</h4>${renderRankList(liveAssisters, 'assists', 'liveAssists', false)}</div>` : ''}
+              ${showG ? `<div class="st-col-card"><h4 class="st-col-title goal">Top Ghi Bàn ${esc(comp.liveSeason)}</h4>${renderRankList(liveScorers, 'goals', 'liveGoals', false)}</div>` : ''}
+              ${showA ? `<div class="st-col-card"><h4 class="st-col-title assist">Top Kiến Tạo ${esc(comp.liveSeason)}</h4>${renderRankList(liveAssisters, 'assists', 'liveAssists', false)}</div>` : ''}
             </div>
           </div>
         ` : ''}
 
         <div class="st-seasons-block">
           <div class="st-sec-title">
-            <h4>📜 Lịch Sử Vua Phá Lưới &amp; Vua Kiến Tạo Các Kỳ / Mùa Giải (${filteredSeasons.length})</h4>
+            <h4>Lịch Sử Vua Phá Lưới &amp; Vua Kiến Tạo Các Kỳ / Mùa Giải (${filteredSeasons.length})</h4>
             <span class="muted">Nhấn vào bất kỳ cầu thủ nào để xem ảnh lớn, số áo &amp; hồ sơ sự nghiệp</span>
           </div>
           <div class="st-seasons-grid">
             ${filteredSeasons.map((row, idx) => `
               <div class="st-season-card">
                 <div class="st-season-top">
-                  <span class="st-yr-chip">${comp.icon} ${esc(row.s)}</span>
-                  ${row.host ? `<span class="st-host-chip">📍 ${esc(row.host)}</span>` : `<span class="st-host-chip">${esc(comp.short)}</span>`}
+                  <span class="st-yr-chip">${esc(row.s)}</span>
+                  ${row.host ? `<span class="st-host-chip">${esc(row.host)}</span>` : `<span class="st-host-chip">${esc(comp.short)}</span>`}
                 </div>
                 <div class="st-season-pair ${st.metric !== 'both' ? 'single' : ''}">
                   ${showG ? `
                     <button type="button" class="st-player-tile goal" data-st-open="seasonGoals" data-st-idx="${idx}">
-                      <div class="st-tile-role">⚽ VUA PHÁ LƯỚI</div>
+                      <div class="st-tile-role">VUA PHÁ LƯỚI</div>
                       <div class="st-tile-main">
                         <img class="st-avatar" src="${esc(resolvePhoto(row.scorer.id))}" alt="${esc(row.scorer.name)}" loading="lazy" />
                         <div class="st-tile-info">
@@ -454,7 +454,7 @@
                     </button>` : ''}
                   ${showA ? `
                     <button type="button" class="st-player-tile assist" data-st-open="seasonAssists" data-st-idx="${idx}">
-                      <div class="st-tile-role">🎯 VUA KIẾN TẠO</div>
+                      <div class="st-tile-role">VUA KIẾN TẠO</div>
                       <div class="st-tile-main">
                         <img class="st-avatar" src="${esc(resolvePhoto(row.assister.id))}" alt="${esc(row.assister.name)}" loading="lazy" />
                         <div class="st-tile-info">
@@ -495,9 +495,9 @@
       bodyHtml = `
         <div class="st-comp-groups">
           <div class="st-comp-row">
-            <span class="st-group-lbl">👑 Chọn Bảng Kỷ Lục Lịch Sử (13):</span>
+            <span class="st-group-lbl">Chọn Bảng Kỷ Lục Lịch Sử (13):</span>
             <div class="st-pill-bar">
-              ${BOARDS.map((b) => `<button type="button" class="st-comp-pill ${b.id === board.id ? 'active' : ''}" data-st-board="${esc(b.id)}">${b.icon} ${esc(b.short)}</button>`).join('')}
+              ${BOARDS.map((b) => `<button type="button" class="st-comp-pill ${b.id === board.id ? 'active' : ''}" data-st-board="${esc(b.id)}">${esc(b.short)}</button>`).join('')}
             </div>
           </div>
         </div>
@@ -505,28 +505,28 @@
         <div class="st-comp-banner">
           <div>
             <div class="st-banner-head">
-              <h3>${board.icon} Top Ghi Bàn &amp; Kiến Tạo Mọi Thời Đại — ${esc(board.name)}</h3>
+              <h3>Top Ghi Bàn &amp; Kiến Tạo Mọi Thời Đại — ${esc(board.name)}</h3>
               <span class="st-badge-pill">Bàn thắng</span>
             </div>
             <p class="muted">${esc(board.desc)}</p>
             <p class="muted">${esc(board.status || "Đang kiểm tra bàn thắng…")} ${board.source ? ` · <a href="${esc(board.source)}" target="_blank" rel="noopener">Bảng nguồn</a>` : ""} ${board.live ? ` · <a href="https://www.messivsronaldo.app/" target="_blank" rel="noopener">Messi & Ronaldo</a> · ${new Date(board.live).toLocaleTimeString("vi-VN")}` : ""}</p>
           </div>
           <div class="mode-seg" id="stMetricSeg">
-            <button type="button" class="seg-btn ${st.metric === 'both' ? 'active' : ''}" data-st-metric="both">⚡ Song song</button>
-            <button type="button" class="seg-btn ${st.metric === 'goals' ? 'active' : ''}" data-st-metric="goals">⚽ Top Ghi Bàn</button>
-            <button type="button" class="seg-btn ${st.metric === 'assists' ? 'active' : ''}" data-st-metric="assists">🎯 Top Kiến Tạo</button>
+            <button type="button" class="seg-btn ${st.metric === 'both' ? 'active' : ''}" data-st-metric="both">Song song</button>
+            <button type="button" class="seg-btn ${st.metric === 'goals' ? 'active' : ''}" data-st-metric="goals">Top Ghi Bàn</button>
+            <button type="button" class="seg-btn ${st.metric === 'assists' ? 'active' : ''}" data-st-metric="assists">Top Kiến Tạo</button>
           </div>
         </div>
 
         <div class="st-dual-cols ${st.metric !== 'both' ? 'single' : ''}">
           ${showG ? `
             <div class="st-col-card">
-              <h4 class="st-col-title goal">⚽ Top Ghi Bàn Lịch Sử — ${esc(board.short)}</h4>
+              <h4 class="st-col-title goal">Top Ghi Bàn Lịch Sử — ${esc(board.short)}</h4>
               ${renderRankList(goalsList, 'goals', 'allGoals', !nq)}
             </div>` : ''}
           ${showA ? `
             <div class="st-col-card">
-              <h4 class="st-col-title assist">🎯 Top Kiến Tạo Lịch Sử — ${esc(board.short)}</h4>
+              <h4 class="st-col-title assist">Top Kiến Tạo Lịch Sử — ${esc(board.short)}</h4>
               ${renderRankList(assistsList, 'assists', 'allAssists', !nq)}
             </div>` : ''}
         </div>
@@ -536,8 +536,8 @@
     root.innerHTML = `
       <div class="st-topbar">
         <div class="mode-seg" id="stModeSeg">
-          <button type="button" class="seg-btn ${st.mode === 'seasons' ? 'active' : ''}" data-st-mode="seasons">🏆 Vua Phá Lưới &amp; Kiến Tạo Theo Mùa (Live 26/27)</button>
-          <button type="button" class="seg-btn ${st.mode === 'alltime' ? 'active' : ''}" data-st-mode="alltime">👑 Top Ghi Bàn &amp; Kiến Tạo Mọi Thời Đại</button>
+          <button type="button" class="seg-btn ${st.mode === 'seasons' ? 'active' : ''}" data-st-mode="seasons">Vua Phá Lưới &amp; Kiến Tạo Theo Mùa (Live 26/27)</button>
+          <button type="button" class="seg-btn ${st.mode === 'alltime' ? 'active' : ''}" data-st-mode="alltime">Top Ghi Bàn &amp; Kiến Tạo Mọi Thời Đại</button>
         </div>
         <div class="search-box st-search">
           <span class="search-icon">🔍</span>
@@ -620,7 +620,7 @@
   window.__openStatsPlayerById = function (playerId, customCtx) {
     const p = findProfile(playerId, '');
     if (!p) return;
-    const ctx = customCtx || { badge: '🎯 Hồ sơ cầu thủ chi tiết', metric: p.nickname || p.posVi, note: '' };
+    const ctx = customCtx || { badge: 'Hồ sơ cầu thủ chi tiết', metric: p.nickname || p.posVi, note: '' };
     openPlayerModal([{ entry: { id: p.id, name: p.name, code: p.code, nation: p.countryVi, team: '', val: '', extra: p.bio }, ctx }], 0);
   };
 

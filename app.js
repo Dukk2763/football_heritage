@@ -307,9 +307,9 @@
     if (state.globalCustomPhotos[kit.id]) return state.globalCustomPhotos[kit.id];
     if (kit.customPhoto) return kit.customPhoto;
     const raw = kit.realPhoto || null;
-    if (raw && raw === kit.sourcePhotoPath) return raw;
     const rawClean = raw ? String(raw).split('?')[0] : null;
     if (rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean]) return window.STUDIO_DARK_MAP[rawClean];
+    if (raw && raw === kit.sourcePhotoPath) return raw;
     if (raw && window.location.protocol.startsWith('http') && raw.startsWith('assets/') && !raw.includes('?')) {
       const version = raw.endsWith('-user105.svg') ? '20261220q107' : '20261216c5';
       return `${raw}?v=${version}`;

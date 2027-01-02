@@ -151,9 +151,9 @@
       <div class="mgr-bestxi-wrap">
         <button type="button" class="mgr-bestxi-toggle-bar" data-toggle-best-xi aria-expanded="false">
           <span class="mgr-bestxi-toggle-left">
-            ${teamLogo ? `<img class="lg-club-logo ${isNt ? 'is-nt-flag' : ''}" src="${esc(teamLogo)}" alt="${esc(b.teamName)}" loading="lazy" />` : '<span>⚽</span>'}
+            ${teamLogo ? `<img class="lg-club-logo ${isNt ? 'is-nt-flag' : ''}" src="${esc(teamLogo)}" alt="${esc(b.teamName)}" loading="lazy" />` : '<span></span>'}
             <span>
-              <strong>⚽ Mở Đội Hình Mạnh Nhất Sự Nghiệp</strong>
+              <strong>Mở Đội Hình Mạnh Nhất Sự Nghiệp</strong>
               <small>${esc(b.title)}</small>
             </span>
           </span>
@@ -167,7 +167,7 @@
               <div>
                 <div class="mgr-bestxi-kicker">ĐỘI HÌNH ĐỈNH CAO SỰ NGHIỆP · ${esc(b.season)} · SƠ ĐỒ ${esc(b.formation)}</div>
                 <h4>${esc(b.title)}</h4>
-                <div class="mgr-bestxi-honors">🏆 ${esc(b.honors)}</div>
+                <div class="mgr-bestxi-honors">${esc(b.honors)}</div>
               </div>
             </div>
             <p class="mgr-bestxi-note">${esc(b.note)}</p>
@@ -201,7 +201,7 @@
 
           ${Array.isArray(b.bench) && b.bench.length ? `
             <div class="mgr-bestxi-bench">
-              <span class="mgr-bench-title">🔄 Dự bị chiến lược &amp; Nhân tố tiêu biểu:</span>
+              <span class="mgr-bench-title">Dự bị chiến lược &amp; Nhân tố tiêu biểu:</span>
               <div class="mgr-bench-chips">
                 ${b.bench.map((sub) => `<span class="mgr-bench-chip">${esc(sub)}</span>`).join('')}
               </div>
@@ -230,13 +230,13 @@
           <div class="lg-md-photo-card mgr-md-photo-card">
             <img loading="lazy" class="lg-md-photo" src="assets/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge mgr-trophy-badge" title="Tổng danh hiệu chính thức">
-              <span>🏆</span><strong>${m.trophies}</strong>
+              <span></span><strong>${m.trophies}</strong>
             </div>
-            <span class="lg-md-pos-pill mgr-scope-pill">${esc(SCOPE_LABEL[m.scope] || '👔 HLV')}</span>
+            <span class="lg-md-pos-pill mgr-scope-pill">${esc(SCOPE_LABEL[m.scope] || 'HLV')}</span>
             ${m.worldCupTitles > 0
-              ? `<span class="lg-md-bdor-pill">🌍 ${m.worldCupTitles}× FIFA World Cup</span>`
+              ? `<span class="lg-md-bdor-pill">${m.worldCupTitles}× FIFA World Cup</span>`
               : m.uclTitles > 0
-                ? `<span class="lg-md-bdor-pill">⭐ ${m.uclTitles}× Cúp C1 / Libertadores</span>`
+                ? `<span class="lg-md-bdor-pill">${m.uclTitles}× Cúp C1 / Libertadores</span>`
                 : ''}
           </div>
 
@@ -267,7 +267,7 @@
           </div>
 
           <div class="lg-md-info-card">
-            <h4>📋 Hồ sơ cá nhân</h4>
+            <h4>Hồ sơ cá nhân</h4>
             <dl class="lg-dl">
               <div><dt>Tên đầy đủ</dt><dd>${esc(m.fullName)}</dd></div>
               <div><dt>Quốc tịch</dt><dd>${flagImg(m.countryCode, m.countryVi)} <strong>${esc(m.countryVi)}</strong></dd></div>
@@ -279,35 +279,35 @@
             </dl>
           </div>
 
-          ${m.bestXI ? `<button type="button" class="btn-ghost mgr-bestxi-left-btn" data-toggle-best-xi="scroll">⚽ Mở Đội hình mạnh nhất sự nghiệp</button>` : ''}
-          <button type="button" class="btn-gold mgr-cmp-push-btn" data-push-mgr-cmp="${esc(m.id)}">⚖ Đưa vào bàn cân So sánh HLV</button>
+          ${m.bestXI ? `<button type="button" class="btn-ghost mgr-bestxi-left-btn" data-toggle-best-xi="scroll">Mở Đội hình mạnh nhất sự nghiệp</button>` : ''}
+          <button type="button" class="btn-gold mgr-cmp-push-btn" data-push-mgr-cmp="${esc(m.id)}">Đưa vào bàn cân So sánh HLV</button>
         </div>
 
         <div class="lg-md-right">
           <div class="lg-md-header">
             <div class="lg-md-eyebrow">${flagImg(m.countryCode, m.countryVi)} <span>${esc(m.countryVi.toUpperCase())}</span> · <span>${esc(m.activeYears)}</span></div>
             <h2>${esc(m.name)}</h2>
-            <div class="lg-md-nick">👔 ${esc(m.nickname)}</div>
+            <div class="lg-md-nick">${esc(m.nickname)}</div>
           </div>
 
           ${m.quote ? `<blockquote class="lg-md-quote">${esc(m.quote)}</blockquote>` : ''}
 
           <div class="lg-md-sec">
-            <h3>📖 Di sản cầm quân &amp; Dấu ấn lịch sử</h3>
+            <h3>Di sản cầm quân &amp; Dấu ấn lịch sử</h3>
             <p class="lg-md-bio">${esc(m.bio)}</p>
           </div>
 
           ${renderBestXISection(m)}
 
           <div class="lg-md-sec">
-            <h3>🏆 Bộ sưu tập Danh hiệu &amp; Kỷ lục tiêu biểu</h3>
+            <h3>Bộ sưu tập Danh hiệu &amp; Kỷ lục tiêu biểu</h3>
             <ul class="lg-honors-list">
               ${(m.majorHonors || []).map((h) => `<li>${esc(h)}</li>`).join('')}
             </ul>
           </div>
 
           <div class="lg-md-sec">
-            <h3>🏟 Hành trình huấn luyện Câu lạc bộ &amp; Đội tuyển Quốc gia</h3>
+            <h3>Hành trình huấn luyện Câu lạc bộ &amp; Đội tuyển Quốc gia</h3>
             <div class="lg-clubs-list">
               ${(m.teams || []).map((t) => `
                 <div class="lg-club-item">
@@ -315,8 +315,8 @@
                     <strong class="lg-club-names">${window.renderClubNamesWithLogos ? window.renderClubNamesWithLogos(t.name) : esc(t.name)}</strong>
                     <span class="lg-club-period">${esc(t.period)}</span>
                   </div>
-                  ${t.stats ? `<div class="lg-club-stats">📊 ${esc(t.stats)}</div>` : ''}
-                  <div class="lg-club-honors">🏆 ${esc(t.honors)}</div>
+                  ${t.stats ? `<div class="lg-club-stats">${esc(t.stats)}</div>` : ''}
+                  <div class="lg-club-honors">${esc(t.honors)}</div>
                 </div>`).join('')}
             </div>
           </div>
@@ -397,12 +397,12 @@
     const a = byId.get(state.cmpA) || managers[0];
     const b = byId.get(state.cmpB) || managers[1];
     const rows = [
-      { label: '🏆 Tổng danh hiệu chính thức', va: a.trophies, vb: b.trophies, da: `${a.trophies} cúp`, db: `${b.trophies} cúp` },
-      { label: '⭐ Cúp C1 / Champions League / Libertadores', va: a.uclTitles, vb: b.uclTitles, da: `${a.uclTitles}`, db: `${b.uclTitles}` },
-      { label: '🥇 Chức Vô địch Quốc gia (League)', va: a.leagueTitles, vb: b.leagueTitles, da: `${a.leagueTitles}`, db: `${b.leagueTitles}` },
-      { label: '🌍 FIFA World Cup & Cúp Châu lục ĐTQG', va: (a.worldCupTitles * 2) + a.continentalNtTitles, vb: (b.worldCupTitles * 2) + b.continentalNtTitles, da: `${a.worldCupTitles} WC · ${a.continentalNtTitles} Châu lục`, db: `${b.worldCupTitles} WC · ${b.continentalNtTitles} Châu lục` },
-      { label: '📊 Số trận cầm quân chuyên nghiệp', va: a.matches, vb: b.matches, da: `${Number(a.matches).toLocaleString('vi-VN')}+`, db: `${Number(b.matches).toLocaleString('vi-VN')}+` },
-      { label: '🔥 Tỷ lệ chiến thắng trung bình', va: parseWinPct(a.winRate), vb: parseWinPct(b.winRate), da: a.winRate, db: b.winRate }
+      { label: 'Tổng danh hiệu chính thức', va: a.trophies, vb: b.trophies, da: `${a.trophies} cúp`, db: `${b.trophies} cúp` },
+      { label: 'Cúp C1 / Champions League / Libertadores', va: a.uclTitles, vb: b.uclTitles, da: `${a.uclTitles}`, db: `${b.uclTitles}` },
+      { label: 'Chức Vô địch Quốc gia (League)', va: a.leagueTitles, vb: b.leagueTitles, da: `${a.leagueTitles}`, db: `${b.leagueTitles}` },
+      { label: 'FIFA World Cup & Cúp Châu lục ĐTQG', va: (a.worldCupTitles * 2) + a.continentalNtTitles, vb: (b.worldCupTitles * 2) + b.continentalNtTitles, da: `${a.worldCupTitles} WC · ${a.continentalNtTitles} Châu lục`, db: `${b.worldCupTitles} WC · ${b.continentalNtTitles} Châu lục` },
+      { label: 'Số trận cầm quân chuyên nghiệp', va: a.matches, vb: b.matches, da: `${Number(a.matches).toLocaleString('vi-VN')}+`, db: `${Number(b.matches).toLocaleString('vi-VN')}+` },
+      { label: 'Tỷ lệ chiến thắng trung bình', va: parseWinPct(a.winRate), vb: parseWinPct(b.winRate), da: a.winRate, db: b.winRate }
     ];
 
     const optsHtml = (selectedId) =>
@@ -415,7 +415,7 @@
       <div class="mgr-compare-arena" id="mgrCompareArena">
         <div class="mgr-cmp-top">
           <div>
-            <span class="eyebrow">⚖ BÀN CÂN CHIẾN LƯỢC GIA</span>
+            <span class="eyebrow">BÀN CÂN CHIẾN LƯỢC GIA</span>
             <h3>So Sánh Trực Diện Hai Huấn Luyện Viên Huyền Thoại</h3>
           </div>
           <div class="mgr-cmp-controls">
@@ -431,7 +431,7 @@
             <div>
               <small>${flagImg(a.countryCode, a.countryVi)} ${esc(a.countryVi)} · ${esc(a.activeYears)}</small>
               <h4>${esc(a.name)}</h4>
-              <span class="mgr-tactic-tag">🧠 ${esc(a.formation)} · ${esc(a.styleTag)}</span>
+              <span class="mgr-tactic-tag">${esc(a.formation)} · ${esc(a.styleTag)}</span>
             </div>
           </div>
 
@@ -461,7 +461,7 @@
             <div>
               <small>${flagImg(b.countryCode, b.countryVi)} ${esc(b.countryVi)} · ${esc(b.activeYears)}</small>
               <h4>${esc(b.name)}</h4>
-              <span class="mgr-tactic-tag">🧠 ${esc(b.formation)} · ${esc(b.styleTag)}</span>
+              <span class="mgr-tactic-tag">${esc(b.formation)} · ${esc(b.styleTag)}</span>
             </div>
           </div>
         </div>
@@ -477,12 +477,12 @@
 
     root.innerHTML = `
       <div class="lg-stats-bar mgr-stats-bar">
-        <div class="lg-stat-pill">👔 <strong>${managers.length}</strong> Chiến lược gia Vĩ đại</div>
-        <div class="lg-stat-pill">🏆 <strong>${totalTrophies}</strong> Danh hiệu Chính thức</div>
-        <div class="lg-stat-pill">⭐ <strong>${totalC1}</strong> Cúp C1 / Libertadores</div>
-        <div class="lg-stat-pill">🌍 <strong>${totalWC}</strong> Cúp Vàng FIFA World Cup</div>
+        <div class="lg-stat-pill"><strong>${managers.length}</strong> Chiến lược gia Vĩ đại</div>
+        <div class="lg-stat-pill"><strong>${totalTrophies}</strong> Danh hiệu Chính thức</div>
+        <div class="lg-stat-pill"><strong>${totalC1}</strong> Cúp C1 / Libertadores</div>
+        <div class="lg-stat-pill"><strong>${totalWC}</strong> Cúp Vàng FIFA World Cup</div>
         <button type="button" class="btn-gold btn-sm mgr-toggle-cmp-btn" id="mgrToggleCmpBtn">
-          ${state.showCompare ? '✕ Ẩn bàn cân So sánh HLV' : '⚖ So sánh Trực diện HLV vs HLV'}
+          ${state.showCompare ? '✕ Ẩn bàn cân So sánh HLV' : 'So sánh Trực diện HLV vs HLV'}
         </button>
       </div>
 
@@ -490,7 +490,7 @@
 
       <div class="ch-leaderboard mgr-podium-box">
         <div class="ch-lb-head">
-          <strong>👑 Bảng Vàng Top 10 HLV Giàu Thành Tích Nhất Lịch Sử Bóng Đá Thế Giới</strong>
+          <strong>Bảng Vàng Top 10 HLV Giàu Thành Tích Nhất Lịch Sử Bóng Đá Thế Giới</strong>
           <small class="muted">(Bấm vào HLV bất kỳ để xem hồ sơ chiến thuật &amp; trọn bộ danh hiệu)</small>
         </div>
         <div class="ch-leaders-row">
@@ -511,11 +511,11 @@
             <input type="text" id="mgrSearchInput" value="${esc(state.query)}" placeholder="Tìm HLV, CLB, ĐTQG, sơ đồ (Ferguson, Pep, Ancelotti, Park Hang-seo, Tiki-Taka, 4-3-3...)" autocomplete="off" />
           </div>
           <div class="filter-group" id="mgrScopeFilters">
-            <button class="chip ${state.scope === 'ALL' ? 'active' : ''}" data-mscope="ALL">🌍 Tất cả (${managers.length})</button>
-            <button class="chip ${state.scope === 'club' ? 'active' : ''}" data-mscope="club">🏟 Đế chế CLB</button>
-            <button class="chip ${state.scope === 'national' ? 'active' : ''}" data-mscope="national">🏳 Vinh quang ĐTQG</button>
-            <button class="chip ${state.scope === 'ucl' ? 'active' : ''}" data-mscope="ucl">⭐ Vô địch C1 / Libertadores</button>
-            <button class="chip ${state.scope === 'wc' ? 'active' : ''}" data-mscope="wc">🏆 Vô địch World Cup</button>
+            <button class="chip ${state.scope === 'ALL' ? 'active' : ''}" data-mscope="ALL">Tất cả (${managers.length})</button>
+            <button class="chip ${state.scope === 'club' ? 'active' : ''}" data-mscope="club">Đế chế CLB</button>
+            <button class="chip ${state.scope === 'national' ? 'active' : ''}" data-mscope="national">Vinh quang ĐTQG</button>
+            <button class="chip ${state.scope === 'ucl' ? 'active' : ''}" data-mscope="ucl">Vô địch C1 / Libertadores</button>
+            <button class="chip ${state.scope === 'wc' ? 'active' : ''}" data-mscope="wc">Vô địch World Cup</button>
           </div>
         </div>
 
@@ -529,8 +529,8 @@
           </div>
           <div class="mode-seg" id="mgrSortSeg">
             <button class="seg-btn ${state.sort === 'trophies' ? 'active' : ''}" data-msort="trophies">↓ Nhiều cúp nhất</button>
-            <button class="seg-btn ${state.sort === 'ucl' ? 'active' : ''}" data-msort="ucl">⭐ Cúp C1</button>
-            <button class="seg-btn ${state.sort === 'winrate' ? 'active' : ''}" data-msort="winrate">🔥 Tỷ lệ thắng</button>
+            <button class="seg-btn ${state.sort === 'ucl' ? 'active' : ''}" data-msort="ucl">Cúp C1</button>
+            <button class="seg-btn ${state.sort === 'winrate' ? 'active' : ''}" data-msort="winrate">Tỷ lệ thắng</button>
             <button class="seg-btn ${state.sort === 'name' ? 'active' : ''}" data-msort="name">A → Z</button>
           </div>
         </div>
@@ -553,8 +553,8 @@
                   <img class="lg-card-photo" src="assets/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                   <div class="lg-card-vignette"></div>
                   <div class="lg-card-top">
-                    <span class="lg-pos-badge mgr-form-badge">🧠 ${esc(m.formation.split('/')[0].trim())}</span>
-                    <span class="lg-card-num mgr-card-trophies" title="Tổng danh hiệu chính thức">🏆 ${m.trophies}</span>
+                    <span class="lg-pos-badge mgr-form-badge">${esc(m.formation.split('/')[0].trim())}</span>
+                    <span class="lg-card-num mgr-card-trophies" title="Tổng danh hiệu chính thức">${m.trophies}</span>
                   </div>
                   ${specialBadge ? `<span class="lg-bdor-tag">${esc(specialBadge)}</span>` : ''}
                   <div class="lg-card-head-overlay">
@@ -564,8 +564,8 @@
                   </div>
                 </div>
                 <div class="lg-card-body">
-                  <div class="lg-card-clubs" title="${esc(teamSummary)}">🏟 ${esc(teamSummary)}</div>
-                  <div class="lg-card-nt">📊 <strong>${Number(m.matches || 0).toLocaleString('vi-VN')}+</strong> trận · Thắng <strong>${esc(m.winRate)}</strong>${m.leagueTitles ? ` · <strong>${m.leagueTitles}</strong> VĐQG` : ''}</div>
+                  <div class="lg-card-clubs" title="${esc(teamSummary)}">${esc(teamSummary)}</div>
+                  <div class="lg-card-nt"><strong>${Number(m.matches || 0).toLocaleString('vi-VN')}+</strong> trận · Thắng <strong>${esc(m.winRate)}</strong>${m.leagueTitles ? ` · <strong>${m.leagueTitles}</strong> VĐQG` : ''}</div>
                   <p class="lg-card-hon">⚡ ${esc(m.styleTag)}</p>
                   <div class="lg-card-foot">
                     <span class="lg-era-tag">${esc(SCOPE_LABEL[m.scope] || 'HLV')}</span>

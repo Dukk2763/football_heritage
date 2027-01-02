@@ -37,7 +37,7 @@
     return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
-  const POS_LABEL = { GK: '🧤 Thủ môn', DF: '🛡 Hậu vệ', MF: '⚙ Tiền vệ', FW: '⚡ Tiền đạo' };
+  const POS_LABEL = { GK: 'Thủ môn', DF: 'Hậu vệ', MF: 'Tiền vệ', FW: 'Tiền đạo' };
   const ERA_LABEL = {
     '1950-1979': '1950 – 1979',
     '1980-1999': '1980 – 1999',
@@ -55,7 +55,7 @@
             <img loading="lazy" class="lg-md-photo" src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge" title="Số áo biểu tượng"><span>#</span><strong>${esc(p.shirtNumber || '—')}</strong></div>
             <span class="lg-md-pos-pill pos-${esc(p.pos || 'FW')}">${esc(POS_LABEL[p.pos] || p.posVi || '')}</span>
-            ${p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">🏆 ${p.ballonDor} Quả bóng Vàng</span>` : ''}
+            ${p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">${p.ballonDor} Quả bóng Vàng</span>` : ''}
           </div>
 
           <div class="lg-md-shirt-box">
@@ -70,7 +70,7 @@
           </div>
 
           <div class="lg-md-info-card">
-            <h4>📋 Thông tin cá nhân</h4>
+            <h4>Thông tin cá nhân</h4>
             <dl class="lg-dl">
               <div><dt>Tên đầy đủ</dt><dd>${esc(p.fullName || p.name)}</dd></div>
               <div><dt>Quốc tịch</dt><dd>${flagImg(p.countryCode, p.countryVi)} <strong>${esc(p.countryVi)}</strong></dd></div>
@@ -87,25 +87,25 @@
           <div class="lg-md-header">
             <div class="lg-md-eyebrow">${flagImg(p.countryCode, p.countryVi)} <span>${esc((p.countryVi || '').toUpperCase())}</span> · <span>${esc(ERA_LABEL[p.era] || p.era || '')}</span></div>
             <h2>${esc(p.name)}</h2>
-            ${p.nickname ? `<div class="lg-md-nick">✨ ${esc(p.nickname)}</div>` : ''}
+            ${p.nickname ? `<div class="lg-md-nick">${esc(p.nickname)}</div>` : ''}
           </div>
 
           ${p.quote ? `<blockquote class="lg-md-quote">${esc(p.quote)}</blockquote>` : ''}
 
           <div class="lg-md-sec">
-            <h3>📖 Tiểu sử &amp; Dấu ấn sự nghiệp</h3>
+            <h3>Tiểu sử &amp; Dấu ấn sự nghiệp</h3>
             <p class="lg-md-bio">${esc(p.bio || '')}</p>
           </div>
 
           <div class="lg-md-sec">
-            <h3>🏅 Thành tích cá nhân nổi bật</h3>
+            <h3>Thành tích cá nhân nổi bật</h3>
             <ul class="lg-honors-list">
               ${window.playerHonorLines(p.individualHonors).map((h) => `<li>${esc(h)}</li>`).join('')}
             </ul>
           </div>
 
           <div class="lg-md-sec">
-            <h3>🏟 Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
+            <h3>Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
             <div class="lg-clubs-list">
               ${(p.clubs || []).map((c) => `
                 <div class="lg-club-item">
@@ -113,14 +113,14 @@
                     <strong class="lg-club-names">${window.renderClubNamesWithLogos ? window.renderClubNamesWithLogos(c.name) : esc(c.name)}</strong>
                     <span class="lg-club-period">${esc(c.period)}</span>
                   </div>
-                  ${c.stats ? `<div class="lg-club-stats">📊 ${esc(c.stats)}</div>` : ''}
-                  ${window.playerHonorLines(c.honors, 'club').map(h => `<div class="lg-club-honors">🏆 ${esc(h)}</div>`).join('')}
+                  ${c.stats ? `<div class="lg-club-stats">${esc(c.stats)}</div>` : ''}
+                  ${window.playerHonorLines(c.honors, 'club').map(h => `<div class="lg-club-honors">${esc(h)}</div>`).join('')}
                 </div>`).join('')}
             </div>
           </div>
 
           <div class="lg-md-sec">
-            <h3>🏳 Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
+            <h3>Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
             <div class="lg-nt-card">
               <div class="lg-nt-top">
                 <div class="lg-nt-name">${flagImg(p.countryCode, p.countryVi, 'lg-flag-md')} <strong>ĐTQG ${esc(p.countryVi)}</strong> <span class="muted">(${esc(nt.period || '')})</span></div>
@@ -226,14 +226,14 @@
       awardModalBody.innerHTML = `
         <div class="aw-hero-strip gold">
           <div class="aw-hs-top">
-            <span class="aw-pill">🏆 QUẢ BÓNG VÀNG (BALLON D'OR) ${ed.year}</span>
+            <span class="aw-pill">QUẢ BÓNG VÀNG (BALLON D'OR) ${ed.year}</span>
             <span class="aw-pill sub">Lần thứ ${ed.titleNo} · ${esc(ed.club)}</span>
           </div>
           <p class="aw-hs-note">${esc(ed.note)}</p>
           <div class="aw-podium-inline">
-            <span class="aw-p1">🥇 <strong>${esc(ed.name)}</strong></span>
-            ${ed.runnerUp && ed.runnerUp !== '—' ? `<span>🥈 Á quân: <strong>${esc(ed.runnerUp)}</strong></span>` : ''}
-            ${ed.third && ed.third !== '—' ? `<span>🥉 Hạng Ba: <strong>${esc(ed.third)}</strong></span>` : ''}
+            <span class="aw-p1"><strong>${esc(ed.name)}</strong></span>
+            ${ed.runnerUp && ed.runnerUp !== '—' ? `<span>Á quân: <strong>${esc(ed.runnerUp)}</strong></span>` : ''}
+            ${ed.third && ed.third !== '—' ? `<span>Hạng Ba: <strong>${esc(ed.third)}</strong></span>` : ''}
           </div>
         </div>
 
@@ -264,7 +264,7 @@
 
       bdRoot.innerHTML = `
         <div class="aw-leaders-box">
-          <div class="aw-leaders-title">👑 Bảng Vàng Danh Vọng — Nhiều Quả Bóng Vàng nhất lịch sử (1956 – 2026)</div>
+          <div class="aw-leaders-title">Bảng Vàng Danh Vọng — Nhiều Quả Bóng Vàng nhất lịch sử (1956 – 2026)</div>
           <div class="aw-leaders-row" id="bdLeaderRow">
             ${topMulti.map((w) => `
               <button type="button" class="aw-leader-chip ${bdState.playerFilter === w.id ? 'active' : ''}" data-bd-player="${esc(w.id)}">
@@ -279,8 +279,8 @@
         <div class="lg-toolbar">
           <div class="lg-toolbar-row">
             <div class="mode-seg" id="bdModeSeg">
-              <button class="seg-btn ${bdState.mode === 'editions' ? 'active' : ''}" data-bd-mode="editions">📅 70 Kỳ Trao Giải (1956–2026)</button>
-              <button class="seg-btn ${bdState.mode === 'winners' ? 'active' : ''}" data-bd-mode="winners">👑 47 Chủ Nhân Quả Bóng Vàng</button>
+              <button class="seg-btn ${bdState.mode === 'editions' ? 'active' : ''}" data-bd-mode="editions">70 Kỳ Trao Giải (1956–2026)</button>
+              <button class="seg-btn ${bdState.mode === 'winners' ? 'active' : ''}" data-bd-mode="winners">47 Chủ Nhân Quả Bóng Vàng</button>
             </div>
             <div class="search-box lg-search">
               <span class="search-icon">🔍</span>
@@ -298,7 +298,7 @@
                 <button class="chip sm ${bdState.decade === '1980s' ? 'active' : ''}" data-bd-dec="1980s">1980 – 1989</button>
                 <button class="chip sm ${bdState.decade === 'early' ? 'active' : ''}" data-bd-dec="early">1956 – 1979</button>
               </div>
-              <span class="muted" style="font-size:0.76rem;">ℹ️ Năm 2020 France Football hủy trao giải do đại dịch COVID-19</span>
+              <span class="muted" style="font-size:0.76rem;">Năm 2020 France Football hủy trao giải do đại dịch COVID-19</span>
             </div>` : ''}
         </div>
 
@@ -313,7 +313,7 @@
                       <img class="lg-card-photo" src="assets/legends/${esc(ed.id)}.webp?v=11" alt="${esc(ed.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                       <div class="lg-card-vignette"></div>
                       <div class="lg-card-top">
-                        <span class="aw-year-badge">🏆 ${ed.year}</span>
+                        <span class="aw-year-badge">${ed.year}</span>
                         ${shirt ? `<span class="lg-card-num" title="Số áo gắn liền">#${esc(shirt)}</span>` : ''}
                       </div>
                       <span class="lg-bdor-tag">QBV lần thứ ${ed.titleNo}</span>
@@ -326,11 +326,11 @@
                     <div class="lg-card-body">
                       <p class="lg-card-hon aw-note-clamp">${esc(ed.note)}</p>
                       <div class="aw-card-podium">
-                        ${ed.runnerUp && ed.runnerUp !== '—' ? `<div>🥈 ${esc(ed.runnerUp)}</div>` : ''}
-                        ${ed.third && ed.third !== '—' ? `<div>🥉 ${esc(ed.third)}</div>` : ''}
+                        ${ed.runnerUp && ed.runnerUp !== '—' ? `<div>${esc(ed.runnerUp)}</div>` : ''}
+                        ${ed.third && ed.third !== '—' ? `<div>${esc(ed.third)}</div>` : ''}
                       </div>
                       <div class="lg-card-foot">
-                        <span class="lg-era-tag">${p ? `👕 Số áo #${esc(p.shirtNumber)}` : ''}</span>
+                        <span class="lg-era-tag">${p ? `Số áo #${esc(p.shirtNumber)}` : ''}</span>
                         <span class="lg-open-cue">Xem hồ sơ chi tiết</span>
                       </div>
                     </div>
@@ -344,7 +344,7 @@
                       <img class="lg-card-photo" src="assets/legends/${esc(w.id)}.webp?v=11" alt="${esc(w.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                       <div class="lg-card-vignette"></div>
                       <div class="lg-card-top">
-                        <span class="aw-year-badge">🏆 ×${w.count} QBV</span>
+                        <span class="aw-year-badge">×${w.count} QBV</span>
                         ${p && p.shirtNumber ? `<span class="lg-card-num">#${esc(p.shirtNumber)}</span>` : ''}
                       </div>
                       <div class="lg-card-head-overlay">
@@ -354,10 +354,10 @@
                       </div>
                     </div>
                     <div class="lg-card-body">
-                      <div class="lg-card-clubs">🏟 ${esc(p ? (p.clubs || []).slice(0, 3).map((c) => c.name).join(' · ') : w.lastClub)}</div>
-                      ${p && p.nationalTeam ? `<div class="lg-card-nt">🏳 ĐTQG: <strong>${esc(p.nationalTeam.caps)}</strong> trận · <strong>${esc(p.nationalTeam.goals)}</strong> bàn</div>` : ''}
+                      <div class="lg-card-clubs">${esc(p ? (p.clubs || []).slice(0, 3).map((c) => c.name).join(' · ') : w.lastClub)}</div>
+                      ${p && p.nationalTeam ? `<div class="lg-card-nt">ĐTQG: <strong>${esc(p.nationalTeam.caps)}</strong> trận · <strong>${esc(p.nationalTeam.goals)}</strong> bàn</div>` : ''}
                       <div class="lg-card-foot">
-                        <span class="lg-era-tag">${p ? `👕 Số áo #${esc(p.shirtNumber)}` : ''}</span>
+                        <span class="lg-era-tag">${p ? `Số áo #${esc(p.shirtNumber)}` : ''}</span>
                         <span class="lg-open-cue">Xem hồ sơ chi tiết</span>
                       </div>
                     </div>
@@ -460,7 +460,7 @@
         <div class="pk-cinema-box">
           <div class="pk-cinema-head">
             <div>
-              <span class="aw-pill">⚽ FIFA PUSKÁS AWARD ${g.year}</span>
+              <span class="aw-pill">FIFA PUSKÁS AWARD ${g.year}</span>
               <span class="aw-pill sub">${esc(g.goalType)}</span>
             </div>
             <a class="btn-gold btn-sm pk-yt-btn" href="${esc(ytWatchUrl)}" target="_blank" rel="noopener noreferrer">▶ Xem trực tiếp trên YouTube</a>
@@ -480,15 +480,15 @@
           <div class="pk-goal-summary">
             <h3>${esc(g.match)} <small>· Phút ${esc(g.minute)}</small></h3>
             <div class="pk-goal-meta">
-              <span>🏆 ${esc(g.competition)}</span>
-              <span>📅 ${esc(g.date)}</span>
-              <span>👕 ${esc(g.club)}</span>
+              <span>${esc(g.competition)}</span>
+              <span>${esc(g.date)}</span>
+              <span>${esc(g.club)}</span>
             </div>
             <p>${esc(g.goalDesc)}</p>
           </div>
         </div>
 
-        <div class="pk-dossier-divider">👤 Hồ sơ, Số áo &amp; Thành tích chủ nhân siêu phẩm Puskás ${g.year}</div>
+        <div class="pk-dossier-divider">Hồ sơ, Số áo &amp; Thành tích chủ nhân siêu phẩm Puskás ${g.year}</div>
         ${renderFullPlayerDossier(p)}
       `;
 
@@ -505,10 +505,10 @@
       const filtered = getFilteredPk();
       pkRoot.innerHTML = `
         <div class="lg-stats-bar">
-          <div class="lg-stat-pill">⚽ <strong>${pkHistory.length}</strong> Siêu phẩm Puskás (2009 – 2025)</div>
-          <div class="lg-stat-pill">🎬 <strong>${pkHistory.filter((x) => x.videoId).length}/${pkHistory.length}</strong> Video bàn thắng tích hợp</div>
-          <div class="lg-stat-pill">🌍 <strong>${new Set(pkHistory.map((x) => x.code)).size}</strong> Quốc gia</div>
-          <div class="lg-stat-pill">ℹ️ Bấm vào bất kỳ thẻ nào để xem Video siêu phẩm + Hồ sơ, Số áo &amp; Thành tích cầu thủ</div>
+          <div class="lg-stat-pill"><strong>${pkHistory.length}</strong> Siêu phẩm Puskás (2009 – 2025)</div>
+          <div class="lg-stat-pill"><strong>${pkHistory.filter((x) => x.videoId).length}/${pkHistory.length}</strong> Video bàn thắng tích hợp</div>
+          <div class="lg-stat-pill"><strong>${new Set(pkHistory.map((x) => x.code)).size}</strong> Quốc gia</div>
+          <div class="lg-stat-pill">Bấm vào bất kỳ thẻ nào để xem Video siêu phẩm + Hồ sơ, Số áo &amp; Thành tích cầu thủ</div>
         </div>
 
         <div class="lg-toolbar">
@@ -518,10 +518,10 @@
               <input type="text" id="pkSearchInput" value="${esc(pkState.query)}" placeholder="Tìm theo tên cầu thủ, trận đấu, năm (Garnacho, Son, Zlatan, Ronaldo, 2025...)" autocomplete="off" />
             </div>
             <div class="filter-group" id="pkKindFilters">
-              <button class="chip ${pkState.kind === 'ALL' ? 'active' : ''}" data-pk-kind="ALL">🌍 Tất cả (${pkHistory.length})</button>
-              <button class="chip ${pkState.kind === 'overhead' ? 'active' : ''}" data-pk-kind="overhead">🤸 Xe đạp chổng ngược / Ngả bàn đèn</button>
-              <button class="chip ${pkState.kind === 'volley' ? 'active' : ''}" data-pk-kind="volley">🚀 Sút xa / Vô-lê / Đá phạt</button>
-              <button class="chip ${pkState.kind === 'skill' ? 'active' : ''}" data-pk-kind="skill">⚡ Solo / Rabona / Bọ cạp</button>
+              <button class="chip ${pkState.kind === 'ALL' ? 'active' : ''}" data-pk-kind="ALL">Tất cả (${pkHistory.length})</button>
+              <button class="chip ${pkState.kind === 'overhead' ? 'active' : ''}" data-pk-kind="overhead">Xe đạp chổng ngược / Ngả bàn đèn</button>
+              <button class="chip ${pkState.kind === 'volley' ? 'active' : ''}" data-pk-kind="volley">Sút xa / Vô-lê / Đá phạt</button>
+              <button class="chip ${pkState.kind === 'skill' ? 'active' : ''}" data-pk-kind="skill">Solo / Rabona / Bọ cạp</button>
             </div>
           </div>
         </div>
@@ -536,7 +536,7 @@
                   <img class="lg-card-photo" src="assets/legends/${esc(g.playerId)}.webp?v=11" alt="${esc(g.playerName)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                   <div class="lg-card-vignette"></div>
                   <div class="lg-card-top">
-                    <span class="aw-year-badge">⚽ PUSKÁS ${g.year}</span>
+                    <span class="aw-year-badge">PUSKÁS ${g.year}</span>
                     ${shirt ? `<span class="lg-card-num" title="Số áo gắn liền">#${esc(shirt)}</span>` : ''}
                   </div>
                   <span class="pk-play-pill">▶ Video bàn thắng</span>
@@ -547,11 +547,11 @@
                   </div>
                 </div>
                 <div class="pk-card-body">
-                  <div class="pk-match-line">⚔ <strong>${esc(g.match)}</strong> <span>(${esc(g.minute)})</span></div>
-                  <div class="pk-comp-line">🏆 ${esc(g.competition)}</div>
+                  <div class="pk-match-line"><strong>${esc(g.match)}</strong> <span>(${esc(g.minute)})</span></div>
+                  <div class="pk-comp-line">${esc(g.competition)}</div>
                   <p class="pk-desc">${esc(g.goalDesc)}</p>
                   <div class="lg-card-foot">
-                    <span class="lg-era-tag">${shirt ? `👕 Số áo #${esc(shirt)}` : ''}</span>
+                    <span class="lg-era-tag">${shirt ? `Số áo #${esc(shirt)}` : ''}</span>
                     <span class="lg-open-cue">Xem hồ sơ chi tiết</span>
                   </div>
                 </div>

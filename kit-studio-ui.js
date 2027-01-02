@@ -3829,7 +3829,7 @@
               <button type="button" class="seg-btn ${state.previewMode === 'back' ? 'active' : ''}" data-ks-pvm="back">Mặt sau 3D</button>
             </div>
             <div class="ks-stage-meta">
-              <button type="button" class="btn-ghost btn-xs ks-spec-btn ${state.showSpecGuides ? 'active' : ''}" id="ksSpecGuidesBtn" title="Hiển thị đường trục & khung tỉ lệ quy chuẩn đặt logo trên áo đấu Size M–L">📐 Lưới quy chuẩn</button>
+              <button type="button" class="btn-ghost btn-xs ks-spec-btn ${state.showSpecGuides ? 'active' : ''}" id="ksSpecGuidesBtn" title="Hiển thị đường trục & khung tỉ lệ quy chuẩn đặt logo trên áo đấu Size M–L">Lưới quy chuẩn</button>
               <span class="hc-pill is-gold">Phôi Vải 3D Studio Thực Tế</span>
             </div>
           </div>

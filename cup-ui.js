@@ -328,7 +328,7 @@
       : `<div class="cp-line">${!s.year ? btn('groups', 'Mô phỏng vòng bảng') + btn('ko', 'Mô phỏng knockout') : ''}
         ${btn('all', '⚡ Mô phỏng cả giải', '', 'gold')}${btn('fill', 'Chơi các trận còn trống')}</div>`;
     return `<section class="cp-dashboard">${s.year ? `<p>🏆 Vô địch gốc · ${team(run(historic(s.year)).podium[0])} &nbsp; → &nbsp; Kịch bản của bạn · ${team(d.podium[0])}</p>` : ''}
- ${d.podium[0] ? `<button class="cp-cup" data-do="tab" data-v="end">🏆 ${team(d.podium[0])} · Xem tổng kết →</button>` : ''}
+ ${d.podium[0] ? `<button class="cp-cup" data-do="tab" data-v="end">${team(d.podium[0])} · Xem tổng kết →</button>` : ''}
  ${!d.podium[0] || s.year ? actions : ''}
  <div class="cp-settings"><div><strong>Mức độ bất ngờ</strong>${chaos(s.chaos)}</div>
  <div class="cp-line">${btn('reset', s.year ? 'Khôi phục lịch sử' : 'Làm lại')}${!s.year ? btn('draw', 'Bốc thăm lại') : ''}</div></div>
@@ -474,7 +474,7 @@
         <h4>${esc(state.name)}</h4>
         <div class="cp-facts"><span><b>${state.codes.length}</b> đội</span><span><b>${count}</b> trận đã đấu</span></div>
         <p>${state.club?'CLB · '+window.ClubCup.formats[state.f]+(state.coach?' · HLV '+teamName(state.coach):''):state.coach ? 'Dẫn dắt · ' + teamName(state.coach) : state.host ? 'Chủ nhà · ' + teamName(state.host) : 'Sân trung lập'}</p>
-        ${champion ? `<div class="cp-saved-champion">🏆 Vô địch <span class="cp-team">${by[champion] ? `<img loading="lazy" src="assets/fifa/flags/${esc(champion)}.webp" alt="">` : ''}${teamName(champion)}</span></div>` : ''}
+        ${champion ? `<div class="cp-saved-champion">Vô địch <span class="cp-team">${by[champion] ? `<img loading="lazy" src="assets/fifa/flags/${esc(champion)}.webp" alt="">` : ''}${teamName(champion)}</span></div>` : ''}
         <div class="cp-actions">${btn('load', 'Tiếp tục →', i)}${btn('remove', 'Xóa', i)}</div>
       </article>`;
     });
@@ -1014,8 +1014,8 @@
  <div id="cp-clock"></div><div class="cp-line">${canSub ? btn('sub', '🔄 Thay người', '', 'gold') : ''}${btn('pause', 'Tạm dừng')}${[1, 2, 5].map((n) => btn('speed', '×' + n, n, n === 2 ? 'on' : '')).join('')}${btn('skip', 'Bỏ qua →')}${btn('back', career?'Về sự nghiệp':'Về giải đấu', '', 'gold')}</div>
  ${canSub ? approachPicker(r.approach) : ''}
  ${canSub ? '<label class="fh-autosub"><input type="checkbox" id="cp-auto" checked> Tự thay khi chấn thương, thể lực ≤ 32% hoặc có thẻ vàng từ phút 45</label>' : ''}
- <div id="cp-sub" hidden></div>${rival && r.plan?.national ? `<details class="cp-scout"><summary>Thể lực · ${esc(name(state.coach))}</summary><div id="cp-own"></div></details>` : ''}${rival ? `<details class="cp-scout"><summary>Xem đội hình đối thủ · ${esc(name(rival))}</summary><div id="cp-rival"></div></details>` : ''}<h3>⚡ Diễn biến trận đấu</h3><div id="cp-events"></div>
- <h3>📊 Thông số trận đấu</h3><section id="cp-stats"></section>
+ <div id="cp-sub" hidden></div>${rival && r.plan?.national ? `<details class="cp-scout"><summary>Thể lực · ${esc(name(state.coach))}</summary><div id="cp-own"></div></details>` : ''}${rival ? `<details class="cp-scout"><summary>Xem đội hình đối thủ · ${esc(name(rival))}</summary><div id="cp-rival"></div></details>` : ''}<h3>Diễn biến trận đấu</h3><div id="cp-events"></div>
+ <h3>Thông số trận đấu</h3><section id="cp-stats"></section>
  <section id="cp-changes" hidden></section>
  <h3>Đội hình & chấm điểm</h3><div class="cp-grid" id="cp-lineups"></div>`);
     if(replay&&!career&&(club||!state.year)){
@@ -1169,7 +1169,7 @@
         .join('');
       const changes=seen.filter(e=>e.icon==='🔄');
       el('changes').hidden=!changes.length;
-      if(changes.length)el('changes').innerHTML=`<h3>🔄 Thay người · ${changes.length} lượt</h3><div class="cp-grid">${[r.a,r.b].map((c,i)=>
+      if(changes.length)el('changes').innerHTML=`<h3>Thay người · ${changes.length} lượt</h3><div class="cp-grid">${[r.a,r.b].map((c,i)=>
         `<div>${matchTeam(c)}${changes.filter(e=>e.i===i).map(e=>`<div class="cp-swap"><b>${e.min}′</b><span>▲ ${esc(e.p.name)}</span><span>▼ ${esc(e.extra?.name)}</span></div>`).join('')||'<p>Chưa thay người</p>'}</div>`
       ).join('')}</div>`;
       el('lineups').innerHTML = sides

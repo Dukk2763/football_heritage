@@ -69,7 +69,7 @@
           <p class="lg-card-hon aw-note-clamp">${esc(r.note)}</p>
           <div class="aw-card-podium"><div>${detail}</div><div>${esc(r.nation)}</div></div>
           <div class="lg-card-foot">
-            <span class="lg-era-tag">${shirt ? `👕 Số áo #${esc(shirt)}` : ''}</span>
+            <span class="lg-era-tag">${shirt ? `Số áo #${esc(shirt)}` : ''}</span>
             <span class="lg-open-cue">Xem hồ sơ chi tiết</span>
           </div>
         </div>
@@ -192,7 +192,7 @@
   // MODAL HỒ SƠ CHI TIẾT 2 CỘT ĐỒNG NHẤT 100% VỚI TRANG QUẢ BÓNG VÀNG & HUYỀN THOẠI
   // (MỞ NGAY TẠI CHỖ, ĐÓNG MODAL GIỮ NGUYÊN TRANG GIẢI THƯỞNG!)
   // ==========================================================================
-  const POS_LABEL = { GK: '🧤 Thủ môn', DF: '🛡 Hậu vệ', MF: '⚙ Tiền vệ', FW: '⚡ Tiền đạo' };
+  const POS_LABEL = { GK: 'Thủ môn', DF: 'Hậu vệ', MF: 'Tiền vệ', FW: 'Tiền đạo' };
   const ERA_LABEL = { '1950-1979': '1950 – 1979', '1980-1999': '1980 – 1999', '2000-2014': '2000 – 2014', '2015-2026': '2015 – 2026' };
 
   const sharedWinners = {
@@ -230,7 +230,7 @@
         </div>`;
     }).join('');
     return cards ? `<div class="lg-md-sec ea-national">
-      <h3>🏳 Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
+      <h3>Sự nghiệp &amp; Thành tích Đội tuyển Quốc gia</h3>
       ${cards}
     </div>` : '';
   }
@@ -291,7 +291,7 @@
               : `<div class="ea-d-avatar placeholder" style="width:100%;height:260px;">${flagImg(extra.code)}</div>`}
             <div class="lg-md-num-badge" title="Số áo biểu tượng"><span>#</span><strong>${esc(shirtNum)}</strong></div>
             <span class="lg-md-pos-pill pos-${esc(posCode)}">${esc(POS_LABEL[posCode] || (p && p.posVi) || '')}</span>
-            ${p && p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">🏆 ${p.ballonDor} Quả bóng Vàng</span>` : ''}
+            ${p && p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">${p.ballonDor} Quả bóng Vàng</span>` : ''}
           </div>
 
           <div class="lg-md-shirt-box">
@@ -306,7 +306,7 @@
           </div>
 
           <div class="lg-md-info-card">
-            <h4>📋 Thông tin cá nhân</h4>
+            <h4>Thông tin cá nhân</h4>
             <dl class="lg-dl">
               <div><dt>Tên đầy đủ</dt><dd>${esc((p && p.fullName) || row.name)}</dd></div>
               <div><dt>Quốc tịch</dt><dd>${flagImg(extra.code)} <strong>${esc((p && p.countryVi) || extra.nation)}</strong></dd></div>
@@ -323,25 +323,25 @@
           <div class="lg-md-header">
             <div class="lg-md-eyebrow">${flagImg(extra.code)} <span>${esc(((p && p.countryVi) || extra.nation || '').toUpperCase())}</span> · <span>${esc(eraText)}</span></div>
             <h2>${esc(row.name)}</h2>
-            ${p && p.nickname ? `<div class="lg-md-nick">✨ ${esc(p.nickname)}</div>` : ''}
+            ${p && p.nickname ? `<div class="lg-md-nick">${esc(p.nickname)}</div>` : ''}
           </div>
 
           ${p && p.quote ? `<blockquote class="lg-md-quote">${esc(p.quote)}</blockquote>` : ''}
 
           <div class="lg-md-sec">
-            <h3>📖 Tiểu sử &amp; Di sản sân cỏ</h3>
+            <h3>Tiểu sử &amp; Di sản sân cỏ</h3>
             <p class="lg-md-bio">${esc((p && p.bio) || extra.note)}</p>
           </div>
 
           ${p && p.individualHonors && p.individualHonors.length ? `
             <div class="lg-md-sec">
-              <h3>🏅 Thành tích cá nhân nổi bật</h3>
+              <h3>Thành tích cá nhân nổi bật</h3>
               <ul class="lg-honors-list">${window.playerHonorLines(p.individualHonors).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
             </div>` : ''}
 
           ${p && p.clubs && p.clubs.length ? `
             <div class="lg-md-sec">
-              <h3>🏟 Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
+              <h3>Sự nghiệp &amp; Thành tích Câu lạc bộ</h3>
               <div class="lg-clubs-list">
                 ${p.clubs.map((cl) => `
                   <div class="lg-club-item">
@@ -349,8 +349,8 @@
                       <span class="lg-club-names">${clubHtml(cl.name)}</span>
                       <span class="lg-club-period">${esc(cl.period)}</span>
                     </div>
-                    ${cl.stats ? `<div class="lg-club-stats">📊 ${esc(cl.stats)}</div>` : ''}
-                    ${window.playerHonorLines(cl.honors, 'club').map(h => `<div class="lg-club-honors">🏆 ${esc(h)}</div>`).join('')}
+                    ${cl.stats ? `<div class="lg-club-stats">${esc(cl.stats)}</div>` : ''}
+                    ${window.playerHonorLines(cl.honors, 'club').map(h => `<div class="lg-club-honors">${esc(h)}</div>`).join('')}
                   </div>`).join('')}
               </div>
             </div>` : ''}
@@ -380,9 +380,9 @@
       });
       shoeRoot.innerHTML = `
         <div class="ea-leaders">
-          <div class="ea-leader-chip">🥇 <strong>Lionel Messi</strong> <span>6× (Kỷ lục)</span></div>
-          <div class="ea-leader-chip">🥈 <strong>Cristiano Ronaldo</strong> <span>4×</span></div>
-          <div class="ea-leader-chip">🥉 <strong>Eusébio · Gerd Müller · Thierry Henry · Diego Forlán · Luis Suárez · Lewandowski · Harry Kane</strong> <span>2×</span></div>
+          <div class="ea-leader-chip"><strong>Lionel Messi</strong> <span>6× (Kỷ lục)</span></div>
+          <div class="ea-leader-chip"><strong>Cristiano Ronaldo</strong> <span>4×</span></div>
+          <div class="ea-leader-chip"><strong>Eusébio · Gerd Müller · Thierry Henry · Diego Forlán · Luis Suárez · Lewandowski · Harry Kane</strong> <span>2×</span></div>
         </div>
         <div class="ea-toolbar">
           <div class="mode-seg" id="shoeDecSeg">
@@ -414,7 +414,7 @@
         if (n) { n.focus(); n.setSelectionRange(pos, pos); }
       });
       shoeRoot.querySelectorAll('[data-ea-shoe]').forEach((el) => el.addEventListener('click', () => {
-        openWinnerProfile(list, Number(el.dataset.eaShoe), r => ({ awardLabel: '👟 Chiếc Giày Vàng Châu Âu', period: r.season, code: r.code, nation: r.nation, club: r.club, metric: `⚽ ${r.goals} bàn thắng · ${r.pts} điểm hệ số UEFA`, note: r.note }));
+        openWinnerProfile(list, Number(el.dataset.eaShoe), r => ({ awardLabel: 'Chiếc Giày Vàng Châu Âu', period: r.season, code: r.code, nation: r.nation, club: r.club, metric: `⚽ ${r.goals} bàn thắng · ${r.pts} điểm hệ số UEFA`, note: r.note }));
       }));
     }
     renderShoe();
@@ -430,13 +430,13 @@
       yashinRoot.innerHTML = `
         <div class="ea-toolbar">
           <div class="mode-seg" id="yashinTabSeg">
-            <button class="seg-btn ${tab === 'yashin' ? 'active' : ''}" data-ytab="yashin">🧤 Yashin Trophy — France Football (2019–2026)</button>
-            <button class="seg-btn ${tab === 'wc' ? 'active' : ''}" data-ytab="wc">🌍 Găng Tay Vàng World Cup (1994–2026)</button>
+            <button class="seg-btn ${tab === 'yashin' ? 'active' : ''}" data-ytab="yashin">Yashin Trophy — France Football (2019–2026)</button>
+            <button class="seg-btn ${tab === 'wc' ? 'active' : ''}" data-ytab="wc">Găng Tay Vàng World Cup (1994–2026)</button>
           </div>
         </div>
         <div class="ea-leaders">
-          <div class="ea-leader-chip">🧤 <strong>Kỷ lục Yashin Trophy:</strong> <span>Emiliano Martínez (2×) · Gianluigi Donnarumma (2×)</span></div>
-          <div class="ea-leader-chip">🌍 <strong>Thủ môn huyền thoại WC:</strong> <span>Oliver Kahn · Buffon · Casillas · Neuer · E. Martínez · Unai Simón</span></div>
+          <div class="ea-leader-chip"><strong>Kỷ lục Yashin Trophy:</strong> <span>Emiliano Martínez (2×) · Gianluigi Donnarumma (2×)</span></div>
+          <div class="ea-leader-chip"><strong>Thủ môn huyền thoại WC:</strong> <span>Oliver Kahn · Buffon · Casillas · Neuer · E. Martínez · Unai Simón</span></div>
         </div>
         ${winnerGrid(list, 'yashin', tab === 'yashin' ? YASHIN_DATA : WC_GLOVE_DATA)}`;
 
@@ -447,7 +447,7 @@
         renderYashin();
       });
       yashinRoot.querySelectorAll('[data-ea-yashin]').forEach((el) => el.addEventListener('click', () => {
-        openWinnerProfile(list, Number(el.dataset.eaYashin), r => ({ awardLabel: tab === 'yashin' ? '🧤 Yashin Trophy' : '🧤 Găng Tay Vàng World Cup', period: String(r.year), code: r.code, nation: r.nation, club: r.club, metric: r.runner ? `🥈 Về nhì: ${r.runner}` : `📍 World Cup ${r.year} (${r.host})`, note: r.note }));
+        openWinnerProfile(list, Number(el.dataset.eaYashin), r => ({ awardLabel: tab === 'yashin' ? 'Yashin Trophy' : 'Găng Tay Vàng World Cup', period: String(r.year), code: r.code, nation: r.nation, club: r.club, metric: r.runner ? `Về nhì: ${r.runner}` : `World Cup ${r.year} (${r.host})`, note: r.note }));
       }));
     }
     renderYashin();
@@ -463,8 +463,8 @@
       const list = GOLDEN_BOY_DATA.filter((r) => !nq || norm(`${r.name} ${r.club} ${r.nation} ${r.year} ${r.note}`).includes(nq));
       boyRoot.innerHTML = `
         <div class="ea-leaders">
-          <div class="ea-leader-chip">🏆 <strong>CLB nhiều Golden Boy nhất:</strong> <span>FC Barcelona (4×: Messi, Pedri, Gavi, Yamal) · Man United (3×)</span></div>
-          <div class="ea-leader-chip">🌟 <strong>Trẻ nhất lịch sử:</strong> <span>Lamine Yamal (17 tuổi — 2024)</span></div>
+          <div class="ea-leader-chip"><strong>CLB nhiều Golden Boy nhất:</strong> <span>FC Barcelona (4×: Messi, Pedri, Gavi, Yamal) · Man United (3×)</span></div>
+          <div class="ea-leader-chip"><strong>Trẻ nhất lịch sử:</strong> <span>Lamine Yamal (17 tuổi — 2024)</span></div>
         </div>
         <div class="ea-toolbar">
           <span class="muted">Tổng hợp đầy đủ <strong>24 chủ nhân giải thưởng Golden Boy</strong> do tờ Tuttosport trao tặng cho cầu thủ U21 xuất sắc nhất châu Âu (2003–2026).</span>
@@ -484,7 +484,7 @@
         if (n) { n.focus(); n.setSelectionRange(pos, pos); }
       });
       boyRoot.querySelectorAll('[data-ea-boy]').forEach((el) => el.addEventListener('click', () => {
-        openWinnerProfile(list, Number(el.dataset.eaBoy), r => ({ awardLabel: '🌟 Cậu Bé Vàng (Golden Boy)', period: String(r.year), code: r.code, nation: r.nation, club: r.club, metric: `🎂 Đoạt giải ở tuổi ${r.age}`, note: r.note }));
+        openWinnerProfile(list, Number(el.dataset.eaBoy), r => ({ awardLabel: 'Cậu Bé Vàng (Golden Boy)', period: String(r.year), code: r.code, nation: r.nation, club: r.club, metric: `Đoạt giải ở tuổi ${r.age}`, note: r.note }));
       }));
     }
     renderBoy();
