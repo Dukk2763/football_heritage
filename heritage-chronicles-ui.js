@@ -27,7 +27,7 @@
 
   function flagImg(code, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   // ==========================================================================

@@ -190,7 +190,7 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method==='POST' && pathname==='/api/visit') return visit(req,res,parsedUrl.searchParams.get('view'));
   if (req.method === 'GET' && pathname === '/api/kit-studio/world-clubs') {
-    const catalogFile = path.join(ROOT, 'assets', 'kit-studio', 'world-clubs-catalog.json');
+    const catalogFile = path.join(ROOT, 'assets', 'data', 'kit-studio', 'world-clubs-catalog.json');
     if (!fs.existsSync(catalogFile)) return sendJson(res, 404, { ok: false });
     res.setHeader('Cache-Control', 'public, max-age=86400');
     return runtime.serveFile(req, res, catalogFile, 'application/json; charset=utf-8');
@@ -1054,7 +1054,7 @@ const server = http.createServer(async (req, res) => {
 
       let ogTitle = 'FootballHeritage — Bách Khoa Bóng Đá Thế Giới (1916–2026)';
       let ogDesc = 'Khám phá 3.807 áo đấu 211 ĐTQG & các CLB, Lịch & BXH live 111 giải đấu, Bracket 6 giải lớn, Huyền thoại, Quả Bóng Vàng, Giày Vàng, Găng Tay Vàng & Cậu Bé Vàng.';
-      let ogImg = `${hostBase}/assets/cutouts/world/ESP-home.webp`;
+      let ogImg = `${hostBase}/assets/kits/national/world/ESP-home.webp`;
 
       if (kitId) {
         ogTitle = `Áo Đấu Lịch Sử (${kitId.toUpperCase()}) | FootballHeritage`;
@@ -1065,8 +1065,8 @@ const server = http.createServer(async (req, res) => {
         const pretty = legId.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
         ogTitle = `${pretty} — Ngôi Đền Huyền Thoại | FootballHeritage`;
         ogDesc = `Hồ sơ đầy đủ, số áo biểu tượng, thống kê CLB & ĐTQG cùng toàn bộ danh hiệu của huyền thoại ${pretty}.`;
-        const legImg = path.join(ROOT, 'assets', 'legends', `${legId}.webp`);
-        if (fs.existsSync(legImg)) ogImg = `${hostBase}/assets/legends/${legId}.webp`;
+        const legImg = path.join(ROOT, 'assets', 'people', 'legends', `${legId}.webp`);
+        if (fs.existsSync(legImg)) ogImg = `${hostBase}/assets/people/legends/${legId}.webp`;
       } else if (view === 'managers') {
         const pretty = legId ? legId.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) : '';
         ogTitle = pretty
@@ -1076,15 +1076,15 @@ const server = http.createServer(async (req, res) => {
           ? `Hồ sơ cầm quân, sơ đồ & triết lý chiến thuật, tỷ lệ thắng cùng trọn bộ danh hiệu của HLV ${pretty}.`
           : 'Khám phá 38 chiến lược gia vĩ đại và giàu danh hiệu nhất lịch sử bóng đá thế giới cùng bàn cân So sánh HLV vs HLV.';
         if (legId) {
-          const mgrImg = path.join(ROOT, 'assets', 'managers', `${legId}.webp`);
-          if (fs.existsSync(mgrImg)) ogImg = `${hostBase}/assets/managers/${legId}.webp`;
+          const mgrImg = path.join(ROOT, 'assets', 'people', 'managers', `${legId}.webp`);
+          if (fs.existsSync(mgrImg)) ogImg = `${hostBase}/assets/people/managers/${legId}.webp`;
         }
       } else if (h2h) {
         const pair = h2h.split('-vs-').map((s) => s.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()));
         ogTitle = `So Sánh Trực Diện: ${pair[0]} vs ${pair[1] || ''} | FootballHeritage`;
         ogDesc = `Đặt lên bàn cân Quả Bóng Vàng, bàn thắng ĐTQG, kỳ World Cup và sự nghiệp CLB giữa ${pair[0]} và ${pair[1] || ''}.`;
-        const firstImg = path.join(ROOT, 'assets', 'legends', `${h2h.split('-vs-')[0]}.webp`);
-        if (fs.existsSync(firstImg)) ogImg = `${hostBase}/assets/legends/${h2h.split('-vs-')[0]}.webp`;
+        const firstImg = path.join(ROOT, 'assets', 'people', 'legends', `${h2h.split('-vs-')[0]}.webp`);
+        if (fs.existsSync(firstImg)) ogImg = `${hostBase}/assets/people/legends/${h2h.split('-vs-')[0]}.webp`;
       } else if (h2hNt) {
         const pair = h2hNt.toUpperCase().split('-VS-');
         ogTitle = `Lịch Sử Đối Đầu ĐTQG: ${pair[0]} vs ${pair[1] || ''} | FootballHeritage`;

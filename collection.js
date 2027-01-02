@@ -70,8 +70,8 @@
       pos: l.pos,
       c,
       born,
-      img: 'assets/legends/' + l.id + '.webp?v=11',
-      fallbacks: same && match.img && match.img !== 'assets/legends/' + l.id + '.webp?v=11' ? [match.img] : [],
+      img: 'assets/people/legends/' + l.id + '.webp?v=11',
+      fallbacks: same && match.img && match.img !== 'assets/people/legends/' + l.id + '.webp?v=11' ? [match.img] : [],
       height:
         (same && match.height) ||
         Math.round(parseFloat(l.height?.replace(',', '.')) * 100) ||

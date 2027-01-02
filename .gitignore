@@ -21,24 +21,10 @@ todo-3d-dtqg-7/
 todo-3d-vn-clubs-1029/
 todo-3d-clubs-2/
 
-# Unused / temporary asset caches & generation grids
-assets/kit-studio/*
-!assets/kit-studio/jersey-front-base.webp
-!assets/kit-studio/jersey-back-base.webp
-!assets/kit-studio/sponsors/
-!assets/kit-studio/sponsors/**
-!assets/kit-studio/world-clubs-catalog.json
+# Unused / temporary runtime asset caches
 assets/clubs/cache/
 assets/players/cache/
-assets/cutouts/fka-studio/
-assets/cutouts/banana-v2/
-assets/cutouts/fit-v1/
-assets/cutouts/gemini/
-
-# Bulk asset pools (only actively displayed assets are tracked explicitly)
-assets/cutouts/
-assets/real-photos/*
-!assets/real-photos/user-*
+assets/real-photos/user-uploads/
 assets/fka/
 
 # Local one-off batch / audit scripts & reports

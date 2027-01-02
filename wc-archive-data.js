@@ -6,7 +6,7 @@
 window.WC_ARCHIVE_DATA = [
   {
     year: 2026, host: 'Hoa Kỳ • Canada • Mexico', hostCodes: ['USA','CAN','MEX'],
-    logo: 'assets/wc-logos/wc-2026.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2026.webp',
     teams: 48, matches: 104, goals: 298,
     podium: [['ESP','Tây Ban Nha'], ['ARG','Argentina'], ['ENG','Anh'], ['FRA','Pháp']],
     awards: { goldenBall: 'Rodri (Tây Ban Nha)', goldenBoot: 'Kylian Mbappé (Pháp • 10 bàn)', goldenGlove: 'Unai Simón (Tây Ban Nha)', young: 'Pau Cubarsí (Tây Ban Nha)' },
@@ -58,7 +58,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2022, host: 'Qatar', hostCodes: ['QAT'],
-    logo: 'assets/wc-logos/wc-2022.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2022.webp',
     teams: 32, matches: 64, goals: 172,
     podium: [['ARG','Argentina'], ['FRA','Pháp'], ['CRO','Croatia'], ['MAR','Ma-rốc']],
     awards: { goldenBall: 'Lionel Messi (Argentina)', goldenBoot: 'Kylian Mbappé (Pháp • 8 bàn)', goldenGlove: 'Emiliano Martínez (Argentina)', young: 'Enzo Fernández (Argentina)' },
@@ -92,7 +92,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2018, host: 'Nga', hostCodes: ['RUS'],
-    logo: 'assets/wc-logos/wc-2018.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2018.webp',
     teams: 32, matches: 64, goals: 169,
     podium: [['FRA','Pháp'], ['CRO','Croatia'], ['BEL','Bỉ'], ['ENG','Anh']],
     awards: { goldenBall: 'Luka Modrić (Croatia)', goldenBoot: 'Harry Kane (Anh • 6 bàn)', goldenGlove: 'Thibaut Courtois (Bỉ)', young: 'Kylian Mbappé (Pháp)' },
@@ -135,7 +135,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2014, host: 'Brazil', hostCodes: ['BRA'],
-    logo: 'assets/wc-logos/wc-2014.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2014.webp',
     teams: 32, matches: 64, goals: 171,
     podium: [['GER','Đức'], ['ARG','Argentina'], ['NED','Hà Lan'], ['BRA','Brazil']],
     awards: { goldenBall: 'Lionel Messi (Argentina)', goldenBoot: 'James Rodríguez (Colombia • 6 bàn)', goldenGlove: 'Manuel Neuer (Đức)', young: 'Paul Pogba (Pháp)' },
@@ -178,7 +178,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2010, host: 'Nam Phi', hostCodes: ['RSA'],
-    logo: 'assets/wc-logos/wc-2010.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2010.webp',
     teams: 32, matches: 64, goals: 145,
     podium: [['ESP','Tây Ban Nha'], ['NED','Hà Lan'], ['GER','Đức'], ['URU','Uruguay']],
     awards: { goldenBall: 'Diego Forlán (Uruguay)', goldenBoot: 'Thomas Müller (Đức • 5 bàn)', goldenGlove: 'Iker Casillas (Tây Ban Nha)', young: 'Thomas Müller (Đức)' },
@@ -221,7 +221,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2006, host: 'Đức', hostCodes: ['GER'],
-    logo: 'assets/wc-logos/wc-2006.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2006.webp',
     teams: 32, matches: 64, goals: 147,
     podium: [['ITA','Ý'], ['FRA','Pháp'], ['GER','Đức'], ['POR','Bồ Đào Nha']],
     awards: { goldenBall: 'Zinédine Zidane (Pháp)', goldenBoot: 'Miroslav Klose (Đức • 5 bàn)', goldenGlove: 'Gianluigi Buffon (Ý)', young: 'Lukas Podolski (Đức)' },
@@ -269,7 +269,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 2002, host: 'Hàn Quốc • Nhật Bản', hostCodes: ['KOR','JPN'],
-    logo: 'assets/wc-logos/wc-2002.webp',
+    logo: 'assets/tournaments/wc-logos/wc-2002.webp',
     teams: 32, matches: 64, goals: 161,
     podium: [['BRA','Brazil'], ['GER','Đức'], ['TUR','Thổ Nhĩ Kỳ'], ['KOR','Hàn Quốc']],
     awards: { goldenBall: 'Oliver Kahn (Đức)', goldenBoot: 'Ronaldo (Brazil • 8 bàn)', goldenGlove: 'Oliver Kahn (Đức)', young: 'Landon Donovan (Mỹ)' },
@@ -315,7 +315,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1998, host: 'Pháp', hostCodes: ['FRA'],
-    logo: 'assets/wc-logos/wc-1998.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1998.webp',
     teams: 32, matches: 64, goals: 171,
     podium: [['FRA','Pháp'], ['BRA','Brazil'], ['CRO','Croatia'], ['NED','Hà Lan']],
     awards: { goldenBall: 'Ronaldo (Brazil)', goldenBoot: 'Davor Šuker (Croatia • 6 bàn)', goldenGlove: 'Fabien Barthez (Pháp)', young: 'Michael Owen (Anh)' },
@@ -361,7 +361,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1994, host: 'Hoa Kỳ', hostCodes: ['USA'],
-    logo: 'assets/wc-logos/wc-1994.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1994.webp',
     teams: 24, matches: 52, goals: 141,
     podium: [['BRA','Brazil'], ['ITA','Ý'], ['SWE','Thụy Điển'], ['BUL','Bulgaria']],
     awards: { goldenBall: 'Romário (Brazil)', goldenBoot: 'Oleg Salenko & Hristo Stoichkov (6 bàn)', goldenGlove: 'Michel Preud\'homme (Bỉ)', young: 'Marc Overmars (Hà Lan)' },
@@ -404,7 +404,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1990, host: 'Ý', hostCodes: ['ITA'],
-    logo: 'assets/wc-logos/wc-1990.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1990.webp',
     teams: 24, matches: 52, goals: 115,
     podium: [['GER','Tây Đức'], ['ARG','Argentina'], ['ITA','Ý'], ['ENG','Anh']],
     awards: { goldenBall: 'Salvatore Schillaci (Ý)', goldenBoot: 'Salvatore Schillaci (Ý • 6 bàn)', goldenGlove: 'Sergio Goycochea (Argentina)', young: 'Robert Prosinečki (Nam Tư)' },
@@ -447,7 +447,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1986, host: 'Mexico', hostCodes: ['MEX'],
-    logo: 'assets/wc-logos/wc-1986.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1986.webp',
     teams: 24, matches: 52, goals: 132,
     podium: [['ARG','Argentina'], ['GER','Tây Đức'], ['FRA','Pháp'], ['BEL','Bỉ']],
     awards: { goldenBall: 'Diego Maradona (Argentina)', goldenBoot: 'Gary Lineker (Anh • 6 bàn)' },
@@ -490,7 +490,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1982, host: 'Tây Ban Nha', hostCodes: ['ESP'],
-    logo: 'assets/wc-logos/wc-1982.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1982.webp',
     teams: 24, matches: 52, goals: 146,
     podium: [['ITA','Ý'], ['GER','Tây Đức'], ['POL','Ba Lan'], ['FRA','Pháp']],
     awards: { goldenBall: 'Paolo Rossi (Ý)', goldenBoot: 'Paolo Rossi (Ý • 6 bàn)' },
@@ -523,7 +523,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1978, host: 'Argentina', hostCodes: ['ARG'],
-    logo: 'assets/wc-logos/wc-1978.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1978.webp',
     teams: 16, matches: 38, goals: 102,
     podium: [['ARG','Argentina'], ['NED','Hà Lan'], ['BRA','Brazil'], ['ITA','Ý']],
     awards: { goldenBall: 'Mario Kempes (Argentina)', goldenBoot: 'Mario Kempes (Argentina • 6 bàn)' },
@@ -549,7 +549,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1974, host: 'Tây Đức', hostCodes: ['GER'],
-    logo: 'assets/wc-logos/wc-1974.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1974.webp',
     teams: 16, matches: 38, goals: 97,
     podium: [['GER','Tây Đức'], ['NED','Hà Lan'], ['POL','Ba Lan'], ['BRA','Brazil']],
     awards: { goldenBall: 'Johan Cruyff (Hà Lan)', goldenBoot: 'Grzegorz Lato (Ba Lan • 7 bàn)' },
@@ -575,7 +575,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1970, host: 'Mexico', hostCodes: ['MEX'],
-    logo: 'assets/wc-logos/wc-1970.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1970.webp',
     teams: 16, matches: 32, goals: 95,
     podium: [['BRA','Brazil'], ['ITA','Ý'], ['GER','Tây Đức'], ['URU','Uruguay']],
     awards: { goldenBoot: 'Gerd Müller (Tây Đức • 10 bàn)' },
@@ -608,7 +608,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1966, host: 'Anh', hostCodes: ['ENG'],
-    logo: 'assets/wc-logos/wc-1966.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1966.webp',
     teams: 16, matches: 32, goals: 89,
     podium: [['ENG','Anh'], ['GER','Tây Đức'], ['POR','Bồ Đào Nha'], ['RUS','Liên Xô']],
     awards: { goldenBoot: 'Eusébio (Bồ Đào Nha • 9 bàn)' },
@@ -641,7 +641,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1962, host: 'Chile', hostCodes: ['CHI'],
-    logo: 'assets/wc-logos/wc-1962.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1962.webp',
     teams: 16, matches: 32, goals: 89,
     podium: [['BRA','Brazil'], ['CZE','Tiệp Khắc'], ['CHI','Chile'], ['SRB','Nam Tư']],
     awards: { goldenBoot: 'Garrincha & 5 cầu thủ khác (4 bàn)' },
@@ -674,7 +674,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1958, host: 'Thụy Điển', hostCodes: ['SWE'],
-    logo: 'assets/wc-logos/wc-1958.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1958.webp',
     teams: 16, matches: 35, goals: 126,
     podium: [['BRA','Brazil'], ['SWE','Thụy Điển'], ['FRA','Pháp'], ['GER','Tây Đức']],
     awards: { goldenBoot: 'Just Fontaine (Pháp • 13 bàn — Kỷ lục)' },
@@ -707,7 +707,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1954, host: 'Thụy Sĩ', hostCodes: ['SUI'],
-    logo: 'assets/wc-logos/wc-1954.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1954.webp',
     teams: 16, matches: 26, goals: 140,
     podium: [['GER','Tây Đức'], ['HUN','Hungary'], ['AUT','Áo'], ['URU','Uruguay']],
     awards: { goldenBoot: 'Sándor Kocsis (Hungary • 11 bàn)' },
@@ -740,7 +740,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1950, host: 'Brazil', hostCodes: ['BRA'],
-    logo: 'assets/wc-logos/wc-1950.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1950.webp',
     teams: 13, matches: 22, goals: 88,
     podium: [['URU','Uruguay'], ['BRA','Brazil'], ['SWE','Thụy Điển'], ['ESP','Tây Ban Nha']],
     awards: { goldenBoot: 'Ademir (Brazil • 8 bàn)' },
@@ -779,7 +779,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1938, host: 'Pháp', hostCodes: ['FRA'],
-    logo: 'assets/wc-logos/wc-1938.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1938.webp',
     teams: 15, matches: 18, goals: 84,
     podium: [['ITA','Ý'], ['HUN','Hungary'], ['BRA','Brazil'], ['SWE','Thụy Điển']],
     awards: { goldenBoot: 'Leônidas (Brazil • 7 bàn)' },
@@ -822,7 +822,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1934, host: 'Ý', hostCodes: ['ITA'],
-    logo: 'assets/wc-logos/wc-1934.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1934.webp',
     teams: 16, matches: 17, goals: 70,
     podium: [['ITA','Ý'], ['CZE','Tiệp Khắc'], ['GER','Đức'], ['AUT','Áo']],
     awards: { goldenBoot: 'Oldřich Nejedlý (Tiệp Khắc • 5 bàn)' },
@@ -865,7 +865,7 @@ window.WC_ARCHIVE_DATA = [
   },
   {
     year: 1930, host: 'Uruguay', hostCodes: ['URU'],
-    logo: 'assets/wc-logos/wc-1930.webp',
+    logo: 'assets/tournaments/wc-logos/wc-1930.webp',
     teams: 13, matches: 18, goals: 70,
     podium: [['URU','Uruguay'], ['ARG','Argentina'], ['USA','Hoa Kỳ'], ['SRB','Nam Tư']],
     awards: { goldenBoot: 'Guillermo Stábile (Argentina • 8 bàn)' },

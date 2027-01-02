@@ -16,7 +16,7 @@
 
   const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase().trim();
-  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
+  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/nations/flags/${esc(code)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
   const clubHtml = (name) => (window.renderClubNamesWithLogos ? window.renderClubNamesWithLogos(name) : esc(name));
 
   // Hợp nhất hồ sơ cầu thủ có sẵn (121 Legends + Ballon d'Or + Puskás + 32 Extra Award Profiles)
@@ -87,10 +87,10 @@
   }
 
   function resolvePhoto(r) {
-    if (r.img) return `assets/awards-players/${r.img}.webp?v=11`;
+    if (r.img) return `assets/people/awards/${r.img}.webp?v=11`;
     const p = findProfile(r.id, r.name);
-    if (p) return `assets/legends/${p.id}.webp?v=11`;
-    if (r.id) return `assets/legends/${r.id}.webp?v=11`;
+    if (p) return `assets/people/legends/${p.id}.webp?v=11`;
+    if (r.id) return `assets/people/legends/${r.id}.webp?v=11`;
     return '';
   }
 
@@ -217,7 +217,7 @@
           ${names.length > 1 ? '<strong class="ea-shared-name">' + esc(name) + '</strong>' : ''}
           <div class="lg-nt-top">
             <div class="lg-nt-name">
-              <img loading="lazy" class="lg-flag-md" src="assets/fifa/flags/${esc(code)}.webp" alt="">
+              <img loading="lazy" class="lg-flag-md" src="assets/nations/flags/${esc(code)}.webp" alt="">
               <strong>ĐTQG ${esc(nations[index])}</strong>
               <span class="muted">(${esc(nt.period)})</span>
             </div>

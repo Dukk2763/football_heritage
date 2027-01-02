@@ -777,7 +777,7 @@
         }
       } catch {}
     }
-    const res2 = await fetch(`assets/club-atlas/${encodeURIComponent(c)}.json?v=20261216m65`);
+    const res2 = await fetch(`assets/data/club-atlas/${encodeURIComponent(c)}.json?v=20261216m65`);
     if (!res2.ok) throw new Error('Không tải được dữ liệu bản đồ CLB ' + c);
     const doc = await res2.json();
     atlasCache.set(c, doc);
@@ -1037,7 +1037,7 @@
         <div class="fh-map">
           ${controls}
           <div class="atlas-nation-pill">
-            <img src="assets/fifa/flags/${esc(doc.code)}.webp" alt="" onerror="this.style.display='none'">
+            <img src="assets/nations/flags/${esc(doc.code)}.webp" alt="" onerror="this.style.display='none'">
             <strong>${esc(doc.code === 'UAE' ? 'UAE' : doc.nameVi)}</strong>
           </div>
           <svg class="club-map-svg" viewBox="0 0 700 700" aria-label="Bản đồ CLB ${esc(doc.code === 'UAE' ? 'UAE' : doc.nameVi)}">

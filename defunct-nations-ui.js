@@ -34,7 +34,7 @@
 
   function flagImg(code, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'dn-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'dn-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function renderRetroJerseySvg(spec, title) {
@@ -83,12 +83,12 @@
   }
 
   function crestImg(it, cls) {
-    const src = (it && it.crest) ? it.crest : `assets/defunct-crests/${it && it.id ? it.id : 'ussr'}.webp`;
+    const src = (it && it.crest) ? it.crest : `assets/nations/defunct-crests/${it && it.id ? it.id : 'ussr'}.webp`;
     return `<img class="${cls || 'dn-crest'}" src="${esc(src)}" alt="Logo ${esc(it && it.name || '')}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function defunctFlagImg(it, cls) {
-    const src = (it && it.flagImg) ? it.flagImg : (it && it.id ? `assets/defunct-flags/${it.id}.webp` : '');
+    const src = (it && it.flagImg) ? it.flagImg : (it && it.id ? `assets/nations/defunct-flags/${it.id}.webp` : '');
     if (!src) return '';
     return `<img class="${cls || 'dn-nation-flag'}" src="${esc(src)}" alt="Quốc kỳ ${esc(it && it.name || '')}" loading="lazy" onerror="this.style.display='none'" />`;
   }
@@ -162,7 +162,7 @@
     const allItems = [];
     items.forEach((it) => {
       const entityId = `defunct-${it.id}`;
-      const crestSrc = it.crest || `assets/defunct-crests/${it.id}.webp`;
+      const crestSrc = it.crest || `assets/nations/defunct-crests/${it.id}.webp`;
       const entityKits = [];
       const sortedKits = sortDefunctKitsDesc(it.kits || []);
       it.kits = sortedKits;

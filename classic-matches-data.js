@@ -812,7 +812,7 @@ window.CLASSIC_MATCHES_DATA = [
           "badge": ""
         }
       ],
-      "logo": "assets/club-logos/liverpool.webp"
+      "logo": "assets/clubs/logos/liverpool.webp"
     },
     "summary": "Bị đội hình siêu sao AC Milan dẫn tới 3–0 chỉ sau 45 phút đầu, HLV Rafa Benítez thực hiện điều chỉnh chiến thuật kinh điển trong giờ nghỉ — đưa Dietmar Hamann vào khóa chết Kaká và chuyển sang 3-5-2 để Liverpool ghi liền 3 bàn thắng chỉ trong vỏn vẹn 6 phút (54'–60')!",
     "tacticalAnalysis": [
@@ -2721,7 +2721,7 @@ window.CLASSIC_MATCHES_DATA = [
           "badge": ""
         }
       ],
-      "logo": "assets/club-logos/liverpool.webp"
+      "logo": "assets/clubs/logos/liverpool.webp"
     },
     "away": {
       "name": "FC Barcelona",
@@ -11319,7 +11319,7 @@ window.CLASSIC_MATCHES_DATA = [
     "home": {
       "name": "Liverpool",
       "code": "ENG",
-      "logo": "assets/club-logos/liverpool.webp",
+      "logo": "assets/clubs/logos/liverpool.webp",
       "score": 4,
       "pen": null,
       "coach": "Roy Evans",

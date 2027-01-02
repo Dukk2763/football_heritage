@@ -384,7 +384,7 @@
         <div>
           <span class="eyebrow">🏟 SÂN VẬN ĐỘNG BIỂU TƯỢNG • KHÁNH THÀNH ${s.opened}</span>
           <h2 style="font-family:var(--font-display);font-size:1.65rem;margin:4px 0 6px;">${esc(s.name)}</h2>
-          <div class="hr-meta" style="margin-bottom:10px;"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
+          <div class="hr-meta" style="margin-bottom:10px;"><img loading="lazy" class="lg-flag" src="assets/nations/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
           <div class="hr-dm-specs">
             <div class="hr-dm-spec-box"><small>Sức chứa chính thức</small><strong>${esc(s.capacity)}</strong></div>
             <div class="hr-dm-spec-box"><small>Đội bóng chủ nhà</small><strong>${esc(s.homeTeams || '—')}</strong></div>
@@ -476,7 +476,7 @@
               <img src="${esc(s.img)}" alt="${esc(s.name)}" loading="lazy" />
             </div>
             <div class="hr-body">
-              <div class="hr-meta"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
+              <div class="hr-meta"><img loading="lazy" class="lg-flag" src="assets/nations/flags/${esc(s.code)}.webp" alt="" /> ${esc(s.city)}</div>
               <h4>${esc(s.name)}</h4>
               <div class="hr-spec">👥 Sức chứa: <strong>${esc(s.capacity)}</strong></div>
               <ul class="hr-finals">
@@ -703,7 +703,7 @@
         if (norm(`${p.name} ${p.fullName} ${p.nickname} ${p.countryVi} #${p.shirtNumber}`).includes(q)) {
           out.push({
             cat: 'Huyền thoại & Giải thưởng',
-            img: `assets/legends/${p.id}.webp?v=11`,
+            img: `assets/people/legends/${p.id}.webp?v=11`,
             title: `${p.name} (#${p.shirtNumber})`,
             sub: `${p.countryVi} · ${p.posVi}${p.ballonDor ? ` · 🏆 ${p.ballonDor} QBV` : ''}`,
             run: () => {
@@ -728,7 +728,7 @@
         if (qTokens.every((tk) => mHay.includes(tk))) {
           out.push({
             cat: 'HLV Vĩ Đại Thế Giới',
-            img: `assets/managers/${m.id}.webp?v=20261216m14`,
+            img: `assets/people/managers/${m.id}.webp?v=20261216m14`,
             icon: '👔',
             title: `${m.name} (${m.trophies} 🏆)`,
             sub: `${m.countryVi} · ${m.formation} · ${m.styleTag}`,
@@ -958,7 +958,7 @@
         if (qTokens.every((tk) => norm(`${p.name} ${p.fullName} ${p.countryVi} ${p.nickname || ''} vua pha luoi kien tao`).includes(tk))) {
           out.push({
             cat: 'Vua Phá Lưới & Kiến Tạo',
-            img: `assets/stats-players/${p.id}.webp?v=11`,
+            img: `assets/people/stats/${p.id}.webp?v=11`,
             title: p.name,
             sub: `${p.countryVi} · ${p.posVi} · ${p.nickname || ''}`,
             run: () => {

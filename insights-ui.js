@@ -312,11 +312,11 @@
       const card = (p) => `
         <div class="h2h-player-card">
           <div class="h2h-p-img">
-            <img loading="lazy" src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" />
+            <img loading="lazy" src="assets/people/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" />
             <span class="h2h-p-num">#${esc(p.shirtNumber)}</span>
           </div>
           <h3>${esc(p.name)}</h3>
-          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.webp" alt="" /> ${esc(p.countryVi)} · ${esc(p.posVi)}</div>
+          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/nations/flags/${esc(p.countryCode)}.webp" alt="" /> ${esc(p.countryVi)} · ${esc(p.posVi)}</div>
           <small class="muted">${esc(p.nickname || '')}</small>
           <button type="button" class="btn-ghost btn-sm lg-open-cue" data-h2h-profile="${esc(p.id)}">Xem hồ sơ chi tiết</button>
           <div class="h2h-p-clubs">
@@ -434,8 +434,8 @@
         <div class="h2h-player-card h2h-nation-card">
           <button type="button" class="h2h-team-link" data-fifa-team="${esc(t.code)}" aria-label="Xem hồ sơ FIFA của ${esc(nm)}"></button>
           <div class="h2h-n-badges">
-            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(t.code)}.webp" alt="" />
-            <img loading="lazy" class="h2h-n-crest" src="assets/fifa/team-crests/${esc(t.code)}.webp" onerror="this.src='assets/fifa/crests/${esc(t.code)}.webp'" alt="" />
+            <img loading="lazy" class="h2h-n-flag" src="assets/nations/flags/${esc(t.code)}.webp" alt="" />
+            <img loading="lazy" class="h2h-n-crest" src="assets/nations/kit-crests/${esc(t.code)}.webp" onerror="this.src='assets/nations/crests/${esc(t.code)}.webp'" alt="" />
           </div>
           <h3>${esc(nm)}</h3>
           <div class="h2h-p-sub">FIFA <strong>#${t.rank}</strong> · ${Number(t.points || 0).toFixed(1)} điểm · ${esc(t.confed)}</div>
@@ -536,7 +536,7 @@
         <div class="h2h-player-card h2h-nation-card">
           <div class="h2h-n-badges">
             ${c.logo ? `<img loading="lazy" class="h2h-n-crest" src="${esc(c.logo)}" alt="${esc(c.name)}" />` : ''}
-            <img loading="lazy" class="h2h-n-flag" src="assets/fifa/flags/${esc(c.countryCode)}.webp" alt="" onerror="this.style.display='none'" />
+            <img loading="lazy" class="h2h-n-flag" src="assets/nations/flags/${esc(c.countryCode)}.webp" alt="" onerror="this.style.display='none'" />
           </div>
           <h3>${esc(c.name)}</h3>
           <div class="h2h-p-sub">Hạng định giá <strong>#${c.rank}</strong> · ${esc(c.countryVi)}${c.leagueName ? ` · ${esc(c.leagueName)}` : ''}</div>
@@ -655,7 +655,7 @@
             <span class="h2h-p-num">${p.num ? '#' + esc(p.num) : esc(p.pos)}</span>
           </div>
           <h3>${esc(p.name)}</h3>
-          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/fifa/flags/${esc(p.countryCode)}.webp" alt="" onerror="this.style.display='none'" /> ${esc(p.countryVi)} · ${p.age} tuổi · ${esc(p.pos)}</div>
+          <div class="h2h-p-sub"><img loading="lazy" class="lg-flag" src="assets/nations/flags/${esc(p.countryCode)}.webp" alt="" onerror="this.style.display='none'" /> ${esc(p.countryVi)} · ${p.age} tuổi · ${esc(p.pos)}</div>
           <div class="h2h-n-titles" style="margin-top:8px;">
             <span>CLB: <strong>${esc(p.clubName || 'Tự do')}</strong></span>
             <span>Định giá: <strong class="gold-text">${esc(fmtEur(p.valueKeur, false))}</strong></span>
@@ -1179,7 +1179,7 @@
           desc: 'Ngày 14/12/2022 tại sân Al Bayt, Theo Hernández (5\') và Randal Kolo Muani (79\') đưa Les Bleus vào trận Chung kết World Cup lần thứ 2 liên tiếp, khép lại hành trình cổ tích của Sư tử Atlas.',
           detail: 'Ngày 14/12/2022 tại sân vận động Al Bayt (Qatar), ĐKVĐ Pháp đánh bại hiện tượng Ma-rốc — đội bóng châu Phi đầu tiên trong lịch sử lọt tới Bán kết World Cup — với tỉ số 2–0. Theo Hernández tung cú vô-lê mở tỷ số ngay phút thứ 5 trước khi Randal Kolo Muani ấn định chiến thắng ở phút 79 chỉ 44 giây sau khi vào sân từ ghế dự bị.',
           facts: [['Giải đấu', 'Bán kết FIFA World Cup 2022'], ['Tỉ số', 'Pháp 2–0 Ma-rốc'], ['Ghi bàn', 'T. Hernández (5\'), Kolo Muani (79\')'], ['Địa điểm', 'Al Bayt Stadium, Al Khor (Qatar)']],
-          img: 'assets/cutouts/world/FRA-home.webp',
+          img: 'assets/kits/national/world/FRA-home.webp',
           actionLabel: 'Xem chi tiết trận Bán kết WC 2022 ›',
           jumpLabel: '🗺 Mở toàn bộ Bracket World Cup 2022 →',
           onJump: () => {
@@ -1192,7 +1192,7 @@
           badge: '🥇 QUẢ BÓNG VÀNG (14/12/2004)',
           title: 'Andriy Shevchenko đăng quang Quả Bóng Vàng 2004',
           desc: 'Ngày 14/12/2004, tiền đạo người Ukraine của AC Milan vượt qua Deco và Ronaldinho để giành Quả Bóng Vàng danh giá với 175 điểm bầu chọn.',
-          img: 'assets/legends/shevchenko.webp?v=11',
+          img: 'assets/people/legends/shevchenko.webp?v=11',
           actionLabel: 'Xem hồ sơ chi tiết',
           onClick: () => {
             if (window.__openStatsPlayerById) {
@@ -1211,7 +1211,7 @@
           title: 'Argentina 3–0 Croatia — Bán kết World Cup 2022',
           desc: 'Lionel Messi và cú đúp của Julián Álvarez đưa Albiceleste vào chung kết tại Lusail.',
           facts: [['Giải đấu', 'Bán kết FIFA World Cup 2022'], ['Tỉ số', 'Argentina 3–0 Croatia'], ['Ghi bàn', 'Messi (34\' pen), J. Álvarez (39\', 69\')'], ['Địa điểm', 'Lusail Iconic Stadium']],
-          img: 'assets/legends/messi.webp?v=11',
+          img: 'assets/people/legends/messi.webp?v=11',
           actionLabel: 'Xem chi tiết trận đấu ›',
           jumpLabel: '🗺 Mở Bracket WC 2022 →',
           onJump: () => { document.querySelector('.nav-btn[data-view="wc-archive"]')?.click(); setTimeout(() => document.querySelector('[data-wc-key="2022"]')?.click(), 80); },
@@ -1237,7 +1237,7 @@
           title: 'Argentina vô địch World Cup 2022 sau trận chung kết vĩ đại nhất lịch sử',
           desc: 'Hòa 3–3 kịch tính trước Pháp sau 120 phút, Argentina thắng 4–2 luân lưu tại Lusail đưa Lionel Messi lên đỉnh thế giới.',
           facts: [['Giải đấu', 'Chung kết FIFA World Cup 2022'], ['Tỉ số', 'Argentina 3–3 Pháp (4–2 pen)'], ['Ngôi sao', 'Messi (2 bàn) & Mbappé (hat-trick)'], ['Địa điểm', 'Lusail Iconic Stadium']],
-          img: 'assets/legends/messi.webp?v=11',
+          img: 'assets/people/legends/messi.webp?v=11',
           actionLabel: 'Xem chi tiết chung kết ›',
           jumpLabel: '👑 Mở Lịch Sử Vô Địch →',
           onJump: () => document.querySelector('.nav-btn[data-view="champions"]')?.click(),
@@ -1271,7 +1271,7 @@
         badge: `🎂 SINH NHẬT HUYỀN THOẠI (${ddStr}/${mmStr})`,
         title: `${bp.name} (${bp.born})`,
         desc: `${bp.nickname || bp.posVi} · ĐTQG ${bp.countryVi} · Số áo #${bp.shirtNumber}.`,
-        img: `assets/legends/${bp.id}.webp?v=11`,
+        img: `assets/people/legends/${bp.id}.webp?v=11`,
         actionLabel: 'Xem hồ sơ chi tiết',
         onClick: () => {
           if (window.__openStatsPlayerById) {
@@ -1293,7 +1293,7 @@
           badge: `⚽ SIÊU PHẨM PUSKÁS (${pk.date})`,
           title: `${pk.playerName} — ${pk.goalType}`,
           desc: `${pk.match} (${pk.date}) · ${pk.competition}`,
-          img: `assets/legends/${pk.playerId}.webp?v=11`,
+          img: `assets/people/legends/${pk.playerId}.webp?v=11`,
           actionLabel: 'Xem hồ sơ chi tiết',
           onClick: () => {
             if (window.__openStatsPlayerById) {
@@ -1421,7 +1421,7 @@
             <div class="kit-cross-icons">
               ${iconsToShow.map((p) => `
                 <button type="button" class="kit-icon-chip" data-jump-legend="${esc(p.id)}">
-                  <img loading="lazy" src="assets/legends/${esc(p.id)}.webp?v=11" alt="" />
+                  <img loading="lazy" src="assets/people/legends/${esc(p.id)}.webp?v=11" alt="" />
                   <span><strong>${esc(p.name)}</strong> <small>#${esc(p.shirtNumber)}</small></span>
                 </button>`).join('')}
             </div>
@@ -1429,7 +1429,7 @@
         <div class="kit-cross-meta-row">
           ${bdYear ? `
             <button type="button" class="kit-bd-chip" data-jump-bd="${bdYear.year}">
-              <img loading="lazy" src="assets/legends/${esc(bdYear.id)}.webp?v=11" alt="" />
+              <img loading="lazy" src="assets/people/legends/${esc(bdYear.id)}.webp?v=11" alt="" />
               <div>
                 <small>🥇 Quả Bóng Vàng ${bdYear.year}</small>
                 <strong>${esc(bdYear.name)} (${esc(bdYear.club)})</strong>

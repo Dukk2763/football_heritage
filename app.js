@@ -309,6 +309,10 @@
     const rawClean = raw ? String(raw).split('?')[0] : null;
     const mappedCutout = rawClean && window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[rawClean] ? window.STUDIO_DARK_MAP[rawClean] : null;
     if (kit.customPhoto) {
+      const customClean = String(kit.customPhoto).split('?')[0];
+      if (window.STUDIO_DARK_MAP && window.STUDIO_DARK_MAP[customClean]) {
+        return window.STUDIO_DARK_MAP[customClean];
+      }
       const isLegacyLocalUpload = /^assets\/real-photos\/user-/i.test(String(kit.customPhoto));
       if (!isLegacyLocalUpload || !mappedCutout) return kit.customPhoto;
     }
@@ -1166,7 +1170,7 @@
           ? `<span class="fed-code-pill" style="background:rgba(59,130,246,.16);color:#93c5fd;border-color:rgba(59,130,246,.32);">FIFA #${country.fifaRank}</span>`
           : '';
       const flagHtml = country.fifaCode
-        ? `<img src="assets/fifa/flags/${country.fifaCode}.webp" alt="" style="width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.5);" loading="lazy" />`
+        ? `<img src="assets/nations/flags/${country.fifaCode}.webp" alt="" style="width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.5);" loading="lazy" />`
         : country.flag;
       const entityHeading = country.isClub
         ? `CLB ${country.name}`
@@ -2000,7 +2004,7 @@
       u.searchParams.set('kit', kit.id);
       history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString());
       if (window.__updatePageSeo) {
-        const ph = getEffectiveRealPhoto(kit) || 'assets/cutouts/world/ESP-home.webp';
+        const ph = getEffectiveRealPhoto(kit) || 'assets/kits/national/world/ESP-home.webp';
         window.__updatePageSeo(`${kit.countryName} ${kitEraLabel(kit)} — ${kit.title} | FootballHeritage`, kit.story || kit.title, ph);
       }
     } catch (_) {}
@@ -2802,8 +2806,13 @@
     if(!img.naturalWidth)return null;
     const src=new URL(img.currentSrc||img.src,document.baseURI);
     if(src.origin!==location.origin)return null;
-    const amount=kitZoomStrengths.get(src.pathname.split('/assets/cutouts/').pop());
-    if(!amount||!src.pathname.includes('/assets/cutouts/'))return null;
+    const relKitPath = src.pathname.includes('/assets/kits/national/')
+      ? src.pathname.split('/assets/kits/national/').pop()
+      : src.pathname.includes('/assets/kits/')
+        ? src.pathname.split('/assets/kits/').pop()
+        : src.pathname.split('/assets/cutouts/').pop();
+    const amount = kitZoomStrengths.get(relKitPath);
+    if (!amount) return null;
     try{
       const layer=document.createElement('canvas');
       const w=layer.width=img.naturalWidth,h=layer.height=img.naturalHeight;

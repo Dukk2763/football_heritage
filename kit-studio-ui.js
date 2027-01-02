@@ -698,7 +698,7 @@
     const hit = clubByIdMap.get(clubId);
     if (hit) return hit;
     if (!worldClubsLoaded) ensureWorldClubsCatalog();
-    return clubByIdMap.get('club-real-madrid') || (cachedClubCatalog && cachedClubCatalog[0]) || { id: 'club-real-madrid', name: 'Real Madrid', cc: 'ESP', tier: 1, crestUrl: 'assets/club-crests/real-madrid.webp' };
+    return clubByIdMap.get('club-real-madrid') || (cachedClubCatalog && cachedClubCatalog[0]) || { id: 'club-real-madrid', name: 'Real Madrid', cc: 'ESP', tier: 1, crestUrl: 'assets/clubs/crests/real-madrid.webp' };
   }
 
   function findClubCrestUrl(clubId) {
@@ -710,7 +710,7 @@
     const sp = SPONSORS.find((s) => s.id === sponsorId);
     if (!sp) return '';
     const useColor = colorMode === 'orig' && sp.hasColor;
-    return `assets/kit-studio/sponsors/${sponsorId}${useColor ? '_color' : ''}.png?v=${SPONSOR_ASSET_VER}`;
+    return `assets/heritage/kit-studio/sponsors/${sponsorId}${useColor ? '_color' : ''}.png?v=${SPONSOR_ASSET_VER}`;
   }
 
   // ==========================================================================
@@ -818,8 +818,8 @@
     });
 
     templateLoadPromise = Promise.all([
-      loadOne('assets/kit-studio/jersey-front-base.webp?v=20261216m25', true),
-      loadOne('assets/kit-studio/jersey-back-base.webp?v=20261216m25', false)
+      loadOne('assets/heritage/kit-studio/jersey-front-base.webp?v=20261216m25', true),
+      loadOne('assets/heritage/kit-studio/jersey-back-base.webp?v=20261216m25', false)
     ]).then(([f, b]) => {
       templates.front = f;
       templates.back = b;
@@ -2404,7 +2404,7 @@
       drawnH = fh;
       const fx = cx - fw / 2;
       const fy = cy - fh / 2;
-      const flagUrl = `assets/fifa/flags/${cfg.flagCode || 'VIE'}.webp`;
+      const flagUrl = `assets/nations/flags/${cfg.flagCode || 'VIE'}.webp`;
       const flagImg = getExternalImage(flagUrl);
 
       if (flagImg) {
@@ -3169,7 +3169,7 @@
     const extUrl = clean.crest === 'club_crest'
       ? findClubCrestUrl(clean.clubId)
       : clean.crest === 'flag'
-        ? `assets/fifa/flags/${clean.flagCode || 'VIE'}.webp`
+        ? `assets/nations/flags/${clean.flagCode || 'VIE'}.webp`
         : clean.crest === 'fed_crest'
           ? findFederationCrestUrl(clean.flagCode || 'VIE')
           : clean.crest === 'custom'
@@ -3752,7 +3752,7 @@
         <div class="ks-sponsor-grid">
           ${spSlice.visible.map((sp) => `
             <button type="button" class="ks-opt-btn ks-sponsor-btn ${c.sponsorLogo === sp.id ? 'active' : ''}" data-ks-sponsor-logo="${esc(sp.id)}">
-              ${sp.id !== 'none' && sp.id !== 'custom' ? `<img class="ks-sponsor-ico" src="assets/kit-studio/sponsors/${esc(sp.id)}.png?v=${SPONSOR_ASSET_VER}" alt="" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=window.__ksSponsorFallbackUrl('${esc(sp.id)}');}" />` : ''}
+              ${sp.id !== 'none' && sp.id !== 'custom' ? `<img class="ks-sponsor-ico" src="assets/heritage/kit-studio/sponsors/${esc(sp.id)}.png?v=${SPONSOR_ASSET_VER}" alt="" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=window.__ksSponsorFallbackUrl('${esc(sp.id)}');}" />` : ''}
               <span>${esc(sp.label)}</span>
             </button>`).join('')}
         </div>
@@ -3968,7 +3968,7 @@
           const u = findFederationCrestUrl(state.cfg.flagCode);
           if (u) getExternalImage(u);
         } else if (state.cfg.crest === 'flag' && state.cfg.flagCode) {
-          getExternalImage(`assets/fifa/flags/${state.cfg.flagCode}.webp`);
+          getExternalImage(`assets/nations/flags/${state.cfg.flagCode}.webp`);
         }
         state.designTitle = `${p.name} 3D`;
         state.statusMsg = '';
@@ -4032,7 +4032,7 @@
         state.cfg.logoLayout = nextLayout;
         if (nextLayout === 'dual_sym') {
           if (!state.cfg.crest || state.cfg.crest === 'none') state.cfg.crest = 'fed_crest';
-          const fUrl = `assets/fifa/flags/${state.cfg.flagCode || 'VIE'}.webp`;
+          const fUrl = `assets/nations/flags/${state.cfg.flagCode || 'VIE'}.webp`;
           getExternalImage(fUrl);
           const fedUrl = findFederationCrestUrl(state.cfg.flagCode || 'VIE');
           if (fedUrl) getExternalImage(fedUrl);
@@ -4205,7 +4205,7 @@
 
     root.querySelector('#ksFlagSelect')?.addEventListener('change', (e) => {
       state.cfg.flagCode = e.target.value;
-      const url = state.cfg.crest === 'fed_crest' ? findFederationCrestUrl(state.cfg.flagCode) : `assets/fifa/flags/${state.cfg.flagCode}.webp`;
+      const url = state.cfg.crest === 'fed_crest' ? findFederationCrestUrl(state.cfg.flagCode) : `assets/nations/flags/${state.cfg.flagCode}.webp`;
       if (url) getExternalImage(url);
       redrawLiveStageCanvases();
     });

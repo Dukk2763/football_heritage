@@ -27,7 +27,7 @@
       name: 'FIFA World Cup',
       short: 'World Cup',
       icon: '🏆',
-      badgeLogo: 'assets/wc-logos/wc-2026.webp',
+      badgeLogo: 'assets/tournaments/wc-logos/wc-2026.webp',
       region: 'Thế giới (FIFA)',
       editions: window.WC_ARCHIVE_DATA.map((e) => ({ ...e, key: String(e.year), label: String(e.year) })),
       detailsMap: wcDetails
@@ -36,35 +36,35 @@
       ...contArchive.euro,
       group: 'national',
       isClub: false,
-      badgeLogo: (contArchive.euro.editions[0] && contArchive.euro.editions[0].logo) || 'assets/tour-logos/euro-default.webp',
+      badgeLogo: (contArchive.euro.editions[0] && contArchive.euro.editions[0].logo) || 'assets/tournaments/logos/euro-default.webp',
       detailsMap: contDetails.euro || {}
     }] : []),
     ...(contArchive.copa ? [{
       ...contArchive.copa,
       group: 'national',
       isClub: false,
-      badgeLogo: (contArchive.copa.editions[0] && contArchive.copa.editions[0].logo) || 'assets/tour-logos/copa-default.webp',
+      badgeLogo: (contArchive.copa.editions[0] && contArchive.copa.editions[0].logo) || 'assets/tournaments/logos/copa-default.webp',
       detailsMap: contDetails.copa || {}
     }] : []),
     ...(contArchive.asian ? [{
       ...contArchive.asian,
       group: 'national',
       isClub: false,
-      badgeLogo: (contArchive.asian.editions[0] && contArchive.asian.editions[0].logo) || 'assets/tour-logos/asian-default.webp',
+      badgeLogo: (contArchive.asian.editions[0] && contArchive.asian.editions[0].logo) || 'assets/tournaments/logos/asian-default.webp',
       detailsMap: contDetails.asian || {}
     }] : []),
     ...(contArchive.afcon ? [{
       ...contArchive.afcon,
       group: 'national',
       isClub: false,
-      badgeLogo: (contArchive.afcon.editions[0] && contArchive.afcon.editions[0].logo) || 'assets/tour-logos/afcon-default.webp',
+      badgeLogo: (contArchive.afcon.editions[0] && contArchive.afcon.editions[0].logo) || 'assets/tournaments/logos/afcon-default.webp',
       detailsMap: contDetails.afcon || {}
     }] : []),
     ...(contArchive.concacaf ? [{
       ...contArchive.concacaf,
       group: 'national',
       isClub: false,
-      badgeLogo: (contArchive.concacaf.editions[0] && contArchive.concacaf.editions[0].logo) || 'assets/tour-logos/concacaf-default.webp',
+      badgeLogo: (contArchive.concacaf.editions[0] && contArchive.concacaf.editions[0].logo) || 'assets/tournaments/logos/concacaf-default.webp',
       detailsMap: contDetails.concacaf || {}
     }] : [])
   ];
@@ -121,7 +121,7 @@
 
   function flagImg(code, name, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'wc-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'wc-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   let _clubLogoLowMap = null;
@@ -692,7 +692,7 @@
       const home = side==='home';
       const code = home?m.hc:m.ac;
       const team = teams[code===original.hc?0:1];
-      const lineup = {teamName:home?m.hn:m.an, starters:[], subs:[], logo:'assets/fifa/flags/'+code+'.webp'};
+      const lineup = {teamName:home?m.hn:m.an, starters:[], subs:[], logo:'assets/nations/flags/'+code+'.webp'};
       details.lineups[side]=lineup;
       for (const [name,jersey,pos,starter,goals,yellow,red,outTime,inTime] of team) {
         const group=pos==='GK'?'GK':/^(DF|LB|RB|CB|SW|LWB|RWB)$/.test(pos)?'DF':pos.endsWith('M')||pos==='MF'?'MF':'FW';

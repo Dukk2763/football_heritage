@@ -34,7 +34,7 @@
 
   function flagImg(code, name, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   const POS_LABEL = { GK: 'Thủ môn', DF: 'Hậu vệ', MF: 'Tiền vệ', FW: 'Tiền đạo' };
@@ -52,7 +52,7 @@
       <div class="lg-md-layout">
         <div class="lg-md-left">
           <div class="lg-md-photo-card">
-            <img loading="lazy" class="lg-md-photo" src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" onerror="this.style.opacity='0.15'" />
+            <img loading="lazy" class="lg-md-photo" src="assets/people/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge" title="Số áo biểu tượng"><span>#</span><strong>${esc(p.shirtNumber || '—')}</strong></div>
             <span class="lg-md-pos-pill pos-${esc(p.pos || 'FW')}">${esc(POS_LABEL[p.pos] || p.posVi || '')}</span>
             ${p.ballonDor > 0 ? `<span class="lg-md-bdor-pill">${p.ballonDor} Quả bóng Vàng</span>` : ''}
@@ -268,7 +268,7 @@
           <div class="aw-leaders-row" id="bdLeaderRow">
             ${topMulti.map((w) => `
               <button type="button" class="aw-leader-chip ${bdState.playerFilter === w.id ? 'active' : ''}" data-bd-player="${esc(w.id)}">
-                <img class="aw-lc-ava" src="assets/legends/${esc(w.id)}.webp?v=11" alt="${esc(w.name)}" loading="lazy" />
+                <img class="aw-lc-ava" src="assets/people/legends/${esc(w.id)}.webp?v=11" alt="${esc(w.name)}" loading="lazy" />
                 <span><strong>${esc(w.name)}</strong><small>${flagImg(w.code, w.name)} ${w.years.slice().reverse().join(', ')}</small></span>
                 <em class="aw-lc-cnt">×${w.count}</em>
               </button>`).join('')}
@@ -310,7 +310,7 @@
                 return `
                   <article class="lg-card aw-bd-card" data-open-bd="${ed.year}" title="Xem hồ sơ chi tiết · ${esc(ed.name)}">
                     <div class="lg-card-media">
-                      <img class="lg-card-photo" src="assets/legends/${esc(ed.id)}.webp?v=11" alt="${esc(ed.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
+                      <img class="lg-card-photo" src="assets/people/legends/${esc(ed.id)}.webp?v=11" alt="${esc(ed.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                       <div class="lg-card-vignette"></div>
                       <div class="lg-card-top">
                         <span class="aw-year-badge">${ed.year}</span>
@@ -341,7 +341,7 @@
                 return `
                   <article class="lg-card aw-bd-card" data-open-bd="${w.years[0]}" title="Xem hồ sơ chi tiết · ${esc(w.name)}">
                     <div class="lg-card-media">
-                      <img class="lg-card-photo" src="assets/legends/${esc(w.id)}.webp?v=11" alt="${esc(w.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
+                      <img class="lg-card-photo" src="assets/people/legends/${esc(w.id)}.webp?v=11" alt="${esc(w.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                       <div class="lg-card-vignette"></div>
                       <div class="lg-card-top">
                         <span class="aw-year-badge">×${w.count} QBV</span>
@@ -533,7 +533,7 @@
             return `
               <article class="pk-card" data-open-pk="${g.year}" title="Xem hồ sơ chi tiết · ${esc(g.playerName)}">
                 <div class="pk-card-media">
-                  <img class="lg-card-photo" src="assets/legends/${esc(g.playerId)}.webp?v=11" alt="${esc(g.playerName)}" loading="lazy" onerror="this.style.opacity='0.15'" />
+                  <img class="lg-card-photo" src="assets/people/legends/${esc(g.playerId)}.webp?v=11" alt="${esc(g.playerName)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                   <div class="lg-card-vignette"></div>
                   <div class="lg-card-top">
                     <span class="aw-year-badge">PUSKÁS ${g.year}</span>

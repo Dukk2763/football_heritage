@@ -16,7 +16,7 @@
 
   const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase().trim();
-  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
+  const flagImg = (code) => code ? `<img class="lg-flag" src="assets/nations/flags/${esc(code)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />` : '';
   const clubHtml = (name) => (window.renderClubNamesWithLogos ? window.renderClubNamesWithLogos(name) : esc(name));
 
   // Hợp nhất toàn bộ kho hồ sơ cầu thủ (Legends + Ballon d'Or + Puskás + Extra Awards + Stats Profiles)
@@ -47,9 +47,9 @@
 
   function resolvePhoto(id) {
     if (!id) return '';
-    if (statsProfs[id]) return `assets/stats-players/${id}.webp?v=${IMG_V}`;
-    if (extraProfs[id]) return `assets/awards-players/${id}.webp?v=${IMG_V}`;
-    return `assets/legends/${id}.webp?v=${IMG_V}`;
+    if (statsProfs[id]) return `assets/people/stats/${id}.webp?v=${IMG_V}`;
+    if (extraProfs[id]) return `assets/people/awards/${id}.webp?v=${IMG_V}`;
+    return `assets/people/legends/${id}.webp?v=${IMG_V}`;
   }
 
   // Trạng thái giao diện

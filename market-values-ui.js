@@ -154,7 +154,7 @@
 
   function flagImg(code, alt, cls) {
     if (!code || code === 'INT') return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(alt || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(alt || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function getCountryNameVi(code) {
@@ -229,7 +229,7 @@
         confed: r[3],
         fifaRank: r[4],
         crest: r[5],
-        flag: `assets/fifa/flags/${r[1]}.webp`,
+        flag: `assets/nations/flags/${r[1]}.webp`,
         totalKeur: r[6],
         avgKeur: r[7],
         playerIndices: r[8] || [],

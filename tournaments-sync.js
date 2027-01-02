@@ -188,7 +188,7 @@ const COUNTRY_NAMES_VI = {
   RUS: 'Nga', KEN: 'Kenya'
 };
 
-// Logo bổ sung nội bộ (assets/clubs/) — tự động nạp toàn bộ 300+ logo CLB cục bộ
+// Logo bổ sung nội bộ (assets/clubs/badges/) — tự động nạp toàn bộ 300+ logo CLB cục bộ
 const CLUB_LOGO_FALLBACKS = {};
 function refreshLocalClubLogos() {
   const dir = path.join(ROOT, 'assets', 'clubs');
@@ -198,7 +198,7 @@ function refreshLocalClubLogos() {
     const base = f.replace(/\.(png|svg|webp|jpg)$/i, '');
     // Ưu tiên svg nếu có cả 2, hoặc png
     if (!CLUB_LOGO_FALLBACKS[base] || f.endsWith('.svg')) {
-      CLUB_LOGO_FALLBACKS[base] = `assets/clubs/${f}`;
+      CLUB_LOGO_FALLBACKS[base] = `assets/clubs/badges/${f}`;
     }
   }
 }

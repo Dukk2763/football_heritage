@@ -43,7 +43,7 @@
 
   function flagImg(code, name, cls) {
     if (!code) return '';
-    return `<img class="${cls || 'lg-flag'}" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="${cls || 'lg-flag'}" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(name || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function parseWinPct(str) {
@@ -228,7 +228,7 @@
       <div class="lg-md-layout">
         <div class="lg-md-left">
           <div class="lg-md-photo-card mgr-md-photo-card">
-            <img loading="lazy" class="lg-md-photo" src="assets/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" onerror="this.style.opacity='0.15'" />
+            <img loading="lazy" class="lg-md-photo" src="assets/people/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge mgr-trophy-badge" title="Tổng danh hiệu chính thức">
               <span></span><strong>${m.trophies}</strong>
             </div>
@@ -427,7 +427,7 @@
 
         <div class="mgr-cmp-grid">
           <div class="mgr-cmp-fighter" data-open-manager="${esc(a.id)}">
-            <img src="assets/managers/${esc(a.id)}.webp?v=20261216m14" alt="${esc(a.name)}" loading="lazy" />
+            <img src="assets/people/managers/${esc(a.id)}.webp?v=20261216m14" alt="${esc(a.name)}" loading="lazy" />
             <div>
               <small>${flagImg(a.countryCode, a.countryVi)} ${esc(a.countryVi)} · ${esc(a.activeYears)}</small>
               <h4>${esc(a.name)}</h4>
@@ -457,7 +457,7 @@
           </div>
 
           <div class="mgr-cmp-fighter right" data-open-manager="${esc(b.id)}">
-            <img src="assets/managers/${esc(b.id)}.webp?v=20261216m14" alt="${esc(b.name)}" loading="lazy" />
+            <img src="assets/people/managers/${esc(b.id)}.webp?v=20261216m14" alt="${esc(b.name)}" loading="lazy" />
             <div>
               <small>${flagImg(b.countryCode, b.countryVi)} ${esc(b.countryVi)} · ${esc(b.activeYears)}</small>
               <h4>${esc(b.name)}</h4>
@@ -550,7 +550,7 @@
             return `
               <article class="lg-card mgr-card" data-open-manager="${esc(m.id)}" title="Xem hồ sơ chiến lược gia · ${esc(m.name)}">
                 <div class="lg-card-media">
-                  <img class="lg-card-photo" src="assets/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
+                  <img class="lg-card-photo" src="assets/people/managers/${esc(m.id)}.webp?v=20261216m14" alt="${esc(m.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                   <div class="lg-card-vignette"></div>
                   <div class="lg-card-top">
                     <span class="lg-pos-badge mgr-form-badge">${esc(m.formation.split('/')[0].trim())}</span>

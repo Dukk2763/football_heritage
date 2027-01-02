@@ -34,7 +34,7 @@ const COUNTRIES_DATA = [
     "confed": "AFC",
     "federationCode": "VFF",
     "federationName": "Liên đoàn Bóng đá Việt Nam • Vietnam Football Federation (VFF)",
-    "federationCrest": "assets/crests/vietnam.webp",
+    "federationCrest": "assets/nations/legacy-crests/vietnam.webp",
     "nickname": "Những Chiến Binh Sao Vàng",
     "honors": "3× Vô địch Đông Nam Á (2008, 2018, 2024) • Á quân Tiger Cup 1998 & AFF Cup 2022 • Tứ kết Asian Cup 2007, 2019 • Vòng loại thứ 3 World Cup 2022",
     "featured": true,
@@ -113,7 +113,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2024-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2024-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn thể thao hiện đại phối hoa văn ngôi sao năm cánh (Trắng – Đỏ)",
         "material": "Jogarbola Jacquard chuẩn Oeko-Tex 100 phối lưới thoáng khí hai bên sườn",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2024 của Đội tuyển Quốc gia Việt Nam do hãng Jogarbola tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2023 · ASEAN Championship 2024 · Vòng loại World Cup 2026. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -131,7 +131,7 @@ const COUNTRIES_DATA = [
         "secondary": "#B8893A",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2023-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2023-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Đỏ – Vàng đồng)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2023 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2022 · Vòng loại World Cup 2026. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -149,7 +149,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2023-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2023-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2023 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2022 · Vòng loại World Cup 2026. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -187,7 +187,7 @@ const COUNTRIES_DATA = [
         "secondary": "#B8893A",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2020-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2020-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Đỏ – Vàng đồng)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -207,7 +207,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2020-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2020-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2020 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -227,7 +227,7 @@ const COUNTRIES_DATA = [
         "secondary": "#B8893A",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2019-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2019-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Đỏ – Vàng đồng)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2019 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2019 · King's Cup 2019 · Vòng loại World Cup 2022. Phối màu chủ đạo: Đỏ – Vàng đồng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -245,7 +245,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2019-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2019-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim / cổ tròn viền gân, họa tiết ngôi sao & hoa văn dân tộc in chìm (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2019 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch AFC Asian Cup 2019 · King's Cup 2019 · Vòng loại World Cup 2022. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -283,7 +283,7 @@ const COUNTRIES_DATA = [
         "secondary": "#8A8D91",
         "accent": "#C8102E",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2018-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2018-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Trắng – Xám – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2018 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019 · AFF Cup 2018. Phối màu chủ đạo: Trắng – Xám – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -301,7 +301,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2017-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Đỏ – Vàng)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -319,7 +319,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2017-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2017-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2017 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2019. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -337,7 +337,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2016-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Đỏ – Vàng)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -355,7 +355,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2016-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2016-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2016 của Đội tuyển Quốc gia Việt Nam do hãng Grand Sport tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2018 · AFF Cup 2016. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -374,7 +374,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2014-2015-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2014-2015-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tim phối viền tinh gọn đặc trưng Grand Sport (Trắng – Đỏ)",
         "material": "Grand Sport Geo-Lite / Micro-Lite · polyester siêu nhẹ co giãn thoáng khí",
         "story": "Mẫu áo được Grand Sport hỗ trợ gấp rút để đội tuyển Việt Nam có thể sử dụng sớm tại AFF Cup 2014"
@@ -393,7 +393,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2012-2014-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2012-2014-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Đỏ – Vàng)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2012-2014 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2012 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -412,7 +412,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2012-2014-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2012-2014-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Trắng – Đỏ)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Tại AFF Cup 2012, đội tuyển Việt Nam chỉ sử dụng duy nhất thiết kế sân khách màu trắng ở cả ba trận đấu Vòng bảng"
@@ -431,7 +431,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2010-2013-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2010-2013-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Đỏ – Vàng)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2010-2013 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2010 · Vòng loại World Cup 2014 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Đỏ – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -450,7 +450,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2010-2013-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2010-2013-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Trắng – Đỏ)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2010-2013 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch AFF Cup 2010 · Vòng loại World Cup 2014 · Vòng loại Asian Cup 2015. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -468,7 +468,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2009-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2009-away.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Trắng – Vàng)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2009 của Đội tuyển Quốc gia Việt Nam do hãng Nike tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2011. Phối màu chủ đạo: Trắng – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -486,7 +486,7 @@ const COUNTRIES_DATA = [
         "secondary": "#111111",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2009-interim.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2009-interim.webp?v=20261231fix1",
         "collarLabel": "Cổ tròn / cổ chữ V thể thao tối giản đặc trưng Nike (Trắng – Đen)",
         "material": "Nike Dri-FIT / Sphere Dry · polyester thấm hút mồ hôi",
         "story": "Mẫu áo được Nike cung cấp cho đội tuyển Việt Nam sử dụng tạm thời ở các trận đấu Vòng loại Asian Cup vào đầu năm 2009, trong thời gian chờ các thiết kế chính thức"
@@ -544,7 +544,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#E65656",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-dtqg-2006-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-dtqg-2006-home.webp?v=20261231fix1",
         "collarLabel": "Cổ tim thể thao phối viền tương phản Li-Ning (Đỏ hồng)",
         "material": "Li-Ning AT DRY · polyester siêu nhẹ thoát ẩm nhanh",
         "story": "Phiên bản áo đầu tiên của Li-Ning cung cấp cho đội tuyển Việt Nam, sử dụng tại VTV - T&T Cup 2006",
@@ -564,7 +564,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2005-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2005-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng)",
         "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -584,7 +584,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2005-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2005-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Trắng – Xanh dương)",
         "material": "Polyester vi sợi thoáng khí thấm hút mồ hôi (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2005 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -604,7 +604,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-home-mau-2.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2004-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Đỏ – Trắng)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -622,7 +622,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-1.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2004-away-mau-1.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Trắng – Xanh dương)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 1) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại World Cup 2006. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -640,7 +640,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2004-away-mau-2.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2004-away-mau-2.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Trắng – Xanh dương)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách (Mẫu 2) giai đoạn 2004 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -658,7 +658,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2003-home.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Đỏ – Trắng)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -676,7 +676,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2003-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2003-away.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Trắng – Xanh dương)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 2003 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Vòng loại Asian Cup 2004. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -694,7 +694,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-1.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2002-home-mau-1.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Đỏ – Trắng)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 1) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -714,7 +714,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-home-mau-2.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2002-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Đỏ – Trắng)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Mẫu áo thi đấu sân nhà (Mẫu 2) giai đoạn 2002 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 2002. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -732,7 +732,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-2002-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-2002-away.webp?v=20261231fix1",
         "collarLabel": "Cổ chữ V / cổ tròn thể thao phối 3 sọc vai Adidas (Trắng – Xanh dương)",
         "material": "Adidas ClimaCool (Authentic) / Climalite (Replica) · polyester dệt lưới thoáng khí",
         "story": "Từ 2002-2005, áo sân khách của đội tuyển Việt Nam thường được phối cùng sắc xanh dương theo màu của nhà tài trợ VFF lúc bấy giờ, Công ty PepsiCo"
@@ -751,7 +751,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1999-2001-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1999-2001-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Trắng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1999-2001 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1999 · Vòng loại Asian Cup 2000 · Tiger Cup 2000 · Vòng loại World Cup 2002. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -770,7 +770,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1999-2001-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1999-2001-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Trắng – Đỏ)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1999-2001 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1999 · Vòng loại Asian Cup 2000 · Tiger Cup 2000 · Vòng loại World Cup 2002. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -809,7 +809,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1998-1999-home-mau-1.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1998-1999-home-mau-1.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Vàng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Phiên bản được gỡ bỏ sọc trên tay áo, được sử dụng từ vòng đấu thứ hai Tiger Cup 1998"
@@ -828,7 +828,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1998-1999-home-mau-2.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1998-1999-home-mau-2.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Vàng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo được sử dụng tại các trận đấu giao hữu với các CLB nước ngoài đầu năm 1998",
@@ -848,7 +848,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1997-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1997-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Trắng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1997. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -866,7 +866,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1997-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1997-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Trắng – Đỏ)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1997. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -885,7 +885,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1996-1997-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1996-1997-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Trắng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1996-1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 1996 · Vòng loại World Cup 1998. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -904,7 +904,7 @@ const COUNTRIES_DATA = [
         "secondary": "#C8102E",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1996-1997-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1996-1997-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Trắng – Đỏ)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1996-1997 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch Tiger Cup 1996 · Vòng loại World Cup 1998. Phối màu chủ đạo: Trắng – Đỏ, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -922,7 +922,7 @@ const COUNTRIES_DATA = [
         "secondary": "#F5C400",
         "accent": "#FFD700",
         "shorts": "#E2481F",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1995-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-1995-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ dệt kim phối sọc vai cổ điển Diadora (Đỏ cam – Vàng)",
         "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1995 của Đội tuyển Quốc gia Việt Nam do hãng Diadora tài trợ trang phục. Phối màu chủ đạo: Đỏ cam – Vàng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái.",
@@ -942,7 +942,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1995-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1995-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo cổ điển phối 3 sọc vai đặc trưng Adidas thập niên 1990s (Đỏ – Trắng)",
         "material": "Adidas Equipment / Polyester dệt Jacquard bóng thập niên 1990",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1995 của Đội tuyển Quốc gia Việt Nam do hãng Adidas tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1995. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -960,7 +960,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#F5C400",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1995-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1995-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ dệt kim phối sọc vai cổ điển Diadora (Vàng – Xanh dương)",
         "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Đây là mẫu áo đến từ Diadora, nhưng logo hãng đã bị may đè lá Quốc kỳ lên vì thời điểm đó, adidas là nhà cung cấp trang phục cho đội tuyển Việt Nam"
@@ -979,7 +979,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1994-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-1994-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ dệt kim phối sọc vai cổ điển Diadora (Đỏ – Trắng)",
         "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Tới SEA Games 17 năm 1993, các cầu thủ đội tuyển Việt Nam mới có lần đầu được diện áo \"hãng\" từ Diadora - thương hiệu danh tiếng từ Ý - đồng thời là nhà tài trợ trang phục của đội tuyển Ý lúc bấy giờ"
@@ -997,7 +997,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#F06C00",
         "shorts": "#E00000",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng – Cam)",
         "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo xuất hiện tại các buổi chụp hình chuẩn bị trước thềm Vòng loại World Cup 1994"
@@ -1016,7 +1016,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#F5C400",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-1995-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-1995-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ dệt kim phối sọc vai cổ điển Diadora (Vàng – Trắng)",
         "material": "Polyester dệt Jacquard bóng Diadora",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1993-1994 của Đội tuyển Quốc gia Việt Nam do hãng Diadora tài trợ trang phục, sử dụng tại chiến dịch SEA Games 1993. Phối màu chủ đạo: Vàng – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -1034,7 +1034,7 @@ const COUNTRIES_DATA = [
         "secondary": "#DA251D",
         "accent": "#FFD700",
         "shorts": "#FFEA05",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1993-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1993-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ polo dệt kim cổ điển Umbro (Vàng)",
         "material": "Polyester Umbro dệt Jacquard bóng đặc trưng",
         "story": "Mẫu áo duy nhất của Việt Nam tới từ Umbro, nhiều khả năng Liên đoàn tự cung, được sử dụng phần lớn tại Vòng loại World Cup 1994"
@@ -1053,7 +1053,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-home.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-home.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng)",
         "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
@@ -1074,7 +1074,7 @@ const COUNTRIES_DATA = [
         "secondary": "#FFFFFF",
         "accent": "#FFD700",
         "shorts": "#C8102E",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-home-sea-games.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-home-sea-games.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Đỏ – Trắng)",
         "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân nhà giai đoạn 1991-1992 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất, sử dụng tại chiến dịch SEA Games 1991. Phối màu chủ đạo: Đỏ – Trắng, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -1093,7 +1093,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-away.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-away.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Trắng – Xanh dương)",
         "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Chiếc áo đầu tiên của đội tuyển Quốc gia Việt Nam thống nhất thể hiện rõ sự non nớt của chúng ta lúc bấy giờ: không logo Liên đoàn, không Quốc kỳ đại diện mà thay vào đó là logo của... nhà tài trợ Colusa - Miliket in to bản trên ngực áo",
@@ -1114,7 +1114,7 @@ const COUNTRIES_DATA = [
         "secondary": "#1F5FBF",
         "accent": "#FFD700",
         "shorts": "#FFFFFF",
-        "realPhoto": "assets/cutouts/vietnam-nt/viet-nam-1991-1992-away-sea-games.webp?v=20261231fix1",
+        "realPhoto": "assets/kits/national/vietnam/viet-nam-1991-1992-away-sea-games.webp?v=20261231fix1",
         "collarLabel": "Cổ bẻ / cổ chữ V thể thao cổ điển thập niên 1990s–2000s (Trắng – Xanh dương)",
         "material": "Polyester dệt Jacquard bóng cổ điển (Tự sản xuất)",
         "story": "Mẫu áo thi đấu sân khách giai đoạn 1991-1992 của Đội tuyển Quốc gia Việt Nam do đơn vị trong nước sản xuất, sử dụng tại chiến dịch SEA Games 1991. Phối màu chủ đạo: Trắng – Xanh dương, nổi bật Quốc kỳ Đỏ Sao Vàng bên ngực trái."
@@ -1128,7 +1128,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'CBF',
     federationName: "Liên đoàn Bóng đá Brazil • Confederação Brasileira de Futebol (CBF)",
-    federationCrest: 'assets/crests/brazil.webp',
+    federationCrest: 'assets/nations/legacy-crests/brazil.webp',
     nickname: "Seleção Canarinho (Binh đoàn Vàng Xanh)",
     honors: '5× Vô địch World Cup (1958, 1962, 1970, 1994, 2002)',
     featured: true,
@@ -1223,7 +1223,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'AFA',
     federationName: "Hiệp hội Bóng đá Argentina • Asociación del Fútbol Argentino (AFA)",
-    federationCrest: 'assets/crests/argentina_color.webp',
+    federationCrest: 'assets/nations/legacy-crests/argentina_color.webp',
     nickname: "La Albiceleste (Đoàn quân Xanh – Trắng)",
     honors: '3× Vô địch World Cup (1978, 1986, 2022) • 16× Copa América',
     featured: true,
@@ -1318,7 +1318,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'DFB',
     federationName: "Liên đoàn Bóng đá Đức • Deutscher Fußball-Bund (DFB)",
-    federationCrest: 'assets/crests/germany.webp',
+    federationCrest: 'assets/nations/legacy-crests/germany.webp',
     nickname: "Die Mannschaft (Cỗ xe tăng Đức)",
     honors: '4× Vô địch World Cup (1954, 1974, 1990, 2014) • 3× EURO',
     featured: true,
@@ -1339,7 +1339,7 @@ const COUNTRIES_DATA = [
         shorts: '#111827',
         legendName: 'WALTER',
         legendNumber: '16',
-        realPhoto: 'assets/real-photos/champions/GER-1954.jpg',
+        realPhoto: 'assets/kits/national/champions/GER-1954.jpg',
         collarLabel: 'Cổ bẻ sơ mi trắng cùng dây bông đan chéo trước ngực & huy hiệu đại bàng DFB tròn',
         material: 'Cotton dệt dày truyền thống',
         story: 'Chiếc áo trắng mộc mạc với dây luồn đan chữ X nơi cổ áo đã cùng đội trưởng Fritz Walter ngược dòng đánh bại Hungary 3-2 để mang về ngôi vô địch thế giới đầu tiên cho nước Đức.'
@@ -1413,7 +1413,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FFF',
     federationName: "Liên đoàn Bóng đá Pháp • Fédération Française de Football (FFF)",
-    federationCrest: 'assets/crests/france.webp',
+    federationCrest: 'assets/nations/legacy-crests/france.webp',
     nickname: "Les Bleus (Đoàn quân Áo Lam)",
     honors: '2× Vô địch World Cup (1998, 2018) • 2× EURO (1984, 2000)',
     featured: true,
@@ -1508,7 +1508,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FIGC',
     federationName: "Liên đoàn Bóng đá Ý • Federazione Italiana Giuoco Calcio (FIGC)",
-    federationCrest: 'assets/crests/italy.webp',
+    federationCrest: 'assets/nations/legacy-crests/italy.webp',
     nickname: "Gli Azzurri (Đoàn quân Thiên thanh)",
     honors: '4× Vô địch World Cup (1934, 1938, 1982, 2006) • 2× EURO',
     featured: false,
@@ -1583,7 +1583,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'The FA',
     federationName: "Hiệp hội Bóng đá Anh • The Football Association (The FA)",
-    federationCrest: 'assets/crests/england.webp',
+    federationCrest: 'assets/nations/legacy-crests/england.webp',
     nickname: "The Three Lions (Tam Sư)",
     honors: '1× Vô địch World Cup (1966)',
     featured: false,
@@ -1658,7 +1658,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'KNVB',
     federationName: "Hiệp hội Bóng đá Hoàng gia Hà Lan • Koninklijke Nederlandse Voetbalbond (KNVB)",
-    federationCrest: 'assets/crests/netherlands.webp',
+    federationCrest: 'assets/nations/legacy-crests/netherlands.webp',
     nickname: "Oranje (Cơn lốc màu da cam)",
     honors: 'Vô địch EURO 1988 • 3× Á quân World Cup (1974, 1978, 2010)',
     featured: true,
@@ -1733,7 +1733,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'RFEF',
     federationName: "Liên đoàn Bóng đá Hoàng gia Tây Ban Nha • Real Federación Española de Fútbol (RFEF)",
-    federationCrest: 'assets/crests/spain.webp',
+    federationCrest: 'assets/nations/legacy-crests/spain.webp',
     nickname: "La Roja (Đoàn quân Áo đỏ)",
     honors: '2× Vô địch World Cup (2010, 2026) • 4× Kỷ lục EURO (1964, 2008, 2012, 2024)',
     featured: true,
@@ -1814,7 +1814,7 @@ const COUNTRIES_DATA = [
         shorts: '#0A1A4F',
         legendName: 'FERRAN',
         legendNumber: '11',
-        realPhoto: 'assets/cutouts/world/es-2026-3d.webp?v=20261230b1',
+        realPhoto: 'assets/kits/national/world/es-2026-3d.webp?v=20261230b1',
         collarLabel: 'Cổ tròn xanh navy viền vàng kim, 3 sọc vàng cầu vai, mảng tay xanh navy & khiên RFEF 2 sao vàng (2010, 2026)',
         material: 'Adidas CLIMACOOL+ (Authentic — cấu trúc nổi 3D tản nhiệt) / CLIMACOOL (Replica) · 100% polyester tái chế',
         story: 'Mẫu áo đấu lịch sử giúp La Roja đánh bại Argentina 1–0 sau hiệp phụ tại sân MetLife (Ferran Torres 106\') để đăng quang FIFA World Cup 2026, chính thức gắn ngôi sao vàng thứ 2 trên khiên RFEF.'
@@ -1828,7 +1828,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'FPF',
     federationName: "Liên đoàn Bóng đá Bồ Đào Nha • Federação Portuguesa de Futebol (FPF)",
-    federationCrest: 'assets/crests/portugal.webp',
+    federationCrest: 'assets/nations/legacy-crests/portugal.webp',
     nickname: "A Seleção das Quinas (Đoàn quân Năm Tấm Khiên)",
     honors: 'Vô địch EURO 2016 • 2× Nations League (2019, 2025)',
     featured: false,
@@ -1849,7 +1849,7 @@ const COUNTRIES_DATA = [
         shorts: '#FFFFFF',
         legendName: 'EUSEBIO',
         legendNumber: '13',
-        realPhoto: 'assets/real-photos/champions/POR-1966.jpg',
+        realPhoto: 'assets/kits/national/champions/POR-1966.jpg',
         collarLabel: 'Cổ tròn trắng mảnh & viền tay trắng trên nền đỏ rượu vang cổ điển',
         material: 'Cotton dệt kim thập niên 1960',
         story: 'Trang phục đỏ rượu vang cổ trắng chứng kiến Eusébio ghi 9 bàn thắng đoạt Chiếc giày vàng ngay lần đầu Bồ Đào Nha dự World Cup.'
@@ -1903,7 +1903,7 @@ const COUNTRIES_DATA = [
     confed: 'UEFA',
     federationCode: 'HNS',
     federationName: "Liên đoàn Bóng đá Croatia • Hrvatski nogometni savez (HNS)",
-    federationCrest: 'assets/crests/croatia.webp',
+    federationCrest: 'assets/nations/legacy-crests/croatia.webp',
     nickname: "Vatreni (Những chiến binh lửa)",
     honors: 'Á quân World Cup 2018 • Hạng ba World Cup 1998, 2022',
     featured: true,
@@ -1958,7 +1958,7 @@ const COUNTRIES_DATA = [
     confed: 'AFC',
     federationCode: 'JFA',
     federationName: "Hiệp hội Bóng đá Nhật Bản • Japan Football Association (JFA)",
-    federationCrest: 'assets/crests/japan.webp',
+    federationCrest: 'assets/nations/legacy-crests/japan.webp',
     nickname: "Samurai Blue (Samurai Xanh)",
     honors: '4× Vô địch Asian Cup (1992, 2000, 2004, 2011)',
     featured: true,
@@ -2033,7 +2033,7 @@ const COUNTRIES_DATA = [
     confed: 'AFC',
     federationCode: 'KFA',
     federationName: "Hiệp hội Bóng đá Hàn Quốc • Korea Football Association (KFA)",
-    federationCrest: 'assets/crests/korea.webp',
+    federationCrest: 'assets/nations/legacy-crests/korea.webp',
     nickname: "Taegeuk Warriors (Chiến binh Taegeuk)",
     honors: 'Hạng tư World Cup 2002 • 2× Asian Cup',
     featured: false,
@@ -2074,7 +2074,7 @@ const COUNTRIES_DATA = [
         shorts: '#0F172A',
         legendName: 'SON',
         legendNumber: '7',
-        realPhoto: 'assets/real-photos/champions/KOR-2022.jpg',
+        realPhoto: 'assets/kits/national/champions/KOR-2022.jpg',
         collarLabel: 'Cổ tròn đen mảnh & họa tiết vằn hổ đen mạnh mẽ bao phủ hai bên vai và ống tay raglan',
         material: 'Nike Dri-FIT ADV dệt khí động học',
         story: 'Những vệt vằn hổ đen dữ dội trên hai cầu vai kết hợp logo KFA hiện đại đã chứng kiến màn bứt tốc kiến tạo phút bù giờ lịch sử của đội trưởng Son Heung-min tại Qatar.'
@@ -2088,7 +2088,7 @@ const COUNTRIES_DATA = [
     confed: 'CONMEBOL',
     federationCode: 'AUF',
     federationName: "Hiệp hội Bóng đá Uruguay • Asociación Uruguaya de Fútbol (AUF)",
-    federationCrest: 'assets/crests/uruguay.webp',
+    federationCrest: 'assets/nations/legacy-crests/uruguay.webp',
     nickname: "La Celeste (Đoàn quân Xanh Thiên thanh)",
     honors: '4 Ngôi sao FIFA (1924, 1928, 1930, 1950) • 15× Copa América',
     featured: false,
@@ -2109,7 +2109,7 @@ const COUNTRIES_DATA = [
         shorts: '#111827',
         legendName: 'ANDRADE',
         legendNumber: '4',
-        realPhoto: 'assets/real-photos/champions/URU-1930.jpg',
+        realPhoto: 'assets/kits/national/champions/URU-1930.jpg',
         collarLabel: 'Cổ sơ mi trắng xẻ ngực luồn dây bông trắng buộc chéo & bo tay trắng cổ điển',
         material: 'Cotton dệt dày thập niên 1930',
         story: 'Chiếc áo xanh da trời mộc mạc không logo tại sân Centenario năm 1930 nơi Uruguay đánh bại Argentina 4-2 để trở thành nhà vô địch World Cup đầu tiên trong lịch sử nhân loại.'
@@ -2143,7 +2143,7 @@ const COUNTRIES_DATA = [
     confed: 'CONCACAF',
     federationCode: 'FMF',
     federationName: "Liên đoàn Bóng đá Mexico • Federación Mexicana de Fútbol (FMF)",
-    federationCrest: 'assets/crests/mexico.webp',
+    federationCrest: 'assets/nations/legacy-crests/mexico.webp',
     nickname: "El Tri (Đoàn quân Tam sắc)",
     honors: 'Vô địch Confederations Cup 1999 • 9× Gold Cup',
     featured: true,
@@ -2198,7 +2198,7 @@ const COUNTRIES_DATA = [
     confed: 'CAF',
     federationCode: 'NFF',
     federationName: "Liên đoàn Bóng đá Nigeria • Nigeria Football Federation (NFF)",
-    federationCrest: 'assets/crests/nigeria.webp',
+    federationCrest: 'assets/nations/legacy-crests/nigeria.webp',
     nickname: "Super Eagles (Siêu Đại bàng)",
     honors: '3× Vô địch AFCON (1980, 1994, 2013) • HCV Olympic 1996',
     featured: true,
@@ -4247,25 +4247,25 @@ function renderExactLogosAndCrests(kit) {
     case 'ger-2026-home':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'fra-2026-home':
       return `
         ${swoosh(116, 82, '#E5A978')}
-        <image href="assets/fifa/team-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'jpn-2026-home':
       return `
         ${adidasBars(160, 68, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/JPN.webp" x="147" y="78" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/JPN.webp" x="147" y="78" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'arg-2026-home':
       return `
         ${adidasBars(122, 82, '#D4AF37', false)}
-        <image href="assets/fifa/team-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'arg-2026-away':
@@ -4273,25 +4273,25 @@ function renderExactLogosAndCrests(kit) {
         ${trefoil(118, 82, '#FFFFFF')}
         <path d="M 150,67 H 170 V 83 C 170,90 160,94 160,94 C 160,94 150,90 150,83 Z" fill="#E6D28B" stroke="#FFFFFF" stroke-width="1.2"/>
         <circle cx="160" cy="76" r="3.5" fill="#B58B2A"/>
-        <image href="assets/fifa/team-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/ARG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ger-2026-away':
       return `
         ${trefoil(118, 82, '#FFFFFF')}
-        <image href="assets/fifa/team-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/GER.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'esp-2026-away':
       return `
         ${trefoil(118, 82, '#6B1B2E')}
-        <image href="assets/fifa/team-crests/ESP.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/ESP.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'fra-2026-away':
       return `
         ${swoosh(118, 82, '#5C3A21')}
-        <image href="assets/fifa/team-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/FRA.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'bra-2026-away':
@@ -4300,7 +4300,7 @@ function renderExactLogosAndCrests(kit) {
           <circle cx="0" cy="-6" r="2.2"/>
           <path d="M 0,-4 L -6,5 M 0,-4 L 6,5 M -7,-2 L 7,-5" stroke="#F4DF30" stroke-width="2" stroke-linecap="round"/>
         </g>
-        <image href="assets/fifa/team-crests/BRA.webp" x="146" y="66" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/BRA.webp" x="146" y="66" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'rus-2020-home':
@@ -4313,7 +4313,7 @@ function renderExactLogosAndCrests(kit) {
         const lc = (id === 'rus-2016-home' || id === 'rus-2012-home') ? '#E5C158' : '#FFFFFF';
         return `
           ${adidasBars(id === 'rus-2010-home' ? 160 : 118, id === 'rus-2010-home' ? 68 : 82, lc, false)}
-          <image href="assets/fifa/team-crests/RUS.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+          <image href="assets/nations/kit-crests/RUS.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
         `;
       }
 
@@ -4327,7 +4327,7 @@ function renderExactLogosAndCrests(kit) {
         const sc = (id === 'rus-2008-home' || id === 'rus-2000-home') ? '#1D4ED8' : '#DC2626';
         return `
           ${swoosh(118, 82, sc)}
-          <image href="assets/fifa/team-crests/RUS.webp" x="${id === 'rus-2004-home' ? 147 : 186}" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+          <image href="assets/nations/kit-crests/RUS.webp" x="${id === 'rus-2004-home' ? 147 : 186}" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
         `;
       }
 
@@ -4335,7 +4335,7 @@ function renderExactLogosAndCrests(kit) {
     case 'rus-1994-home':
       return `
         <text x="118" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#1D4ED8">Reebok</text>
-        <image href="assets/fifa/team-crests/RUS.webp" x="186" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/RUS.webp" x="186" y="64" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'rus-1992-home':
@@ -4349,60 +4349,60 @@ function renderExactLogosAndCrests(kit) {
     case 'bra-2026-home':
       return `
         ${swoosh(118, 82, '#14532D')}
-        <image href="assets/fifa/team-crests/BRA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/BRA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'eng-2026-home':
       return `
         ${swoosh(118, 82, '#14224A')}
-        <image href="assets/fifa/team-crests/ENG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/ENG.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ned-2026-home':
       return `
         ${swoosh(118, 76, '#121E42')}
-        <image href="assets/fifa/team-crests/NED.webp" x="146" y="88" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/NED.webp" x="146" y="88" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'por-2026-home':
       return `
         <path d="M 106,84 Q 115,74 127,78 L 122,83 Q 115,81 109,86 Z" fill="#FFFFFF"/>
-        <image href="assets/fifa/team-crests/POR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/POR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'ita-2026-home':
       return `
         ${adidasBars(116, 82, '#F3DC86', false)}
-        <image href="assets/fifa/team-crests/ITA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/ITA.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'cro-2026-home':
       return `
-        <image href="assets/fifa/team-crests/CRO.webp" x="147" y="66" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/CRO.webp" x="147" y="66" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
         ${swoosh(160, 108, '#1D4ED8')}
       `;
 
     case 'mex-2026-home':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/fifa/team-crests/MEX.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/MEX.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'uru-2026-home':
       return `
         ${swoosh(118, 82, '#1E293B')}
-        <image href="assets/fifa/team-crests/URU.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/URU.webp" x="186" y="62" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'kor-2026-home':
       return `
         ${swoosh(118, 82, '#FEF08A')}
-        <image href="assets/fifa/team-crests/KOR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/KOR.webp" x="186" y="64" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     case 'nga-2026-home':
       return `
-        <image href="assets/fifa/team-crests/NGA.webp" x="146" y="66" width="28" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/kit-crests/NGA.webp" x="146" y="66" width="28" height="30" preserveAspectRatio="xMidYMid meet"/>
         ${swoosh(160, 108, '#FFFFFF')}
       `;
 
@@ -4471,7 +4471,7 @@ function renderExactLogosAndCrests(kit) {
         <!-- Huy hiệu vàng FIFA World Cup 2022 giữa ngực -->
         <rect x="151" y="68" width="18" height="24" rx="3" fill="#CA8A04" stroke="#78350F" stroke-width="1"/>
         <circle cx="160" cy="76" r="4" fill="#FEF08A"/>
-        <image href="assets/crests/argentina_color.webp" x="188" y="62" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/argentina_color.webp" x="188" y="62" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // ĐỨC
@@ -4518,12 +4518,12 @@ function renderExactLogosAndCrests(kit) {
     case 'fr-2006':
       return `
         ${adidasBars(160, 78, '#1D4ED8', true)}
-        <image href="assets/crests/france.webp" x="188" y="64" width="24" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/france.webp" x="188" y="64" width="24" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'fr-2018':
       return `
         ${swoosh(118, 84, '#FFFFFF')}
-        <image href="assets/crests/france.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/france.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // Ý (Lưu ý it-2006 đặt CHÍNH GIỮA NGỰC!)
@@ -4552,18 +4552,18 @@ function renderExactLogosAndCrests(kit) {
 
     // ANH (Lưu ý en-1998 đặt CHÍNH GIỮA NGỰC!)
     case 'en-1966':
-      return `<image href="assets/crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>`;
+      return `<image href="assets/nations/legacy-crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>`;
     case 'en-1990':
       return `
         <g transform="translate(118, 82)" fill="none" stroke="#1E3A8A" stroke-width="1.6">
           <polygon points="0,-6 11,0 0,6 -11,0"/><polygon points="0,-3 6,0 0,3 -6,0"/>
         </g>
-        <image href="assets/crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/england.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'en-1998':
       return `
         <text x="160" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9.5" letter-spacing="1" fill="#0F172A">UMBRO</text>
-        <image href="assets/crests/england.webp" x="146" y="86" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/england.webp" x="146" y="86" width="28" height="34" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // HÀ LAN
@@ -4584,55 +4584,55 @@ function renderExactLogosAndCrests(kit) {
     case 'nl-2014':
       return `
         ${swoosh(118, 84, '#FF6B00')}
-        <image href="assets/crests/netherlands.webp" x="188" y="68" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/netherlands.webp" x="188" y="68" width="28" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // TÂY BAN NHA
     case 'es-1994':
       return `
         <text x="160" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#FFFFFF">adidas</text>
-        <image href="assets/crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2010':
       return `
         ${adidasBars(160, 76, '#FACC15', true)}
-        <image href="assets/crests/spain_1star.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/spain_1star.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2024':
       return `
         ${adidasBars(116, 82, '#FDE047', false)}
-        <image href="assets/crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/spain_1star.webp" x="188" y="64" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'es-2026':
       return `
         ${adidasBars(116, 82, '#FACC15', false)}
-        <image href="assets/crests/spain.webp" x="186" y="60" width="28" height="36" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/spain.webp" x="186" y="60" width="28" height="36" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // BỒ ĐÀO NHA
     case 'pt-1966':
-      return `<image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>`;
+      return `<image href="assets/nations/legacy-crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>`;
     case 'pt-2004':
       return `
         ${swoosh(118, 78, '#FACC15')}
-        <image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'pt-2016':
       return `
         ${swoosh(118, 82, '#FFFFFF')}
-        <image href="assets/crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/portugal.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // CROATIA (Lưu ý hr-1998 đặt CHÍNH GIỮA NGỰC!)
     case 'hr-1998':
       return `
         <text x="160" y="76" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="900" font-size="13" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="0.8">lotto</text>
-        <image href="assets/crests/croatia.webp" x="147" y="80" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/croatia.webp" x="147" y="80" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'hr-2018':
       return `
         ${swoosh(118, 82, '#141B2D')}
-        <image href="assets/crests/croatia.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/croatia.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // NHẬT BẢN
@@ -4640,19 +4640,19 @@ function renderExactLogosAndCrests(kit) {
       return `
         <rect x="104" y="74" width="26" height="11" rx="2" fill="#0F172A" stroke="#FFFFFF" stroke-width="1"/>
         <text x="117" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="7" fill="#FFFFFF">asics</text>
-        <image href="assets/crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'jp-2010':
       return `
         ${adidasBars(118, 66, '#FFFFFF', true)}
         <rect x="193" y="60" width="16" height="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
         <circle cx="201" cy="65" r="3" fill="#DC2626"/>
-        <image href="assets/crests/japan.webp" x="188" y="74" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/japan.webp" x="188" y="74" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'jp-2022':
       return `
         ${adidasBars(116, 82, '#FFFFFF', false)}
-        <image href="assets/crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/japan.webp" x="188" y="68" width="26" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // HÀN QUỐC
@@ -4667,14 +4667,14 @@ function renderExactLogosAndCrests(kit) {
     case 'kr-2022':
       return `
         ${swoosh(118, 82, '#0F172A')}
-        <image href="assets/crests/korea.webp" x="188" y="68" width="25" height="30" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/korea.webp" x="188" y="68" width="25" height="30" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // URUGUAY
     case 'uy-2010':
       return `
         <path d="M 110,84 Q 118,75 128,78 L 123,83 Q 117,81 112,86 Z" fill="#FFFFFF"/>
-        <image href="assets/crests/uruguay.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/uruguay.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // MEXICO
@@ -4682,12 +4682,12 @@ function renderExactLogosAndCrests(kit) {
       return `
         <text x="118" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9.5" fill="#FFFFFF">ABA</text>
         <text x="118" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="6.5" fill="#FFFFFF">SPORT</text>
-        <image href="assets/crests/mexico.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/mexico.webp" x="188" y="66" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'mx-2022':
       return `
         ${adidasBars(116, 82, '#881337', false)}
-        <image href="assets/crests/mexico.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/mexico.webp" x="188" y="68" width="26" height="32" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     // NIGERIA
@@ -4695,17 +4695,17 @@ function renderExactLogosAndCrests(kit) {
       return `
         <rect x="102" y="76" width="32" height="11" fill="#111827"/>
         <text x="118" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#FFFFFF">adidas</text>
-        <image href="assets/crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
       `;
     case 'ng-2018':
       return `
         ${swoosh(118, 82, '#111827')}
-        <image href="assets/crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
+        <image href="assets/nations/legacy-crests/nigeria.webp" x="188" y="68" width="26" height="28" preserveAspectRatio="xMidYMid meet"/>
       `;
 
     default:
       {
-        const crestSrc = kit.federationCrest || (kit.fifaCode ? `assets/fifa/team-crests/${kit.fifaCode}.webp` : '');
+        const crestSrc = kit.federationCrest || (kit.fifaCode ? `assets/nations/kit-crests/${kit.fifaCode}.webp` : '');
         const brandCol = (kit.worldKit && kit.worldKit.brandColor) || getContrastText(kit.primary || '#1D4ED8');
         let brandSvg = '';
         const bn = String(kit.brandName || '').toLowerCase();

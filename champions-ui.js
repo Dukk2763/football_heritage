@@ -16,30 +16,30 @@
   const CODE_ALIAS = { SIN: 'SGP' };
   // Ưu tiên logo chính thức in trên ngực áo ĐTQG (không dùng logo doanh nghiệp liên đoàn)
   const NATIONAL_SHIRT_CRESTS = {
-    ARG: 'assets/crests/argentina_color.webp',
-    BRA: 'assets/crests/brazil.webp',
-    CRO: 'assets/crests/croatia.webp',
-    ENG: 'assets/crests/england.webp',
-    ESP: 'assets/crests/spain.webp',
-    FRA: 'assets/crests/france.webp',
-    GER: 'assets/crests/germany.webp',
-    ITA: 'assets/crests/italy.webp',
-    JPN: 'assets/crests/japan.webp',
-    KOR: 'assets/crests/korea.webp',
-    MEX: 'assets/crests/mexico.webp',
-    NED: 'assets/crests/netherlands.webp',
-    NGA: 'assets/crests/nigeria.webp',
-    POR: 'assets/crests/portugal.webp',
-    URU: 'assets/crests/uruguay.webp',
-    AUS: 'assets/team-crests/AUS.webp',
-    CHN: 'assets/team-crests/CHN.webp',
-    IRN: 'assets/team-crests/IRN.webp',
-    KSA: 'assets/team-crests/KSA.webp',
-    NZL: 'assets/team-crests/NZL.webp',
-    RUS: 'assets/team-crests/RUS.webp',
-    SYR: 'assets/team-crests/SYR.webp',
-    THA: 'assets/team-crests/THA.webp',
-    VIE: 'assets/team-crests/VIE.webp'
+    ARG: 'assets/nations/legacy-crests/argentina_color.webp',
+    BRA: 'assets/nations/legacy-crests/brazil.webp',
+    CRO: 'assets/nations/legacy-crests/croatia.webp',
+    ENG: 'assets/nations/legacy-crests/england.webp',
+    ESP: 'assets/nations/legacy-crests/spain.webp',
+    FRA: 'assets/nations/legacy-crests/france.webp',
+    GER: 'assets/nations/legacy-crests/germany.webp',
+    ITA: 'assets/nations/legacy-crests/italy.webp',
+    JPN: 'assets/nations/legacy-crests/japan.webp',
+    KOR: 'assets/nations/legacy-crests/korea.webp',
+    MEX: 'assets/nations/legacy-crests/mexico.webp',
+    NED: 'assets/nations/legacy-crests/netherlands.webp',
+    NGA: 'assets/nations/legacy-crests/nigeria.webp',
+    POR: 'assets/nations/legacy-crests/portugal.webp',
+    URU: 'assets/nations/legacy-crests/uruguay.webp',
+    AUS: 'assets/nations/legacy-kit-crests/AUS.webp',
+    CHN: 'assets/nations/legacy-kit-crests/CHN.webp',
+    IRN: 'assets/nations/legacy-kit-crests/IRN.webp',
+    KSA: 'assets/nations/legacy-kit-crests/KSA.webp',
+    NZL: 'assets/nations/legacy-kit-crests/NZL.webp',
+    RUS: 'assets/nations/legacy-kit-crests/RUS.webp',
+    SYR: 'assets/nations/legacy-kit-crests/SYR.webp',
+    THA: 'assets/nations/legacy-kit-crests/THA.webp',
+    VIE: 'assets/nations/legacy-kit-crests/VIE.webp'
   };
 
   function normalizeFifaCode(code) {
@@ -50,7 +50,7 @@
   function nationCrestPath(code) {
     const c = normalizeFifaCode(code);
     if (!c) return '';
-    return NATIONAL_SHIRT_CRESTS[c] || `assets/fifa/crests/${c}.webp`;
+    return NATIONAL_SHIRT_CRESTS[c] || `assets/nations/crests/${c}.webp`;
   }
 
   const {rows,seasons,keys}=window.ChampionsTimeline;
@@ -79,7 +79,7 @@
       logoUrl: isClub ? clubLogo : nationCrest,
       useLogoCard: !wikiPhoto && noTrophySet.has(r[0]),
       leaderKey: isClub ? r[5] : code,
-      photo: wikiPhoto || `assets/champions/${r[0]}.webp?v=20261213t`
+      photo: wikiPhoto || `assets/tournaments/champions/${r[0]}.webp?v=20261213t`
     };
   });
   const itemById = new Map(allItems.map((it) => [it.id, it]));
@@ -109,7 +109,7 @@
 
   function flagImg(code, name) {
     if (!code) return '';
-    return `<img class="ch-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(name)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="ch-flag" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(name)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function getChampionKit(editionId) {
@@ -161,8 +161,8 @@
         <div>${it.champVi.split(' · ').map((name,i)=>`<figure>${clubCrestImg(i?window.EarlierCrests[name]:it.clubLogo,name,'ch-shared-logo')}<figcaption>${esc(name)}</figcaption></figure>`).join('')}</div>Đồng vô địch</div>`;
     }
     const acc = t ? t.accent : '#f5c451';
-    const logoSrc = it.logoUrl || (it.champCode ? `assets/fifa/flags/${it.champCode}.webp` : '');
-    const flagFallback = it.champCode ? `assets/fifa/flags/${it.champCode}.webp` : '';
+    const logoSrc = it.logoUrl || (it.champCode ? `assets/nations/flags/${it.champCode}.webp` : '');
+    const flagFallback = it.champCode ? `assets/nations/flags/${it.champCode}.webp` : '';
     const onErrAttr = flagFallback && logoSrc !== flagFallback
       ? `onerror="this.onerror=null;this.src='${esc(flagFallback)}';this.classList.add('is-flag-fallback');"`
       : `onerror="this.style.display='none'"`;

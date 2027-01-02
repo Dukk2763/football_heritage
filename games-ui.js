@@ -305,7 +305,7 @@
     const thumbHtml = ev.clubLogo
       ? `<img class="fh-otd-thumb" src="${esc(ev.clubLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
       : ev.countryCode
-        ? `<img class="fh-otd-flag" src="assets/fifa/flags/${esc(ev.countryCode)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />`
+        ? `<img class="fh-otd-flag" src="assets/nations/flags/${esc(ev.countryCode)}.webp" alt="" loading="lazy" onerror="this.style.display='none'" />`
         : '';
 
     host.innerHTML = `
@@ -469,7 +469,7 @@
 
   function renderFlagImg(code, natLabel) {
     if (!code) return '';
-    return `<img class="fh-cp-flag" src="assets/fifa/flags/${esc(code)}.webp" alt="${esc(natLabel || code)}" loading="lazy" onerror="this.style.display='none'" />`;
+    return `<img class="fh-cp-flag" src="assets/nations/flags/${esc(code)}.webp" alt="${esc(natLabel || code)}" loading="lazy" onerror="this.style.display='none'" />`;
   }
 
   function mapPosShort(pos) {
@@ -485,7 +485,7 @@
     const pos = mapPosShort(target.pos);
     const apiUrl = `/api/player-photo?name=${encodeURIComponent(target.name)}&code=${encodeURIComponent(code)}&pos=${encodeURIComponent(pos)}&full=1`;
     if (target.legendId) {
-      const legUrl = `assets/legends/${esc(target.legendId)}.webp?v=11`;
+      const legUrl = `assets/people/legends/${esc(target.legendId)}.webp?v=11`;
       return `<img class="fh-cp-res-img" src="${legUrl}" alt="${esc(target.name)}" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${apiUrl}';}else{this.style.display='none';}" />`;
     }
     return `<img class="fh-cp-res-img" src="${apiUrl}" alt="${esc(target.name)}" onerror="this.style.display='none'" />`;
@@ -725,7 +725,7 @@
     'toulon': 'https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/SC_Toulon_logo.svg/250px-SC_Toulon_logo.svg.png',
     'næstved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
     'naestved': 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/N%C3%A6stved_Boldklub_logo.png/250px-N%C3%A6stved_Boldklub_logo.png',
-    'binh phuoc': 'assets/club-crests/vn-dong-nai.webp',
+    'binh phuoc': 'assets/clubs/crests/vn-dong-nai.webp',
     'molde fk': 'https://a.espncdn.com/i/teamlogos/soccer/500/955.png',
     'malmo ff': 'https://a.espncdn.com/i/teamlogos/soccer/500/980.png',
     'lech poznan': 'https://a.espncdn.com/i/teamlogos/soccer/500/2743.png',
@@ -745,7 +745,7 @@
     'emirates club': 'https://a.espncdn.com/i/teamlogos/soccer/500/11104.png',
     'clb ha noi': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
     'ha noi t&t': 'https://a.espncdn.com/i/teamlogos/soccer/500/17853.png',
-    'phu dong ninh binh': 'assets/club-crests/vn-phu-dong-ninh-binh.webp'
+    'phu dong ninh binh': 'assets/clubs/crests/vn-phu-dong-ninh-binh.webp'
   };
 
   function getCareerClubLogo(rawClub) {
@@ -2078,7 +2078,7 @@
       ctx.stroke();
 
       if (pl) {
-        const img = await loadImgForCanvas(`assets/legends/${pl.id}.webp?v=11`);
+        const img = await loadImgForCanvas(`assets/people/legends/${pl.id}.webp?v=11`);
         if (img) {
           ctx.save();
           ctx.beginPath();
@@ -2219,7 +2219,7 @@
                        draggable="${!!pl}" data-sq-slot="${idx}">
                     <div class="sq-slot-circle">
                       ${pl
-                        ? `<img loading="lazy" src="assets/legends/${esc(pl.id)}.webp?v=11" alt="${esc(pl.name)}" /><span class="sq-slot-num">#${esc(pl.shirtNumber)}</span>`
+                        ? `<img loading="lazy" src="assets/people/legends/${esc(pl.id)}.webp?v=11" alt="${esc(pl.name)}" /><span class="sq-slot-num">#${esc(pl.shirtNumber)}</span>`
                         : `<span class="sq-slot-role">${c.role}</span>`}
                     </div>
                     <div class="sq-slot-name" title="${pl ? esc(pl.name) : ''}">${pl ? esc(squadName(pl)) : `Chọn ${c.role}`}</div>
@@ -2277,7 +2277,7 @@
                 const inUse = usedIds.has(p.id);
                 return `
                   <div class="sq-player-row ${inUse ? 'used' : ''}" draggable="true" data-sq-pick="${esc(p.id)}">
-                    <img src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" loading="lazy" />
+                    <img src="assets/people/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" loading="lazy" />
                     <div class="sq-pr-meta">
                       <strong>${esc(p.name)}</strong>
                       <small>${esc(p.countryVi)} · ${esc(p.pos)} · #${esc(p.shirtNumber)}</small>

@@ -82,7 +82,7 @@
       title: 'Nga 2026 — Áo Đấu Retro Tay Dài (Jögel)', brandName: 'Jögel',
       tournament: 'Phiên bản kỷ niệm Retro 2026', legendName: 'GOLOVIN', legendNumber: '10',
       primary: '#C81E24', secondary: '#8F1419', accent: '#FFFFFF', shorts: '#FFFFFF',
-      realPhoto: 'assets/cutouts/world/RUS-2026-retro.webp',
+      realPhoto: 'assets/kits/national/world/RUS-2026-retro.webp',
       collarLabel: 'Cổ bẻ Polo chữ V đỏ • Tay dài cổ điển & dòng chữ РОССИЯ trắng trước ngực (Jögel)',
       material: 'Vải dệt thể thao cổ điển chính hãng Jögel phiên bản Retro 2026',
       story: 'Phiên bản áo đấu Retro tay dài năm 2026 của Đội tuyển Nga do Jögel thiết kế theo phong cách hoài cổ tri ân những chiếc áo đỏ huyền thoại thời Liên Xô. Nổi bật với sắc đỏ toàn thân, cổ bẻ polo chữ V viền trong in chữ ОСНОВА, logo Jögel và quốc huy đại bàng hai đầu in chìm tông đỏ cùng dòng chữ РОССИЯ trắng cỡ lớn ngang ngực.'
@@ -92,7 +92,7 @@
       title: 'Nga 2024 — Áo Đấu Sân Nhà (Jögel)', brandName: 'Jögel',
       tournament: 'Giao hữu quốc tế 2024', legendName: 'GOLOVIN', legendNumber: '17',
       primary: '#D41E22', secondary: '#FFFFFF', accent: '#D4AF37', shorts: '#FFFFFF',
-      realPhoto: 'assets/real-photos/history/RUS/rus-2024-home.jpg',
+      realPhoto: 'assets/kits/national/history/RUS/rus-2024-home.webp?v=20261227u17',
       collarLabel: 'Cổ tròn trắng • Họa tiết lông Chim Lửa (Zhar-Ptitsa) tỏa tâm & quốc huy vàng kim',
       material: 'Polyester vi sợi thoáng khí thấm hút mồ hôi (Jögel)',
       story: 'Mẫu áo đấu sân nhà chính thức đầu tiên của Đội tuyển Nga do thương hiệu nội địa Jögel sản xuất năm 2024. Thiết kế mang tên "Chim Lửa" (Zhar-Ptitsa) lấy cảm hứng từ truyền thuyết dân gian Nga với họa tiết cánh lông tỏa tròn từ chính giữa ngực trên nền đỏ rực, phối cổ tròn và viền tay áo trắng tinh tế.'
@@ -102,7 +102,7 @@
       title: 'Nga 2022 — Áo Đấu Sân Nhà (Adidas • Không phát hành)', brandName: 'Adidas',
       tournament: 'Không phát hành (Bị hủy vì lý do chính trị 2022)', legendName: 'GOLOVIN', legendNumber: '17',
       primary: '#C81D25', secondary: '#FFFFFF', accent: '#D4AF37', shorts: '#FFFFFF',
-      realPhoto: 'assets/real-photos/history/RUS/rus-2022-home.jpg',
+      realPhoto: 'assets/kits/national/history/RUS/rus-2022-home.webp?v=20261227u17',
       collarLabel: 'Cổ tròn trắng (phom Adidas 2022) • 3 sọc vai & bo tay trắng, vân dệt caro chìm (Chưa từng phát hành)',
       material: 'Adidas HEAT.RDY (Authentic) / AEROREADY (Replica) · 100% polyester tái chế',
       story: 'Mẫu áo đấu sân nhà dự kiến năm 2022 của Đội tuyển Nga do Adidas thiết kế trên phom chuẩn World Cup 2022 với sắc đỏ truyền thống, vân dệt ô chìm, logo Adidas 3 vạch mới không chữ cùng cổ tròn, bo tay và đường sườn trắng. Tuy nhiên, chiếc áo này không bao giờ được phát hành chính thức hay sử dụng thi đấu do các biến động chính trị năm 2022 khiến FIFA/UEFA đình chỉ ĐT Nga và Adidas chấm dứt hợp đồng tài trợ.'
@@ -112,7 +112,7 @@
       title: 'Moldova 2022 — Áo thứ ba (Jako)', brandName: 'Jako',
       tournament: 'UEFA Nations League & Vòng loại EURO (2022–2024)', legendName: 'NICOLAESCU', legendNumber: '9',
       primary: '#C81D25', secondary: '#FFFFFF', accent: '#8F141B', shorts: '#C81D25',
-      realPhoto: 'assets/cutouts/world/MDA-2022-third.webp',
+      realPhoto: 'assets/kits/national/world/MDA-2022-third.webp',
       collarLabel: 'Cổ chữ V viền trắng • Họa tiết Cây Sự Sống (Pomul Vieții) in chìm toàn thân & dải thổ cẩm trắng dọc sườn/bo tay (Jako)',
       material: 'JAKO Keep Dry · 100% polyester tái chế vi sợi thoát ẩm nhanh',
       story: 'Mẫu áo đấu thứ ba giai đoạn 2022–2024 của Đội tuyển Moldova do Jako thiết kế với sắc đỏ rực rỡ thuộc bộ sưu tập ba màu quốc kỳ (Xanh – Vàng – Đỏ). Toàn thân áo phủ họa tiết dân gian truyền thống "Cây Sự Sống" (Pomul Vieții) in chìm, phối dải hoa văn thổ cẩm trắng chạy dọc hai bên sườn và cổ tay áo, nổi bật cùng quốc huy đại bàng Moldova trên ngực phải, huy hiệu FMF bên trái và chữ JAKO ở chính giữa.'
@@ -122,7 +122,7 @@
       title: 'Iran 2023 — Vô địch CAFA Nations Cup (Majid)', brandName: 'Majid',
       tournament: 'Vô địch CAFA Nations Cup 2023',
       primary: '#C81E2B', secondary: '#FFFFFF', accent: '#1E8A4C',
-      realPhoto: 'assets/cutouts/tournaments/IRN-2023-cafa.webp?v=20261229champ1',
+      realPhoto: 'assets/kits/national/tournaments/IRN-2023-cafa.webp?v=20261229champ1',
       collarLabel: 'Cổ tròn viền xanh lá – trắng • Tay áo họa tiết báo săn Ba Tư',
       material: 'Polyester vi sợi thoáng khí thấm hút mồ hôi (Majid)',
       story: 'Mẫu áo đỏ sân khách của ĐT Iran do Majid sản xuất, mặc trong chiến dịch vô địch CAFA Nations Cup 2023 (thắng Uzbekistan 1–0 ở chung kết tại Tashkent, Sardar Azmoun ghi bàn quyết định).'
