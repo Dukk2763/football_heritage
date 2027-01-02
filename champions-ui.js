@@ -612,6 +612,37 @@
     const clubCnt = tours.filter((t) => t.group === 'club').length;
     const scopeTotalEditions = allItems.filter((x) => (state.scope === 'national' ? !x.isClub : state.scope === 'club' ? x.isClub : true)).length;
 
+    const renderTourChip = (t) => {
+      const years = allItems.filter((x) => x.tour === t.id).map((x) => parseInt(x.year, 10)).filter(Number.isFinite);
+      const cnt = years.length;
+      const cls = t.group === 'club' ? 'is-club' : 'is-nat';
+      return `<button class="chip ${cls} ${state.tour === t.id ? 'active' : ''}" data-ctour="${esc(t.id)}"><i class="ch-chip-dot" aria-hidden="true"></i>${esc(t.short)} (${cnt} kỳ${cnt && !t.isClub ? ` · ${Math.min(...years)}–${Math.max(...years)}` : ''})</button>`;
+    };
+    const natVis = visTours.filter((t) => t.group !== 'club');
+    const clubVis = visTours.filter((t) => t.group === 'club');
+    const tourFiltersHtml = (state.scope === 'ALL' && natVis.length && clubVis.length)
+      ? `
+        <div class="ch-tour-group is-nat">
+          <span class="ch-tg-label">ĐTQG (${natVis.length})</span>
+          <div class="ch-tg-pills">
+            <button class="chip is-all ${state.tour === 'ALL' ? 'active' : ''}" data-ctour="ALL">Tất cả (${scopeTotalEditions})</button>
+            ${natVis.map(renderTourChip).join('')}
+          </div>
+        </div>
+        <div class="ch-tour-group is-club">
+          <span class="ch-tg-label">Cúp CLB (${clubVis.length})</span>
+          <div class="ch-tg-pills">
+            ${clubVis.map(renderTourChip).join('')}
+          </div>
+        </div>`
+      : `
+        <div class="ch-tour-group ${state.scope === 'club' ? 'is-club' : 'is-nat'}">
+          <div class="ch-tg-pills">
+            <button class="chip is-all ${state.tour === 'ALL' ? 'active' : ''}" data-ctour="ALL">Tất cả (${scopeTotalEditions})</button>
+            ${visTours.map(renderTourChip).join('')}
+          </div>
+        </div>`;
+
     root.innerHTML = `
       <div class="ch-toolbar">
         <div class="ch-scope-row" id="chScopeTabs">
@@ -622,16 +653,11 @@
 
         <details class="mob-drop-list" ${window.innerWidth > 680 ? 'open' : ''}>
           <summary class="mob-drop-toggle">
-            <span>🏆 Chọn giải đấu: <strong>${esc(activeTourObj ? activeTourObj.short : `Tất cả (${scopeTotalEditions})`)}</strong></span>
+            <span>Chọn giải đấu: <strong>${esc(activeTourObj ? activeTourObj.short : `Tất cả (${scopeTotalEditions})`)}</strong></span>
             <span class="mob-drop-arrow">▾</span>
           </summary>
-          <div class="filter-group" id="chTourFilters">
-            <button class="chip ${state.tour === 'ALL' ? 'active' : ''}" data-ctour="ALL">Tất cả (${scopeTotalEditions})</button>
-            ${visTours.map((t) => {
-              const years = allItems.filter(x=>x.tour===t.id).map(x=>parseInt(x.year,10)).filter(Number.isFinite);
-              const cnt = years.length;
-              return `<button class="chip ${state.tour === t.id ? 'active' : ''}" data-ctour="${esc(t.id)}">${esc(t.short)} (${cnt} kỳ${cnt && !t.isClub ? ` · ${Math.min(...years)}–${Math.max(...years)}` : ''})</button>`;
-            }).join('')}
+          <div class="filter-group ch-tour-groups" id="chTourFilters">
+            ${tourFiltersHtml}
           </div>
         </details>
 
@@ -650,7 +676,7 @@
 
       <div class="ch-leaderboard">
         <div class="ch-lb-head">
-          <strong>🏅 Bảng vàng thành tích ${activeTourObj ? activeTourObj.name : (state.scope === 'club' ? 'Các Cúp CLB' : state.scope === 'national' ? 'Các Cúp ĐTQG' : 'Tất cả giải đấu')}</strong>
+          <strong>Bảng vàng thành tích ${activeTourObj ? activeTourObj.name : (state.scope === 'club' ? 'Các Cúp CLB' : state.scope === 'national' ? 'Các Cúp ĐTQG' : 'Tất cả giải đấu')}</strong>
           <small class="muted">(Bấm vào đội bóng để lọc các kỳ vô địch)</small>
         </div>
         <div class="ch-leaders-row" id="chLeadersRow">
