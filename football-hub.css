@@ -5245,17 +5245,17 @@ button.mv-line-card.is-clickable.active small {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 2px 9px;
-  border-radius: 999px;
-  font-size: 0.71rem;
+  padding: 3px 10px;
+  border-radius: 14px;
+  font-size: 0.72rem;
   font-weight: 800;
+  line-height: 1.35;
   background: rgba(245, 196, 81, 0.18);
   border: 1px solid rgba(245, 196, 81, 0.55);
   color: #fde047;
-  white-space: nowrap;
-  max-width: 240px;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  max-width: 100%;
+  word-break: break-word;
 }
 .tm-bet-pill.is-won {
   background: rgba(16, 185, 129, 0.2);

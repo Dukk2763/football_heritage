@@ -8131,6 +8131,9 @@ textarea {
   border-color: rgba(15, 23, 42, 0.13);
   color: #0f172a;
 }
+:root[data-theme="light"] .cm-prog-bar {
+  background: rgba(15, 23, 42, 0.12);
+}
 :root[data-theme="light"] .fm-kit-vis,
 :root[data-theme="light"] .spec-box,
 :root[data-theme="light"] .photo-studio-box,

@@ -1027,7 +1027,7 @@
             <img loading="lazy" class="evo-crest" src="${esc(country.federationCrest)}" alt="" />
             <div>
               <span class="eyebrow">THANH TRƯỢT TIẾN HÓA ÁO ĐẤU (${esc(kLbl(kits[0]))} → ${esc(kLbl(kits[kits.length - 1]))})</span>
-              <h2>${esc(country.flag)} Tiến Hóa Áo Đấu ${country.isClub ? 'CLB' : 'ĐTQG'} ${esc(country.name)}</h2>
+              <h2>Tiến Hóa Áo Đấu ${country.isClub ? 'CLB' : 'ĐTQG'} ${esc(country.name)}</h2>
             </div>
           </div>
           <div style="display:flex;gap:8px;align-items:center;">

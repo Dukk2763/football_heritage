@@ -185,10 +185,10 @@
       </div>
 
       <div class="cm-closet-kpis">
-        <div class="cm-kpi"><strong>${closet.owned.length}</strong><span>✅ Mẫu áo đã sở hữu</span></div>
-        <div class="cm-kpi"><strong>${closet.wishlist.length}</strong><span>❤️ Mẫu áo muốn mua</span></div>
-        <div class="cm-kpi"><strong>${progress.filter((p) => p.owned > 0).length}</strong><span>🌍 Đội tuyển đang sưu tầm</span></div>
-        <div class="cm-kpi"><strong>${allKits.length}</strong><span>👕 Tổng kho bảo tàng</span></div>
+        <div class="cm-kpi"><strong>${closet.owned.length}</strong><span>Mẫu áo đã sở hữu</span></div>
+        <div class="cm-kpi"><strong>${closet.wishlist.length}</strong><span>Mẫu áo muốn mua</span></div>
+        <div class="cm-kpi"><strong>${progress.filter((p) => p.owned > 0).length}</strong><span>Đội tuyển đang sưu tầm</span></div>
+        <div class="cm-kpi"><strong>${allKits.length}</strong><span>Tổng kho bảo tàng</span></div>
       </div>
 
       ${progress.length ? `
@@ -198,11 +198,11 @@
             ${progress.map((p) => `
               <div class="cm-prog-card">
                 <div class="cm-prog-top">
-                  <span>${esc(p.flag)} <strong>${esc(p.name)}</strong></span>
+                  <span><strong>${esc(p.name)}</strong></span>
                   <span class="gold-text"><strong>${p.owned}/${p.total}</strong> mẫu (${p.pct}%)</span>
                 </div>
                 <div class="cm-prog-bar"><i style="width:${Math.max(4, p.pct)}%"></i></div>
-                ${p.wish > 0 ? `<small class="muted">❤️ Đang muốn mua thêm ${p.wish} mẫu</small>` : ''}
+                ${p.wish > 0 ? `<small class="muted">Đang muốn mua thêm ${p.wish} mẫu</small>` : ''}
               </div>`).join('')}
           </div>
         </div>` : ''}
