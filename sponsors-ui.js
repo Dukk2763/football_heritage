@@ -770,9 +770,10 @@
         score: getTeamPrestige(name, false, '', fifaMap)
       }));
       const byAchievement = (a, z) => z.score - a.score || z.count - a.count || a.name.localeCompare(z.name, 'vi');
-      // Thẻ ngoài ưu tiên đội đang mặc hãng này năm 2026 (xếp theo tổng thành tích lịch sử), thiếu mới lấp từ lịch sử
+      // Thẻ ngoài ưu tiên đội đang mặc hãng này năm 2026, xếp ĐTQG trước rồi mới đến CLB (theo tổng thành tích lịch sử), thiếu mới lấp từ lịch sử
       const by2026ThenAchievement = (a, z) =>
         (z.current2026 ? 1 : 0) - (a.current2026 ? 1 : 0) ||
+        (z.isNation ? 1 : 0) - (a.isNation ? 1 : 0) ||
         z.score - a.score ||
         z.count - a.count ||
         a.name.localeCompare(z.name, 'vi');
