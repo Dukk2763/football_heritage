@@ -17229,7 +17229,7 @@
         {
           "teamId": "vnm-namdinh",
           "name": "Thép Xanh Nam Định",
-          "logo": "assets/club-crests/vn-adv-thep-xanh-nam-dinh.webp",
+          "logo": "assets/clubs/crests/vn-adv-thep-xanh-nam-dinh.webp",
           "ll": [
             20.43,
             106.17
@@ -17288,7 +17288,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/thep-xanh-nam-dinh/thep-xanh-nam-dinh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/thep-xanh-nam-dinh/thep-xanh-nam-dinh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17296,7 +17296,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/thep-xanh-nam-dinh/thep-xanh-nam-dinh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/thep-xanh-nam-dinh/thep-xanh-nam-dinh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17304,7 +17304,7 @@
         {
           "teamId": "vnm-cahn",
           "name": "Công An Hà Nội",
-          "logo": "assets/club-crests/vn-adv-cong-an-ha-noi.webp",
+          "logo": "assets/clubs/crests/vn-adv-cong-an-ha-noi.webp",
           "ll": [
             21.03,
             105.83
@@ -17359,7 +17359,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Mizuno",
-              "photo": "assets/real-photos/vn-clubs/cong-an-ha-noi/cong-an-ha-noi-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/cong-an-ha-noi/cong-an-ha-noi-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17367,7 +17367,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Mizuno",
-              "photo": "assets/real-photos/vn-clubs/cong-an-ha-noi/cong-an-ha-noi-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/cong-an-ha-noi/cong-an-ha-noi-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17375,7 +17375,7 @@
         {
           "teamId": "vnm-hanoi",
           "name": "Hà Nội FC",
-          "logo": "assets/club-crests/vn-adv-ha-noi.webp",
+          "logo": "assets/clubs/crests/vn-adv-ha-noi.webp",
           "ll": [
             21.03,
             105.83
@@ -17422,7 +17422,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Adidas",
-              "photo": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hanoi-fc/ha-noi-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17430,7 +17430,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Adidas",
-              "photo": "assets/real-photos/vn-clubs/hanoi-fc/ha-noi-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hanoi-fc/ha-noi-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17438,7 +17438,7 @@
         {
           "teamId": "vnm-ninhbinh",
           "name": "Ninh Bình FC",
-          "logo": "assets/club-crests/vn-adv-ninh-binh.webp",
+          "logo": "assets/clubs/crests/vn-adv-ninh-binh.webp",
           "ll": [
             20.25,
             105.97
@@ -17481,7 +17481,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Grand Sport",
-              "photo": "assets/real-photos/vn-clubs/phu-dong-ninh-binh/ninh-binh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-dong-ninh-binh/ninh-binh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17489,7 +17489,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Grand Sport",
-              "photo": "assets/real-photos/vn-clubs/phu-dong-ninh-binh/ninh-binh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-dong-ninh-binh/ninh-binh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17497,7 +17497,7 @@
         {
           "teamId": "vnm-slna",
           "name": "Sông Lam Nghệ An",
-          "logo": "assets/club-crests/vn-adv-song-lam-nghe-an.webp",
+          "logo": "assets/clubs/crests/vn-adv-song-lam-nghe-an.webp",
           "ll": [
             18.68,
             105.68
@@ -17548,7 +17548,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/song-lam-nghe-an/song-lam-nghe-an-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/song-lam-nghe-an/song-lam-nghe-an-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17556,7 +17556,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/song-lam-nghe-an/song-lam-nghe-an-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/song-lam-nghe-an/song-lam-nghe-an-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17564,7 +17564,7 @@
         {
           "teamId": "vnm-haiphong",
           "name": "Hải Phòng FC",
-          "logo": "assets/club-crests/vn-hai-phong-crest.webp",
+          "logo": "assets/clubs/crests/vn-hai-phong-crest.webp",
           "ll": [
             20.85,
             106.69
@@ -17619,7 +17619,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/hai-phong/hai-phong-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hai-phong/hai-phong-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17627,7 +17627,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/hai-phong/hai-phong-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hai-phong/hai-phong-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17635,7 +17635,7 @@
         {
           "teamId": "vnm-thanhhoa",
           "name": "Đông Á Thanh Hóa",
-          "logo": "assets/club-crests/vn-adv-thanh-hoa.webp",
+          "logo": "assets/clubs/crests/vn-adv-thanh-hoa.webp",
           "ll": [
             19.81,
             105.78
@@ -17678,7 +17678,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/dong-a-thanh-hoa/thanh-hoa-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-a-thanh-hoa/thanh-hoa-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17686,7 +17686,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/dong-a-thanh-hoa/thanh-hoa-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-a-thanh-hoa/thanh-hoa-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17694,7 +17694,7 @@
         {
           "teamId": "vnm-hatinh",
           "name": "Hồng Lĩnh Hà Tĩnh",
-          "logo": "assets/club-crests/vn-adv-hong-linh-ha-tinh.webp",
+          "logo": "assets/clubs/crests/vn-adv-hong-linh-ha-tinh.webp",
           "ll": [
             18.34,
             105.9
@@ -17729,7 +17729,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Grand Sport",
-              "photo": "assets/real-photos/vn-clubs/hong-linh-ha-tinh/hong-linh-ha-tinh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hong-linh-ha-tinh/hong-linh-ha-tinh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17737,7 +17737,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Grand Sport",
-              "photo": "assets/real-photos/vn-clubs/hong-linh-ha-tinh/hong-linh-ha-tinh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hong-linh-ha-tinh/hong-linh-ha-tinh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17745,7 +17745,7 @@
         {
           "teamId": "vnm-bacninh",
           "name": "Bắc Ninh FC",
-          "logo": "assets/club-crests/vn-adv-bac-ninh.webp",
+          "logo": "assets/clubs/crests/vn-adv-bac-ninh.webp",
           "ll": [
             21.18,
             106.07
@@ -17780,7 +17780,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/bac-ninh/bac-ninh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/bac-ninh/bac-ninh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17788,7 +17788,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/bac-ninh/bac-ninh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/bac-ninh/bac-ninh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17796,7 +17796,7 @@
         {
           "teamId": "vnm-catphcm",
           "name": "Công An TP. Hồ Chí Minh",
-          "logo": "assets/club-crests/vn-adv-cong-an-tp-ho-chi-minh.webp",
+          "logo": "assets/clubs/crests/vn-adv-cong-an-tp-ho-chi-minh.webp",
           "ll": [
             10.76,
             106.66
@@ -17851,7 +17851,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/cong-an-tphcm/cong-an-tp-ho-chi-minh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/cong-an-tphcm/cong-an-tp-ho-chi-minh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17859,7 +17859,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/cong-an-tphcm/cong-an-tp-ho-chi-minh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/cong-an-tphcm/cong-an-tp-ho-chi-minh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17867,7 +17867,7 @@
         {
           "teamId": "vnm-danang",
           "name": "SHB Đà Nẵng",
-          "logo": "assets/club-crests/vn-adv-shb-da-nang.webp",
+          "logo": "assets/clubs/crests/vn-adv-shb-da-nang.webp",
           "ll": [
             15.99926,
             108.22335
@@ -17930,7 +17930,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/shb-da-nang/shb-da-nang-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/shb-da-nang/shb-da-nang-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -17938,7 +17938,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/shb-da-nang/shb-da-nang-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/shb-da-nang/shb-da-nang-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -17946,7 +17946,7 @@
         {
           "teamId": "vnm-hagl",
           "name": "Hoàng Anh Gia Lai",
-          "logo": "assets/club-crests/vn-adv-hoang-anh-gia-lai.webp",
+          "logo": "assets/clubs/crests/vn-adv-hoang-anh-gia-lai.webp",
           "ll": [
             13.98,
             108
@@ -17997,7 +17997,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Motive",
-              "photo": "assets/real-photos/vn-clubs/hoang-anh-gia-lai/hoang-anh-gia-lai-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hoang-anh-gia-lai/hoang-anh-gia-lai-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18005,7 +18005,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Motive",
-              "photo": "assets/real-photos/vn-clubs/hoang-anh-gia-lai/hoang-anh-gia-lai-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hoang-anh-gia-lai/hoang-anh-gia-lai-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18013,7 +18013,7 @@
         {
           "teamId": "vnm-viettel",
           "name": "Thể Công - Viettel",
-          "logo": "assets/club-crests/vn-adv-the-cong-viettel.webp",
+          "logo": "assets/clubs/crests/vn-adv-the-cong-viettel.webp",
           "ll": [
             21.03,
             105.83
@@ -18080,7 +18080,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Li-Ning",
-              "photo": "assets/real-photos/vn-clubs/the-cong-viettel/the-cong-viettel-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/the-cong-viettel/the-cong-viettel-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18088,7 +18088,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Li-Ning",
-              "photo": "assets/real-photos/vn-clubs/the-cong-viettel/the-cong-viettel-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/the-cong-viettel/the-cong-viettel-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18096,7 +18096,7 @@
         {
           "teamId": "vnm-dongnai",
           "name": "Thành phố Đồng Nai",
-          "logo": "assets/club-crests/vn-adv-thanh-pho-dong-nai.webp",
+          "logo": "assets/clubs/crests/vn-adv-thanh-pho-dong-nai.webp",
           "ll": [
             11.5318,
             106.8906
@@ -18135,7 +18135,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/dong-nai/thanh-pho-dong-nai-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-nai/thanh-pho-dong-nai-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18143,7 +18143,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/dong-nai/thanh-pho-dong-nai-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-nai/thanh-pho-dong-nai-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18159,7 +18159,7 @@
         {
           "teamId": "vnm-becamex-hcmc",
           "name": "Becamex TP. Hồ Chí Minh",
-          "logo": "assets/club-crests/vn-adv-becamex-tp-ho-chi-minh.webp",
+          "logo": "assets/clubs/crests/vn-adv-becamex-tp-ho-chi-minh.webp",
           "ll": [
             10.97184,
             106.67261
@@ -18204,7 +18204,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/becamex-binh-duong/becamex-tp-ho-chi-minh-2026-27-third.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/becamex-binh-duong/becamex-tp-ho-chi-minh-2026-27-third.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18212,7 +18212,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/becamex-binh-duong/becamex-tp-ho-chi-minh-2026-27-fourth.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/becamex-binh-duong/becamex-tp-ho-chi-minh-2026-27-fourth.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18220,7 +18220,7 @@
         {
           "teamId": "vnm-hcmc-fc",
           "name": "TP. Hồ Chí Minh FC",
-          "logo": "assets/club-crests/vn-adv-tp-ho-chi-minh.webp",
+          "logo": "assets/clubs/crests/vn-adv-tp-ho-chi-minh.webp",
           "ll": [
             10.508,
             107.1742
@@ -18276,7 +18276,7 @@
               "season": "26/27",
               "type": "Sân nhà #2",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/clb-tphcm/tp-ho-chi-minh-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/clb-tphcm/tp-ho-chi-minh-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18284,7 +18284,7 @@
               "season": "26/27",
               "type": "Sân khách #2",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/clb-tphcm/tp-ho-chi-minh-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/clb-tphcm/tp-ho-chi-minh-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18292,7 +18292,7 @@
         {
           "teamId": "vnm-vanhien",
           "name": "Đại học Văn Hiến",
-          "logo": "assets/club-crests/vn-adv-dai-hoc-van-hien.webp",
+          "logo": "assets/clubs/crests/vn-adv-dai-hoc-van-hien.webp",
           "ll": [
             10.7607,
             106.6633
@@ -18322,7 +18322,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/van-hien/dai-hoc-van-hien-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/van-hien/dai-hoc-van-hien-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18330,7 +18330,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/van-hien/dai-hoc-van-hien-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/van-hien/dai-hoc-van-hien-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18338,7 +18338,7 @@
         {
           "teamId": "vnm-binh-minh-sg",
           "name": "Bình Minh Sài Gòn",
-          "logo": "assets/club-crests/vn-adv-binh-minh-sai-gon.webp",
+          "logo": "assets/clubs/crests/vn-adv-binh-minh-sai-gon.webp",
           "ll": [
             10.7608,
             106.6632
@@ -18357,7 +18357,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/aurora-saigon/binh-minh-sai-gon-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/aurora-saigon/binh-minh-sai-gon-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18365,7 +18365,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/aurora-saigon/binh-minh-sai-gon-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/aurora-saigon/binh-minh-sai-gon-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18373,7 +18373,7 @@
         {
           "teamId": "vnm-cand-pvf",
           "name": "Công An Nhân Dân (PVF-CAND)",
-          "logo": "assets/club-crests/vn-adv-cong-an-nhan-dan.webp",
+          "logo": "assets/clubs/crests/vn-adv-cong-an-nhan-dan.webp",
           "ll": [
             20.92773,
             105.94546
@@ -18403,7 +18403,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/pvf-cand/cong-an-nhan-dan-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/pvf-cand/cong-an-nhan-dan-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18411,7 +18411,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/pvf-cand/cong-an-nhan-dan-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/pvf-cand/cong-an-nhan-dan-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18419,7 +18419,7 @@
         {
           "teamId": "vnm-hungyen",
           "name": "Hưng Yên FC",
-          "logo": "assets/club-crests/vn-adv-hung-yen.webp",
+          "logo": "assets/clubs/crests/vn-adv-hung-yen.webp",
           "ll": [
             20.65345,
             106.06645
@@ -18438,7 +18438,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/hung-yen/hung-yen-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hung-yen/hung-yen-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18446,7 +18446,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/hung-yen/hung-yen-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/hung-yen/hung-yen-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18454,7 +18454,7 @@
         {
           "teamId": "vnm-phutho",
           "name": "Xuân Thiện Phú Thọ",
-          "logo": "assets/club-crests/vn-adv-xuan-thien-phu-tho.webp",
+          "logo": "assets/clubs/crests/vn-adv-xuan-thien-phu-tho.webp",
           "ll": [
             21.31221,
             105.41327
@@ -18484,7 +18484,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/phu-tho/xuan-thien-phu-tho-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-tho/xuan-thien-phu-tho-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18492,7 +18492,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/phu-tho/xuan-thien-phu-tho-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-tho/xuan-thien-phu-tho-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18500,7 +18500,7 @@
         {
           "teamId": "vnm-thainguyen",
           "name": "Thái Nguyên FC",
-          "logo": "assets/club-crests/vn-adv-thai-nguyen.webp",
+          "logo": "assets/clubs/crests/vn-adv-thai-nguyen.webp",
           "ll": [
             21.62934,
             105.92323
@@ -18519,7 +18519,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/thai-nguyen/thai-nguyen-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/thai-nguyen/thai-nguyen-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18527,7 +18527,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/thai-nguyen/thai-nguyen-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/thai-nguyen/thai-nguyen-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18535,7 +18535,7 @@
         {
           "teamId": "vnm-hue",
           "name": "CLB Bóng đá Huế",
-          "logo": "assets/club-crests/vn-adv-hue.webp",
+          "logo": "assets/clubs/crests/vn-adv-hue.webp",
           "ll": [
             16.46379,
             107.57917
@@ -18571,7 +18571,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/clb-hue/hue-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/clb-hue/hue-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18579,7 +18579,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/clb-hue/hue-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/clb-hue/hue-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18587,7 +18587,7 @@
         {
           "teamId": "vnm-quynhon",
           "name": "Quy Nhơn United",
-          "logo": "assets/club-crests/vn-adv-quy-nhon-united.webp",
+          "logo": "assets/clubs/crests/vn-adv-quy-nhon-united.webp",
           "ll": [
             13.77417,
             109.22811
@@ -18631,7 +18631,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/quy-nhon-binh-dinh/quy-nhon-united-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quy-nhon-binh-dinh/quy-nhon-united-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18639,7 +18639,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/quy-nhon-binh-dinh/quy-nhon-united-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quy-nhon-binh-dinh/quy-nhon-united-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18647,7 +18647,7 @@
         {
           "teamId": "vnm-khanhhoa",
           "name": "Khatoco Khánh Hòa",
-          "logo": "assets/club-crests/vn-adv-khatoco-khanh-hoa.webp",
+          "logo": "assets/clubs/crests/vn-adv-khatoco-khanh-hoa.webp",
           "ll": [
             12.25043,
             109.19294
@@ -18677,7 +18677,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/khatoco-khanh-hoa/khatoco-khanh-hoa-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/khatoco-khanh-hoa/khatoco-khanh-hoa-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18685,7 +18685,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/khatoco-khanh-hoa/khatoco-khanh-hoa-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/khatoco-khanh-hoa/khatoco-khanh-hoa-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18693,7 +18693,7 @@
         {
           "teamId": "vnm-lamdong",
           "name": "Lâm Đồng FC",
-          "logo": "assets/club-crests/vn-adv-lam-dong.webp",
+          "logo": "assets/clubs/crests/vn-adv-lam-dong.webp",
           "ll": [
             11.95931,
             108.42776
@@ -18723,7 +18723,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/lam-dong/lam-dong-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/lam-dong/lam-dong-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18731,7 +18731,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/lam-dong/lam-dong-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/lam-dong/lam-dong-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18739,7 +18739,7 @@
         {
           "teamId": "vnm-longan",
           "name": "Long An FC",
-          "logo": "assets/club-crests/vn-adv-long-an.webp",
+          "logo": "assets/clubs/crests/vn-adv-long-an.webp",
           "ll": [
             10.66667,
             106.16667
@@ -18791,7 +18791,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/long-an/long-an-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/long-an/long-an-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18799,7 +18799,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/long-an/long-an-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/long-an/long-an-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18807,7 +18807,7 @@
         {
           "teamId": "vnm-cantho",
           "name": "Thép Cần Thơ",
-          "logo": "assets/club-crests/vn-adv-thep-can-tho.webp",
+          "logo": "assets/clubs/crests/vn-adv-thep-can-tho.webp",
           "ll": [
             10.04889,
             105.78889
@@ -18832,7 +18832,7 @@
               "season": "26/27",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/can-tho/thep-can-tho-2026-27-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/can-tho/thep-can-tho-2026-27-home.webp?v=20261218vn",
               "label": "Sân nhà 26/27"
             },
             "away": {
@@ -18840,7 +18840,7 @@
               "season": "26/27",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/can-tho/thep-can-tho-2026-27-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/can-tho/thep-can-tho-2026-27-away.webp?v=20261218vn",
               "label": "Sân khách 26/27"
             }
           }
@@ -18856,7 +18856,7 @@
         {
           "teamId": "vnm-quangninh",
           "name": "Quảng Ninh FC",
-          "logo": "assets/club-crests/vn-adv-quang-ninh.webp",
+          "logo": "assets/clubs/crests/vn-adv-quang-ninh.webp",
           "ll": [
             21.0086,
             107.2728
@@ -18886,7 +18886,7 @@
               "season": "25/26",
               "type": "Sân nhà",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/than-quang-ninh/quang-ninh-2025-26-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/than-quang-ninh/quang-ninh-2025-26-home.webp?v=20261218vn",
               "label": "Sân nhà 25/26"
             },
             "away": {
@@ -18894,7 +18894,7 @@
               "season": "25/26",
               "type": "Sân khách",
               "brand": "Kamito",
-              "photo": "assets/real-photos/vn-clubs/than-quang-ninh/quang-ninh-2025-26-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/than-quang-ninh/quang-ninh-2025-26-away.webp?v=20261218vn",
               "label": "Sân khách 25/26"
             }
           }
@@ -18902,7 +18902,7 @@
         {
           "teamId": "vnm-daklak",
           "name": "Đắk Lắk FC",
-          "logo": "assets/club-crests/vn-adv-dak-lak.webp",
+          "logo": "assets/clubs/crests/vn-adv-dak-lak.webp",
           "ll": [
             12.6777,
             108.04258
@@ -18938,7 +18938,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/dak-lak/dak-lak-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dak-lak/dak-lak-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -18946,7 +18946,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/dak-lak/dak-lak-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dak-lak/dak-lak-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -18954,7 +18954,7 @@
         {
           "teamId": "vnm-quangngai",
           "name": "Quảng Ngãi FC",
-          "logo": "assets/club-crests/vn-adv-quang-ngai.webp",
+          "logo": "assets/clubs/crests/vn-adv-quang-ngai.webp",
           "ll": [
             15.11146,
             108.79173
@@ -18990,7 +18990,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Aura Revive",
-              "photo": "assets/real-photos/vn-clubs/quang-ngai/quang-ngai-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quang-ngai/quang-ngai-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -18998,7 +18998,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Aura Revive",
-              "photo": "assets/real-photos/vn-clubs/quang-ngai/quang-ngai-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quang-ngai/quang-ngai-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19006,7 +19006,7 @@
         {
           "teamId": "vnm-vinhlong",
           "name": "Vĩnh Long FC",
-          "logo": "assets/club-crests/vn-adv-vinh-long.webp",
+          "logo": "assets/clubs/crests/vn-adv-vinh-long.webp",
           "ll": [
             10.24644,
             105.95858
@@ -19042,7 +19042,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Vina Authentic",
-              "photo": "assets/real-photos/vn-clubs/vinh-long/vinh-long-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/vinh-long/vinh-long-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19050,7 +19050,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Vina Authentic",
-              "photo": "assets/real-photos/vn-clubs/vinh-long/vinh-long-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/vinh-long/vinh-long-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19058,7 +19058,7 @@
         {
           "teamId": "vnm-tayninh",
           "name": "Tây Ninh FC",
-          "logo": "assets/club-crests/vn-adv-tay-ninh.webp",
+          "logo": "assets/clubs/crests/vn-adv-tay-ninh.webp",
           "ll": [
             11.31148,
             106.06657
@@ -19094,7 +19094,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Just Play",
-              "photo": "assets/real-photos/vn-clubs/tay-ninh/tay-ninh-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tay-ninh/tay-ninh-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19102,7 +19102,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Just Play",
-              "photo": "assets/real-photos/vn-clubs/tay-ninh/tay-ninh-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tay-ninh/tay-ninh-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19110,7 +19110,7 @@
         {
           "teamId": "vnm-phudong-bn",
           "name": "Phù Đổng Bắc Ninh",
-          "logo": "assets/club-crests/vn-adv-phu-dong.webp",
+          "logo": "assets/clubs/crests/vn-adv-phu-dong.webp",
           "ll": [
             21.1167,
             105.9592
@@ -19154,7 +19154,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "VLOOP",
-              "photo": "assets/real-photos/vn-clubs/phu-dong-ninh-binh/phu-dong-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-dong-ninh-binh/phu-dong-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19162,7 +19162,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "VLOOP",
-              "photo": "assets/real-photos/vn-clubs/phu-dong-ninh-binh/phu-dong-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/phu-dong-ninh-binh/phu-dong-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19170,7 +19170,7 @@
         {
           "teamId": "vnm-pvf-acad",
           "name": "Học viện Bóng đá PVF",
-          "logo": "assets/club-crests/vn-adv-pvf.webp",
+          "logo": "assets/clubs/crests/vn-adv-pvf.webp",
           "ll": [
             20.9288,
             105.9465
@@ -19234,7 +19234,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/pvf-acad/pvf-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/pvf-acad/pvf-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19242,7 +19242,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/pvf-acad/pvf-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/pvf-acad/pvf-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19250,7 +19250,7 @@
         {
           "teamId": "vnm-mekong-ct",
           "name": "Mê Kông Cần Thơ",
-          "logo": "assets/club-crests/vn-adv-me-kong-can-tho.webp",
+          "logo": "assets/clubs/crests/vn-adv-me-kong-can-tho.webp",
           "ll": [
             10.0498,
             105.7902
@@ -19286,7 +19286,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/mekong-ct/me-kong-can-tho-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/mekong-ct/me-kong-can-tho-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19294,7 +19294,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/mekong-ct/me-kong-can-tho-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/mekong-ct/me-kong-can-tho-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19302,7 +19302,7 @@
         {
           "teamId": "vnm-tggd",
           "name": "Trường Giang - Gia Định",
-          "logo": "assets/club-crests/vn-adv-truong-giang-gia-dinh.webp",
+          "logo": "assets/clubs/crests/vn-adv-truong-giang-gia-dinh.webp",
           "ll": [
             10.90594,
             106.58389
@@ -19332,7 +19332,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Habrix",
-              "photo": "assets/real-photos/vn-clubs/tggd/truong-giang-gia-dinh-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tggd/truong-giang-gia-dinh-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19340,7 +19340,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Habrix",
-              "photo": "assets/real-photos/vn-clubs/tggd/truong-giang-gia-dinh-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tggd/truong-giang-gia-dinh-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19348,7 +19348,7 @@
         {
           "teamId": "vnm-danang-b",
           "name": "Trẻ SHB Đà Nẵng",
-          "logo": "assets/club-crests/vn-adv-tre-shb-da-nang.webp",
+          "logo": "assets/clubs/crests/vn-adv-tre-shb-da-nang.webp",
           "ll": [
             15.56,
             108.50667
@@ -19412,7 +19412,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/tre-da-nang/tre-shb-da-nang-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-da-nang/tre-shb-da-nang-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19420,7 +19420,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/tre-da-nang/tre-shb-da-nang-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-da-nang/tre-shb-da-nang-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19428,7 +19428,7 @@
         {
           "teamId": "vnm-cahn-b",
           "name": "Trẻ Công An Hà Nội",
-          "logo": "assets/club-crests/vn-adv-tre-cong-an-ha-noi.webp",
+          "logo": "assets/clubs/crests/vn-adv-tre-cong-an-ha-noi.webp",
           "ll": [
             20.9415,
             105.8458
@@ -19484,7 +19484,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tre-cahn/tre-cong-an-ha-noi-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-cahn/tre-cong-an-ha-noi-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19492,7 +19492,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tre-cahn/tre-cong-an-ha-noi-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-cahn/tre-cong-an-ha-noi-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19500,7 +19500,7 @@
         {
           "teamId": "vnm-tthl-hatinh",
           "name": "TTHL&TĐTDTT Hà Tĩnh",
-          "logo": "assets/club-crests/vn-adv-tthl-tdtdtt-ha-tinh.webp",
+          "logo": "assets/clubs/crests/vn-adv-tthl-tdtdtt-ha-tinh.webp",
           "ll": [
             18.3385,
             105.9065
@@ -19519,7 +19519,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tthl-tdtdtt-ha-tinh/tthl-tdtdtt-ha-tinh-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tthl-tdtdtt-ha-tinh/tthl-tdtdtt-ha-tinh-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19527,7 +19527,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tthl-tdtdtt-ha-tinh/tthl-tdtdtt-ha-tinh-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tthl-tdtdtt-ha-tinh/tthl-tdtdtt-ha-tinh-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19542,7 +19542,7 @@
         {
           "teamId": "vnm-angiang",
           "name": "An Giang",
-          "logo": "assets/club-crests/vn-adv-an-giang.webp",
+          "logo": "assets/clubs/crests/vn-adv-an-giang.webp",
           "ll": [
             9.9922,
             105.0886
@@ -19567,7 +19567,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "CP Sport",
-              "photo": "assets/real-photos/vn-clubs/an-giang/an-giang-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/an-giang/an-giang-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19575,7 +19575,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "CP Sport",
-              "photo": "assets/real-photos/vn-clubs/an-giang/an-giang-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/an-giang/an-giang-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19583,7 +19583,7 @@
         {
           "teamId": "vnm-binhdinh-hb",
           "name": "Bình Định",
-          "logo": "assets/club-crests/vn-adv-binh-dinh.webp",
+          "logo": "assets/clubs/crests/vn-adv-binh-dinh.webp",
           "ll": [
             13.7752,
             109.2248
@@ -19602,7 +19602,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "HT Sport",
-              "photo": "assets/real-photos/vn-clubs/quy-nhon-binh-dinh/binh-dinh-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quy-nhon-binh-dinh/binh-dinh-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19610,7 +19610,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "HT Sport",
-              "photo": "assets/real-photos/vn-clubs/quy-nhon-binh-dinh/binh-dinh-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/quy-nhon-binh-dinh/binh-dinh-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19618,7 +19618,7 @@
         {
           "teamId": "vnm-dongnai-hb",
           "name": "Đồng Nai FC",
-          "logo": "assets/club-crests/vn-adv-dong-nai.webp",
+          "logo": "assets/clubs/crests/vn-adv-dong-nai.webp",
           "ll": [
             10.9608,
             106.8615
@@ -19637,7 +19637,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/dong-nai/dong-nai-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-nai/dong-nai-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19645,7 +19645,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/dong-nai/dong-nai-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-nai/dong-nai-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19653,7 +19653,7 @@
         {
           "teamId": "vnm-dongthap",
           "name": "Đồng Tháp",
-          "logo": "assets/club-crests/vn-adv-dong-thap.webp",
+          "logo": "assets/clubs/crests/vn-adv-dong-thap.webp",
           "ll": [
             10.4632,
             105.6368
@@ -19682,7 +19682,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/dong-thap/dong-thap-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-thap/dong-thap-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19690,7 +19690,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/dong-thap/dong-thap-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/dong-thap/dong-thap-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19698,7 +19698,7 @@
         {
           "teamId": "vnm-hanoi-bulls",
           "name": "Hà Nội Bulls",
-          "logo": "assets/club-crests/vn-adv-ha-noi-bulls.webp",
+          "logo": "assets/clubs/crests/vn-adv-ha-noi-bulls.webp",
           "ll": [
             21.0692,
             105.8055
@@ -19717,7 +19717,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/ha-noi-bulls/ha-noi-bulls-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/ha-noi-bulls/ha-noi-bulls-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19725,7 +19725,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/ha-noi-bulls/ha-noi-bulls-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/ha-noi-bulls/ha-noi-bulls-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19733,7 +19733,7 @@
         {
           "teamId": "vnm-hanoi-b",
           "name": "Hạng Ba Hà Nội",
-          "logo": "assets/club-crests/vn-adv-tre-ha-noi.webp",
+          "logo": "assets/clubs/crests/vn-adv-tre-ha-noi.webp",
           "ll": [
             20.9435,
             105.8478
@@ -19762,7 +19762,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/tre-ha-noi/hang-ba-ha-noi-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-ha-noi/hang-ba-ha-noi-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19770,7 +19770,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/tre-ha-noi/hang-ba-ha-noi-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tre-ha-noi/hang-ba-ha-noi-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19778,7 +19778,7 @@
         {
           "teamId": "vnm-hcm-united",
           "name": "Hồ Chí Minh United",
-          "logo": "assets/club-crests/vn-adv-ho-chi-minh-united.webp",
+          "logo": "assets/clubs/crests/vn-adv-ho-chi-minh-united.webp",
           "ll": [
             10.7795,
             106.6952
@@ -19797,7 +19797,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/aurora-saigon/ho-chi-minh-united-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/aurora-saigon/ho-chi-minh-united-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19805,7 +19805,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "CR Sport",
-              "photo": "assets/real-photos/vn-clubs/aurora-saigon/ho-chi-minh-united-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/aurora-saigon/ho-chi-minh-united-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19813,7 +19813,7 @@
         {
           "teamId": "vnm-stpfood-hcm",
           "name": "STPFood TP. HCM",
-          "logo": "assets/club-crests/vn-adv-stpfood-tp-hcm.webp",
+          "logo": "assets/clubs/crests/vn-adv-stpfood-tp-hcm.webp",
           "ll": [
             10.8055,
             106.6455
@@ -19832,7 +19832,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/stpfood-tp-hcm/stpfood-tp-hcm-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/stpfood-tp-hcm/stpfood-tp-hcm-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19840,7 +19840,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/stpfood-tp-hcm/stpfood-tp-hcm-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/stpfood-tp-hcm/stpfood-tp-hcm-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19848,7 +19848,7 @@
         {
           "teamId": "vnm-taymo-hanoi",
           "name": "Tây Mỗ - Hà Nội",
-          "logo": "assets/club-crests/vn-adv-tay-mo-ha-noi.webp",
+          "logo": "assets/clubs/crests/vn-adv-tay-mo-ha-noi.webp",
           "ll": [
             21.0025,
             105.7445
@@ -19867,7 +19867,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/tay-mo-ha-noi/tay-mo-ha-noi-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tay-mo-ha-noi/tay-mo-ha-noi-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19875,7 +19875,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Chính hãng CLB",
-              "photo": "assets/real-photos/vn-clubs/tay-mo-ha-noi/tay-mo-ha-noi-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tay-mo-ha-noi/tay-mo-ha-noi-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19883,7 +19883,7 @@
         {
           "teamId": "vnm-tthl-khanhhoa",
           "name": "Trung tâm HL&ĐTTT Khánh Hoà",
-          "logo": "assets/club-crests/vn-adv-trung-tam-hl-dttt-khanh-hoa.webp",
+          "logo": "assets/clubs/crests/vn-adv-trung-tam-hl-dttt-khanh-hoa.webp",
           "ll": [
             12.2485,
             109.1925
@@ -19902,7 +19902,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/trung-tam-hl-dttt-khanh-hoa/trung-tam-hl-dttt-khanh-hoa-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/trung-tam-hl-dttt-khanh-hoa/trung-tam-hl-dttt-khanh-hoa-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19910,7 +19910,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Demenino Sport",
-              "photo": "assets/real-photos/vn-clubs/trung-tam-hl-dttt-khanh-hoa/trung-tam-hl-dttt-khanh-hoa-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/trung-tam-hl-dttt-khanh-hoa/trung-tam-hl-dttt-khanh-hoa-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19918,7 +19918,7 @@
         {
           "teamId": "vnm-tttt2-ninhbinh",
           "name": "TTTT II Ninh Bình",
-          "logo": "assets/club-crests/vn-adv-tttt-ii-ninh-binh.webp",
+          "logo": "assets/clubs/crests/vn-adv-tttt-ii-ninh-binh.webp",
           "ll": [
             20.2545,
             105.9725
@@ -19937,7 +19937,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tttt-ii-ninh-binh/tttt-ii-ninh-binh-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tttt-ii-ninh-binh/tttt-ii-ninh-binh-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19945,7 +19945,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Jogarbola",
-              "photo": "assets/real-photos/vn-clubs/tttt-ii-ninh-binh/tttt-ii-ninh-binh-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/tttt-ii-ninh-binh/tttt-ii-ninh-binh-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }
@@ -19953,7 +19953,7 @@
         {
           "teamId": "vnm-vanxuan-dp",
           "name": "Vạn Xuân Đan Phượng",
-          "logo": "assets/club-crests/vn-adv-van-xuan-dan-phuong.webp",
+          "logo": "assets/clubs/crests/vn-adv-van-xuan-dan-phuong.webp",
           "ll": [
             21.0895,
             105.6695
@@ -19972,7 +19972,7 @@
               "season": "2026",
               "type": "Sân nhà",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-home.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-home.webp?v=20261218vn",
               "label": "Sân nhà 2026"
             },
             "away": {
@@ -19980,7 +19980,7 @@
               "season": "2026",
               "type": "Sân khách",
               "brand": "Wika",
-              "photo": "assets/real-photos/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-away.webp?v=20261218vn",
+              "photo": "assets/kits/vn-clubs/van-xuan-dan-phuong/van-xuan-dan-phuong-2026-away.webp?v=20261218vn",
               "label": "Sân khách 2026"
             }
           }

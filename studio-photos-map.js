@@ -15409,5 +15409,8 @@ window.STUDIO_DARK_MAP = {
   "assets/kits/national/tournaments/IND-1993-saff.webp": "assets/kits/national/tournaments/IND-1993-saff.webp",
   "assets/kits/national/tournaments/IND-2005-saff.webp": "assets/kits/national/tournaments/IND-2005-saff.webp",
   "assets/kits/national/tournaments/JPN-2025-eaff.webp": "assets/kits/national/tournaments/JPN-2025-eaff.webp",
-  "assets/kits/national/tournaments/SRI-1995-saff.webp": "assets/kits/national/tournaments/SRI-1995-saff.webp"
+  "assets/kits/national/tournaments/SRI-1995-saff.webp": "assets/kits/national/tournaments/SRI-1995-saff.webp",
+  "assets/cutouts/gemini143/w-png-2026-home.webp": "assets/kits/national/archive/gemini143__w-png-2026-home.webp",
+  "assets/real-photos/world/PNG-home.jpg": "assets/kits/national/archive/gemini143__w-png-2026-home.webp",
+  "assets/kits/national/archive/gemini143__w-png-2026-home.webp": "assets/kits/national/archive/gemini143__w-png-2026-home.webp"
 };
