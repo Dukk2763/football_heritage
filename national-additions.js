@@ -1044,7 +1044,7 @@
     'w-guy-2026-home': {
       "brandName": "Meyba",
       "title": "Guyana 2026 — Sân nhà (Meyba) · Ảnh dựng 3D",
-      "material": "Ảnh dựng 3D theo tư liệu năm 2026",
+      "material": "Polyester siêu nhẹ thoáng khí thi đấu hiện đại",
       "collarLabel": "Cổ chữ V",
       "story": "Áo sân nhà của Guyana mùa 2026 do Meyba sản xuất. Ngày 27/3/2026, Guyana thắng Dominica 2–0 tại CONCACAF Series. Tính riêng năm 2026 tại CONCACAF Series, đội thắng 2 trận."
     },

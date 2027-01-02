@@ -329,13 +329,13 @@
         </div>`;
 
       const playerPresets = [
-        ['messi', 'cristiano-ronaldo', '⚔️ Messi vs Ronaldo'],
-        ['pele', 'maradona', '👑 Pelé vs Maradona'],
-        ['yashin', 'gordon-banks', '🧤 Yashin vs Gordon Banks'],
-        ['maldini', 'carlos-alberto', '🛡 Maldini vs Carlos Alberto'],
-        ['frank-rijkaard', 'patrick-vieira', '⚙ Rijkaard vs Vieira'],
-        ['van-basten', 'ruud-van-nistelrooy', '🎯 Van Basten vs Van Nistelrooy'],
-        ['le-cong-vinh', 'son-heung-min', '🇻🇳 Công Vinh vs Son Heung-min']
+        ['messi', 'cristiano-ronaldo', 'Messi vs Ronaldo'],
+        ['pele', 'maradona', 'Pelé vs Maradona'],
+        ['yashin', 'gordon-banks', 'Yashin vs Gordon Banks'],
+        ['maldini', 'carlos-alberto', 'Maldini vs Carlos Alberto'],
+        ['frank-rijkaard', 'patrick-vieira', 'Rijkaard vs Vieira'],
+        ['van-basten', 'ruud-van-nistelrooy', 'Van Basten vs Van Nistelrooy'],
+        ['le-cong-vinh', 'son-heung-min', 'Công Vinh vs Son Heung-min']
       ].filter(([id1, id2]) => playerById.has(id1) && playerById.has(id2));
 
       const clubGoalsA = countLegendClubGoals(a);
@@ -344,10 +344,10 @@
       const uclB = countLegendContinentalCups(b);
 
       return `
-        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="muted" style="font-size:0.82rem;">So sánh trực diện danh hiệu, Quả Bóng Vàng, Cúp Châu Lục &amp; thống kê của <strong>${players.length}</strong> huyền thoại</span>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-            <button type="button" class="btn-gold btn-sm" id="btnRandomPlayersH2H">🎲 Ngẫu nhiên H2H</button>
+        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:14px;">
+          <span class="muted" style="font-size:0.84rem;">So sánh trực diện danh hiệu, Quả Bóng Vàng, Cúp Châu Lục &amp; thống kê của <strong>${players.length}</strong> huyền thoại</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="btn-gold btn-sm" id="btnRandomPlayersH2H">Ngẫu nhiên H2H</button>
             ${playerPresets.map(([id1, id2, lbl]) => `<button type="button" class="btn-ghost btn-sm" data-h2h-ppreset="${esc(id1)}|${esc(id2)}">${lbl}</button>`).join('')}
           </div>
         </div>
@@ -451,14 +451,14 @@
         </div>`;
 
       return `
-        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="muted" style="font-size:0.82rem;">Đối chiếu thành tích đối đầu trực tiếp từ năm 1872 &amp; bộ sưu tập cúp của <strong>211</strong> ĐTQG</span>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-            <button type="button" class="btn-gold btn-sm" id="btnRandomNationsH2H">🎲 Ngẫu nhiên H2H</button>
-            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="VIE|THA">🇻🇳 Việt Nam vs Thái Lan</button>
-            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="BRA|ARG">⚔️ Brazil vs Argentina</button>
-            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="GER|FRA">⚔️ Đức vs Pháp</button>
-            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="ESP|ENG">⚔️ Tây Ban Nha vs Anh</button>
+        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:14px;">
+          <span class="muted" style="font-size:0.84rem;">Đối chiếu thành tích đối đầu trực tiếp từ năm 1872 &amp; bộ sưu tập cúp của <strong>211</strong> ĐTQG</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="btn-gold btn-sm" id="btnRandomNationsH2H">Ngẫu nhiên H2H</button>
+            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="VIE|THA">Việt Nam vs Thái Lan</button>
+            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="BRA|ARG">Brazil vs Argentina</button>
+            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="GER|FRA">Đức vs Pháp</button>
+            <button type="button" class="btn-ghost btn-sm" data-h2h-npreset="ESP|ENG">Tây Ban Nha vs Anh</button>
           </div>
         </div>
         <div class="compare-selectors">
@@ -566,9 +566,9 @@
       }).filter(Boolean);
 
       return `
-        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="muted" style="font-size:0.82rem;">So sánh trực diện giá trị đội hình, ngôi sao đắt giá nhất, danh hiệu &amp; mẫu áo của <strong>${clubs.length.toLocaleString('vi-VN')}</strong> CLB</span>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:14px;">
+          <span class="muted" style="font-size:0.84rem;">So sánh trực diện giá trị đội hình, ngôi sao đắt giá nhất, danh hiệu &amp; mẫu áo của <strong>${clubs.length.toLocaleString('vi-VN')}</strong> CLB</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <button type="button" class="btn-gold btn-sm" id="btnRandomClubsH2H">Ngẫu nhiên H2H</button>
             ${presets.map(([id1, id2, lbl]) => `<button type="button" class="btn-ghost btn-sm" data-h2h-cpreset="${esc(id1)}|${esc(id2)}">${esc(lbl)}</button>`).join('')}
           </div>
@@ -676,9 +676,9 @@
       }).filter(Boolean);
 
       return `
-        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <span class="muted" style="font-size:0.82rem;">So sánh định giá thị trường, đỉnh cao sự nghiệp &amp; biểu đồ tăng trưởng 5 năm của <strong>${allP.length.toLocaleString('vi-VN')}</strong> cầu thủ</span>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <div class="kit-compare-toolbar h2h-sub-toolbar" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:14px;">
+          <span class="muted" style="font-size:0.84rem;">So sánh định giá thị trường, đỉnh cao sự nghiệp &amp; biểu đồ tăng trưởng 5 năm của <strong>${allP.length.toLocaleString('vi-VN')}</strong> cầu thủ</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <button type="button" class="btn-gold btn-sm" id="btnRandomMvPlayersH2H">Ngẫu nhiên H2H</button>
             ${presets.map(([id1, id2, lbl]) => `<button type="button" class="btn-ghost btn-sm" data-h2h-mvpreset="${esc(id1)}|${esc(id2)}">${esc(lbl)}</button>`).join('')}
           </div>

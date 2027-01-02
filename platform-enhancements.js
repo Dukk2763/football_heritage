@@ -631,7 +631,7 @@
       </div>
       <div class="gs-results" id="gsResults"></div>
       <div class="gs-foot">
-        <span>↑↓ Di chuyển · Enter để mở nhanh · Phím tắt <strong>Ctrl + K</strong></span>
+        <span>↑↓ Di chuyển · Enter để mở nhanh · Phím tắt <strong>Ctrl + F</strong></span>
         <span>Tìm xuyên suốt ${window.__FH_ALL_KITS.length.toLocaleString("vi-VN")} áo · 285 Cầu thủ · 169 kỳ giải · 111 BXH · 16 bóng · 18 sân</span>
       </div>
     </div>`;
@@ -1019,7 +1019,7 @@
   });
   gsInput.addEventListener('input', (e) => runGlobalSearch(e.target.value));
   document.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+    if ((e.ctrlKey || e.metaKey) && (e.key.toLowerCase() === 'f' || e.key.toLowerCase() === 'k')) {
       e.preventDefault();
       if (gsModal.classList.contains('hidden')) openGlobalSearch();
       else closeGlobalSearch();
