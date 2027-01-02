@@ -1065,8 +1065,8 @@ const server = http.createServer(async (req, res) => {
         const pretty = legId.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
         ogTitle = `${pretty} — Ngôi Đền Huyền Thoại | FootballHeritage`;
         ogDesc = `Hồ sơ đầy đủ, số áo biểu tượng, thống kê CLB & ĐTQG cùng toàn bộ danh hiệu của huyền thoại ${pretty}.`;
-        const legImg = path.join(ROOT, 'assets', 'legends', `${legId}.jpg`);
-        if (fs.existsSync(legImg)) ogImg = `${hostBase}/assets/legends/${legId}.jpg`;
+        const legImg = path.join(ROOT, 'assets', 'legends', `${legId}.webp`);
+        if (fs.existsSync(legImg)) ogImg = `${hostBase}/assets/legends/${legId}.webp`;
       } else if (view === 'managers') {
         const pretty = legId ? legId.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) : '';
         ogTitle = pretty
@@ -1083,8 +1083,8 @@ const server = http.createServer(async (req, res) => {
         const pair = h2h.split('-vs-').map((s) => s.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()));
         ogTitle = `So Sánh Trực Diện: ${pair[0]} vs ${pair[1] || ''} | FootballHeritage`;
         ogDesc = `Đặt lên bàn cân Quả Bóng Vàng, bàn thắng ĐTQG, kỳ World Cup và sự nghiệp CLB giữa ${pair[0]} và ${pair[1] || ''}.`;
-        const firstImg = path.join(ROOT, 'assets', 'legends', `${h2h.split('-vs-')[0]}.jpg`);
-        if (fs.existsSync(firstImg)) ogImg = `${hostBase}/assets/legends/${h2h.split('-vs-')[0]}.jpg`;
+        const firstImg = path.join(ROOT, 'assets', 'legends', `${h2h.split('-vs-')[0]}.webp`);
+        if (fs.existsSync(firstImg)) ogImg = `${hostBase}/assets/legends/${h2h.split('-vs-')[0]}.webp`;
       } else if (h2hNt) {
         const pair = h2hNt.toUpperCase().split('-VS-');
         ogTitle = `Lịch Sử Đối Đầu ĐTQG: ${pair[0]} vs ${pair[1] || ''} | FootballHeritage`;

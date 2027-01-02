@@ -362,7 +362,7 @@
     let worldLoading = false;
 
     function stdThumbSrc(s) {
-      return s && s.id ? `assets/heritage/thumbs/${s.id}.jpg` : (s?.img || '');
+      return s && s.id ? `assets/heritage/thumbs/${s.id}.webp` : (s?.img || '');
     }
 
     function buildWorldPaths() {

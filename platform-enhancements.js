@@ -40,7 +40,7 @@
       id: 'ball-2026', year: 2026, name: 'Adidas Trionda', brand: 'Adidas', tour: 'FIFA World Cup 2026 (Mỹ • Canada • Mexico)',
       panels: '4 múi hình học sâu ép nhiệt không đường chỉ + Connected Ball 500Hz', weight: '420–445g · Chu vi 68.5–69.5cm',
       finalMatch: 'Tây Ban Nha 1–0 (HP) Argentina — MetLife Stadium',
-      img: 'assets/heritage/ball-2026.jpg',
+      img: 'assets/heritage/ball-2026.webp',
       story: 'Trái bóng chính thức FIFA World Cup 2026 mang tên "Trionda" (Ba Làn Sóng), tôn vinh 3 nước đồng chủ nhà Mỹ – Canada – Mexico với 3 gam màu xanh lam, đỏ và xanh lục cuộn xoáy.',
       detail: 'Adidas Trionda đánh dấu bước ngoặt kiến trúc khi rút gọn cấu trúc xuống còn 4 múi uốn lượn đối xứng ghép nhiệt hoàn toàn, tích hợp hệ thống cảm biến gắn thành bóng (side-mounted Connected Ball Tech 500Hz) hỗ trợ VAR và bắt việt vị bán tự động chuẩn xác từng mili-giây. Họa tiết lá phong Canada, đại bàng Mexico và ngôi sao Hoa Kỳ dập nổi vi mô giúp tăng độ bám trong mọi điều kiện thời tiết Bắc Mỹ — chứng nhân cho chức vô địch thế giới lần thứ 2 của Tây Ban Nha tại MetLife.'
     },
@@ -48,7 +48,7 @@
       id: 'ball-2024', year: 2024, name: 'Adidas Fussballliebe', brand: 'Adidas', tour: 'UEFA EURO 2024 (Đức)',
       panels: '20 múi Precisionshell + Connected Ball Tech', weight: '430g · Vật liệu sinh học tái chế',
       finalMatch: 'Tây Ban Nha 2–1 Anh — Olympiastadion Berlin',
-      img: 'assets/heritage/ball-2024.jpg',
+      img: 'assets/heritage/ball-2024.webp',
       story: '"Tình yêu bóng đá" — trang bị công nghệ cảm biến chạm bóng chính xác từng mili-giây hỗ trợ VAR, đồng hành cùng Tây Ban Nha đăng quang kỷ lục lần thứ 4.',
       detail: 'Fussballliebe là trái bóng EURO đầu tiên tích hợp Connected Ball Technology, truyền dữ liệu gia tốc theo thời gian thực để trọng tài xác định chính xác cả những tình huống chạm tay cực nhẹ. Vỏ bóng Precisionshell 20 múi có các rãnh vi khí động học được thử nghiệm trong hầm gió giúp giảm lực cản và tối ưu độ chuẩn khi sút xa — nơi Lamine Yamal vẽ siêu phẩm vào lưới Pháp ở bán kết.'
     },
@@ -56,7 +56,7 @@
       id: 'ball-2022', year: 2022, name: 'Adidas Al Rihla', brand: 'Adidas', tour: 'FIFA World Cup 2022 (Qatar)',
       panels: '20 múi Speedshell + cảm biến IMU 500Hz', weight: '428g · Keo & mực gốc nước thân thiện môi trường',
       finalMatch: 'Argentina 3–3 Pháp (4–2 pen) — Lusail Iconic Stadium',
-      img: 'assets/heritage/ball-2022.jpg',
+      img: 'assets/heritage/ball-2022.webp',
       story: '"Hành trình" trong tiếng Ả Rập — trái bóng bay nhanh nhất lịch sử World Cup và lần đầu tích hợp cảm biến bắt việt vị bán tự động (SAOT), khép lại bằng trận chung kết kinh điển Argentina – Pháp.',
       detail: 'Lấy cảm hứng từ kiến trúc, thuyền buồm truyền thống và quốc kỳ Qatar, Al Rihla (cùng phiên bản Al Hilm cho bán kết & chung kết) sở hữu lõi CTR-Core giúp giữ hơi và độ tròn tuyệt đối ở tốc độ cao. Cảm biến quán tính 500Hz treo chính giữa ruột bóng cho phép xác định thời điểm chạm chân cầu thủ chính xác đến từng phần nghìn giây.'
     },
@@ -64,7 +64,7 @@
       id: 'ball-2020', year: 2021, name: 'Adidas Uniforia', brand: 'Adidas', tour: 'UEFA EURO 2020 (11 Quốc gia châu Âu)',
       panels: '6 múi ép nhiệt đồng bộ + họa tiết nét cọ neon', weight: '432g · Công nghệ Hi-White',
       finalMatch: 'Ý 1–1 Anh (3–2 pen) — Wembley Stadium',
-      img: 'assets/heritage/ball-2020.jpg',
+      img: 'assets/heritage/ball-2020.webp',
       story: 'Biểu tượng cho sự đoàn kết (Unity) và thăng hoa (Euphoria) của kỳ EURO đặc biệt tổ chức xuyên lục địa, nơi tuyển Ý đăng quang tại Wembley.',
       detail: 'Uniforia in tọa độ GPS của toàn bộ 12 thành phố đăng cai ban đầu trên khắp châu Âu lên bề mặt bóng. Bề mặt dùng chung cấu trúc 6 múi ổn định từ Telstar 18 nhưng nâng cấp chất liệu mực Hi-White giúp cầu thủ quan sát bóng dễ dàng hơn dưới ánh đèn pha buổi tối.'
     },
@@ -72,7 +72,7 @@
       id: 'ball-2018', year: 2018, name: 'Adidas Telstar 18', brand: 'Adidas', tour: 'FIFA World Cup 2018 (Nga)',
       panels: '6 múi pixel đen-trắng tích hợp chip NFC', weight: '435g · Chip NFC tương tác smartphone',
       finalMatch: 'Pháp 4–2 Croatia — Luzhniki Stadium Moscow',
-      img: 'assets/heritage/ball-2018.jpg',
+      img: 'assets/heritage/ball-2018.webp',
       story: 'Tái hiện huyền thoại Telstar 1970 theo phong cách điểm ảnh hiện đại và là trái bóng World Cup đầu tiên gắn chip NFC tương tác.',
       detail: 'Telstar 18 dùng khung carcass hoàn toàn mới gồm 6 múi cắt liền khối không góc nhọn giúp bóng giữ áp suất ổn định suốt 90 phút. Bước vào vòng knock-out World Cup 2018, Adidas ra mắt phiên bản Telstar Mechta màu đỏ rực, đồng hành cùng Pháp giành ngôi sao thứ 2 và siêu phẩm vô-lê của Benjamin Pavard.'
     },
@@ -80,7 +80,7 @@
       id: 'ball-2014', year: 2014, name: 'Adidas Brazuca', brand: 'Adidas', tour: 'FIFA World Cup 2014 (Brazil)',
       panels: '6 múi cánh đối xứng Polyurethane siêu ổn định', weight: '437g · Thử nghiệm 2,5 năm với 600+ cầu thủ',
       finalMatch: 'Đức 1–0 (HP) Argentina — Estádio do Maracanã',
-      img: 'assets/heritage/ball-2014.jpg',
+      img: 'assets/heritage/ball-2014.webp',
       story: 'Được hơn 600 cầu thủ thử nghiệm suốt 2,5 năm trước giải, Brazuca được giới chuyên môn khen ngợi là trái bóng có quỹ đạo ổn định và dễ kiểm soát bậc nhất lịch sử World Cup.',
       detail: 'Tên gọi "Brazuca" được hơn 1 triệu CĐV Brazil bình chọn, mang ý nghĩa niềm tự hào văn hóa xứ Samba. Sau bài học từ Jabulani 2010, Adidas tăng chiều dài đường rãnh nối giữa 6 múi cánh chong chóng và bổ sung hàng nghìn hạt nhám nhỏ giúp bóng bám chân hơn và bay chuẩn xác ngay cả trong mưa lớn.'
     },
@@ -88,7 +88,7 @@
       id: 'ball-2010', year: 2010, name: 'Adidas Jabulani', brand: 'Adidas', tour: 'FIFA World Cup 2010 (Nam Phi)',
       panels: '8 múi đúc 3D Grip-n-Groove', weight: '440g · Hình cầu đúc nhiệt 3D',
       finalMatch: 'Tây Ban Nha 1–0 (HP) Hà Lan — Soccer City Johannesburg',
-      img: 'assets/heritage/ball-2010.jpg',
+      img: 'assets/heritage/ball-2010.webp',
       story: 'Trái bóng gây tranh cãi nhất lịch sử vì quỹ đạo bay "knuckleball" cực dị ở độ cao Nam Phi — nỗi ám ảnh của các thủ môn nhưng lại tạo nên những siêu phẩm để đời của Diego Forlán.',
       detail: 'Tên "Jabulani" trong tiếng Zulu nghĩa là "Ăn mừng", trang trí 11 màu sắc đại diện cho 11 cầu thủ, 11 ngôn ngữ chính thức và 11 bộ tộc Nam Phi. Vì quá tròn và ít đường rãnh ma sát kết hợp không khí loãng ở độ cao 1.700m tại Johannesburg, bóng thường đột ngột đổi hướng giữa không trung — nhưng Diego Forlán đã thuần hóa hoàn hảo để giành Quả Bóng Vàng World Cup 2010.'
     },
@@ -96,7 +96,7 @@
       id: 'ball-2006', year: 2006, name: 'Adidas +Teamgeist', brand: 'Adidas', tour: 'FIFA World Cup 2006 (Đức)',
       panels: '14 múi cánh quạt ép nhiệt siêu tròn', weight: '441g · Giảm 60% điểm giao múi so với 32 múi',
       finalMatch: 'Ý 1–1 Pháp (5–3 pen) — Olympiastadion Berlin',
-      img: 'assets/heritage/ball-2006.jpg',
+      img: 'assets/heritage/ball-2006.webp',
       story: 'Giảm từ 32 xuống còn 14 múi cong giúp bóng tròn gần như tuyệt đối; riêng trận chung kết Ý – Pháp sử dụng phiên bản mạ vàng +Teamgeist Berlin.',
       detail: '"+Teamgeist" (Tinh thần đồng đội) là cuộc cách mạng thiết kế phá vỡ cấu trúc 32 múi lục giác – ngũ giác tồn tại từ 1970. Lần đầu tiên trong lịch sử World Cup, mỗi trận đấu được in riêng tên 2 đội tuyển, tên SVĐ và ngày giờ thi đấu trực tiếp lên bề mặt trái bóng.'
     },
@@ -104,7 +104,7 @@
       id: 'ball-2004', year: 2004, name: 'Adidas Roteiro', brand: 'Adidas', tour: 'UEFA EURO 2004 (Bồ Đào Nha)',
       panels: '32 múi ép nhiệt không đường chỉ đầu tiên', weight: '435g · Công nghệ Thermal Bonding đầu tiên',
       finalMatch: 'Hy Lạp 1–0 Bồ Đào Nha — Estádio da Luz Lisbon',
-      img: 'assets/heritage/ball-2004.jpg',
+      img: 'assets/heritage/ball-2004.webp',
       story: 'Đặt tên theo cuốn hải trình của Vasco da Gama — trái bóng đầu tiên ứng dụng công nghệ ép nhiệt liền mạch không cần khâu chỉ, chứng kiến kỳ tích Hy Lạp vô địch.',
       detail: 'Bằng việc loại bỏ hoàn toàn đường chỉ khâu tay truyền thống, Roteiro chống thấm nước gần như 100%, không bị nặng lên khi thi đấu dưới mưa và giữ độ nảy đồng đều ở mọi góc tiếp xúc. Gam màu xanh bạc ánh kim gợi nhớ đại dương thời đại hàng hải Bồ Đào Nha.'
     },
@@ -112,7 +112,7 @@
       id: 'ball-2002', year: 2002, name: 'Adidas Fevernova', brand: 'Adidas', tour: 'FIFA World Cup 2002 (Hàn Quốc & Nhật Bản)',
       panels: '32 múi họa tiết phi tiêu vàng-đỏ châu Á', weight: '438g · Lớp bọt syntactic foam 3 lớp',
       finalMatch: 'Brazil 2–0 Đức — Yokohama Stadium',
-      img: 'assets/heritage/ball-2002.jpg',
+      img: 'assets/heritage/ball-2002.webp',
       story: 'Chấm dứt kỷ nguyên họa tiết Tango kéo dài 24 năm; nổi tiếng với quỹ đạo liệng khó đoán cùng những siêu phẩm sút phạt của Roberto Carlos, Beckham và Ronaldo R9.',
       detail: 'Fevernova lấy cảm hứng từ văn hóa phương Đông (vàng – đỏ – ngọn lửa – shuriken) và tích hợp lớp bọt tổng hợp chứa hàng triệu vi cầu khí giúp tăng vận tốc bóng sau cú sút lên rõ rệt. Ronaldinho từng dùng Fevernova vẽ đường cong đá phạt bất tử qua đầu thủ môn David Seaman ở tứ kết Anh – Brazil.'
     },
@@ -120,7 +120,7 @@
       id: 'ball-1998', year: 1998, name: 'Adidas Tricolore', brand: 'Adidas', tour: 'FIFA World Cup 1998 (Pháp)',
       panels: '32 múi bọt tổng hợp in đa sắc đầu tiên', weight: '435g · Lớp bọt syntactic đầu tiên',
       finalMatch: 'Pháp 3–0 Brazil — Stade de France',
-      img: 'assets/heritage/ball-1998.jpg',
+      img: 'assets/heritage/ball-1998.webp',
       story: 'Trái bóng đa màu đầu tiên tại World Cup, mang sắc lam-trắng-đỏ và chú gà trống Gô-loa, đồng hành cùng cú đúp đánh đầu của Zinédine Zidane tại Stade de France.',
       detail: 'Tricolore là trái bóng World Cup cuối cùng sử dụng họa tiết Tango kinh điển nhưng khoác lên diện mạo tam sắc quốc kỳ Pháp cùng biểu tượng chú gà trống ở các bộ ba tam giác. Lớp vỏ mới tăng độ đàn hồi rõ rệt, tạo nên một trong những kỳ World Cup có nhiều bàn thắng đẹp nhất thập niên 1990.'
     },
@@ -128,7 +128,7 @@
       id: 'ball-1994', year: 1994, name: 'Adidas Questra', brand: 'Adidas', tour: 'FIFA World Cup 1994 (Mỹ)',
       panels: '32 múi bọc lớp bọt Polystyrene công nghệ không gian', weight: '430g · Lớp vỏ 5 tầng chống nước',
       finalMatch: 'Brazil 0–0 Ý (3–2 pen) — Rose Bowl Pasadena',
-      img: 'assets/heritage/ball-1994.jpg',
+      img: 'assets/heritage/ball-1994.webp',
       story: 'Lấy cảm hứng từ cuộc chinh phục vũ trụ, nhẹ hơn, bay nhanh hơn và gắn liền với chiến tích vô địch lần thứ 4 của Brazil (Romário, Bebeto).',
       detail: 'Ra mắt nhân kỷ niệm 25 năm con người đặt chân lên Mặt Trăng (Apollo 11), Questra kết hợp họa tiết ngôi sao – hành tinh vào khung Tango. Lớp bọt polystyrene khiến bóng mềm chân hơn cho tiền đạo nhưng lại tăng tốc đột biến khi sút căng, khiến nhiều thủ môn hàng đầu gặp không ít thử thách.'
     },
@@ -136,7 +136,7 @@
       id: 'ball-1986', year: 1986, name: 'Adidas Azteca', brand: 'Adidas', tour: 'FIFA World Cup 1986 (Mexico)',
       panels: '32 múi tổng hợp Polyurethane đầu tiên', weight: '435g · 100% da tổng hợp không thấm nước',
       finalMatch: 'Argentina 3–2 Tây Đức — Estadio Azteca',
-      img: 'assets/heritage/ball-1986.jpg',
+      img: 'assets/heritage/ball-1986.webp',
       story: 'Trái bóng tổng hợp hoàn toàn đầu tiên trong lịch sử World Cup, mang họa tiết kiến trúc Aztec — chứng nhân của "Bàn tay của Chúa" và siêu phẩm thế kỷ của Diego Maradona.',
       detail: 'Azteca chấm dứt vĩnh viễn thời đại bóng da bò tự nhiên dễ hút nước và biến dạng ở World Cup. Các họa tiết hình học khắc trên 20 bộ ba lấy cảm hứng trực tiếp từ đền đài cổ đại của nền văn minh Aztec tại Mexico — và mãi mãi gắn liền với đỉnh cao sự nghiệp của huyền thoại Diego Maradona.'
     },
@@ -144,7 +144,7 @@
       id: 'ball-1978', year: 1978, name: 'Adidas Tango Durlast', brand: 'Adidas', tour: 'FIFA World Cup 1978 (Argentina)',
       panels: '32 múi họa tiết 20 bộ ba tạo 12 vòng tròn', weight: '440g · Da thật phủ lớp bóng Durlast',
       finalMatch: 'Argentina 3–1 (HP) Hà Lan — Estadio Monumental',
-      img: 'assets/heritage/ball-1978.jpg',
+      img: 'assets/heritage/ball-1978.webp',
       story: 'Khai sinh ngôn ngữ thiết kế "Tango" huyền thoại thống trị suốt hơn 20 năm các kỳ World Cup và EURO sau đó.',
       detail: 'Tango Durlast tạo nên ảo giác thị giác tuyệt mỹ gồm 12 vòng tròn đồng nhất bao quanh bề mặt bóng bằng cách in 20 họa tiết chữ Y lên 32 múi da thật. Thiết kế này mang tính biểu tượng sâu sắc đến mức Adidas duy trì khung họa tiết Tango qua liền 5 kỳ World Cup (1978–1998).'
     },
@@ -152,7 +152,7 @@
       id: 'ball-1970', year: 1970, name: 'Adidas Telstar', brand: 'Adidas', tour: 'FIFA World Cup 1970 (Mexico)',
       panels: '32 múi (20 lục giác trắng + 12 ngũ giác đen)', weight: '435g · Khâu tay da bò cao cấp',
       finalMatch: 'Brazil 4–1 Ý — Estadio Azteca',
-      img: 'assets/heritage/ball-1970.jpg',
+      img: 'assets/heritage/ball-1970.webp',
       story: 'Thiết kế đen-trắng kinh điển nhất lịch sử bóng đá, ra đời để khán giả truyền hình đen trắng toàn cầu dễ nhìn thấy quỹ đạo bóng cùng Pelé và Brazil vô địch lần 3.',
       detail: 'Được đặt tên theo vệ tinh viễn thông Telstar (Star of Television), đây là trái bóng World Cup đầu tiên do Adidas sản xuất chính thức. Sự tương phản giữa 12 ngũ giác đen và 20 lục giác trắng đã biến hình ảnh Telstar trở thành biểu tượng phổ quát nhất của môn thể thao vua trên toàn cầu suốt hơn nửa thế kỷ.'
     },
@@ -160,7 +160,7 @@
       id: 'ball-1930', year: 1930, name: 'Tiento & T-Model', brand: 'Thủ công (Argentina & Uruguay)', tour: 'FIFA World Cup 1930 (Uruguay)',
       panels: '12 múi da khâu tay có dây buộc', weight: '430–450g · Ruột bóng bơm hơi thủ công',
       finalMatch: 'Uruguay 4–2 Argentina — Estadio Centenario',
-      img: 'assets/heritage/ball-1930.jpg',
+      img: 'assets/heritage/ball-1930.webp',
       story: 'Kỳ World Cup đầu tiên chứng kiến trận chung kết lịch sử dùng 2 trái bóng khác nhau: hiệp 1 đá bóng Tiento của Argentina, hiệp 2 đổi sang T-Model của Uruguay giúp chủ nhà lội ngược dòng 4–2.',
       detail: 'Trước giờ bóng lăn trận Chung kết World Cup đầu tiên năm 1930, Argentina và Uruguay không thống nhất được trái bóng thi đấu nên FIFA quyết định tung đồng xu chia đôi 2 hiệp: Argentina dẫn 2–1 trong hiệp 1 với trái Tiento nhỏ gọn hơn, nhưng hiệp 2 Uruguay lội ngược dòng thắng 4–2 cùng trái T-Model lớn và nặng hơn.'
     }
@@ -170,126 +170,126 @@
     {
       id: 'std-maracana', name: 'Estádio do Maracanã', city: 'Rio de Janeiro, Brazil', code: 'BRA', opened: 1950, renovated: '2013 (World Cup 2014)',
       capacity: '78.838 (kỷ lục 199.854 năm 1950)', homeTeams: 'Flamengo · Fluminense · ĐT Brazil', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-maracana.jpg',
+      img: 'assets/heritage/std-maracana.webp',
       finals: ['CK World Cup 1950 (Maracanaço — Uruguay 2–1 Brazil)', 'CK World Cup 2014 (Đức 1–0 HP Argentina)', 'CK Copa América 2019 & 2021', 'CK Copa Libertadores 2020 & 2023'],
       detail: 'Được xây dựng để đăng cai FIFA World Cup 1950, Maracanã từng là sân vận động lớn nhất hành tinh và là chứng nhân của bi kịch "Maracanaço" trước gần 200.000 khán giả. Nơi đây còn ghi dấu bàn thắng thứ 1.000 của Pelé (1969), HCV Olympic đầu tiên của Brazil (2016) và danh hiệu ĐTQG đầu tiên của Lionel Messi tại Copa América 2021.'
     },
     {
       id: 'std-wembley', name: 'Wembley Stadium', city: 'London, Anh', code: 'ENG', opened: 1923, renovated: '2007 (Xây mới mái vòm 133m)',
       capacity: '90.000', homeTeams: 'Đội tuyển Anh (The Three Lions)', pitchSize: '105m × 69m',
-      img: 'assets/heritage/std-wembley.jpg',
+      img: 'assets/heritage/std-wembley.webp',
       finals: ['CK World Cup 1966 (Anh 4–2 Tây Đức)', 'CK EURO 1996 & EURO 2020', '8 trận CK Cúp C1/UCL (1963, 1968, 1971, 1978, 1992, 2011, 2013, 2024)', 'CK FA Cup hàng năm'],
       detail: 'Được Pelé tôn vinh là "Nhà thờ của bóng đá", Wembley giữ kỷ lục tổ chức tới 8 trận chung kết Cúp C1/Champions League. Từ hai tòa tháp đôi cổ điển năm 1923 đến vòm thép cao 133 mét mang tính biểu tượng ngày nay, Wembley luôn là thánh địa tối thượng của bóng đá Anh và châu Âu.'
     },
     {
       id: 'std-azteca', name: 'Estadio Azteca', city: 'Mexico City, Mexico', code: 'MEX', opened: 1966, renovated: '2025–2026 (World Cup 2026)',
       capacity: '87.523', homeTeams: 'Club América · ĐT Mexico', pitchSize: '105m × 68m · Độ cao 2.200m',
-      img: 'assets/heritage/std-azteca.jpg',
+      img: 'assets/heritage/std-azteca.webp',
       finals: ['CK World Cup 1970 (Brazil 4–1 Ý — Pelé)', 'CK World Cup 1986 (Argentina 3–2 Tây Đức — Maradona)', 'Khai mạc World Cup 2026 (Sân đầu tiên đăng cai 3 kỳ WC)'],
       detail: 'Thánh địa duy nhất trên hành tinh đăng cai tới 3 kỳ FIFA World Cup (1970, 1986, 2026) và chứng kiến cả hai siêu huyền thoại Pelé lẫn Diego Maradona nâng cúp vàng thế giới. Nằm ở độ cao 2.200m so với mực nước biển, Azteca nổi tiếng với "Trận đấu thế kỷ" Ý 4–3 Tây Đức (1970) và siêu phẩm solo thế kỷ của Maradona (1986).'
     },
     {
       id: 'std-bernabeu', name: 'Estadio Santiago Bernabéu', city: 'Madrid, Tây Ban Nha', code: 'ESP', opened: 1947, renovated: '2024 (Mái vòm đóng mở & sân cỏ thu gọn)',
       capacity: '85.000', homeTeams: 'Real Madrid CF', pitchSize: '105m × 68m · Bảng LED 360°',
-      img: 'assets/heritage/std-bernabeu.jpg',
+      img: 'assets/heritage/std-bernabeu.webp',
       finals: ['CK World Cup 1982 (Ý 3–1 Tây Đức)', 'CK EURO 1964 (Tây Ban Nha 2–1 Liên Xô)', '4 trận CK Cúp C1/UCL (1957, 1969, 1980, 2010)', 'CK Copa Libertadores 2018'],
       detail: 'Khánh thành ngày 14/12/1947 và mang tên vị chủ tịch huyền thoại Santiago Bernabéu, sân nhà của Real Madrid vừa hoàn tất đại tu trị giá hơn 1 tỷ euro với lớp vỏ thép tương lai, mái che đóng mở hoàn toàn, bảng điện tử 360 độ và hệ thống hầm bảo quản mặt cỏ tự động dưới lòng đất.'
     },
     {
       id: 'std-campnou', name: 'Spotify Camp Nou', city: 'Barcelona, Tây Ban Nha', code: 'ESP', opened: 1957, renovated: '2024–2026 (Dự án Espai Barça)',
       capacity: '105.000 (lớn nhất châu Âu)', homeTeams: 'FC Barcelona', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-campnou.jpg',
+      img: 'assets/heritage/std-campnou.webp',
       finals: ['CK Champions League 1999 (Man Utd lội ngược dòng 2–1 Bayern)', 'CK Cúp C1 1989 (AC Milan 4–0 Steaua)', 'CK Olympic 1992'],
       detail: 'Sân vận động có sức chứa lớn nhất châu Âu, nơi chứng kiến kỷ nguyên Tiki-Taka đỉnh cao của Pep Guardiola và Lionel Messi cùng hàng trăm màn trình diễn nghệ thuật. Đêm 26/5/1999 tại Camp Nou còn ghi dấu màn ngược dòng 2 bàn phút bù giờ vĩ đại nhất lịch sử Champions League của Manchester United.'
     },
     {
       id: 'std-sansiro', name: 'San Siro (Giuseppe Meazza)', city: 'Milan, Ý', code: 'ITA', opened: 1926, renovated: '1990 (Tháp xoắn ốc biểu tượng)',
       capacity: '75.817', homeTeams: 'AC Milan · Inter Milan', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-sansiro.jpg',
+      img: 'assets/heritage/std-sansiro.webp',
       finals: ['4 trận CK Cúp C1/UCL (1965, 1970, 2001, 2016)', 'Khai mạc World Cup 1990', 'Thánh địa chung của AC Milan & Inter Milan'],
       detail: 'Được mệnh danh là "La Scala của bóng đá thế giới", San Siro nổi bật với 11 tòa tháp bê tông xoắn ốc cùng giàn mái đỏ rực đặc trưng. Đây là sân vận động duy nhất từng là mái nhà chung của hai CLB cùng đoạt tổng cộng 10 chiếc cúp C1/Champions League.'
     },
     {
       id: 'std-oldtrafford', name: 'Old Trafford ("Nhà hát của những giấc mơ")', city: 'Manchester, Anh', code: 'ENG', opened: 1910, renovated: '2006',
       capacity: '74.310', homeTeams: 'Manchester United', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-oldtrafford.jpg',
+      img: 'assets/heritage/std-oldtrafford.webp',
       finals: ['CK Champions League 2003 (AC Milan – Juventus)', 'Bán kết World Cup 1966 & EURO 1996', 'Thánh địa của Manchester United suốt hơn 115 năm'],
       detail: 'Biệt danh "Nhà hát của những giấc mơ" do huyền thoại Sir Bobby Charlton đặt tên. Khán đài Stretford End và bức tượng Bộ Ba Thánh Thần (Best – Law – Charlton) cùng tượng Sir Alex Ferguson tạo nên không gian di sản hàng đầu bóng đá Anh.'
     },
     {
       id: 'std-anfield', name: 'Anfield', city: 'Liverpool, Anh', code: 'ENG', opened: 1884, renovated: '2024 (Khán đài Anfield Road mới)',
       capacity: '61.276', homeTeams: 'Liverpool FC', pitchSize: '101m × 68m',
-      img: 'assets/heritage/std-anfield.jpg',
+      img: 'assets/heritage/std-anfield.webp',
       finals: ['Đêm ngược dòng lịch sử Liverpool 4–0 Barcelona (2019)', 'EURO 1996', 'Khán đài The Kop & bản thánh ca You\'ll Never Walk Alone'],
       detail: 'Với tấm biển "This Is Anfield" nổi tiếng trong đường hầm và khán đài The Kop cuồng nhiệt, Anfield là pháo đài châu Âu khét tiếng bậc nhất thế giới, nơi âm vang "You\'ll Never Walk Alone" từng làm chùn bước mọi gã khổng lồ lục địa.'
     },
     {
       id: 'std-allianz', name: 'Allianz Arena', city: 'Munich, Đức', code: 'GER', opened: 2005, renovated: '2024 (EURO 2024)',
       capacity: '75.024', homeTeams: 'FC Bayern Munich', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-allianz.jpg',
+      img: 'assets/heritage/std-allianz.webp',
       finals: ['CK Champions League 2012 & 2025', 'Khai mạc World Cup 2006 & EURO 2024', 'Kiến trúc đổi màu mặt ngoài độc nhất thế giới'],
       detail: 'Được bao phủ bởi 2.760 tấm đệm khí ETFE phát sáng đổi màu đỏ rực mỗi khi Bayern Munich ra sân và trắng sáng khi ĐT Đức thi đấu, Allianz Arena là kiệt tác kiến trúc hiện đại của bộ đôi Herzog & de Meuron.'
     },
     {
       id: 'std-dortmund', name: 'Signal Iduna Park (Westfalenstadion)', city: 'Dortmund, Đức', code: 'GER', opened: 1974, renovated: '2006',
       capacity: '81.365 (lớn nhất nước Đức)', homeTeams: 'Borussia Dortmund', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-dortmund.jpg',
+      img: 'assets/heritage/std-dortmund.webp',
       finals: ['CK UEFA Cup 2001 (Liverpool 5–4 Alavés)', 'Bán kết World Cup 2006 & EURO 2024', 'Bức tường Vàng (Die Gelbe Wand) sức chứa 25.000 chỗ đứng'],
       detail: 'Khán đài phía Nam Südtribüne ("Bức tường Vàng" — Die Gelbe Wand) là khán đài đứng lớn nhất châu Âu với gần 25.000 CĐV áo vàng-đen tạo nên bầu không khí cuồng nhiệt hàng đầu thế giới mỗi cuối tuần Bundesliga.'
     },
     {
       id: 'std-sdf', name: 'Stade de France', city: 'Saint-Denis (Paris), Pháp', code: 'FRA', opened: 1998, renovated: '2024 (Olympic Paris 2024)',
       capacity: '81.338', homeTeams: 'Đội tuyển Pháp (Les Bleus)', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-sdf.jpg',
+      img: 'assets/heritage/std-sdf.webp',
       finals: ['CK World Cup 1998 (Pháp 3–0 Brazil)', 'CK EURO 2016 (Bồ Đào Nha 1–0 Pháp)', '3 trận CK Champions League (2000, 2006, 2022)'],
       detail: 'Khánh thành ngay trước World Cup 1998 với mái vòm elip treo lơ lửng độc đáo, Stade de France là chứng nhân cho đêm đăng quang World Cup đầu tiên của Les Bleus (cú đúp đánh đầu của Zidane) và từng tổ chức cả 3 trận chung kết Champions League lẫn Olympic Paris 2024.'
     },
     {
       id: 'std-olimpico', name: 'Stadio Olimpico', city: 'Rome, Ý', code: 'ITA', opened: 1953, renovated: '1990 (World Cup Italia \'90)',
       capacity: '70.634', homeTeams: 'AS Roma · SS Lazio', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-olimpico.jpg',
+      img: 'assets/heritage/std-olimpico.webp',
       finals: ['CK World Cup 1990 (Tây Đức 1–0 Argentina)', 'CK EURO 1968 & 1980', '4 trận CK Cúp C1/UCL (1977, 1984, 1996, 2009)'],
       detail: 'Tọa lạc trong quần thể thể thao Foro Italico lịch sử, Stadio Olimpico là sân đấu hiếm hoi từng đăng cai cả Chung kết World Cup, hai trận Chung kết EURO, Olympic 1960 và 4 trận Chung kết Cúp C1/Champions League.'
     },
     {
       id: 'std-lusail', name: 'Lusail Iconic Stadium', city: 'Lusail, Qatar', code: 'QAT', opened: 2021, renovated: 'Mới xây 2021',
       capacity: '88.966 (lớn nhất Trung Đông)', homeTeams: 'Đội tuyển Qatar (các trận lớn)', pitchSize: '105m × 68m · Điều hòa làm mát',
-      img: 'assets/heritage/std-lusail.jpg',
+      img: 'assets/heritage/std-lusail.webp',
       finals: ['CK World Cup 2022 kinh điển (Argentina 3–3 Pháp, Pen 4–2)', 'CK AFC Asian Cup 2023 (Qatar 3–1 Jordan)'],
       detail: 'Thiết kế mô phỏng chiếc bát vàng thủ công truyền thống vùng Ả Rập cùng hoa văn đèn lồng Fanar, Lusail mãi mãi đi vào lịch sử bóng đá thế giới nhờ trận chung kết World Cup 2022 kịch tính bậc nhất lịch sử giữa Messi và Mbappé.'
     },
     {
       id: 'std-metlife', name: 'MetLife Stadium', city: 'New York / New Jersey, Mỹ', code: 'USA', opened: 2010, renovated: '2025–2026 (World Cup 2026)',
       capacity: '82.500', homeTeams: 'Sân tổ chức các đại sự kiện FIFA tại Mỹ', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-metlife.jpg',
+      img: 'assets/heritage/std-metlife.webp',
       finals: ['CK FIFA World Cup 2026 (Tây Ban Nha 1–0 HP Argentina)', 'CK Copa América Centenario 2016', 'CK FIFA Club World Cup 2025'],
       detail: 'Tâm điểm của bóng đá thế giới năm 2025–2026 khi đăng cai liên tiếp cả Chung kết FIFA Club World Cup 2025 lẫn Chung kết FIFA World Cup 2026 — nơi Tây Ban Nha đánh bại ĐKVĐ Argentina 1–0 trong hiệp phụ để khắc ngôi sao thứ 2 lên ngực áo.'
     },
     {
       id: 'std-bombonera', name: 'La Bombonera (Alberto J. Armando)', city: 'Buenos Aires, Argentina', code: 'ARG', opened: 1940, renovated: '1996',
       capacity: '54.000', homeTeams: 'Boca Juniors', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-bombonera.jpg',
+      img: 'assets/heritage/std-bombonera.webp',
       finals: ['11 trận CK Copa Libertadores của Boca Juniors', 'Nổi tiếng với khán đài dựng đứng rung chuyển theo nhịp nhảy CĐV'],
       detail: 'Có kiến trúc hình chữ D độc nhất vô nhị do diện tích đất chật hẹp, khán đài 3 tầng dựng gần như thẳng đứng khiến sân bóng thực sự rung nhịp ("La Bombonera không rung, nó đập như trái tim") mỗi khi 54.000 CĐV Boca Juniors đồng thanh hò reo.'
     },
     {
       id: 'std-monumental', name: 'Estadio Más Monumental', city: 'Buenos Aires, Argentina', code: 'ARG', opened: 1938, renovated: '2023–2024 (Mở rộng 84.567 chỗ)',
       capacity: '84.567 (lớn nhất Nam Mỹ)', homeTeams: 'River Plate · ĐT Argentina', pitchSize: '105m × 70m',
-      img: 'assets/heritage/std-monumental.jpg',
+      img: 'assets/heritage/std-monumental.webp',
       finals: ['CK World Cup 1978 (Argentina 3–1 Hà Lan)', 'CK Copa América 1987 & 2011', 'CK Copa Libertadores 2024'],
       detail: 'Sau đợt cải tạo hạ thấp mặt sân và mở rộng khán đài sát đường biên năm 2023–2024, Más Monumental vượt qua Maracanã trở thành sân vận động có sức chứa lớn nhất Nam Mỹ và là pháo đài bất khả xâm phạm của ĐT Argentina.'
     },
     {
       id: 'std-cruyff', name: 'Johan Cruyff ArenA', city: 'Amsterdam, Hà Lan', code: 'NED', opened: 1996, renovated: '2018 (Đổi tên vinh danh Johan Cruyff)',
       capacity: '55.865', homeTeams: 'AFC Ajax · ĐT Hà Lan', pitchSize: '105m × 68m · Mái che trượt',
-      img: 'assets/heritage/std-cruyff.jpg',
+      img: 'assets/heritage/std-cruyff.webp',
       finals: ['CK Champions League 1998 (Real Madrid 1–0 Juventus)', 'CK Europa League 2013 (Chelsea 2–1 Benfica)', 'Bán kết EURO 2000'],
       detail: 'Sân vận động đầu tiên tại châu Âu sở hữu mái che trượt hoàn toàn và chạy trên mặt đường cao tốc xuyên qua gầm sân, từ năm 2018 chính thức mang tên huyền thoại bất tử Johan Cruyff.'
     },
     {
       id: 'std-mydinh', name: 'Sân vận động Quốc gia Mỹ Đình', city: 'Hà Nội, Việt Nam', code: 'VIE', opened: 2003, renovated: '2022 (SEA Games 31)',
       capacity: '40.192', homeTeams: 'Đội tuyển Việt Nam (Những Chiến Binh Sao Vàng)', pitchSize: '105m × 68m',
-      img: 'assets/heritage/std-mydinh.jpg',
+      img: 'assets/heritage/std-mydinh.webp',
       finals: ['CK AFF Cup 2008 (cú đánh đầu phút 90+4 của Lê Công Vinh)', 'CK AFF Cup 2018 (Việt Nam 1–0 Malaysia)', 'SEA Games 22 (2003) & SEA Games 31 (2022)', 'Vòng bảng & Tứ kết Asian Cup 2007'],
       detail: 'Thánh địa của bóng đá Việt Nam, khánh thành năm 2003 với kiến trúc mái vòm cánh cung hai khán đài A–B đặc trưng. Mỹ Đình là nơi lưu giữ hai đêm không ngủ vĩ đại nhất lịch sử bóng đá nước nhà: chung kết AFF Cup 2008, AFF Cup 2018 và chiến thắng 3–1 trước Trung Quốc ngày mùng 1 Tết 2022.'
     }
@@ -703,7 +703,7 @@
         if (norm(`${p.name} ${p.fullName} ${p.nickname} ${p.countryVi} #${p.shirtNumber}`).includes(q)) {
           out.push({
             cat: 'Huyền thoại & Giải thưởng',
-            img: `assets/legends/${p.id}.jpg?v=11`,
+            img: `assets/legends/${p.id}.webp?v=11`,
             title: `${p.name} (#${p.shirtNumber})`,
             sub: `${p.countryVi} · ${p.posVi}${p.ballonDor ? ` · 🏆 ${p.ballonDor} QBV` : ''}`,
             run: () => {
@@ -958,7 +958,7 @@
         if (qTokens.every((tk) => norm(`${p.name} ${p.fullName} ${p.countryVi} ${p.nickname || ''} vua pha luoi kien tao`).includes(tk))) {
           out.push({
             cat: 'Vua Phá Lưới & Kiến Tạo',
-            img: `assets/stats-players/${p.id}.jpg?v=11`,
+            img: `assets/stats-players/${p.id}.webp?v=11`,
             title: p.name,
             sub: `${p.countryVi} · ${p.posVi} · ${p.nickname || ''}`,
             run: () => {

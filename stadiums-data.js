@@ -14,7 +14,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Flamengo · Fluminense · ĐTQG Brazil",
     "pitchSize": "105m × 68m",
     "architect": "Rafhael Galvão & 6 kiến trúc sư Brazil · Mái vòm cáp căng PTFE",
-    "img": "assets/heritage/std-maracana.jpg",
+    "img": "assets/heritage/std-maracana.webp",
     "finals": [
       "CK World Cup 1950 (Maracanaço — Uruguay 2–1 Brazil)",
       "CK World Cup 2014 (Đức 1–0 HP Argentina)",
@@ -40,7 +40,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Anh (The Three Lions)",
     "pitchSize": "105m × 69m",
     "architect": "Foster + Partners & Populous · Vòm thép đơn 315m không cột chống lớn nhất thế giới",
-    "img": "assets/heritage/std-wembley.jpg",
+    "img": "assets/heritage/std-wembley.webp",
     "finals": [
       "CK World Cup 1966 (Anh 4–2 HP Tây Đức)",
       "CK EURO 1996 & EURO 2020",
@@ -65,7 +65,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Club América · ĐTQG Mexico",
     "pitchSize": "105m × 68m · Độ cao 2.200m",
     "architect": "Pedro Ramírez Vázquez & Rafael Mijares",
-    "img": "assets/heritage/std-azteca.jpg",
+    "img": "assets/heritage/std-azteca.webp",
     "finals": [
       "CK World Cup 1970 (Brazil 4–1 Ý — Pelé đăng quang lần 3)",
       "CK World Cup 1986 (Argentina 3–2 Tây Đức — Maradona)",
@@ -90,7 +90,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Real Madrid CF · ĐTQG Tây Ban Nha (các trận lớn)",
     "pitchSize": "105m × 68m · Bảng LED Halo 360°",
     "architect": "Muñoz Monasterio & Alemany (1947) · GMP Architekten & L35 (2024)",
-    "img": "assets/heritage/std-bernabeu.jpg",
+    "img": "assets/heritage/std-bernabeu.webp",
     "finals": [
       "CK World Cup 1982 (Ý 3–1 Tây Đức)",
       "CK EURO 1964 (Tây Ban Nha 2–1 Liên Xô)",
@@ -115,7 +115,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Barcelona",
     "pitchSize": "105m × 68m",
     "architect": "Francesc Mitjans (1957) · Nikken Sekkei (2026)",
-    "img": "assets/heritage/std-campnou.jpg",
+    "img": "assets/heritage/std-campnou.webp",
     "finals": [
       "CK Champions League 1999 (Man Utd lội ngược dòng 2–1 Bayern phút 90+1 & 90+3)",
       "CK Cúp C1 1989 (AC Milan 4–0 Steaua)",
@@ -140,7 +140,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "AC Milan · Inter Milan",
     "pitchSize": "105m × 68m",
     "architect": "Ulisse Stacchini (1926) · Ragazzi & Hoffer (1990)",
-    "img": "assets/heritage/std-sansiro.jpg",
+    "img": "assets/heritage/std-sansiro.webp",
     "finals": [
       "4 trận CK Cúp C1/Champions League (1965, 1970, 2001, 2016)",
       "Trận khai mạc World Cup Italia '90 (Cameroon 1–0 ĐKVĐ Argentina)",
@@ -164,7 +164,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Manchester United",
     "pitchSize": "105m × 68m",
     "architect": "Archibald Leitch (kiến trúc sư huyền thoại của các SVĐ Anh)",
-    "img": "assets/heritage/std-oldtrafford.jpg",
+    "img": "assets/heritage/std-oldtrafford.webp",
     "finals": [
       "CK Champions League 2003 (AC Milan thắng Juventus pen 3–2)",
       "Vòng bảng World Cup 1966 & Bán kết EURO 1996",
@@ -188,7 +188,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Liverpool FC (ban đầu thuộc Everton 1884–1892)",
     "pitchSize": "101m × 68m",
     "architect": "Archibald Leitch (1906) · KSS Design Group (2016–2024)",
-    "img": "assets/heritage/std-anfield.jpg",
+    "img": "assets/heritage/std-anfield.webp",
     "finals": [
       "Bán kết UCL kinh điển 2019 (Liverpool 4–0 FC Barcelona)",
       "Tứ kết EURO 1996",
@@ -212,7 +212,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Bayern Munich",
     "pitchSize": "105m × 68m",
     "architect": "Herzog & de Meuron · 2.760 tấm đệm khí ETFE tự làm sạch phát sáng 16 triệu màu",
-    "img": "assets/heritage/std-allianz.jpg",
+    "img": "assets/heritage/std-allianz.webp",
     "finals": [
       "CK Champions League 2012 (Chelsea thắng Bayern pen) & CK UCL 2025 (PSG 5–0 Inter)",
       "Khai mạc World Cup 2006 (Đức 4–2 Costa Rica)",
@@ -236,7 +236,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Borussia Dortmund",
     "pitchSize": "105m × 68m",
     "architect": "Planungsgruppe Drahtler · 8 cột tháp thép sơn vàng treo mái ngoài sân",
-    "img": "assets/heritage/std-dortmund.jpg",
+    "img": "assets/heritage/std-dortmund.webp",
     "finals": [
       "CK UEFA Cup 2001 kinh điển (Liverpool 5–4 HP Deportivo Alavés)",
       "Bán kết World Cup 2006 (Ý 2–0 HP Đức)",
@@ -260,7 +260,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Pháp (Les Bleus)",
     "pitchSize": "105m × 68m",
     "architect": "Michel Macary, Aymeric Zublena, Michel Regembal & Claude Costantini",
-    "img": "assets/heritage/std-sdf.jpg",
+    "img": "assets/heritage/std-sdf.webp",
     "finals": [
       "CK World Cup 1998 (Pháp 3–0 Brazil — cú đúp Zidane)",
       "CK EURO 2016 (Bồ Đào Nha 1–0 HP Pháp)",
@@ -284,7 +284,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "AS Roma · SS Lazio · CK Coppa Italia hàng năm",
     "pitchSize": "105m × 68m",
     "architect": "Enrico Del Debbio & Annibale Vitellozzi",
-    "img": "assets/heritage/std-olimpico.jpg",
+    "img": "assets/heritage/std-olimpico.webp",
     "finals": [
       "CK World Cup 1990 (Tây Đức 1–0 Argentina)",
       "CK EURO 1968 (Ý vô địch) & CK EURO 1980",
@@ -308,7 +308,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Qatar (các đại sự kiện)",
     "pitchSize": "105m × 68m · Hệ thống điều hòa khí hậu mặt sân",
     "architect": "Foster + Partners · Vỏ vàng chạm khắc đèn lồng Fanar Ả Rập",
-    "img": "assets/heritage/std-lusail.jpg",
+    "img": "assets/heritage/std-lusail.webp",
     "finals": [
       "CK FIFA World Cup 2022 vĩ đại nhất lịch sử (Argentina 3–3 Pháp, Pen 4–2)",
       "CK AFC Asian Cup 2023 (Qatar 3–1 Jordan)",
@@ -332,7 +332,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Sân đăng cai Chung kết FIFA World Cup 2026",
     "pitchSize": "105m × 68m",
     "architect": "360 Architecture, EwingCole & Rockwell Group",
-    "img": "assets/heritage/std-metlife.jpg",
+    "img": "assets/heritage/std-metlife.webp",
     "finals": [
       "CK FIFA World Cup 2026 (Tây Ban Nha 1–0 HP Argentina — ngày 19/07/2026)",
       "CK FIFA Club World Cup 2025 (32 CLB)",
@@ -356,7 +356,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CA Boca Juniors",
     "pitchSize": "105m × 68m",
     "architect": "Viktor Sulčič · Kiến trúc chữ D (\"Hộp kẹo sô-cô-la\") độc nhất thế giới",
-    "img": "assets/heritage/std-bombonera.jpg",
+    "img": "assets/heritage/std-bombonera.webp",
     "finals": [
       "11 trận CK Copa Libertadores của Boca Juniors",
       "CK lượt đi Copa Libertadores 2018 (Superclásico Boca 2–2 River)"
@@ -379,7 +379,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CA River Plate · ĐTQG Argentina",
     "pitchSize": "105m × 68m",
     "architect": "José Aslan & Héctor Ezcurra",
-    "img": "assets/heritage/std-monumental.jpg",
+    "img": "assets/heritage/std-monumental.webp",
     "finals": [
       "CK World Cup 1978 (Argentina 3–1 HP Hà Lan — Mario Kempes)",
       "CK Copa América 1987 & 2011",
@@ -403,7 +403,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "AFC Ajax · ĐTQG Hà Lan",
     "pitchSize": "105m × 68m · Mái vòm kính đóng mở 18 phút",
     "architect": "Rob Schuurman & Sjoerd Soeters",
-    "img": "assets/heritage/std-cruyff.jpg",
+    "img": "assets/heritage/std-cruyff.webp",
     "finals": [
       "CK Champions League 1998 (Real Madrid 1–0 Juventus — La Séptima sau 32 năm)",
       "CK Europa League 2013 (Chelsea 2–1 Benfica — Ivanović 90+3')",
@@ -427,7 +427,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Việt Nam",
     "pitchSize": "105m × 68m",
     "architect": "Tập đoàn HISG · Mái vòm cánh cung hai khán đài A–B nặng 2.300 tấn",
-    "img": "assets/heritage/std-mydinh.jpg",
+    "img": "assets/heritage/std-mydinh.webp",
     "finals": [
       "CK lượt về AFF Cup 2008 (Việt Nam 1–1 Thái Lan, Công Vinh đánh đầu ngược 90+4' — Vô địch ĐNÁ lần đầu)",
       "CK lượt về AFF Cup 2018 (Việt Nam 1–0 Malaysia, Anh Đức vô-lê phút 6')",
@@ -452,7 +452,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Paris Saint-Germain",
     "pitchSize": "105m × 68m",
     "architect": "Roger Taillibert · Âm học khép kín dội âm bậc nhất châu Âu",
-    "img": "assets/heritage/std-parc-des-princes.jpg",
+    "img": "assets/heritage/std-parc-des-princes.webp",
     "finals": [
       "CK Cúp C1 đầu tiên lịch sử 1956 (Real Madrid 4–3 Stade de Reims)",
       "CK EURO 1960 & CK EURO 1984 (Pháp 2–0 Tây Ban Nha — Platini)",
@@ -477,7 +477,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Manchester City",
     "pitchSize": "105m × 68m",
     "architect": "Arup Associates · Cột cáp căng đối xứng từ mái vòm",
-    "img": "assets/heritage/std-etihad.jpg",
+    "img": "assets/heritage/std-etihad.webp",
     "finals": [
       "Khoảnh khắc lịch sử \"AGUEROOO 93:20!\" (13/05/2012 — Man City 3–2 QPR)",
       "CK UEFA Cup 2008 (Zenit 2–0 Rangers)",
@@ -501,7 +501,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Arsenal FC",
     "pitchSize": "105m × 68m · Mặt cỏ được mệnh danh \"Thảm nhung đẹp nhất nước Anh\"",
     "architect": "Populous (HOK Sport)",
-    "img": "assets/heritage/std-emirates.jpg",
+    "img": "assets/heritage/std-emirates.webp",
     "finals": [
       "Kế thừa di sản bất bại Invincibles từ thánh địa Highbury (1913–2006)",
       "Tượng đài Thierry Henry, Dennis Bergkamp, Tony Adams & Arsène Wenger bao quanh sân"
@@ -524,7 +524,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Atlético Madrid",
     "pitchSize": "105m × 68m",
     "architect": "Cruz y Ortiz Arquitectos · Mái lượn sóng LED công nghệ cao",
-    "img": "assets/heritage/std-metropolitano.jpg",
+    "img": "assets/heritage/std-metropolitano.webp",
     "finals": [
       "CK UEFA Champions League 2019 (Liverpool 2–0 Tottenham Hotspur)",
       "Pháo đài chảo lửa hiện đại kế thừa huyền thoại Vicente Calderón"
@@ -547,7 +547,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "SL Benfica · ĐTQG Bồ Đào Nha",
     "pitchSize": "105m × 68m",
     "architect": "Populous (Damon Lavelle) · 4 vòm thép đỏ xuyên qua mái xuyên sáng",
-    "img": "assets/heritage/std-da-luz.jpg",
+    "img": "assets/heritage/std-da-luz.webp",
     "finals": [
       "CK UEFA EURO 2004 (Hy Lạp 1–0 Bồ Đào Nha — cú sốc lớn nhất lịch sử EURO)",
       "CK Champions League 2014 \"La Décima\" (Real Madrid 4–1 HP Atlético — Ramos 92:48)",
@@ -571,7 +571,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Celtic FC",
     "pitchSize": "105m × 68m",
     "architect": "Duncan & Kerr",
-    "img": "assets/heritage/std-celtic-park.jpg",
+    "img": "assets/heritage/std-celtic-park.webp",
     "finals": [
       "Trận Derby Old Firm khốc liệt bậc nhất hành tinh (Celtic vs Rangers)",
       "Được Messi, Iniesta, Xavi & Cristiano Ronaldo bầu chọn là sân có bầu không khí Champions League cuồng nhiệt nhất châu Âu"
@@ -594,7 +594,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Al Ahly · Zamalek · ĐTQG Ai Cập",
     "pitchSize": "105m × 68m",
     "architect": "Werner March (kiến trúc sư thiết kế Olympiastadion Berlin)",
-    "img": "assets/heritage/std-cairo.jpg",
+    "img": "assets/heritage/std-cairo.webp",
     "finals": [
       "CK AFCON 1986, 2006 (Ai Cập vô địch) & 2019 (Algeria vô địch)",
       "Hàng chục trận CK CAF Champions League của CLB giàu thành tích nhất châu Phi Al Ahly (12 cúp C1 châu Phi)"
@@ -617,7 +617,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Urawa Red Diamonds · ĐTQG Nhật Bản (Vòng loại World Cup)",
     "pitchSize": "105m × 68m",
     "architect": "Azusa Sekkei · Hai mái vòm hình cánh hạc giấy trắng khổng lồ",
-    "img": "assets/heritage/std-saitama.jpg",
+    "img": "assets/heritage/std-saitama.webp",
     "finals": [
       "Bán kết FIFA World Cup 2002 (Brazil 1–0 Thổ Nhĩ Kỳ — Ronaldo R9 chích mũi giày)",
       "3 trận CK AFC Champions League của Urawa Red Diamonds (2007, 2017, 2022)"
@@ -640,7 +640,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Malaysia (Harimau Malaya)",
     "pitchSize": "105m × 68m",
     "architect": "Weidleplan Consulting",
-    "img": "assets/heritage/std-bukit-jalil.jpg",
+    "img": "assets/heritage/std-bukit-jalil.webp",
     "finals": [
       "CK AFC Asian Cup 2007 (đồng chủ nhà ĐNÁ)",
       "CK lượt đi AFF Cup 2018 (Malaysia 2–2 Việt Nam trước gần 90.000 khán giả)",
@@ -664,7 +664,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CLB Thép Xanh Nam Định",
     "pitchSize": "105m × 68m",
     "architect": "Kiến trúc hai tầng khán đài A–B dốc cao cộng hưởng âm thanh",
-    "img": "assets/heritage/std-thien-truong.jpg",
+    "img": "assets/heritage/std-thien-truong.webp",
     "finals": [
       "Lễ đăng quang V.League 2023/24 & 2024/25 của Thép Xanh Nam Định (Nguyễn Xuân Son phá kỷ lục 31 bàn/mùa)",
       "Bảng B môn Bóng đá nam SEA Games 31 gây sốt toàn Đông Nam Á vì khán đài kín chỗ dù không có chủ nhà"
@@ -687,7 +687,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Hà Nội FC · Công An Hà Nội · Thể Công - Viettel (lịch sử)",
     "pitchSize": "105m × 68m",
     "architect": "Trường Thể dục Thể thao Đông Dương SEPTO (1934) · Đại tu 1958",
-    "img": "assets/heritage/std-hang-day.jpg",
+    "img": "assets/heritage/std-hang-day.webp",
     "finals": [
       "Bán kết lịch sử Tiger Cup 1998 (Việt Nam 3–0 Thái Lan — Hồng Sơn, Trương Việt Hoàng, Văn Sỹ Hùng)",
       "CK Tiger Cup 1998",
@@ -711,7 +711,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CLB Hải Phòng",
     "pitchSize": "105m × 68m · Mặt cỏ Bermuda đạt chuẩn châu lục",
     "architect": "Kiến trúc lòng chảo thành phố Cảng (từ trường đua ngựa cũ 1957)",
-    "img": "assets/heritage/std-lach-tray.jpg",
+    "img": "assets/heritage/std-lach-tray.webp",
     "finals": [
       "CK Bóng đá nữ SEA Games 22 (2003 — ĐT nữ Việt Nam giành HCV)",
       "Vòng sơ loại AFC Champions League & AFC Cup 2023/24",
@@ -735,7 +735,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CLB TP. Hồ Chí Minh · Cảng Sài Gòn & Hải Quan (di sản)",
     "pitchSize": "105m × 68m",
     "architect": "Sân Renault / Cộng Hòa (1931) · Biểu tượng bóng đá Sài Gòn gần 100 năm",
-    "img": "assets/heritage/std-thong-nhat.jpg",
+    "img": "assets/heritage/std-thong-nhat.webp",
     "finals": [
       "Vòng bảng Tiger Cup 1998",
       "VCK AFC Women's Asian Cup 2008 & 2014",
@@ -759,7 +759,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CLB Hoàng Anh Gia Lai (HAGL)",
     "pitchSize": "105m × 68m · Sân chuyên bóng đá sát đường biên ở độ cao 800m",
     "architect": "Mô hình sân bóng Anh không đường piste đầu tiên tại Việt Nam",
-    "img": "assets/heritage/std-pleiku.jpg",
+    "img": "assets/heritage/std-pleiku.webp",
     "finals": [
       "2 chức vô địch V.League liên tiếp 2003 & 2004 (Kiatisuk Senamuang)",
       "Nơi trình làng thế hệ vàng Học viện HAGL - Arsenal JMG năm 2015"
@@ -782,7 +782,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Chelsea FC",
     "pitchSize": "103m × 67m",
     "architect": "Archibald Leitch (1905) · KSS Design Group (1998)",
-    "img": "assets/heritage/std-stamford-bridge.jpg",
+    "img": "assets/heritage/std-stamford-bridge.webp",
     "finals": [
       "3 trận CK FA Cup (1920, 1921, 1922)",
       "CK UEFA Women's Champions League 2013",
@@ -806,7 +806,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Tottenham Hotspur",
     "pitchSize": "105m × 68m · Mặt cỏ tự nhiên tách 3 mảnh trượt tự động",
     "architect": "Populous · Khán đài đơn phía Nam 17.500 chỗ lớn nhất nước Anh",
-    "img": "assets/heritage/std-tottenham.jpg",
+    "img": "assets/heritage/std-tottenham.webp",
     "finals": [
       "Đăng cai VCK UEFA EURO 2028",
       "Khán đài đơn một tầng 17.500 ghế lấy cảm hứng từ Bức tường Vàng Dortmund"
@@ -829,7 +829,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Aston Villa FC",
     "pitchSize": "105m × 68m",
     "architect": "Archibald Leitch · Khán đài Holte End gạch đỏ cổ điển Victoria",
-    "img": "assets/heritage/std-villa-park.jpg",
+    "img": "assets/heritage/std-villa-park.webp",
     "finals": [
       "CK Cúp C2 Châu Âu (UEFA Cup Winners' Cup) cuối cùng trong lịch sử năm 1999 (Lazio 2–1 Mallorca)",
       "Vòng bảng World Cup 1966 & Tứ kết EURO 1996",
@@ -853,7 +853,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Newcastle United",
     "pitchSize": "105m × 68m",
     "architect": "TTH Architects · Giàn mái hẫng cantilever lớn nhất châu Âu",
-    "img": "assets/heritage/std-st-james-park.jpg",
+    "img": "assets/heritage/std-st-james-park.webp",
     "finals": [
       "Bảng B UEFA EURO 1996",
       "Bóng đá Thế vận hội Olympic London 2012 & Đăng cai UEFA EURO 2028"
@@ -876,7 +876,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Scotland · CK Scottish Cup",
     "pitchSize": "105m × 68m",
     "architect": "Archibald Leitch",
-    "img": "assets/heritage/std-hampden-park.jpg",
+    "img": "assets/heritage/std-hampden-park.webp",
     "finals": [
       "CK Cúp C1 1960 vĩ đại nhất lịch sử (Real Madrid 7–3 Eintracht Frankfurt trước 127.621 khán giả)",
       "CK Champions League 2002 (Cú vô-lê chân trái bất hủ của Zinedine Zidane giúp Real thắng Leverkusen 2–1)",
@@ -900,7 +900,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Rangers FC",
     "pitchSize": "105m × 68m",
     "architect": "Archibald Leitch · Mặt tiền gạch đỏ Bill Struth Main Stand",
-    "img": "assets/heritage/std-ibrox.jpg",
+    "img": "assets/heritage/std-ibrox.webp",
     "finals": [
       "Kỷ lục 118.567 khán giả trong một trận giải VĐQG tại Vương quốc Anh (1939)",
       "Đấu trường 55 chức vô địch quốc gia Scotland & các trận Derby Old Firm rực lửa"
@@ -923,7 +923,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Hertha BSC · Chung kết Cúp Quốc gia Đức (DFB-Pokal) thường niên từ 1985",
     "pitchSize": "105m × 68m · Đường piste xanh coban biểu tượng",
     "architect": "Werner March (1936) · GMP Architekten (2004)",
-    "img": "assets/heritage/std-olympiastadion-berlin.jpg",
+    "img": "assets/heritage/std-olympiastadion-berlin.webp",
     "finals": [
       "CK FIFA World Cup 2006 (Ý hòa Pháp 1–1, thắng pen 5–3 — cú húc đầu của Zidane)",
       "CK UEFA Champions League 2015 (FC Barcelona 3–1 Juventus — bộ ba MSN hoàn tất cú ăn ba)",
@@ -947,7 +947,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Athletic Club Bilbao",
     "pitchSize": "105m × 68m",
     "architect": "César Azcárate (IDOM) · Vỏ kính xoắn phát sáng đỏ-trắng",
-    "img": "assets/heritage/std-san-mames.jpg",
+    "img": "assets/heritage/std-san-mames.webp",
     "finals": [
       "CK UEFA Europa League 2025",
       "CK UEFA Women's Champions League 2024 (Barcelona 2–0 Lyon)",
@@ -971,7 +971,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Valencia CF",
     "pitchSize": "105m × 68m",
     "architect": "Francisco Almenar Quinzá · Khán đài dốc đứng bậc nhất châu Âu",
-    "img": "assets/heritage/std-mestalla.jpg",
+    "img": "assets/heritage/std-mestalla.webp",
     "finals": [
       "10 trận Chung kết Cúp Nhà Vua Tây Ban Nha (Copa del Rey — gồm 2 trận El Clásico 2011 & 2014 với cú nước rút của Gareth Bale)",
       "Sân nhà của ĐT Tây Ban Nha tại Vòng bảng World Cup 1982 & HCV Olympic 1992"
@@ -994,7 +994,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "SSC Napoli",
     "pitchSize": "105m × 68m",
     "architect": "Carlo Cocchia",
-    "img": "assets/heritage/std-maradona.jpg",
+    "img": "assets/heritage/std-maradona.webp",
     "finals": [
       "Bán kết World Cup 1990 định mệnh (Argentina của Maradona loại chủ nhà Ý trên chấm luân lưu ngay tại sân nhà Napoli)",
       "Bán kết EURO 1968 & EURO 1980",
@@ -1018,7 +1018,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Juventus FC",
     "pitchSize": "105m × 68m",
     "architect": "Hernando Suarez & Giugiaro Design · Hai cột treo mái cao 86m gợi nhớ dãy núi Alps",
-    "img": "assets/heritage/std-juventus.jpg",
+    "img": "assets/heritage/std-juventus.webp",
     "finals": [
       "CK UEFA Europa League 2014 (Sevilla thắng Benfica pen 4–2)",
       "VCK UEFA Nations League 2021 & CK UEFA Women's Champions League 2022",
@@ -1042,7 +1042,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Olympique de Marseille",
     "pitchSize": "105m × 68m",
     "architect": "Henri Ploquin (1937) · SCAU Architecture (2014)",
-    "img": "assets/heritage/std-velodrome.jpg",
+    "img": "assets/heritage/std-velodrome.webp",
     "finals": [
       "Bán kết World Cup 1938, Bán kết World Cup 1998 (Brazil thắng Hà Lan pen)",
       "Bán kết EURO 1984 (Pháp của Platini thắng Bồ Đào Nha 3–2 HP) & Bán kết EURO 2016 (Pháp 2–0 Đức)"
@@ -1065,7 +1065,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Porto",
     "pitchSize": "105m × 68m",
     "architect": "Manuel Salgado · Mái vòm polycarbonate trong suốt như vảy rồng",
-    "img": "assets/heritage/std-dragao.jpg",
+    "img": "assets/heritage/std-dragao.webp",
     "finals": [
       "CK UEFA Champions League 2021 (Chelsea 1–0 Manchester City — bàn thắng của Kai Havertz)",
       "CK UEFA Nations League đầu tiên trong lịch sử 2019 (Bồ Đào Nha của Cristiano Ronaldo thắng Hà Lan 1–0)",
@@ -1089,7 +1089,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Feyenoord · CK Cúp Quốc gia Hà Lan (KNVB Cup)",
     "pitchSize": "105m × 68m",
     "architect": "Brinkman & Van der Vlugt · Tầng khán đài treo thép tự do không cột chắn tầm nhìn đầu tiên châu Âu",
-    "img": "assets/heritage/std-de-kuip.jpg",
+    "img": "assets/heritage/std-de-kuip.webp",
     "finals": [
       "CK UEFA EURO 2000 kinh điển (Pháp 2–1 Bàn thắng Vàng Ý — Wiltord gỡ phút 90+4 & Trezeguet vô-lê hiệp phụ)",
       "Kỷ lục độc nhất châu Âu đăng cai 10 trận Chung kết Cúp Châu Âu cấp CLB (gồm 2 CK Cúp C1 1972 Ajax & 1982 Aston Villa, 6 CK Cúp C2, 2 CK UEFA Cup)"
@@ -1112,7 +1112,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Thổ Nhĩ Kỳ",
     "pitchSize": "105m × 68m",
     "architect": "Michel Macary & Aymeric Zublena (cùng tác giả Stade de France) · Mái vòm trăng lưỡi liềm",
-    "img": "assets/heritage/std-ataturk.jpg",
+    "img": "assets/heritage/std-ataturk.webp",
     "finals": [
       "CK UEFA Champions League 2005 — \"Đêm Istanbul bất tử\" (Liverpool bị AC Milan dẫn 0–3 hiệp 1, gỡ hòa 3–3 trong 6 phút rồi thắng pen 3–2)",
       "CK UEFA Champions League 2023 (Manchester City 1–0 Inter Milan — Rodri ghi bàn hoàn tất cú ăn ba lịch sử của Pep Guardiola)"
@@ -1135,7 +1135,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Nga",
     "pitchSize": "105m × 68m",
     "architect": "Alexander Vlasov (1956) · SPEECH Architectural Office (2017)",
-    "img": "assets/heritage/std-luzhniki.jpg",
+    "img": "assets/heritage/std-luzhniki.webp",
     "finals": [
       "CK FIFA World Cup 2018 (Pháp 4–2 Croatia — cơn mưa vàng trao cúp của Mbappe & Griezmann)",
       "CK UEFA Champions League 2008 dưới màn mưa Moscow (Manchester United hòa Chelsea 1–1, thắng pen 6–5 sau cú trượt chân của John Terry)",
@@ -1159,7 +1159,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Hungary",
     "pitchSize": "105m × 68m",
     "architect": "György Skardelli · Giữ lại 18 tháp thang lưới gạch của Népstadion 1953",
-    "img": "assets/heritage/std-puskas.jpg",
+    "img": "assets/heritage/std-puskas.webp",
     "finals": [
       "Siêu cúp Châu Âu 2020, Vòng bảng & 1/8 UEFA EURO 2020 (sân duy nhất mở 100% khán giả)",
       "CK UEFA Europa League 2023 (Sevilla thắng AS Roma pen 4–1)",
@@ -1183,7 +1183,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Uruguay (La Celeste)",
     "pitchSize": "105m × 68m",
     "architect": "Juan Antonio Scasso · Tháp Torre de los Homenajes cao 100m",
-    "img": "assets/heritage/std-centenario.jpg",
+    "img": "assets/heritage/std-centenario.webp",
     "finals": [
       "CK FIFA World Cup đầu tiên trong lịch sử nhân loại ngày 30/07/1930 (Uruguay 4–2 Argentina)",
       "4 kỳ Copa América mà Uruguay toàn thắng tuyệt đối trên sân nhà (1942, 1956, 1967, 1995)",
@@ -1207,7 +1207,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Cruzeiro EC · ĐTQG Brazil",
     "pitchSize": "105m × 68m",
     "architect": "Eduardo Mendes Guimarães Júnior & Gaspar Garreto",
-    "img": "assets/heritage/std-mineirao.jpg",
+    "img": "assets/heritage/std-mineirao.webp",
     "finals": [
       "Bán kết FIFA World Cup 2014 chấn động lịch sử (\"Mineirazo\" — Đức 7–1 Brazil, Miroslav Klose phá kỷ lục 16 bàn World Cup)",
       "Bán kết Copa América 2019 (Brazil 2–0 Argentina)",
@@ -1231,7 +1231,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "São Paulo FC",
     "pitchSize": "105m × 68m",
     "architect": "João Batista Vilanova Artigas (bậc thầy trường phái Brutalist São Paulo)",
-    "img": "assets/heritage/std-morumbi.jpg",
+    "img": "assets/heritage/std-morumbi.webp",
     "finals": [
       "6 trận CK lượt đi/về Copa Libertadores (São Paulo 3 lần vô địch Nam Mỹ 1992, 1993, 2005)",
       "Trận khai mạc Copa América 2019 (Brazil 3–0 Bolivia)"
@@ -1254,7 +1254,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Chile (La Roja) · Universidad de Chile",
     "pitchSize": "105m × 68m",
     "architect": "Ricardo Muller & Aníbal Fuenzalida (lấy cảm hứng từ Olympiastadion Berlin)",
-    "img": "assets/heritage/std-nacional-chile.jpg",
+    "img": "assets/heritage/std-nacional-chile.webp",
     "finals": [
       "CK FIFA World Cup 1962 (Brazil 3–1 Tiệp Khắc — Garrincha tỏa sáng đưa Selecao bảo vệ ngôi vương)",
       "CK Copa América 2015 lịch sử (Chile hòa Argentina 0–0, cú Panenka của Alexis Sánchez mang về chức vô địch đầu tiên sau 99 năm chờ đợi)",
@@ -1278,7 +1278,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Club Universitario de Deportes · ĐTQG Peru",
     "pitchSize": "105m × 68m",
     "architect": "Walter Lavalleja Sarries · Khán đài khoét sâu vào lòng thung lũng dãy núi khô Ate",
-    "img": "assets/heritage/std-monumental-lima.jpg",
+    "img": "assets/heritage/std-monumental-lima.webp",
     "finals": [
       "Trận Chung kết Copa Libertadores thể thức 1 trận duy nhất đầu tiên trong lịch sử năm 2019 (Flamengo ngược dòng thắng River Plate 2–1 nhờ cú đúp phút 89 & 90+2 của Gabigol)",
       "Đăng cai CK Copa Libertadores 2025"
@@ -1301,7 +1301,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Các trận đại chiến ĐTQG Hoa Kỳ, Mexico & Cúp Quốc tế",
     "pitchSize": "105m × 68m",
     "architect": "Myron Hunt · Lòng chảo hình móng ngựa Di tích Lịch sử Quốc gia Mỹ",
-    "img": "assets/heritage/std-rose-bowl.jpg",
+    "img": "assets/heritage/std-rose-bowl.webp",
     "finals": [
       "CK FIFA World Cup 1994 (Brazil hòa Ý 0–0, thắng pen 3–2 sau cú sút vọt xà định mệnh của Roberto Baggio trước 94.194 khán giả)",
       "CK FIFA Women's World Cup 1999 (Mỹ thắng Trung Quốc pen trước 90.185 khán giả — kỷ lục bóng đá nữ thế giới)",
@@ -1325,7 +1325,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Tâm điểm FIFA World Cup 2026 (8 trận, gồm trận ra quân của ĐT Mỹ) & Olympic LA 2028",
     "pitchSize": "105m × 68m · Bảng LED Infinity Screen 360° hai mặt nặng 1.000 tấn",
     "architect": "HKS, Inc. · Mái vòm ETFE xuyên sáng khổng lồ trị giá 5,5 tỷ USD",
-    "img": "assets/heritage/std-sofi.jpg",
+    "img": "assets/heritage/std-sofi.webp",
     "finals": [
       "CK CONCACAF Gold Cup 2023 & VCK CONCACAF Nations League 2025",
       "Copa América 2024 & 8 trận đấu tại VCK FIFA World Cup 2026 (gồm Tứ kết)",
@@ -1349,7 +1349,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "CF Monterrey (Rayados)",
     "pitchSize": "105m × 68m",
     "architect": "Populous & VFO · Thiết kế khán đài phía Nam hạ thấp mở tầm nhìn trực diện núi đá Cerro de la Silla",
-    "img": "assets/heritage/std-bbva.jpg",
+    "img": "assets/heritage/std-bbva.webp",
     "finals": [
       "CK CONCACAF Champions League 2019 & 2021 (Monterrey vô địch)",
       "CK CONCACAF W Championship 2022 & 4 trận đấu VCK FIFA World Cup 2026"
@@ -1372,7 +1372,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Yokohama F. Marinos · ĐTQG Nhật Bản",
     "pitchSize": "105m × 68m",
     "architect": "MHS Planners & Tohata Architects",
-    "img": "assets/heritage/std-yokohama.jpg",
+    "img": "assets/heritage/std-yokohama.webp",
     "finals": [
       "CK FIFA World Cup 2002 (Brazil 2–0 Đức — cú đúp của Ronaldo \"Người ngoài hành tinh\" mang về ngôi sao thứ 5)",
       "CK Confederations Cup 2001 & CK Bóng đá nam Olympic Tokyo 2020 (Brazil 2–1 HP Tây Ban Nha)",
@@ -1396,7 +1396,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Seoul · Đội tuyển Quốc gia Hàn Quốc (Taegeuk Warriors)",
     "pitchSize": "105m × 68m",
     "architect": "Ryu Choon-soo · Mái che lấy cảm hứng từ cánh diều truyền thống Hàn Quốc 방패연 (Bangpaeyeon)",
-    "img": "assets/heritage/std-seoul-wc.jpg",
+    "img": "assets/heritage/std-seoul-wc.webp",
     "finals": [
       "Trận khai mạc chấn động FIFA World Cup 2002 (Tân binh Senegal 1–0 ĐKVĐ Pháp)",
       "Bán kết FIFA World Cup 2002 (Đức 1–0 Hàn Quốc — khép lại hành trình Top 4 lịch sử của châu Á)",
@@ -1420,7 +1420,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Indonesia (Garuda) · Persija Jakarta",
     "pitchSize": "105m × 68m",
     "architect": "Frederich Silaban · Kết cấu vành đai thép khép kín Temu Gelang đầu tiên trên thế giới",
-    "img": "assets/heritage/std-gbk.jpg",
+    "img": "assets/heritage/std-gbk.webp",
     "finals": [
       "CK AFC Asian Cup 2007 (Câu chuyện cổ tích Iraq đánh bại Ả Rập Xê Út 1–0 nhờ cú đánh đầu của Younis Mahmoud)",
       "6 trận CK lượt đi/về AFF Cup (2002, 2004, 2010, 2016) & ASIAD 1962, 2018"
@@ -1443,7 +1443,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Thái Lan (Voi Chiến)",
     "pitchSize": "105m × 68m",
     "architect": "Khoa Kiến trúc Đại học Chulalongkorn",
-    "img": "assets/heritage/std-rajamangala.jpg",
+    "img": "assets/heritage/std-rajamangala.webp",
     "finals": [
       "CK lượt về ASEAN Cup 2024 ngày 05/01/2025 (ĐT Việt Nam thắng Thái Lan 3–2 ngay tại Rajamangala để đăng quang vô địch Đông Nam Á lần thứ 3!)",
       "CK lượt đi AFF Cup 2008 (ĐT Việt Nam thắng Thái Lan 2–1 nhờ Vũ Phong & Công Vinh, mở đường cho ngôi vương đầu tiên)",
@@ -1467,7 +1467,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Ả Rập Xê Út · Các trận siêu kinh điển Riyadh (Al Hilal · Al Nassr) & Siêu cúp TBN/Ý",
     "pitchSize": "105m × 68m",
     "architect": "Ian Fraser, John Roberts & Partners · 24 mái vòm trắng mô phỏng lều du mục Bedouin lớn nhất thế giới",
-    "img": "assets/heritage/std-king-fahd.jpg",
+    "img": "assets/heritage/std-king-fahd.webp",
     "finals": [
       "3 kỳ FIFA Confederations Cup đầu tiên trong lịch sử (1992 Argentina, 1995 Đan Mạch, 1997 Brazil — giải đấu tiền thân mang tên King Fahd Cup!)",
       "CK AFC Champions League 1991, 2000, 2021 (Al Hilal) & Trận CK AFC Asian Cup 2027"
@@ -1490,7 +1490,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Kaizer Chiefs · Đội tuyển Quốc gia Nam Phi (Bafana Bafana)",
     "pitchSize": "105m × 68m · Độ cao 1.750m",
     "architect": "Boogertman + Partners & Populous · Vỏ ốp tấm sợi bê tông màu đất nung nồi gốm châu Phi Calabash",
-    "img": "assets/heritage/std-fnb.jpg",
+    "img": "assets/heritage/std-fnb.webp",
     "finals": [
       "Trận khai mạc (bàn thắng sấm sét của Tshabalala) & CK FIFA World Cup đầu tiên tại châu Phi ngày 11/07/2010 (Tây Ban Nha 1–0 HP Hà Lan — Iniesta phút 116)",
       "CK AFCON 1996 (Nam Phi đăng quang trước sự chứng kiến của Tổng thống Nelson Mandela) & CK AFCON 2013 (Nigeria vô địch)"
@@ -1513,7 +1513,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Raja Club Athletic · Wydad AC · ĐTQG Ma-rốc",
     "pitchSize": "105m × 68m",
     "architect": "Achille Dangleterre",
-    "img": "assets/heritage/std-mohammed-v.jpg",
+    "img": "assets/heritage/std-mohammed-v.webp",
     "finals": [
       "CK AFCON 1988 (Cameroon 1–0 Nigeria) & Bán kết/Tranh hạng ba AFCON 2025",
       "CK CAF Champions League 2021 (Al Ahly), 2022 (Wydad hạ Al Ahly 2–0) & 2023"
@@ -1536,7 +1536,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Bayern Munich & TSV 1860 Munich (1972–2005)",
     "pitchSize": "105m × 68m",
     "architect": "Frei Otto & Günther Behnisch · Mái lều lưới cáp acrylic trong suốt biểu tượng thế kỷ 20",
-    "img": "assets/heritage/std-olympiastadion-munich.jpg",
+    "img": "assets/heritage/std-olympiastadion-munich.webp",
     "finals": [
       "CK FIFA World Cup 1974 (Tây Đức của Beckenbauer & Gerd Müller thắng Hà Lan của Cruyff 2–1)",
       "CK UEFA EURO 1988 (Hà Lan 2–0 Liên Xô — siêu phẩm vô-lê góc hẹp bất tử của Marco van Basten)",
@@ -1560,7 +1560,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FC Schalke 04",
     "pitchSize": "105m × 68m · Mặt cỏ nguyên khối trượt ra ngoài nắng & mái đóng mở",
     "architect": "HPP Architekten · Đường hầm cầu thủ mô phỏng hầm mỏ than vùng Ruhr",
-    "img": "assets/heritage/std-veltins.jpg",
+    "img": "assets/heritage/std-veltins.webp",
     "finals": [
       "CK UEFA Champions League 2004 (FC Porto của José Mourinho thắng AS Monaco 3–0)",
       "Tứ kết World Cup 2006 (Bồ Đào Nha loại Anh trên chấm pen) & Vòng 1/8 EURO 2024 (cú xe đạp chổng ngược phút 90+5 của Bellingham)"
@@ -1583,7 +1583,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Hamburger SV",
     "pitchSize": "105m × 68m",
     "architect": "Gustav Oelsner (1953) · Mosbach Architekten (2000)",
-    "img": "assets/heritage/std-volkspark.jpg",
+    "img": "assets/heritage/std-volkspark.webp",
     "finals": [
       "CK UEFA Europa League đầu tiên dưới tên gọi mới năm 2010 (Atlético Madrid 2–1 HP Fulham — cú đúp Diego Forlán)",
       "Trận Đông Đức thắng Tây Đức 1–0 lịch sử tại World Cup 1974, Bán kết EURO 1988, Tứ kết WC 2006 & Tứ kết EURO 2024"
@@ -1606,7 +1606,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "VfB Stuttgart",
     "pitchSize": "105m × 68m",
     "architect": "Paul Bonatz · Mái màng sợi polyester căng trên vành thép bánh xe đạp",
-    "img": "assets/heritage/std-mhparena.jpg",
+    "img": "assets/heritage/std-mhparena.webp",
     "finals": [
       "2 trận CK Cúp C1 Châu Âu (1959 Real Madrid 2–0 Reims & 1988 PSV Eindhoven thắng Benfica pen)",
       "Tranh hạng Ba World Cup 2006 (Đức 3–1 Bồ Đào Nha), World Cup 1974, EURO 1988 & Tứ kết EURO 2024 (Tây Ban Nha 2–1 HP Đức)"
@@ -1629,7 +1629,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Eintracht Frankfurt",
     "pitchSize": "105m × 68m",
     "architect": "GMP Architekten · Mái dù cáp kéo đóng mở từ khối màn hình trung tâm",
-    "img": "assets/heritage/std-deutsche-bank.jpg",
+    "img": "assets/heritage/std-deutsche-bank.webp",
     "finals": [
       "CK FIFA Confederations Cup 2005 (Brazil 4–1 Argentina)",
       "CK FIFA Women's World Cup 2011 (Nhật Bản thắng Mỹ pen), Tứ kết WC 2006 (Pháp 1–0 Brazil — Zidane trình diễn ma thuật) & EURO 2024"
@@ -1652,7 +1652,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Sevilla FC",
     "pitchSize": "105m × 68m",
     "architect": "Manuel Muñoz Monasterio (cùng kiến trúc sư sân Santiago Bernabéu) · Khảm gạch Mosaic quốc kỳ thế giới",
-    "img": "assets/heritage/std-sanchez-pizjuan.jpg",
+    "img": "assets/heritage/std-sanchez-pizjuan.webp",
     "finals": [
       "Bán kết World Cup 1982 kinh điển (\"Đêm Sevilla\" — Tây Đức hòa Pháp 3–3 HP, thắng pen 5–4)",
       "CK Cúp C1 Châu Âu 1986 (Steaua București thắng Barcelona pen 2–0 — thủ môn Helmuth Duckadam cản cả 4 quả 11m!)",
@@ -1676,7 +1676,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Real Betis Balompié",
     "pitchSize": "105m × 68m",
     "architect": "Antonio González Cordón",
-    "img": "assets/heritage/std-villamarin.jpg",
+    "img": "assets/heritage/std-villamarin.webp",
     "finals": [
       "CK Cúp Nhà Vua Tây Ban Nha 2019 (Valencia 2–1 FC Barcelona)",
       "Vòng bảng World Cup 1982 & Trận thắng huyền thoại Tây Ban Nha 12–1 Malta (21/12/1983 giành vé dự EURO 1984)"
@@ -1699,7 +1699,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Real Sociedad",
     "pitchSize": "105m × 68m",
     "architect": "Izaskun Larzabal · Tái thiết áp sát mặt cỏ năm 2019",
-    "img": "assets/heritage/std-anoeta.jpg",
+    "img": "assets/heritage/std-anoeta.webp",
     "finals": [
       "Vòng Chung kết UEFA Women's Champions League 2020 (Tứ kết, Bán kết & Chung kết Lyon 3–1 Wolfsburg)",
       "Ứng viên sân đăng cai FIFA World Cup 2030 tại Tây Ban Nha"
@@ -1722,7 +1722,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "ACF Fiorentina",
     "pitchSize": "105m × 68m",
     "architect": "Pier Luigi Nervi · Tháp Marathon cao 70m & cầu thang xoắn ốc bê tông cốt thép hình chữ D",
-    "img": "assets/heritage/std-artemio-franchi.jpg",
+    "img": "assets/heritage/std-artemio-franchi.webp",
     "finals": [
       "Tứ kết World Cup 1934, EURO 1968 & Tứ kết World Cup 1990 (ĐKVĐ Argentina của Maradona vượt qua Nam Tư trên chấm pen)",
       "CK lượt đi Cúp C1 1957 / UEFA Cup 1990 của sắc tím La Viola & Gabriel Batistuta"
@@ -1745,7 +1745,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Genoa CFC (CLB lâu đời nhất nước Ý 1893) · UC Sampdoria",
     "pitchSize": "105m × 68m",
     "architect": "Gregotti Associati · Sân kiểu Anh sát mặt cỏ nhất Serie A",
-    "img": "assets/heritage/std-luigi-ferraris.jpg",
+    "img": "assets/heritage/std-luigi-ferraris.webp",
     "finals": [
       "Sân vận động bóng đá hoạt động liên tục lâu đời nhất nước Ý (từ tháng 01/1911)",
       "World Cup 1934 & Vòng 1/8 World Cup Italia '90, Derby della Lanterna rực lửa giữa Genoa và Sampdoria"
@@ -1768,7 +1768,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Sporting Clube de Portugal",
     "pitchSize": "105m × 68m",
     "architect": "Tomás Taveira",
-    "img": "assets/heritage/std-alvalade.jpg",
+    "img": "assets/heritage/std-alvalade.webp",
     "finals": [
       "Trận khánh thành huyền thoại ngày 06/08/2003 (Sporting thắng Man Utd 3–1 — Cristiano Ronaldo 18 tuổi khiến Sir Alex lập tức chiêu mộ ngay sau trận!)",
       "Bán kết UEFA EURO 2004 (Bồ Đào Nha 2–1 Hà Lan), CK UEFA Cup 2005 & VCK Champions League 2020 (Bayern 8–2 Barca)"
@@ -1791,7 +1791,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "PSV Eindhoven",
     "pitchSize": "105m × 68m",
     "architect": "Toon van Aken",
-    "img": "assets/heritage/std-philips.jpg",
+    "img": "assets/heritage/std-philips.webp",
     "finals": [
       "CK UEFA Cup 2006 (Sevilla 4–0 Middlesbrough — mở đầu kỷ nguyên thống trị Europa League của Sevilla)",
       "Vòng bảng UEFA EURO 2000 (Bồ Đào Nha ngược dòng 3–2 Anh) & CK UEFA Women's Champions League 2023 (Barcelona 3–2 Wolfsburg)"
@@ -1814,7 +1814,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Olympique Lyonnais",
     "pitchSize": "105m × 68m",
     "architect": "Populous · Mái che đa giác nhô rộng che khu fan-zone ngoài trời",
-    "img": "assets/heritage/std-groupama.jpg",
+    "img": "assets/heritage/std-groupama.webp",
     "finals": [
       "Bán kết UEFA EURO 2016 (Bồ Đào Nha của Cristiano Ronaldo thắng Xứ Wales 2–0)",
       "CK UEFA Europa League 2018 (Atlético Madrid 3–0 Marseille — cú đúp Antoine Griezmann)",
@@ -1838,7 +1838,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Áo",
     "pitchSize": "105m × 68m",
     "architect": "Otto Ernst Schweizer",
-    "img": "assets/heritage/std-ernst-happel.jpg",
+    "img": "assets/heritage/std-ernst-happel.webp",
     "finals": [
       "CK UEFA EURO 2008 (Tây Ban Nha 1–0 Đức — Fernando Torres ghi bàn mở màn kỷ nguyên Tiki-taka thống trị thế giới)",
       "4 trận CK Cúp C1 / UEFA Champions League (1964 Inter 3–1 Real, 1987 Porto 2–1 Bayern, 1990 AC Milan 1–0 Benfica, 1995 Ajax của Kluivert 1–0 AC Milan!)"
@@ -1861,7 +1861,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Ba Lan · CK Cúp Quốc gia Ba Lan",
     "pitchSize": "105m × 68m · Mái bạt kéo tụ về ngọn kim treo cao 30m trên mặt cỏ",
     "architect": "GMP Architekten & JSK Architekci · Mặt dựng lưới nhôm đan giỏ hai màu quốc kỳ trắng-đỏ",
-    "img": "assets/heritage/std-narodowy.jpg",
+    "img": "assets/heritage/std-narodowy.webp",
     "finals": [
       "Khai mạc & Bán kết UEFA EURO 2012 (Ý 2–1 Đức — cú đúp Mario Balotelli)",
       "CK UEFA Europa League 2015 (Sevilla 3–2 Dnipro)",
@@ -1885,7 +1885,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Hy Lạp · Panathinaikos",
     "pitchSize": "105m × 68m",
     "architect": "Santiago Calatrava · Hai cánh cung ống thép trắng dài 304m nặng 18.000 tấn",
-    "img": "assets/heritage/std-oaka.jpg",
+    "img": "assets/heritage/std-oaka.webp",
     "finals": [
       "CK Cúp C1 1983 (Hamburger SV 1–0 Juventus)",
       "CK UEFA Champions League 1994 kinh điển (AC Milan của Fabio Capello đè bẹp Dream Team FC Barcelona 4–0)",
@@ -1909,7 +1909,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Galatasaray SK",
     "pitchSize": "105m × 68m",
     "architect": "Mete Arat (ASP Architekten)",
-    "img": "assets/heritage/std-rams-park.jpg",
+    "img": "assets/heritage/std-rams-park.webp",
     "finals": [
       "Kỷ lục Guinness Thế giới về sân vận động ồn ào nhất hành tinh (131,76 dB đo ngày 18/03/2011 — ngang tiếng động cơ phản lực cất cánh!)",
       "CK FIFA U-20 World Cup 2013 (Pháp của Paul Pogba vô địch thế giới)"
@@ -1932,7 +1932,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "FK Crvena Zvezda (Sao Đỏ Belgrade) · ĐTQG Serbia",
     "pitchSize": "105m × 68m",
     "architect": "Milorad Janković · Sân đào sâu 12m dưới cốt mặt đất cùng đường hầm dài 75m khét tiếng",
-    "img": "assets/heritage/std-marakana-belgrade.jpg",
+    "img": "assets/heritage/std-marakana-belgrade.webp",
     "finals": [
       "CK UEFA EURO 1976 — Nơi khai sinh cú đá phạt đền \"Panenka\" bất tử (Antonín Panenka sút bổng giữa khung thành giúp Tiệp Khắc thắng Tây Đức!)",
       "CK Cúp C1 Châu Âu 1973 (Ajax của Johan Cruyff 1–0 Juventus hoàn tất cú hat-trick vô địch C1 liên tiếp)",
@@ -1956,7 +1956,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Racing Club de Avellaneda",
     "pitchSize": "105m × 68m",
     "architect": "Đấu trường hình trụ tròn nguyên khối nằm cách sân kình địch Independiente chỉ 300 mét!",
-    "img": "assets/heritage/std-cilindro.jpg",
+    "img": "assets/heritage/std-cilindro.webp",
     "finals": [
       "CK Cúp Liên lục địa 1967 (Racing trở thành CLB Argentina đầu tiên vô địch Thế giới)",
       "CK Copa Libertadores 1967 & 1997"
@@ -1979,7 +1979,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Club Atlético Independiente (\"Ông vua Đấu cúp\" — Kỷ lục 7 chức vô địch Copa Libertadores)",
     "pitchSize": "105m × 68m",
     "architect": "Sân bê tông cốt thép đầu tiên trong lịch sử Nam Mỹ (1928)",
-    "img": "assets/heritage/std-libertadores-america.jpg",
+    "img": "assets/heritage/std-libertadores-america.webp",
     "finals": [
       "7 trận Chung kết đưa Independiente lập kỷ lục độc tôn 7 lần vô địch Copa Libertadores (thắng tuyệt đối 7/7 trận chung kết!)",
       "CK Copa Sudamericana 2010 & 2017"
@@ -2002,7 +2002,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Sociedade Esportiva Palmeiras",
     "pitchSize": "105m × 68m",
     "architect": "Edo Rocha Arquiteturas · Vỏ thép không gỉ đục lỗ thông gió nhiệt đới",
-    "img": "assets/heritage/std-allianz-parque.jpg",
+    "img": "assets/heritage/std-allianz-parque.webp",
     "finals": [
       "Kỷ nguyên hoàng kim giúp Palmeiras giành 4 chức vô địch quốc gia Brazil & 2 Copa Libertadores liên tiếp (2020, 2021) dưới thời Abel Ferreira",
       "Vòng loại World Cup của ĐTQG Brazil"
@@ -2025,7 +2025,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Sport Club Internacional",
     "pitchSize": "105m × 68m",
     "architect": "Hype Studio (2014) · 65 cánh mái mô phỏng tán lá nổi bên bờ nước",
-    "img": "assets/heritage/std-beira-rio.jpg",
+    "img": "assets/heritage/std-beira-rio.webp",
     "finals": [
       "5 trận đấu tại FIFA World Cup 2014 (gồm Vòng 1/8 Đức thắng Algeria 2–1 HP với màn lao ra cản phá kinh điển của Manuel Neuer)",
       "4 trận CK lượt về Copa Libertadores (Internacional đăng quang vô địch Nam Mỹ 2006 & 2010)"
@@ -2048,7 +2048,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Paraguay (La Albirroja) · Các trận cúp châu lục của Club Olimpia & Cerro Porteño",
     "pitchSize": "105m × 68m",
     "architect": "Thánh địa lịch sử hơn 100 năm ngay tại thủ đô đặt trụ sở CONMEBOL",
-    "img": "assets/heritage/std-defensores-chaco.jpg",
+    "img": "assets/heritage/std-defensores-chaco.webp",
     "finals": [
       "CK Copa América 1979 (Paraguay vô địch) & CK Copa América 1999 (Brazil của Ronaldo & Rivaldo thắng Uruguay 3–0)",
       "7 trận CK Copa Libertadores của Club Olimpia (3 lần vô địch Nam Mỹ 1979, 1990, 2002) & CK Copa Sudamericana 2019, 2025"
@@ -2071,7 +2071,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Bolivia · Club Bolívar · The Strongest",
     "pitchSize": "105m × 68m · Độ cao 3.637 mét trên mực nước biển",
     "architect": "Emilio Villanueva (kiến trúc Tân Tiwanaku bản địa Andes)",
-    "img": "assets/heritage/std-hernando-siles.jpg",
+    "img": "assets/heritage/std-hernando-siles.webp",
     "finals": [
       "CK Copa América 1963 (Bolivia vô địch Nam Mỹ bất bại) & CK Copa América 1997 (Brazil của Ronaldo R9 thắng chủ nhà Bolivia 3–1)",
       "Nơi chấm dứt chuỗi 40 năm bất bại vòng loại World Cup của Brazil (1993) và đè bẹp Argentina của Messi/HLV Maradona 6–1 ngày 01/04/2009!"
@@ -2094,7 +2094,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Colombia (Los Cafeteros) · Junior de Barranquilla",
     "pitchSize": "105m × 68m",
     "architect": "Chảo lửa nắng nóng vùng biển Caribe — \"Ngôi nhà của Đội tuyển Colombia\"",
-    "img": "assets/heritage/std-metropolitano-barranquilla.jpg",
+    "img": "assets/heritage/std-metropolitano-barranquilla.webp",
     "finals": [
       "Pháo đài bất khả xâm phạm giúp ĐT Colombia của Valderrama, Falcao, James Rodríguez, Luis Díaz giành vé dự 6 kỳ World Cup (1990, 1994, 1998, 2014, 2018, 2026)",
       "Khai mạc FIFA U-20 World Cup 2011 & CK Copa Sudamericana 2018, 2026"
@@ -2117,7 +2117,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Tâm điểm FIFA World Cup 2026 (Sân đăng cai nhiều trận nhất — 9 trận, gồm Bán kết!)",
     "pitchSize": "105m × 68m · Hai vòm thép đơn dài 373m lớn nhất thế giới",
     "architect": "HKS, Inc. · Mái đóng mở & màn hình HDTV treo khổng lồ",
-    "img": "assets/heritage/std-att.jpg",
+    "img": "assets/heritage/std-att.webp",
     "finals": [
       "Đăng cai kỷ lục 9 trận đấu tại VCK FIFA World Cup 2026 (bao gồm trận Bán kết 1)",
       "Tứ kết Copa América 2024 & VCK CONCACAF Nations League / Gold Cup (2009–2024)"
@@ -2140,7 +2140,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Atlanta United FC (MLS)",
     "pitchSize": "105m × 68m",
     "architect": "HOK · Mái đóng mở 8 cánh xoay tròn như màn trập ống kính máy ảnh độc nhất thế giới",
-    "img": "assets/heritage/std-mercedes-benz.jpg",
+    "img": "assets/heritage/std-mercedes-benz.webp",
     "finals": [
       "Bán kết 2 VCK FIFA World Cup 2026 (tổng cộng 8 trận tại World Cup 2026)",
       "Trận khai mạc Copa América 2024 (ĐKVĐ Argentina của Lionel Messi thắng Canada 2–0)",
@@ -2164,7 +2164,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Các trận cầu quốc tế tại Miami · FIFA World Cup 2026",
     "pitchSize": "105m × 68m",
     "architect": "HOK (2016)",
-    "img": "assets/heritage/std-hard-rock.jpg",
+    "img": "assets/heritage/std-hard-rock.webp",
     "finals": [
       "CK CONMEBOL Copa América 2024 (Argentina thắng Colombia 1–0 nhờ bàn thắng hiệp phụ phút 112 của Lautaro Martínez)",
       "Khai mạc FIFA Club World Cup 2025 (Inter Miami của Messi) & Trận Tranh hạng Ba FIFA World Cup 2026 (7 trận WC 2026)"
@@ -2187,7 +2187,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "C.D. Guadalajara (Chivas — CLB dùng 100% cầu thủ nội Mexico)",
     "pitchSize": "105m × 68m",
     "architect": "Jean-Marie Massaud & Daniel Pouzet · Hình dáng ngọn núi lửa phủ cỏ xanh với vành mái mây trắng lơ lửng",
-    "img": "assets/heritage/std-akron.jpg",
+    "img": "assets/heritage/std-akron.webp",
     "finals": [
       "CK lượt đi Copa Libertadores 2010 (Chivas vs Internacional) & CK CONCACAF Champions League 2018 (Chivas vô địch)",
       "CK FIFA U-17 World Cup 2011 & 4 trận đấu VCK FIFA World Cup 2026 (gồm trận sân nhà của ĐT Mexico)"
@@ -2210,7 +2210,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Vancouver Whitecaps FC · ĐTQG Canada",
     "pitchSize": "105m × 68m",
     "architect": "Stantec Architecture · 36 tháp cột treo hệ mái bạt cáp rút thu gọn như vương miện",
-    "img": "assets/heritage/std-bc-place.jpg",
+    "img": "assets/heritage/std-bc-place.webp",
     "finals": [
       "CK FIFA Women's World Cup 2015 lịch sử (Hoa Kỳ 5–2 Nhật Bản — cú hat-trick chỉ trong 16 phút gồm siêu phẩm từ giữa sân của Carli Lloyd!)",
       "7 trận đấu tại VCK FIFA World Cup 2026 (gồm 2 trận vòng bảng của chủ nhà Canada, Vòng 1/16 & Vòng 1/8)"
@@ -2233,7 +2233,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Iran (Team Melli) · Persepolis · Esteghlal",
     "pitchSize": "105m × 68m · Độ cao 1.270m",
     "architect": "Abdolaziz Farmanfarmaian · Lòng chảo sườn đất nghiêng đón gió núi Alborz",
-    "img": "assets/heritage/std-azadi.jpg",
+    "img": "assets/heritage/std-azadi.webp",
     "finals": [
       "CK AFC Asian Cup 1976 (Chủ nhà Iran thắng Kuwait 1–0 trước hơn 100.000 khán giả để lập kỷ lục 3 lần vô địch châu Á liên tiếp)",
       "CK lượt về AFC Champions League 2018 (Persepolis vs Kashima Antlers) & Trận Derby Tehran rực lửa nhất Tây Á"
@@ -2256,7 +2256,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Qatar",
     "pitchSize": "105m × 68m · Điều hòa làm mát từng dãy ghế & mái đóng mở",
     "architect": "Dar Al-Handasah · Hình dáng chiếc lều dệt truyền thống du mục Bayt al Sha'ar khổng lồ",
-    "img": "assets/heritage/std-al-bayt.jpg",
+    "img": "assets/heritage/std-al-bayt.webp",
     "finals": [
       "Trận khai mạc FIFA World Cup 2022, Đại chiến vòng bảng Tây Ban Nha 1–1 Đức, Tứ kết Anh 1–2 Pháp & Bán kết Pháp 2–0 Ma-rốc",
       "CK FIFA Arab Cup 2021 & Tứ kết AFC Asian Cup 2023"
@@ -2279,7 +2279,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Al-Ittihad · Al-Ahli Saudi · ĐTQG Ả Rập Xê Út",
     "pitchSize": "105m × 68m",
     "architect": "Arup Associates · Lưới họa tiết hình học Mashrabiya Hồi giáo lọc nắng gió Biển Đỏ",
-    "img": "assets/heritage/std-king-abdullah.jpg",
+    "img": "assets/heritage/std-king-abdullah.webp",
     "finals": [
       "CK FIFA Club World Cup 2023 (Manchester City 4–0 Fluminense hoàn tất năm 5 danh hiệu)",
       "CK AFC Champions League Elite 2025 & 2026 (Al-Ahli đăng quang ngay trên sân nhà Jeddah)",
@@ -2303,7 +2303,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Beijing Guoan · Đội tuyển Quốc gia Trung Quốc",
     "pitchSize": "105m × 68m",
     "architect": "Một trong \"Mười Đại Công Trình\" Bắc Kinh 1959 · Tái thiết lòng chảo châu Âu năm 2023",
-    "img": "assets/heritage/std-workers-beijing.jpg",
+    "img": "assets/heritage/std-workers-beijing.webp",
     "finals": [
       "CK AFC Asian Cup 2004 (Nhật Bản 3–1 chủ nhà Trung Quốc)",
       "Tứ kết & Bán kết Bóng đá Thế vận hội Olympic Bắc Kinh 2008 · Bàn thắng nhanh nhất sự nghiệp (giây 79) của Lionel Messi tháng 6/2023"
@@ -2326,7 +2326,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Úc (Socceroos & Matildas)",
     "pitchSize": "105m × 68m",
     "architect": "Bligh Lobb Sports Architecture (Populous) · Hai vòm thép trắng parabol vươn dài",
-    "img": "assets/heritage/std-accor-sydney.jpg",
+    "img": "assets/heritage/std-accor-sydney.webp",
     "finals": [
       "CK FIFA Women's World Cup 2023 (Tây Ban Nha 1–0 Anh — Olga Carmona ghi bàn lịch sử trước 75.784 khán giả)",
       "CK AFC Asian Cup 2015 (Chủ nhà Úc thắng Hàn Quốc 2–1 HP để lần đầu tiên lên ngôi vô địch châu Á)",
@@ -2350,7 +2350,7 @@ window.STADIUMS_DATA = [
     "homeTeams": "Đội tuyển Quốc gia Bờ Biển Ngà (Les Éléphants)",
     "pitchSize": "105m × 68m",
     "architect": "Viện Thiết kế Kiến trúc Bắc Kinh (BIAD) · 96 cột lam che nắng ba màu cam-trắng-xanh lá",
-    "img": "assets/heritage/std-abidjan.jpg",
+    "img": "assets/heritage/std-abidjan.webp",
     "finals": [
       "Khai mạc & CK AFCON 2023 kỳ diệu nhất lịch sử châu Phi ngày 11/02/2024 (Chủ nhà Bờ Biển Ngà thoát hiểm vòng bảng, thay HLV giữa giải rồi ngược dòng thắng Nigeria 2–1 nhờ bàn ấn định của Sébastien Haller — người vừa chiến thắng bệnh ung thư!)"
     ],

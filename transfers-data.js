@@ -21,7 +21,7 @@ window.TRANSFERS_DATA = [
     "rank": 1,
     "countryVi": "Brazil",
     "decade": "2010s",
-    "photo": "assets/legends/neymar.jpg",
+    "photo": "assets/legends/neymar.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
   },
@@ -46,7 +46,7 @@ window.TRANSFERS_DATA = [
     "rank": 2,
     "countryVi": "Pháp",
     "decade": "2010s",
-    "photo": "assets/legends/mbappe.jpg",
+    "photo": "assets/legends/mbappe.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
   },
@@ -96,7 +96,7 @@ window.TRANSFERS_DATA = [
     "rank": 4,
     "countryVi": "Pháp",
     "decade": "2010s",
-    "photo": "assets/legends/dembele.jpg",
+    "photo": "assets/legends/dembele.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
@@ -271,7 +271,7 @@ window.TRANSFERS_DATA = [
     "rank": 11,
     "countryVi": "Bồ Đào Nha",
     "decade": "2010s",
-    "photo": "assets/legends/cristiano-ronaldo.jpg",
+    "photo": "assets/legends/cristiano-ronaldo.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
   },
@@ -421,7 +421,7 @@ window.TRANSFERS_DATA = [
     "rank": 17,
     "countryVi": "Wales",
     "decade": "2010s",
-    "photo": "assets/legends/bale.jpg",
+    "photo": "assets/legends/bale.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -446,7 +446,7 @@ window.TRANSFERS_DATA = [
     "rank": 18,
     "countryVi": "Anh",
     "decade": "2020s",
-    "photo": "assets/legends/kane.jpg",
+    "photo": "assets/legends/kane.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "toLogo": ""
   },
@@ -496,7 +496,7 @@ window.TRANSFERS_DATA = [
     "rank": 20,
     "countryVi": "Bồ Đào Nha",
     "decade": "2000s",
-    "photo": "assets/legends/cristiano-ronaldo.jpg",
+    "photo": "assets/legends/cristiano-ronaldo.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -546,7 +546,7 @@ window.TRANSFERS_DATA = [
     "rank": 22,
     "countryVi": "Brazil",
     "decade": "2020s",
-    "photo": "assets/legends/neymar.jpg",
+    "photo": "assets/legends/neymar.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "toLogo": "assets/club-crests/al-hilal.webp"
   },
@@ -596,7 +596,7 @@ window.TRANSFERS_DATA = [
     "rank": 24,
     "countryVi": "Hà Lan",
     "decade": "2010s",
-    "photo": "assets/legends/van-dijk.jpg?v=8",
+    "photo": "assets/legends/van-dijk.webp?v=8",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
     "toLogo": "assets/club-logos/liverpool.webp"
   },
@@ -621,7 +621,7 @@ window.TRANSFERS_DATA = [
     "rank": 25,
     "countryVi": "Uruguay",
     "decade": "2010s",
-    "photo": "assets/legends/suarez.jpg",
+    "photo": "assets/legends/suarez.webp",
     "fromLogo": "assets/club-logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
@@ -646,7 +646,7 @@ window.TRANSFERS_DATA = [
     "rank": 26,
     "countryVi": "Pháp",
     "decade": "2000s",
-    "photo": "assets/legends/zidane.jpg",
+    "photo": "assets/legends/zidane.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -671,7 +671,7 @@ window.TRANSFERS_DATA = [
     "rank": 27,
     "countryVi": "Bỉ",
     "decade": "2010s",
-    "photo": "assets/legends/de-bruyne.jpg",
+    "photo": "assets/legends/de-bruyne.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -721,7 +721,7 @@ window.TRANSFERS_DATA = [
     "rank": 29,
     "countryVi": "Argentina",
     "decade": "2010s",
-    "photo": "assets/legends/di-maria.jpg",
+    "photo": "assets/legends/di-maria.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
   },
@@ -746,7 +746,7 @@ window.TRANSFERS_DATA = [
     "rank": 30,
     "countryVi": "Thụy Điển",
     "decade": "2000s",
-    "photo": "assets/legends/ibrahimovic.jpg",
+    "photo": "assets/legends/ibrahimovic.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   },
@@ -771,7 +771,7 @@ window.TRANSFERS_DATA = [
     "rank": 31,
     "countryVi": "Brazil",
     "decade": "2000s",
-    "photo": "assets/legends/kaka.jpg",
+    "photo": "assets/legends/kaka.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -846,7 +846,7 @@ window.TRANSFERS_DATA = [
     "rank": 34,
     "countryVi": "Na Uy",
     "decade": "2020s",
-    "photo": "assets/legends/haaland.jpg",
+    "photo": "assets/legends/haaland.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -871,7 +871,7 @@ window.TRANSFERS_DATA = [
     "rank": 35,
     "countryVi": "Bồ Đào Nha",
     "decade": "2000s",
-    "photo": "assets/legends/figo.jpg",
+    "photo": "assets/legends/figo.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -896,7 +896,7 @@ window.TRANSFERS_DATA = [
     "rank": 36,
     "countryVi": "Tây Ban Nha",
     "decade": "2010s",
-    "photo": "assets/legends/torres.jpg",
+    "photo": "assets/legends/torres.webp",
     "fromLogo": "assets/club-logos/liverpool.webp",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -971,7 +971,7 @@ window.TRANSFERS_DATA = [
     "rank": 39,
     "countryVi": "Ý",
     "decade": "2000s",
-    "photo": "assets/legends/buffon.jpg",
+    "photo": "assets/legends/buffon.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
   },
@@ -996,7 +996,7 @@ window.TRANSFERS_DATA = [
     "rank": 40,
     "countryVi": "Ai Cập",
     "decade": "2010s",
-    "photo": "assets/legends/salah.jpg",
+    "photo": "assets/legends/salah.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "toLogo": "assets/club-logos/liverpool.webp"
   },
@@ -1021,7 +1021,7 @@ window.TRANSFERS_DATA = [
     "rank": 41,
     "countryVi": "Croatia",
     "decade": "2010s",
-    "photo": "assets/legends/modric.jpg",
+    "photo": "assets/legends/modric.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -1046,7 +1046,7 @@ window.TRANSFERS_DATA = [
     "rank": 42,
     "countryVi": "Đức",
     "decade": "2010s",
-    "photo": "assets/legends/kroos.jpg",
+    "photo": "assets/legends/kroos.webp",
     "fromLogo": "",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
   },
@@ -1071,7 +1071,7 @@ window.TRANSFERS_DATA = [
     "rank": 43,
     "countryVi": "Brazil",
     "decade": "pre2000",
-    "photo": "assets/legends/ronaldo-r9.jpg",
+    "photo": "assets/legends/ronaldo-r9.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
   },
@@ -1096,7 +1096,7 @@ window.TRANSFERS_DATA = [
     "rank": 44,
     "countryVi": "Argentina",
     "decade": "pre2000",
-    "photo": "assets/legends/maradona.jpg",
+    "photo": "assets/legends/maradona.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
   },
@@ -1121,7 +1121,7 @@ window.TRANSFERS_DATA = [
     "rank": 45,
     "countryVi": "Hà Lan",
     "decade": "pre2000",
-    "photo": "assets/legends/cruyff.jpg",
+    "photo": "assets/legends/cruyff.webp",
     "fromLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "toLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
   }

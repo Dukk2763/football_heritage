@@ -485,7 +485,7 @@
     const pos = mapPosShort(target.pos);
     const apiUrl = `/api/player-photo?name=${encodeURIComponent(target.name)}&code=${encodeURIComponent(code)}&pos=${encodeURIComponent(pos)}&full=1`;
     if (target.legendId) {
-      const legUrl = `assets/legends/${esc(target.legendId)}.jpg?v=11`;
+      const legUrl = `assets/legends/${esc(target.legendId)}.webp?v=11`;
       return `<img class="fh-cp-res-img" src="${legUrl}" alt="${esc(target.name)}" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${apiUrl}';}else{this.style.display='none';}" />`;
     }
     return `<img class="fh-cp-res-img" src="${apiUrl}" alt="${esc(target.name)}" onerror="this.style.display='none'" />`;
@@ -2078,7 +2078,7 @@
       ctx.stroke();
 
       if (pl) {
-        const img = await loadImgForCanvas(`assets/legends/${pl.id}.jpg?v=11`);
+        const img = await loadImgForCanvas(`assets/legends/${pl.id}.webp?v=11`);
         if (img) {
           ctx.save();
           ctx.beginPath();
@@ -2219,7 +2219,7 @@
                        draggable="${!!pl}" data-sq-slot="${idx}">
                     <div class="sq-slot-circle">
                       ${pl
-                        ? `<img loading="lazy" src="assets/legends/${esc(pl.id)}.jpg?v=11" alt="${esc(pl.name)}" /><span class="sq-slot-num">#${esc(pl.shirtNumber)}</span>`
+                        ? `<img loading="lazy" src="assets/legends/${esc(pl.id)}.webp?v=11" alt="${esc(pl.name)}" /><span class="sq-slot-num">#${esc(pl.shirtNumber)}</span>`
                         : `<span class="sq-slot-role">${c.role}</span>`}
                     </div>
                     <div class="sq-slot-name" title="${pl ? esc(pl.name) : ''}">${pl ? esc(squadName(pl)) : `Chọn ${c.role}`}</div>
@@ -2277,7 +2277,7 @@
                 const inUse = usedIds.has(p.id);
                 return `
                   <div class="sq-player-row ${inUse ? 'used' : ''}" draggable="true" data-sq-pick="${esc(p.id)}">
-                    <img src="assets/legends/${esc(p.id)}.jpg?v=11" alt="${esc(p.name)}" loading="lazy" />
+                    <img src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" loading="lazy" />
                     <div class="sq-pr-meta">
                       <strong>${esc(p.name)}</strong>
                       <small>${esc(p.countryVi)} · ${esc(p.pos)} · #${esc(p.shirtNumber)}</small>

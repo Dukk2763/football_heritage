@@ -111,7 +111,7 @@
       <div class="lg-md-layout">
         <div class="lg-md-left">
           <div class="lg-md-photo-card">
-            <img loading="lazy" class="lg-md-photo" src="assets/legends/${esc(l.id)}.jpg?v=11" alt="${esc(l.name)}" onerror="this.style.opacity='0.15'" />
+            <img loading="lazy" class="lg-md-photo" src="assets/legends/${esc(l.id)}.webp?v=11" alt="${esc(l.name)}" onerror="this.style.opacity='0.15'" />
             <div class="lg-md-num-badge" title="Số áo biểu tượng"><span>#</span><strong>${esc(l.shirtNumber)}</strong></div>
             <span class="lg-md-pos-pill pos-${esc(l.pos)}">${esc(POS_LABEL[l.pos] || l.posVi)}</span>
             ${l.ballonDor > 0 ? `<span class="lg-md-bdor-pill">🏆 ${l.ballonDor} Quả bóng Vàng</span>` : ''}
@@ -274,7 +274,7 @@
           ${filtered.map((l) => `
             <article class="lg-card" data-open-legend="${esc(l.id)}" title="Xem hồ sơ chi tiết · ${esc(l.name)}">
               <div class="lg-card-media">
-                <img class="lg-card-photo" src="assets/legends/${esc(l.id)}.jpg?v=11" alt="${esc(l.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
+                <img class="lg-card-photo" src="assets/legends/${esc(l.id)}.webp?v=11" alt="${esc(l.name)}" loading="lazy" onerror="this.style.opacity='0.15'" />
                 <div class="lg-card-vignette"></div>
                 <div class="lg-card-top">
                   <span class="lg-pos-badge pos-${esc(l.pos)}">${esc(l.pos)}</span>

@@ -32,7 +32,7 @@
     const bio=window.PlayerBios?.[id],extra=window.BioExtra?.[id];
     const images = [
       card && 'https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p'+card[0]+'.png',
-      legend && 'assets/legends/'+legend.id+'.jpg?v=11',
+      legend && 'assets/legends/'+legend.id+'.webp?v=11',
       bio?.[3] && 'https://a.espncdn.com/i/headshots/soccer/players/full/'+bio[3]+'.png',
       extra?.photo
     ].filter(Boolean);

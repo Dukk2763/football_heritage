@@ -6,7 +6,7 @@
 // ============================================================================
 const VLEAGUE_TEAMS = [
   {
-    id: 'vnm-namdinh', name: 'Thép Xanh Nam Định', short: 'NĐF', logo: 'assets/clubs/vnm-namdinh.png',
+    id: 'vnm-namdinh', name: 'Thép Xanh Nam Định', short: 'NĐF', logo: 'assets/clubs/vnm-namdinh.webp',
     stadium: 'SVĐ Thiên Trường (Nam Định)', rank: 1, played: 12, won: 8, drawn: 3, lost: 1, gf: 22, ga: 8, gd: '+14', points: 27,
     form: ['D', 'W', 'W', 'W', 'W'], note: 'Vô địch & dự ACL Two / ASEAN Club', noteColor: '#22c55e',
     squad: [
@@ -17,7 +17,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-cahn', name: 'Công An Hà Nội', short: 'CAHN', logo: 'assets/clubs/131375.svg',
+    id: 'vnm-cahn', name: 'Công An Hà Nội', short: 'CAHN', logo: 'assets/clubs/131375.webp',
     stadium: 'SVĐ Hàng Đẫy (Hà Nội)', rank: 2, played: 11, won: 7, drawn: 3, lost: 1, gf: 17, ga: 7, gd: '+10', points: 24,
     form: ['W', 'D', 'W', 'W', 'W'], note: 'Dự vòng loại ACL Two', noteColor: '#38bdf8',
     squad: [
@@ -28,7 +28,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-hanoi', name: 'Hà Nội FC', short: 'HNFC', logo: 'assets/clubs/vnm-hanoi.png',
+    id: 'vnm-hanoi', name: 'Hà Nội FC', short: 'HNFC', logo: 'assets/clubs/vnm-hanoi.webp',
     stadium: 'SVĐ Hàng Đẫy (Hà Nội)', rank: 3, played: 12, won: 8, drawn: 0, lost: 4, gf: 22, ga: 16, gd: '+6', points: 24,
     form: ['L', 'W', 'W', 'W', 'W'], note: 'Top 3 V.League 1', noteColor: '#38bdf8',
     squad: [
@@ -39,7 +39,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-ninhbinh', name: 'Ninh Bình FC', short: 'NBFC', logo: 'assets/clubs/vnm-ninhbinh.png',
+    id: 'vnm-ninhbinh', name: 'Ninh Bình FC', short: 'NBFC', logo: 'assets/clubs/vnm-ninhbinh.webp',
     stadium: 'SVĐ Ninh Bình', rank: 4, played: 12, won: 7, drawn: 1, lost: 4, gf: 19, ga: 14, gd: '+5', points: 22,
     form: ['L', 'W', 'D', 'W', 'W'], note: '', noteColor: '',
     squad: [
@@ -50,7 +50,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-slna', name: 'Sông Lam Nghệ An', short: 'SLNA', logo: 'assets/clubs/vnm-slna.png',
+    id: 'vnm-slna', name: 'Sông Lam Nghệ An', short: 'SLNA', logo: 'assets/clubs/vnm-slna.webp',
     stadium: 'SVĐ Vinh (Nghệ An)', rank: 5, played: 12, won: 5, drawn: 6, lost: 1, gf: 17, ga: 10, gd: '+7', points: 21,
     form: ['W', 'D', 'D', 'L', 'W'], note: '', noteColor: '',
     squad: [
@@ -61,7 +61,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-haiphong', name: 'Hải Phòng FC', short: 'HPFC', logo: 'assets/clubs/vnm-haiphong-crest.png',
+    id: 'vnm-haiphong', name: 'Hải Phòng FC', short: 'HPFC', logo: 'assets/clubs/vnm-haiphong-crest.webp',
     stadium: 'SVĐ Lạch Tray (Hải Phòng)', rank: 6, played: 12, won: 5, drawn: 1, lost: 6, gf: 22, ga: 21, gd: '+1', points: 16,
     form: ['W', 'L', 'W', 'W', 'L'], note: '', noteColor: '',
     squad: [
@@ -72,7 +72,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-thanhhoa', name: 'Đông Á Thanh Hóa', short: 'THFC', logo: 'assets/clubs/vnm-thanhhoa.png',
+    id: 'vnm-thanhhoa', name: 'Đông Á Thanh Hóa', short: 'THFC', logo: 'assets/clubs/vnm-thanhhoa.webp',
     stadium: 'SVĐ Thanh Hóa', rank: 7, played: 12, won: 4, drawn: 4, lost: 4, gf: 14, ga: 19, gd: '-5', points: 16,
     form: ['D', 'W', 'D', 'L', 'L'], note: '', noteColor: '',
     squad: [
@@ -83,7 +83,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-hatinh', name: 'Hồng Lĩnh Hà Tĩnh', short: 'HLHT', logo: 'assets/clubs/vnm-hatinh.png',
+    id: 'vnm-hatinh', name: 'Hồng Lĩnh Hà Tĩnh', short: 'HLHT', logo: 'assets/clubs/vnm-hatinh.webp',
     stadium: 'SVĐ Hà Tĩnh', rank: 8, played: 12, won: 4, drawn: 3, lost: 5, gf: 15, ga: 17, gd: '-2', points: 15,
     form: ['L', 'D', 'W', 'D', 'L'], note: '', noteColor: '',
     squad: [
@@ -94,7 +94,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-catphcm', name: 'Công An TP. Hồ Chí Minh', short: 'CATPHCM', logo: 'assets/clubs/vnm-catphcm.png',
+    id: 'vnm-catphcm', name: 'Công An TP. Hồ Chí Minh', short: 'CATPHCM', logo: 'assets/clubs/vnm-catphcm.webp',
     stadium: 'SVĐ Thống Nhất (TP.HCM)', rank: 9, played: 11, won: 4, drawn: 2, lost: 5, gf: 15, ga: 13, gd: '+2', points: 14,
     form: ['W', 'D', 'L', 'D', 'W'], note: '', noteColor: '',
     squad: [
@@ -105,7 +105,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-bacninh', name: 'Bắc Ninh FC', short: 'BNFC', logo: 'assets/clubs/vnm-bacninh.png',
+    id: 'vnm-bacninh', name: 'Bắc Ninh FC', short: 'BNFC', logo: 'assets/clubs/vnm-bacninh.webp',
     stadium: 'SVĐ Từ Sơn (Bắc Ninh)', rank: 10, played: 11, won: 3, drawn: 3, lost: 5, gf: 9, ga: 11, gd: '-2', points: 12,
     form: ['L', 'D', 'W', 'L', 'L'], note: '', noteColor: '',
     squad: [
@@ -116,7 +116,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-danang', name: 'SHB Đà Nẵng', short: 'SHBĐN', logo: 'assets/clubs/vnm-danang.png',
+    id: 'vnm-danang', name: 'SHB Đà Nẵng', short: 'SHBĐN', logo: 'assets/clubs/vnm-danang.webp',
     stadium: 'SVĐ Hòa Xuân (Đà Nẵng)', rank: 11, played: 12, won: 3, drawn: 3, lost: 6, gf: 11, ga: 18, gd: '-7', points: 12,
     form: ['L', 'D', 'D', 'D', 'L'], note: '', noteColor: '',
     squad: [
@@ -127,7 +127,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-hagl', name: 'Hoàng Anh Gia Lai', short: 'HAGL', logo: 'assets/clubs/vnm-hagl.png',
+    id: 'vnm-hagl', name: 'Hoàng Anh Gia Lai', short: 'HAGL', logo: 'assets/clubs/vnm-hagl.webp',
     stadium: 'SVĐ Pleiku (Gia Lai)', rank: 12, played: 11, won: 3, drawn: 0, lost: 8, gf: 15, ga: 24, gd: '-9', points: 9,
     form: ['W', 'L', 'L', 'L', 'L'], note: '', noteColor: '',
     squad: [
@@ -138,7 +138,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-viettel', name: 'Thể Công - Viettel', short: 'TCV', logo: 'assets/clubs/vnm-viettel.png',
+    id: 'vnm-viettel', name: 'Thể Công - Viettel', short: 'TCV', logo: 'assets/clubs/vnm-viettel.webp',
     stadium: 'SVĐ Quốc gia Mỹ Đình (Hà Nội)', rank: 13, played: 11, won: 1, drawn: 4, lost: 6, gf: 10, ga: 18, gd: '-8', points: 7,
     form: ['D', 'L', 'D', 'D', 'L'], note: 'Play-off / Xuống hạng V.League 2', noteColor: '#f59e0b',
     squad: [
@@ -149,7 +149,7 @@ const VLEAGUE_TEAMS = [
     ]
   },
   {
-    id: 'vnm-dongnai', name: 'Đồng Nai', short: 'ĐNFC', logo: 'assets/clubs/vnm-dongnai.png',
+    id: 'vnm-dongnai', name: 'Đồng Nai', short: 'ĐNFC', logo: 'assets/clubs/vnm-dongnai.webp',
     stadium: 'SVĐ Đồng Nai (Biên Hòa)', rank: 14, played: 11, won: 2, drawn: 1, lost: 8, gf: 6, ga: 18, gd: '-12', points: 7,
     form: ['L', 'L', 'W', 'W', 'L'], note: 'Xuống hạng V.League 2', noteColor: '#ef4444',
     squad: [

@@ -87,10 +87,10 @@
   }
 
   function resolvePhoto(r) {
-    if (r.img) return `assets/awards-players/${r.img}.jpg?v=11`;
+    if (r.img) return `assets/awards-players/${r.img}.webp?v=11`;
     const p = findProfile(r.id, r.name);
-    if (p) return `assets/legends/${p.id}.jpg?v=11`;
-    if (r.id) return `assets/legends/${r.id}.jpg?v=11`;
+    if (p) return `assets/legends/${p.id}.webp?v=11`;
+    if (r.id) return `assets/legends/${r.id}.webp?v=11`;
     return '';
   }
 

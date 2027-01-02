@@ -47,9 +47,9 @@
 
   function resolvePhoto(id) {
     if (!id) return '';
-    if (statsProfs[id]) return `assets/stats-players/${id}.jpg?v=${IMG_V}`;
-    if (extraProfs[id]) return `assets/awards-players/${id}.jpg?v=${IMG_V}`;
-    return `assets/legends/${id}.jpg?v=${IMG_V}`;
+    if (statsProfs[id]) return `assets/stats-players/${id}.webp?v=${IMG_V}`;
+    if (extraProfs[id]) return `assets/awards-players/${id}.webp?v=${IMG_V}`;
+    return `assets/legends/${id}.webp?v=${IMG_V}`;
   }
 
   // Trạng thái giao diện

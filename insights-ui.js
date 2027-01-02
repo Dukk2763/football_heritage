@@ -312,7 +312,7 @@
       const card = (p) => `
         <div class="h2h-player-card">
           <div class="h2h-p-img">
-            <img loading="lazy" src="assets/legends/${esc(p.id)}.jpg?v=11" alt="${esc(p.name)}" />
+            <img loading="lazy" src="assets/legends/${esc(p.id)}.webp?v=11" alt="${esc(p.name)}" />
             <span class="h2h-p-num">#${esc(p.shirtNumber)}</span>
           </div>
           <h3>${esc(p.name)}</h3>
@@ -1149,7 +1149,7 @@
           badge: '🏟 KHÁNH THÀNH THÁNH ĐỊA (14/12/1947)',
           title: 'Estadio Santiago Bernabéu chính thức khánh thành tại Madrid',
           desc: 'Ngày 14/12/1947, Real Madrid khánh thành SVĐ mới (khi đó tên Nuevo Estadio Chamartín) bằng trận thắng 3–1 trước Os Belenenses — khởi đầu biểu tượng vĩ đại bậc nhất lịch sử bóng đá châu Âu.',
-          img: 'assets/heritage/std-bernabeu.jpg',
+          img: 'assets/heritage/std-bernabeu.webp',
           actionLabel: 'Xem chi tiết SVĐ Bernabéu ›',
           onClick: () => {
             window.__openStadiumDetailById?.('std-bernabeu', { standalone: true });
@@ -1174,7 +1174,7 @@
           badge: '🥇 QUẢ BÓNG VÀNG (14/12/2004)',
           title: 'Andriy Shevchenko đăng quang Quả Bóng Vàng 2004',
           desc: 'Ngày 14/12/2004, tiền đạo người Ukraine của AC Milan vượt qua Deco và Ronaldinho để giành Quả Bóng Vàng danh giá với 175 điểm bầu chọn.',
-          img: 'assets/legends/shevchenko.jpg?v=11',
+          img: 'assets/legends/shevchenko.webp?v=11',
           actionLabel: 'Xem hồ sơ chi tiết',
           onClick: () => {
             if (window.__openStatsPlayerById) {
@@ -1193,7 +1193,7 @@
           title: 'Argentina 3–0 Croatia — Bán kết World Cup 2022',
           desc: 'Lionel Messi và cú đúp của Julián Álvarez đưa Albiceleste vào chung kết tại Lusail.',
           facts: [['Giải đấu', 'Bán kết FIFA World Cup 2022'], ['Tỉ số', 'Argentina 3–0 Croatia'], ['Ghi bàn', 'Messi (34\' pen), J. Álvarez (39\', 69\')'], ['Địa điểm', 'Lusail Iconic Stadium']],
-          img: 'assets/legends/messi.jpg?v=11',
+          img: 'assets/legends/messi.webp?v=11',
           actionLabel: 'Xem chi tiết trận đấu ›',
           jumpLabel: '🗺 Mở Bracket WC 2022 →',
           onJump: () => { document.querySelector('.nav-btn[data-view="wc-archive"]')?.click(); setTimeout(() => document.querySelector('[data-wc-key="2022"]')?.click(), 80); },
@@ -1206,7 +1206,7 @@
           title: 'Việt Nam 1–0 Malaysia — Vô địch AFF Cup 2018 tại Mỹ Đình',
           desc: 'Cú vô-lê phút thứ 6 của Nguyễn Anh Đức giúp tuyển Việt Nam đăng quang Đông Nam Á sau tròn 10 năm chờ đợi.',
           facts: [['Giải đấu', 'Chung kết lượt về AFF Cup 2018'], ['Tỉ số', 'Việt Nam 1–0 Malaysia (chung cuộc 3–2)'], ['Ghi bàn', 'Nguyễn Anh Đức (6\' · Kiến tạo: Quang Hải)'], ['Địa điểm', 'SVĐ Quốc gia Mỹ Đình']],
-          img: 'assets/heritage/std-mydinh.jpg',
+          img: 'assets/heritage/std-mydinh.webp',
           actionLabel: 'Xem chi tiết cột mốc ›',
           jumpLabel: '👑 Mở Lịch Sử Vô Địch →',
           onJump: () => document.querySelector('.nav-btn[data-view="champions"]')?.click(),
@@ -1219,7 +1219,7 @@
           title: 'Argentina vô địch World Cup 2022 sau trận chung kết vĩ đại nhất lịch sử',
           desc: 'Hòa 3–3 kịch tính trước Pháp sau 120 phút, Argentina thắng 4–2 luân lưu tại Lusail đưa Lionel Messi lên đỉnh thế giới.',
           facts: [['Giải đấu', 'Chung kết FIFA World Cup 2022'], ['Tỉ số', 'Argentina 3–3 Pháp (4–2 pen)'], ['Ngôi sao', 'Messi (2 bàn) & Mbappé (hat-trick)'], ['Địa điểm', 'Lusail Iconic Stadium']],
-          img: 'assets/legends/messi.jpg?v=11',
+          img: 'assets/legends/messi.webp?v=11',
           actionLabel: 'Xem chi tiết chung kết ›',
           jumpLabel: '👑 Mở Lịch Sử Vô Địch →',
           onJump: () => document.querySelector('.nav-btn[data-view="champions"]')?.click(),
@@ -1232,7 +1232,7 @@
           title: 'Cú đánh đầu ngược phút 90+4 của Lê Công Vinh tại Mỹ Đình',
           desc: 'Việt Nam đánh bại Thái Lan chung cuộc 3–2, lần đầu tiên trong lịch sử lên ngôi vô địch Đông Nam Á.',
           facts: [['Giải đấu', 'Chung kết lượt về AFF Cup 2008'], ['Tỉ số', 'Việt Nam 1–1 Thái Lan (chung cuộc 3–2)'], ['Ghi bàn', 'Lê Công Vinh (90+4\')'], ['Địa điểm', 'SVĐ Quốc gia Mỹ Đình']],
-          img: 'assets/heritage/std-mydinh.jpg',
+          img: 'assets/heritage/std-mydinh.webp',
           actionLabel: 'Xem chi tiết cột mốc ›',
           jumpLabel: '👑 Mở Lịch Sử Vô Địch →',
           onJump: () => document.querySelector('.nav-btn[data-view="champions"]')?.click(),
@@ -1253,7 +1253,7 @@
         badge: `🎂 SINH NHẬT HUYỀN THOẠI (${ddStr}/${mmStr})`,
         title: `${bp.name} (${bp.born})`,
         desc: `${bp.nickname || bp.posVi} · ĐTQG ${bp.countryVi} · Số áo #${bp.shirtNumber}.`,
-        img: `assets/legends/${bp.id}.jpg?v=11`,
+        img: `assets/legends/${bp.id}.webp?v=11`,
         actionLabel: 'Xem hồ sơ chi tiết',
         onClick: () => {
           if (window.__openStatsPlayerById) {
@@ -1275,7 +1275,7 @@
           badge: `⚽ SIÊU PHẨM PUSKÁS (${pk.date})`,
           title: `${pk.playerName} — ${pk.goalType}`,
           desc: `${pk.match} (${pk.date}) · ${pk.competition}`,
-          img: `assets/legends/${pk.playerId}.jpg?v=11`,
+          img: `assets/legends/${pk.playerId}.webp?v=11`,
           actionLabel: 'Xem hồ sơ chi tiết',
           onClick: () => {
             if (window.__openStatsPlayerById) {
@@ -1403,7 +1403,7 @@
             <div class="kit-cross-icons">
               ${iconsToShow.map((p) => `
                 <button type="button" class="kit-icon-chip" data-jump-legend="${esc(p.id)}">
-                  <img loading="lazy" src="assets/legends/${esc(p.id)}.jpg?v=11" alt="" />
+                  <img loading="lazy" src="assets/legends/${esc(p.id)}.webp?v=11" alt="" />
                   <span><strong>${esc(p.name)}</strong> <small>#${esc(p.shirtNumber)}</small></span>
                 </button>`).join('')}
             </div>
@@ -1411,7 +1411,7 @@
         <div class="kit-cross-meta-row">
           ${bdYear ? `
             <button type="button" class="kit-bd-chip" data-jump-bd="${bdYear.year}">
-              <img loading="lazy" src="assets/legends/${esc(bdYear.id)}.jpg?v=11" alt="" />
+              <img loading="lazy" src="assets/legends/${esc(bdYear.id)}.webp?v=11" alt="" />
               <div>
                 <small>🥇 Quả Bóng Vàng ${bdYear.year}</small>
                 <strong>${esc(bdYear.name)} (${esc(bdYear.club)})</strong>

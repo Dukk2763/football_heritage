@@ -79,7 +79,7 @@
       logoUrl: isClub ? clubLogo : nationCrest,
       useLogoCard: !wikiPhoto && noTrophySet.has(r[0]),
       leaderKey: isClub ? r[5] : code,
-      photo: wikiPhoto || `assets/champions/${r[0]}.jpg?v=20261213t`
+      photo: wikiPhoto || `assets/champions/${r[0]}.webp?v=20261213t`
     };
   });
   const itemById = new Map(allItems.map((it) => [it.id, it]));
